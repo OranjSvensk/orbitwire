@@ -1,0 +1,385 @@
+{
+  "id": "sudan",
+  "name": "Sudan war",
+  "region": "Africa",
+  "as_of": "2026-12-17",
+  "status": "The army and the RSF trade drone strikes across Darfur and Kordofan, fighting spreads in Blue Nile, and the US is pushing for a 90-day ceasefire.",
+  "summary": "Sudan's army (SAF) and the paramilitary Rapid Support Forces (RSF) have fought since April 2023. The army holds Khartoum and the east, while the RSF holds most of Darfur in the west, and the heaviest fighting is now in Kordofan and Blue Nile. The UN counts about 13 million people displaced, and drones cause most civilian deaths.",
+  "view": {
+    "bbox": [
+      21.5,
+      8.5,
+      38.8,
+      22.6
+    ]
+  },
+  "parties": [
+    {
+      "id": "saf",
+      "name": "Sudanese army (SAF)",
+      "color": "b",
+      "note": "Led by army chief Abdel Fattah al-Burhan."
+    },
+    {
+      "id": "rsf",
+      "name": "Rapid Support Forces (RSF)",
+      "color": "a",
+      "note": "Paramilitary led by Mohamed Hamdan Dagalo (Hemedti). Allied with SPLM-N in parts of the south."
+    }
+  ],
+  "areas": [
+    {
+      "id": "army-held",
+      "party": "saf",
+      "label": "Mostly army-held",
+      "clip": [
+        "Sudan"
+      ],
+      "note": "Rough outline. The army retook Khartoum and holds the north, centre and east.",
+      "source_ids": [
+        "aj-1215"
+      ],
+      "polygon": [
+        [
+          21,
+          8
+        ],
+        [
+          40,
+          8
+        ],
+        [
+          40,
+          23
+        ],
+        [
+          21,
+          23
+        ]
+      ]
+    },
+    {
+      "id": "rsf-held",
+      "party": "rsf",
+      "label": "Mostly RSF-held (rough outline)",
+      "clip": [
+        "Sudan"
+      ],
+      "note": "Rough outline for orientation. The RSF holds most of Darfur, including Nyala and El Fasher, and towns in West Kordofan that the army says it is striking. Lines in Kordofan shift often.",
+      "source_ids": [
+        "aj-1215",
+        "anadolu-1211"
+      ],
+      "polygon": [
+        [
+          21.0,
+          23.0
+        ],
+        [
+          24.0,
+          23.0
+        ],
+        [
+          24.0,
+          20.0
+        ],
+        [
+          28.0,
+          20.0
+        ],
+        [
+          28.4,
+          16.0
+        ],
+        [
+          28.8,
+          13.6
+        ],
+        [
+          29.0,
+          12.4
+        ],
+        [
+          28.9,
+          11.3
+        ],
+        [
+          28.4,
+          10.2
+        ],
+        [
+          27.5,
+          9.4
+        ],
+        [
+          23.0,
+          8.5
+        ],
+        [
+          21.0,
+          8.5
+        ]
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Khartoum",
+      "lat": 15.59,
+      "lon": 32.53,
+      "kind": "city",
+      "note": "Army-held. An RSF drone attack on 14 Dec killed a woman and injured several civilians, a medical group said.",
+      "source_ids": [
+        "aj-1215"
+      ]
+    },
+    {
+      "name": "Nyala",
+      "lat": 12.05,
+      "lon": 24.88,
+      "kind": "strike",
+      "note": "The RSF's main base in Darfur. The army bombed an RSF headquarters here on 14 Dec.",
+      "source_ids": [
+        "aj-1215"
+      ]
+    },
+    {
+      "name": "El Fasher",
+      "lat": 13.63,
+      "lon": 25.35,
+      "kind": "city",
+      "note": "Taken by the RSF in late 2025. The UN says the RSF killed more than 6,000 people there over three days.",
+      "source_ids": [
+        "ap-1210"
+      ]
+    },
+    {
+      "name": "Al Nuhud",
+      "lat": 12.7,
+      "lon": 28.43,
+      "kind": "strike",
+      "note": "One of three West Kordofan towns where the army says it ran 28 special operations against RSF commanders.",
+      "source_ids": [
+        "anadolu-1211"
+      ]
+    },
+    {
+      "name": "Al Fula",
+      "lat": 11.73,
+      "lon": 28.36,
+      "kind": "strike",
+      "note": "West Kordofan. Named by the army as a target of its special operations.",
+      "source_ids": [
+        "anadolu-1211"
+      ]
+    },
+    {
+      "name": "Al Muglad",
+      "lat": 11.03,
+      "lon": 27.73,
+      "kind": "strike",
+      "note": "West Kordofan. Named by the army as a target of its special operations.",
+      "source_ids": [
+        "anadolu-1211"
+      ]
+    },
+    {
+      "name": "Blue Nile state",
+      "lat": 11.2,
+      "lon": 34.0,
+      "kind": "contested",
+      "note": "About 100,000 people recently fled Bau, Dendero and Sali, the state's aid commission says.",
+      "source_ids": [
+        "aj-1215"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "label": "Reported deaths since April 2023",
+      "value": "58,000+",
+      "claimed_by": "ACLED (conflict data group), via Al Jazeera",
+      "source_id": "aj-1210"
+    },
+    {
+      "label": "People displaced",
+      "value": "About 13 million",
+      "claimed_by": "UN, via Al Jazeera",
+      "source_id": "aj-1215"
+    },
+    {
+      "label": "Civilians killed in the first half of 2026",
+      "value": "1,390, over 80% by drones",
+      "claimed_by": "UN, via Al Jazeera",
+      "source_id": "aj-1210"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-15",
+      "title": "Army bombs an RSF headquarters in Nyala",
+      "summary": "The army struck an RSF headquarters in Nyala late on 14 Dec. A senior army source said the site trained fighters for Kordofan and Blue Nile. The same day, eight countries including Qatar, Saudi Arabia, Egypt and Türkiye voiced deep concern about escalation in Blue Nile and on the eastern border.",
+      "places": [
+        "Nyala",
+        "Blue Nile state"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "saf",
+          "who": "Senior army source",
+          "claim": "At least 150 RSF fighters were killed. Not independently confirmed.",
+          "source_id": "aj-1215"
+        },
+        {
+          "side": "rsf",
+          "who": "RSF",
+          "claim": "No immediate comment.",
+          "source_id": "aj-1215"
+        }
+      ],
+      "source_ids": [
+        "aj-1215"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Army says special forces killed RSF commanders in West Kordofan",
+      "summary": "The army's special operations forces said 28 operations around Al Fula, Al Nuhud and Al Muglad killed RSF commanders, and warned residents to keep away from RSF positions.",
+      "places": [
+        "Al Fula",
+        "Al Nuhud",
+        "Al Muglad"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "saf",
+          "who": "Army special operations forces",
+          "claim": "RSF commanders killed and a larger operation is being prepared.",
+          "source_id": "anadolu-1211"
+        },
+        {
+          "side": "rsf",
+          "who": "RSF",
+          "claim": "No response reported.",
+          "source_id": "anadolu-1211"
+        }
+      ],
+      "source_ids": [
+        "anadolu-1211"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "RSF leader denies personal blame for El Fasher killings",
+      "summary": "In a rare interview in Nyala, RSF chief Mohamed Hamdan Dagalo acknowledged abuses in El Fasher but said he was not personally responsible and called for an international investigation. He called reports of foreign backing for the RSF lies.",
+      "places": [
+        "Nyala",
+        "El Fasher"
+      ],
+      "accounts": [
+        {
+          "side": "rsf",
+          "who": "RSF chief Mohamed Hamdan Dagalo",
+          "claim": "Abuses happened but others are to blame; reports of foreign support from the UAE or Israel are \"all lies\".",
+          "source_id": "ap-1210"
+        },
+        {
+          "side": null,
+          "who": "United Nations",
+          "claim": "The RSF killed more than 6,000 people in El Fasher over three days in late 2025.",
+          "source_id": "ap-1210"
+        },
+        {
+          "side": null,
+          "who": "United Arab Emirates",
+          "claim": "Denies supporting either side.",
+          "source_id": "ap-1210"
+        }
+      ],
+      "source_ids": [
+        "ap-1210"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "US calls for an immediate 90-day ceasefire",
+      "summary": "US Secretary of State Marco Rubio called Sudan a proxy war and urged an immediate 90-day humanitarian ceasefire. Fighting has reached 13 of Sudan's 18 states.",
+      "places": [],
+      "accounts": [
+        {
+          "side": null,
+          "who": "US Secretary of State Marco Rubio",
+          "claim": "Sudan has become a proxy war and needs an immediate 90-day ceasefire.",
+          "source_id": "aj-1210"
+        }
+      ],
+      "source_ids": [
+        "aj-1210"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "RSF raids in South Kordofan kill at least 14 civilians",
+      "summary": "RSF raids on villages in the Al-Mureib area of South Kordofan killed at least 14 civilians, according to sources who spoke to Al Jazeera, and thousands fled. Army chief al-Burhan said his forces are advancing toward Darfur and Kordofan.",
+      "places": [],
+      "accounts": [
+        {
+          "side": "saf",
+          "who": "Army chief Abdel Fattah al-Burhan",
+          "claim": "The army is advancing toward Darfur and Kordofan.",
+          "source_id": "aj-1208"
+        }
+      ],
+      "source_ids": [
+        "aj-1208"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "aj-1215",
+      "name": "Al Jazeera",
+      "origin": "Qatari state-funded broadcaster",
+      "date": "2026-12-15",
+      "title": "Sudan's army bombs RSF paramilitary headquarters in Nyala",
+      "url": "https://www.aljazeera.com/news/2026/12/15/sudans-army-bombs-rsf-military-headquarters-in-nyala"
+    },
+    {
+      "id": "anadolu-1211",
+      "name": "Anadolu Agency",
+      "origin": "Turkish state news agency",
+      "date": "2026-12-11",
+      "title": "Sudanese army says special operations killed RSF commanders in West Kordofan"
+    },
+    {
+      "id": "ap-1210",
+      "name": "Associated Press, via Africanews",
+      "origin": "US news agency, carried by a pan-African broadcaster",
+      "date": "2026-12-10",
+      "title": "Sudan's paramilitary chief denies personal responsibility for atrocities",
+      "url": "https://www.africanews.com/2026/12/10/sudans-paramilitary-chief-denies-personal-responsibility-for-atrocities/"
+    },
+    {
+      "id": "aj-1210",
+      "name": "Al Jazeera",
+      "origin": "Qatari state-funded broadcaster",
+      "date": "2026-12-10",
+      "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
+      "url": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan"
+    },
+    {
+      "id": "aj-1208",
+      "name": "Al Jazeera",
+      "origin": "Qatari state-funded broadcaster",
+      "date": "2026-12-08",
+      "title": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
+      "url": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee"
+    }
+  ],
+  "caveats": [
+    "Both sides rarely let reporters near the front, so many claims can't be checked.",
+    "The shaded areas are rough outlines. Control of towns in Kordofan changes often."
+  ]
+}

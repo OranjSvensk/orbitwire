@@ -1,0 +1,374 @@
+{
+  "id": "yemen",
+  "name": "Yemen war",
+  "region": "Middle East",
+  "as_of": "2026-12-17",
+  "status": "The Houthi siege of Taiz has tightened, the UN warns of a catastrophe there, and Houthis and the Saudi-led coalition trade strikes.",
+  "summary": "Yemen's war pits the Houthi movement (Ansar Allah), which holds the capital Sanaa and the north-west, against the internationally recognised government and its allies, backed by a Saudi-led coalition. Fighting escalated from August 2026, and since October the Houthis have encircled Taiz, a government-held city of about 1.6 million. The Houthis also fire missiles and drones at Saudi Arabia, and the coalition carries out air strikes in Houthi-held areas.",
+  "view": {
+    "bbox": [
+      41.6,
+      12.2,
+      49.5,
+      18.6
+    ]
+  },
+  "parties": [
+    {
+      "id": "houthis",
+      "name": "Houthis (Ansar Allah)",
+      "color": "a",
+      "note": "Run Sanaa and most of the north-west. Backed by Iran."
+    },
+    {
+      "id": "government",
+      "name": "Yemeni government and allies",
+      "color": "b",
+      "note": "Internationally recognised government and allied forces, backed by a Saudi-led coalition."
+    }
+  ],
+  "areas": [
+    {
+      "id": "government-held",
+      "party": "government",
+      "label": "Mostly government and allied forces",
+      "clip": [
+        "Yemen"
+      ],
+      "note": "Rough outline. The anti-Houthi side includes rival factions, especially in the south.",
+      "source_ids": [
+        "aj-1211"
+      ],
+      "polygon": [
+        [
+          41,
+          11
+        ],
+        [
+          55,
+          11
+        ],
+        [
+          55,
+          19.5
+        ],
+        [
+          41,
+          19.5
+        ]
+      ]
+    },
+    {
+      "id": "houthi-held",
+      "party": "houthis",
+      "label": "Mostly Houthi-held (rough outline)",
+      "clip": [
+        "Yemen"
+      ],
+      "note": "Rough outline for orientation. Taiz city is government-held but surrounded by Houthi forces.",
+      "source_ids": [
+        "aj-1211"
+      ],
+      "polygon": [
+        [
+          42.0,
+          17.6
+        ],
+        [
+          42.6,
+          16.5
+        ],
+        [
+          42.7,
+          15.2
+        ],
+        [
+          43.1,
+          13.95
+        ],
+        [
+          43.6,
+          13.62
+        ],
+        [
+          43.95,
+          13.7
+        ],
+        [
+          44.1,
+          13.62
+        ],
+        [
+          44.6,
+          13.78
+        ],
+        [
+          45.3,
+          14.1
+        ],
+        [
+          45.9,
+          14.5
+        ],
+        [
+          45.4,
+          15.2
+        ],
+        [
+          45.05,
+          15.5
+        ],
+        [
+          45.0,
+          16.0
+        ],
+        [
+          45.4,
+          16.9
+        ],
+        [
+          44.8,
+          17.5
+        ]
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Taiz",
+      "lat": 13.58,
+      "lon": 44.02,
+      "kind": "contested",
+      "note": "Government-held city under a tightening Houthi siege. The governor says food stocks cover about 10% of needs, fuel 5% and oxygen 2%.",
+      "source_ids": [
+        "national-1217",
+        "aj-1211"
+      ]
+    },
+    {
+      "name": "Aden",
+      "lat": 12.79,
+      "lon": 45.03,
+      "kind": "strike",
+      "note": "A drone attack on the coastguard headquarters killed at least 4 people on 12 Dec. The government blames the Houthis.",
+      "source_ids": [
+        "aj-1212"
+      ]
+    },
+    {
+      "name": "Sanaa",
+      "lat": 15.35,
+      "lon": 44.21,
+      "kind": "strike",
+      "note": "Houthi-run capital. Hit by coalition air strikes, the Houthis say. The coalition denies targeting Sanaa University.",
+      "source_ids": [
+        "aj-1211"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "label": "People in Taiz city",
+      "value": "About 1.6 million",
+      "claimed_by": "Taiz governor, via The National",
+      "source_id": "national-1217"
+    },
+    {
+      "label": "Taiz governorate casualties, Aug–Nov 2026",
+      "value": "45 killed, 172 injured",
+      "claimed_by": "UN Human Rights Office, via The National",
+      "source_id": "national-1217"
+    },
+    {
+      "label": "Civilians the government says Houthis killed, 1 Aug–10 Dec",
+      "value": "782",
+      "claimed_by": "Yemeni government human rights ministry",
+      "source_id": "aj-1211"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-17",
+      "title": "Protests in Taiz as the UN rights chief warns of catastrophe",
+      "summary": "Residents protested for a third day against the siege, after all traffic into the city was halted on 9 Dec. The UN rights chief said he feared \"the makings of a humanitarian catastrophe\".",
+      "places": [
+        "Taiz"
+      ],
+      "accounts": [
+        {
+          "side": "government",
+          "who": "Taiz governor Nabil Shamsan",
+          "claim": "Food stocks cover about 10% of needs, fuel 5% and oxygen 2%, and drinking water prices are up about 400%.",
+          "source_id": "national-1217"
+        },
+        {
+          "side": null,
+          "who": "UN High Commissioner for Human Rights Volker Türk",
+          "claim": "\"I fear the makings of a humanitarian catastrophe are horrifically unfolding in real time.\"",
+          "source_id": "national-1217"
+        },
+        {
+          "side": "houthis",
+          "who": "Houthis",
+          "claim": "No statement reported in this coverage.",
+          "source_id": "national-1217"
+        }
+      ],
+      "source_ids": [
+        "national-1217"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Houthis say they hit five sites in Saudi Arabia",
+      "summary": "The Houthis said they struck an East-West pipeline pumping station, Jeddah port, a gas plant supplying Riyadh, Riyadh's financial district and a border post, as retaliation for Saudi strikes. The claims could not be independently verified.",
+      "places": [],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "houthis",
+          "who": "Houthi military spokesman Yahya Saree, on Al-Masirah TV",
+          "claim": "Five operations hit Saudi oil, gas and military sites, in response to Saudi attacks that killed or wounded dozens of civilians.",
+          "source_id": "cdhk-1213"
+        },
+        {
+          "side": "government",
+          "who": "Saudi-led coalition",
+          "claim": "No response to these claims reported.",
+          "source_id": "cdhk-1213"
+        }
+      ],
+      "source_ids": [
+        "cdhk-1213"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "Drone attack on Aden's coastguard headquarters kills four",
+      "summary": "A drone attack hit the coastguard headquarters in Aden's al-Tawahi district, killing at least 4 people. It came two days after a ship suspected of carrying Iranian weapons to the Houthis was intercepted.",
+      "places": [
+        "Aden"
+      ],
+      "accounts": [
+        {
+          "side": "government",
+          "who": "Yemeni armed forces spokesman Majid al-Nuzaili",
+          "claim": "The Houthis used three suicide drones.",
+          "source_id": "aj-1212"
+        },
+        {
+          "side": "houthis",
+          "who": "Houthis",
+          "claim": "No statement on the attack reported.",
+          "source_id": "aj-1212"
+        }
+      ],
+      "source_ids": [
+        "aj-1212"
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Houthis tighten the Taiz siege and cut its phone lines",
+      "summary": "A government office said the Houthis closed a checkpoint and stopped about 300 vehicles entering or leaving Taiz, on the siege's 70th day, and cut telephone and internet services. Government forces reported 48 air raids on Houthi positions west of the city.",
+      "places": [
+        "Taiz",
+        "Sanaa"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "government",
+          "who": "Government sources",
+          "claim": "At least 215 Houthi fighters killed. The human rights ministry says the Houthis killed 782 civilians between 1 Aug and 10 Dec.",
+          "source_id": "aj-1211"
+        },
+        {
+          "side": "houthis",
+          "who": "Houthi-affiliated media",
+          "claim": "Coalition strikes in Sanaa caused casualties, including at petrol stations.",
+          "source_id": "aj-1211"
+        },
+        {
+          "side": "government",
+          "who": "Saudi-led coalition",
+          "claim": "Denies targeting Sanaa University.",
+          "source_id": "aj-1211"
+        }
+      ],
+      "source_ids": [
+        "aj-1211"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Each side claims heavy losses for the other",
+      "summary": "The Houthis said the coalition carried out 133 air strikes in 24 hours. The government claimed to have killed 249 Houthi commanders and fighters, and the coalition said it intercepted Houthi missiles aimed at Riyadh.",
+      "places": [],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "houthis",
+          "who": "Houthi military spokesman Yahya Saree",
+          "claim": "133 coalition air strikes in 24 hours, and over 7,000 in total.",
+          "source_id": "aj-1208"
+        },
+        {
+          "side": "government",
+          "who": "Yemeni government forces",
+          "claim": "249 Houthi commanders and fighters killed.",
+          "source_id": "aj-1208"
+        }
+      ],
+      "source_ids": [
+        "aj-1208"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "national-1217",
+      "name": "The National",
+      "origin": "UAE state-owned newspaper (the UAE is in the coalition)",
+      "date": "2026-12-17",
+      "title": "Protests in Yemen's Taiz as UN warns of humanitarian catastrophe",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/17/protests-in-yemens-taiz-as-un-warns-of-humanitarian-catastrophe/"
+    },
+    {
+      "id": "cdhk-1213",
+      "name": "China Daily Hong Kong",
+      "origin": "Chinese state-owned newspaper, reporting Houthi TV statements",
+      "date": "2026-12-13",
+      "title": "Houthis claim strikes on Saudi sites",
+      "url": "https://www.chinadailyhk.com/article/644191"
+    },
+    {
+      "id": "aj-1212",
+      "name": "Al Jazeera",
+      "origin": "Qatari state-funded broadcaster",
+      "date": "2026-12-12",
+      "title": "Four killed in drone attack on coastguard HQ in Yemen's Aden: Authorities",
+      "url": "https://www.aljazeera.com/news/2026/12/12/four-killed-in-drone-attack-on-coastguard-hq-in-yemens-aden-authorities"
+    },
+    {
+      "id": "aj-1211",
+      "name": "Al Jazeera",
+      "origin": "Qatari state-funded broadcaster",
+      "date": "2026-12-11",
+      "title": "Fighting escalates in Yemen as Houthi restrictions on besieged Taiz tighten",
+      "url": "https://www.aljazeera.com/news/2026/12/11/fighting-escalates-in-yemen-as-houthi-restrictions-on-besieged-taiz-tighten"
+    },
+    {
+      "id": "aj-1208",
+      "name": "Al Jazeera live updates",
+      "origin": "Qatari state-funded broadcaster",
+      "date": "2026-12-08",
+      "title": "Iran war live: Tehran wants real peace deal; missile downed over Riyadh",
+      "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+    }
+  ],
+  "caveats": [
+    "Houthi statements reach most outlets through Houthi-run TV, and few are checked independently.",
+    "The shaded areas are rough outlines for orientation."
+  ]
+}

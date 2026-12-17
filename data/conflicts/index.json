@@ -1,0 +1,14 @@
+{
+  "updated": "2026-12-17",
+  "note": "One entry per conflict. Each file holds that conflict's map, timeline and sources. See docs/conflicts.md.",
+  "conflicts": [
+    { "id": "ukraine", "file": "ukraine.json", "name": "Russia–Ukraine war", "region": "Europe", "place": "Eastern Ukraine", "lat": 48.3, "lon": 37.0 },
+    { "id": "sudan", "file": "sudan.json", "name": "Sudan war", "region": "Africa", "place": "Sudan", "lat": 13.6, "lon": 28.5 },
+    { "id": "yemen", "file": "yemen.json", "name": "Yemen war", "region": "Middle East", "place": "Taiz, Yemen", "lat": 13.58, "lon": 44.02 },
+    { "id": "iran-gulf", "file": "iran-gulf.json", "name": "Iran war and the Strait of Hormuz", "region": "Middle East", "place": "Strait of Hormuz", "lat": 26.6, "lon": 56.4 },
+    { "id": "gaza", "file": "gaza.json", "name": "Gaza ceasefire under strain", "region": "Middle East", "place": "Gaza", "lat": 31.42, "lon": 34.38 },
+    { "id": "drc", "file": "drc.json", "name": "Eastern DR Congo", "region": "Africa", "place": "South Kivu, DR Congo", "lat": -2.9, "lon": 29.05 },
+    { "id": "myanmar", "file": "myanmar.json", "name": "Myanmar civil war", "region": "Asia", "place": "Myanmar", "lat": 21.0, "lon": 95.9 },
+    { "id": "sahel", "file": "sahel.json", "name": "Mali and the central Sahel", "region": "Africa", "place": "Central Mali", "lat": 14.5, "lon": -4.0 }
+  ]
+}

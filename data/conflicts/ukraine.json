@@ -1,0 +1,426 @@
+{
+  "id": "ukraine",
+  "name": "Russia–Ukraine war",
+  "region": "Europe",
+  "as_of": "2026-12-17",
+  "status": "Heavy fighting in the east and south while three short holiday ceasefires are planned for late December and early January.",
+  "summary": "Russia's full-scale invasion of Ukraine began in February 2022. Fighting is now concentrated in Donetsk and Zaporizhzhia regions, and both sides strike each other's cities, power grids and fuel sites with missiles and drones. Russian and Ukrainian officials give very different pictures of how far Russian forces have advanced, so this page shows both alongside independent trackers.",
+  "view": {
+    "bbox": [
+      29.5,
+      44.2,
+      40.8,
+      52.2
+    ]
+  },
+  "parties": [
+    {
+      "id": "russia",
+      "name": "Russia",
+      "color": "a",
+      "note": "Russian armed forces and allied units."
+    },
+    {
+      "id": "ukraine",
+      "name": "Ukraine",
+      "color": "b",
+      "note": "Ukrainian armed forces."
+    }
+  ],
+  "areas": [
+    {
+      "id": "russian-held",
+      "party": "russia",
+      "label": "Russian-held (rough outline)",
+      "clip": [
+        "Ukraine"
+      ],
+      "note": "A rough outline for orientation only, not a front-line map. The real line moves weekly, and Russian, Ukrainian and independent maps disagree by more than 20 km in places (ISW, 14 Dec; Kyiv Independent, 9 Dec).",
+      "source_ids": [
+        "isw-1214",
+        "kyivind-1209"
+      ],
+      "polygon": [
+        [
+          37.95,
+          50.35
+        ],
+        [
+          37.7,
+          49.8
+        ],
+        [
+          37.85,
+          49.3
+        ],
+        [
+          37.95,
+          49.05
+        ],
+        [
+          38.15,
+          48.85
+        ],
+        [
+          37.85,
+          48.58
+        ],
+        [
+          37.45,
+          48.42
+        ],
+        [
+          37.15,
+          48.3
+        ],
+        [
+          36.85,
+          48.05
+        ],
+        [
+          36.55,
+          47.8
+        ],
+        [
+          36.25,
+          47.62
+        ],
+        [
+          35.95,
+          47.52
+        ],
+        [
+          35.7,
+          47.47
+        ],
+        [
+          35.45,
+          47.5
+        ],
+        [
+          35.2,
+          47.38
+        ],
+        [
+          34.4,
+          47.2
+        ],
+        [
+          33.8,
+          46.85
+        ],
+        [
+          33.3,
+          46.72
+        ],
+        [
+          32.75,
+          46.62
+        ],
+        [
+          32.0,
+          46.5
+        ],
+        [
+          31.45,
+          46.45
+        ],
+        [
+          31.3,
+          45.0
+        ],
+        [
+          32.0,
+          44.0
+        ],
+        [
+          36.8,
+          44.0
+        ],
+        [
+          39.2,
+          46.6
+        ],
+        [
+          40.8,
+          47.0
+        ],
+        [
+          40.8,
+          50.6
+        ],
+        [
+          38.6,
+          50.7
+        ]
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Kyiv",
+      "lat": 50.45,
+      "lon": 30.52,
+      "kind": "strike",
+      "note": "Missile strike on 15 Dec killed at least 7 and injured 20, the city's mayor said. Russia said it hit a power substation.",
+      "source_ids": [
+        "reuters-1216"
+      ]
+    },
+    {
+      "name": "Zaporizhzhia",
+      "lat": 47.84,
+      "lon": 35.14,
+      "kind": "city",
+      "note": "Russia's General Staff says its forces are less than 2 km from the city limits. Ukraine rejects that, and ISW says Russian forces are pushing toward the city from the east.",
+      "source_ids": [
+        "tass-1209",
+        "kyivind-1209",
+        "isw-1214"
+      ]
+    },
+    {
+      "name": "Orikhiv",
+      "lat": 47.57,
+      "lon": 35.79,
+      "kind": "contested",
+      "note": "Russia says it captured the town on 9 Dec. Ukrainian officials say it is not captured.",
+      "source_ids": [
+        "tass-1209",
+        "kyivind-1209"
+      ]
+    },
+    {
+      "name": "Stepnohirsk",
+      "lat": 47.6,
+      "lon": 35.47,
+      "kind": "contested",
+      "note": "A Ukrainian brigade reports frequent Russian infiltration along the Dnipro between Prymorske and Stepnohirsk.",
+      "source_ids": [
+        "isw-1214"
+      ]
+    },
+    {
+      "name": "Huliaipole",
+      "lat": 47.66,
+      "lon": 36.26,
+      "kind": "contested",
+      "note": "ISW's 14 Dec headline says Russian forces advanced in the Huliaipole area.",
+      "source_ids": [
+        "isw-1214"
+      ]
+    },
+    {
+      "name": "Kostiantynivka",
+      "lat": 48.53,
+      "lon": 37.71,
+      "kind": "contested",
+      "note": "Russian attacks concentrated near and west of the town on 13–14 Dec, with no confirmed advances (ISW).",
+      "source_ids": [
+        "isw-1214"
+      ]
+    },
+    {
+      "name": "Dobropillia",
+      "lat": 48.47,
+      "lon": 37.08,
+      "kind": "contested",
+      "note": "Russian attacks here spiked to 47 in two days (ISW, 14 Dec).",
+      "source_ids": [
+        "isw-1214"
+      ]
+    },
+    {
+      "name": "Lyman",
+      "lat": 48.99,
+      "lon": 37.8,
+      "kind": "contested",
+      "note": "Ukrainian forces counterattacked near Lyman (ISW, 14 Dec).",
+      "source_ids": [
+        "isw-1214"
+      ]
+    },
+    {
+      "name": "Kupiansk",
+      "lat": 49.71,
+      "lon": 37.62,
+      "kind": "contested",
+      "note": "Limited Russian attacks with no advance on 13–14 Dec (ISW).",
+      "source_ids": [
+        "isw-1214"
+      ]
+    },
+    {
+      "name": "Sumy region",
+      "lat": 50.91,
+      "lon": 34.8,
+      "kind": "strike",
+      "note": "Russia's defence ministry says it hit an oil refinery in the region overnight on 15–16 Dec. Not independently confirmed.",
+      "source_ids": [
+        "reuters-1216"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "label": "Ground Russia says it took in 2026",
+      "value": "8,100+ km²",
+      "claimed_by": "Russian General Staff",
+      "source_id": "tass-1209"
+    },
+    {
+      "label": "Russian advances on 13–14 Dec in Kostiantynivka, Lyman and Kupiansk areas",
+      "value": "None confirmed",
+      "claimed_by": "ISW (US think tank)",
+      "source_id": "isw-1214"
+    },
+    {
+      "label": "Holiday ceasefires agreed by the Kremlin",
+      "value": "9 days",
+      "note": "24–26 Dec, 31 Dec–2 Jan and 6–8 Jan.",
+      "source_id": "isw-1214",
+      "claimed_by": "The Kremlin, as reported by ISW"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "title": "Missiles hit Kyiv as the largest prisoner exchange of the war goes ahead",
+      "summary": "A Russian missile strike on Kyiv on the evening of 15 Dec killed at least 7 people and injured 20, including four children. Deaths were also reported in Dnipro, Zaporizhzhia and Kirovohrad regions. The two countries were carrying out their largest prisoner exchange of the war at the same time.",
+      "places": [
+        "Kyiv",
+        "Sumy region"
+      ],
+      "accounts": [
+        {
+          "side": "ukraine",
+          "who": "Kyiv mayor Vitali Klitschko",
+          "claim": "At least 7 killed and 20 injured in the capital.",
+          "source_id": "reuters-1216"
+        },
+        {
+          "side": "ukraine",
+          "who": "President Zelensky",
+          "claim": "Russia is doing everything it can to keep peace from getting closer.",
+          "source_id": "reuters-1216"
+        },
+        {
+          "side": "russia",
+          "who": "Russian defence ministry",
+          "claim": "It hit targets including a power substation in Kyiv and an oil refinery in Sumy region. Russia denies deliberately targeting civilians.",
+          "source_id": "reuters-1216"
+        }
+      ],
+      "source_ids": [
+        "reuters-1216"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Holiday ceasefires agreed, but talks stay stuck on Russia's conditions",
+      "summary": "The Kremlin agreed to three short ceasefires over the holidays, nine days in all. In a speech the same day, Putin repeated his preconditions for a deal and rejected Zelensky's offer of elections in exchange for a 60-day ceasefire.",
+      "places": [],
+      "accounts": [
+        {
+          "side": null,
+          "who": "ISW (US think tank)",
+          "claim": "Putin's demands can't be met and don't fit the US timeline, so he is not serious about near-term talks.",
+          "source_id": "isw-1214"
+        }
+      ],
+      "source_ids": [
+        "isw-1214"
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Fighting centres on Kostiantynivka, Dobropillia and the road to Zaporizhzhia",
+      "summary": "Russian attacks concentrated around Kostiantynivka and spiked near Dobropillia. ISW confirmed no Russian advances on 13–14 Dec in the Kharkiv, Kupiansk, Lyman, Sloviansk, Kostiantynivka or Novopavlivka areas, while Russian forces pushed toward Zaporizhzhia city from the east.",
+      "places": [
+        "Kostiantynivka",
+        "Dobropillia",
+        "Zaporizhzhia",
+        "Stepnohirsk"
+      ],
+      "accounts": [
+        {
+          "side": null,
+          "who": "ISW (US think tank)",
+          "claim": "Russian officials' territorial claims in 2026 often run more than 20 km past the actual front line.",
+          "source_id": "isw-1214"
+        }
+      ],
+      "source_ids": [
+        "isw-1214"
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Russia says it took Orikhiv; Ukraine says the claim is false",
+      "summary": "Russia's chief of the General Staff told Putin that Orikhiv had been captured and that Russian troops were close to Zaporizhzhia city. Ukraine's military mocked the report, and Ukrainian volunteer mappers put the claimed lines well inside Ukrainian-held ground.",
+      "places": [
+        "Orikhiv",
+        "Zaporizhzhia"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "russia",
+          "who": "Russian General Staff (Gerasimov)",
+          "claim": "Orikhiv fully taken, advance units less than 2 km from Zaporizhzhia's city limits, more than 85% of Zaporizhzhia region held, and more than 8,100 km² taken in 2026.",
+          "source_id": "tass-1209"
+        },
+        {
+          "side": "ukraine",
+          "who": "Ukraine's General Staff and regional officials",
+          "claim": "Orikhiv is not captured. The Russian report inflates its results many times over, and the DeepState map puts the claimed areas more than 25 km inside Ukrainian-held land.",
+          "source_id": "kyivind-1209"
+        }
+      ],
+      "source_ids": [
+        "tass-1209",
+        "kyivind-1209"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reuters-1216",
+      "name": "Reuters, via The Star",
+      "origin": "UK-based news agency",
+      "date": "2026-12-16",
+      "title": "Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts",
+      "url": "https://www.thestar.com.my/news/world/2026/12/16/russian-missile-attack-kills-seven-in-kyiv-zelenskiy-says-moscow-hurting-peace-efforts"
+    },
+    {
+      "id": "isw-1214",
+      "name": "Institute for the Study of War",
+      "origin": "US think tank",
+      "date": "2026-12-14",
+      "title": "Russian Offensive Campaign Assessment, December 14, 2026",
+      "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-14-2026"
+    },
+    {
+      "id": "tass-1209",
+      "name": "TASS",
+      "origin": "Russian state news agency",
+      "side": "russia",
+      "date": "2026-12-09",
+      "title": "Russia's advance toward Zaporozhye, Kiev's illusion of success: General Staff's report",
+      "url": "https://tass.com/defense/2232007"
+    },
+    {
+      "id": "kyivind-1209",
+      "name": "The Kyiv Independent",
+      "origin": "Ukrainian independent news site",
+      "side": "ukraine",
+      "date": "2026-12-09",
+      "title": "Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
+      "url": "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/"
+    }
+  ],
+  "caveats": [
+    "The shaded area is drawn by hand for orientation. For a current front line, compare the DeepState (Ukrainian) and ISW (US) maps with Russian defence ministry statements.",
+    "Casualty and territory figures from either government are claims, not checked counts."
+  ]
+}

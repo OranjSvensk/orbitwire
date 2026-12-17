@@ -1,0 +1,219 @@
+{
+  "id": "gaza",
+  "name": "Gaza ceasefire under strain",
+  "region": "Middle East",
+  "as_of": "2026-12-17",
+  "status": "Deadly Israeli strikes continue under the October 2025 ceasefire as Israel's new government takes office.",
+  "summary": "A ceasefire between Israel and Hamas took effect on 11 October 2025 after two years of war. Israel says it keeps striking fighters who threaten its troops or rebuild armed groups, which the ceasefire allows. Palestinian health officials say more than 1,700 people have been killed in Gaza since the ceasefire began. A new Israeli government led by Gadi Eisenkot was sworn in on 10 December and says it will carry out the US-backed Gaza plan.",
+  "view": {
+    "bbox": [
+      34.0,
+      31.0,
+      35.0,
+      31.8
+    ]
+  },
+  "parties": [
+    {
+      "id": "israel",
+      "name": "Israel",
+      "color": "b",
+      "note": "Israeli military (IDF) and government."
+    },
+    {
+      "id": "hamas",
+      "name": "Hamas and Palestinian groups",
+      "color": "a",
+      "note": "Hamas runs Gaza's civil defence and health authorities. Palestinian Islamic Jihad is also active."
+    }
+  ],
+  "areas": [],
+  "places": [
+    {
+      "name": "Deir el-Balah",
+      "lat": 31.42,
+      "lon": 34.35,
+      "kind": "strike",
+      "note": "A girl was shot dead east of the town and a tent strike killed three people on 13 Dec, Palestinian medical sources said.",
+      "source_ids": [
+        "aj-1213"
+      ]
+    },
+    {
+      "name": "Khan Younis",
+      "lat": 31.35,
+      "lon": 34.3,
+      "kind": "strike",
+      "note": "A tent strike killed a couple on 11–12 Dec, Gaza health authorities said.",
+      "source_ids": [
+        "toi-1212"
+      ]
+    },
+    {
+      "name": "Mawasi",
+      "lat": 31.36,
+      "lon": 34.25,
+      "kind": "strike",
+      "note": "A six-year-old girl was killed in a tent strike on 11 Dec, the Hamas-run civil defence said.",
+      "source_ids": [
+        "toi-1212"
+      ]
+    },
+    {
+      "name": "Maghazi camp",
+      "lat": 31.42,
+      "lon": 34.38,
+      "kind": "strike",
+      "note": "The IDF says a man killed here was an Islamic Jihad deputy commander.",
+      "source_ids": [
+        "toi-1212"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "label": "Killed in Gaza since the ceasefire began",
+      "value": "1,773",
+      "claimed_by": "Palestinian medical sources, via Wafa and Al Jazeera",
+      "source_id": "aj-1213"
+    },
+    {
+      "label": "Killed in Gaza since October 2023",
+      "value": "74,893",
+      "claimed_by": "Palestinian Health Ministry, via Al Jazeera",
+      "source_id": "aj-1213"
+    },
+    {
+      "label": "Israeli soldiers killed since the ceasefire began",
+      "value": "7, plus 1 civilian contractor",
+      "claimed_by": "The Times of Israel",
+      "source_id": "toi-1212"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "title": "Eight countries condemn new strikes as Israel's new foreign minister backs the Gaza plan",
+      "summary": "Israeli fire killed six Palestinians on 14 Dec, the Chinese broadcaster CGTN reported, and the Israeli army had not commented. Foreign ministers of eight Arab and Muslim countries urged Israel to respect the ceasefire. Israel's new foreign minister, Yair Lapid, called Gaza's suffering a human tragedy and pledged to carry out the US plan.",
+      "places": [],
+      "accounts": [
+        {
+          "side": "israel",
+          "who": "Foreign Minister Yair Lapid",
+          "claim": "\"Human suffering is not a weapon.\" Israel will carry out the US plan, which calls for Hamas to disarm and a phased Israeli withdrawal, but rules out a Palestinian state in the coming years.",
+          "source_id": "cgtn-1214"
+        },
+        {
+          "side": null,
+          "who": "Egypt, Türkiye, Indonesia, Jordan, Pakistan, Qatar, Saudi Arabia and the UAE",
+          "claim": "Israel must respect the ceasefire, the Sharm el-Sheikh agreement and UN Security Council Resolution 2803.",
+          "source_id": "cgtn-1214"
+        }
+      ],
+      "source_ids": [
+        "cgtn-1214"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Girl shot dead near Deir el-Balah; aid limits stay in place",
+      "summary": "Palestinian medical sources said Israeli fire killed a girl east of Deir el-Balah and a tent strike killed three more people. Hospitals received 10 dead in 48 hours, and restrictions on aid entering Gaza remain.",
+      "places": [
+        "Deir el-Balah"
+      ],
+      "accounts": [
+        {
+          "side": "hamas",
+          "who": "Palestinian medical sources, via Wafa",
+          "claim": "1,773 killed and 6,412 wounded since the ceasefire began.",
+          "source_id": "aj-1213"
+        },
+        {
+          "side": null,
+          "who": "Al Jazeera correspondent Nour Odeh",
+          "claim": "The new defence minister, backed by the prime minister, told the military to keep stepped-up operations and targeted killings.",
+          "source_id": "aj-1213"
+        },
+        {
+          "side": "israel",
+          "who": "Israeli military",
+          "claim": "No statement in this report.",
+          "source_id": "aj-1213"
+        }
+      ],
+      "source_ids": [
+        "aj-1213"
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "At least 15 killed over two days; Israel says it targeted fighters",
+      "summary": "Gaza health authorities said Israeli strikes on 11–12 Dec killed at least 15 people, including a six-year-old girl and a pregnant woman. The IDF said it killed eight Hamas members and an Islamic Jihad commander who were planning attacks, and others who crossed the \"Yellow Line\".",
+      "places": [
+        "Khan Younis",
+        "Mawasi",
+        "Maghazi camp"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "israel",
+          "who": "Israeli military (IDF)",
+          "claim": "The targets were advancing attacks on troops and civilians and rebuilding their groups, a \"systematic violation of the ceasefire\".",
+          "source_id": "toi-1212"
+        },
+        {
+          "side": "hamas",
+          "who": "Gaza health authorities and Hamas-run civil defence",
+          "claim": "At least 15 killed, including children. These figures don't separate civilians from fighters.",
+          "source_id": "toi-1212"
+        }
+      ],
+      "source_ids": [
+        "toi-1212"
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Israel's new government sworn in",
+      "summary": "Prime Minister Gadi Eisenkot's government was sworn in. He pledged to carry out the Gaza ceasefire plan but gave no timetable.",
+      "places": [],
+      "accounts": [],
+      "source_ids": [
+        "cgtn-1214",
+        "toi-1212"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "cgtn-1214",
+      "name": "CGTN",
+      "origin": "Chinese state broadcaster",
+      "date": "2026-12-14",
+      "title": "Gaza ceasefire under strain as Israeli government signals policy shift",
+      "url": "https://news.cgtn.com/news/2026-12-14/Gaza-ceasefire-under-strain-as-Israeli-government-signals-policy-shift-1SRiMi1Zj0c/p.html"
+    },
+    {
+      "id": "aj-1213",
+      "name": "Al Jazeera",
+      "origin": "Qatari state-funded broadcaster",
+      "date": "2026-12-13",
+      "title": "Israeli forces kill Palestinian girl as deadly attacks continue in Gaza",
+      "url": "https://www.aljazeera.com/news/2026/12/13/israeli-forces-kill-palestinian-girl-as-deadly-attacks-continue-in-gaza"
+    },
+    {
+      "id": "toi-1212",
+      "name": "The Times of Israel",
+      "origin": "Israeli news site",
+      "side": "israel",
+      "date": "2026-12-12",
+      "title": "Strikes in Gaza said to kill 15 including girl; IDF says terror operatives targeted",
+      "url": "https://www.timesofisrael.com/strikes-in-gaza-said-to-kill-15-including-girl-idf-says-terror-operatives-targeted"
+    }
+  ],
+  "caveats": [
+    "Gaza's casualty figures come from Hamas-run authorities and don't separate civilians from fighters. Israel rarely gives its own counts.",
+    "Few of these accounts can be checked independently on the ground."
+  ]
+}

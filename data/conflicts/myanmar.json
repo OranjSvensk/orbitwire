@@ -1,0 +1,183 @@
+{
+  "id": "myanmar",
+  "name": "Myanmar civil war",
+  "region": "Asia",
+  "as_of": "2026-12-17",
+  "status": "The military-backed government is drafting a peace plan while it keeps fighting to win back lost ground.",
+  "summary": "Myanmar's military seized power in 2021, and armed resistance groups and ethnic armies now fight it across much of the country. The war has killed more than 100,000 people and displaced about 3.8 million, Reuters reports. The Arakan Army holds most of coastal Rakhine state, and the Kachin Independence Army operates along the border with China. Min Aung Hlaing, who led the coup, became president in April 2026.",
+  "view": {
+    "bbox": [
+      91.8,
+      15.5,
+      101.4,
+      28.6
+    ]
+  },
+  "parties": [
+    {
+      "id": "military",
+      "name": "Military-backed government",
+      "color": "b",
+      "note": "Led by President Min Aung Hlaing."
+    },
+    {
+      "id": "resistance",
+      "name": "Resistance and ethnic armies",
+      "color": "a",
+      "note": "Includes the Arakan Army, the Kachin Independence Army, People's Defence Forces and the National Unity Government."
+    }
+  ],
+  "areas": [
+    {
+      "id": "aa-held",
+      "party": "resistance",
+      "label": "Mostly Arakan Army-held (rough outline)",
+      "clip": [
+        "Myanmar"
+      ],
+      "note": "Rough outline of coastal Rakhine state, most of which the Arakan Army has taken (Reuters, 14 Dec). Exact lines are not shown.",
+      "source_ids": [
+        "reuters-1214"
+      ],
+      "polygon": [
+        [
+          92.0,
+          21.6
+        ],
+        [
+          93.2,
+          21.8
+        ],
+        [
+          94.4,
+          20.6
+        ],
+        [
+          94.8,
+          19.0
+        ],
+        [
+          94.6,
+          18.0
+        ],
+        [
+          93.9,
+          17.6
+        ],
+        [
+          92.0,
+          18.0
+        ]
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Naypyitaw",
+      "lat": 19.76,
+      "lon": 96.13,
+      "kind": "city",
+      "note": "Capital. The government plans a peace conference in February.",
+      "source_ids": [
+        "reuters-1214"
+      ]
+    },
+    {
+      "name": "Kachin State",
+      "lat": 25.38,
+      "lon": 97.4,
+      "kind": "contested",
+      "note": "The Kachin Independence Army operates along the border with China. It says it has received no new offer of talks.",
+      "source_ids": [
+        "reuters-1214"
+      ]
+    },
+    {
+      "name": "Kanpetlet",
+      "lat": 21.19,
+      "lon": 94.05,
+      "kind": "contested",
+      "note": "Chin resistance forces took the town in December 2024, local Chin media reported. Its status now is unconfirmed here.",
+      "source_ids": [
+        "khonumthung-2501"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "label": "Killed since 2021",
+      "value": "100,000+",
+      "claimed_by": "Reuters",
+      "source_id": "reuters-1214"
+    },
+    {
+      "label": "Displaced",
+      "value": "About 3.8 million",
+      "claimed_by": "Reuters",
+      "source_id": "reuters-1214"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-14",
+      "title": "Government drafts a peace plan while the offensive goes on",
+      "summary": "A government negotiating committee is drafting a framework that offers armed groups several ways into talks while the military keeps fighting to retake territory, Reuters reported. Several groups rejected an earlier peace offer in April.",
+      "places": [
+        "Naypyitaw",
+        "Kachin State"
+      ],
+      "accounts": [
+        {
+          "side": "military",
+          "who": "President Min Aung Hlaing",
+          "claim": "He will hold a peace conference in February and end the fighting within five years.",
+          "source_id": "reuters-1214"
+        },
+        {
+          "side": "military",
+          "who": "Source familiar with the plan",
+          "claim": "It is a \"dual track\" of political dialogue and continued military offensives; the military is in no rush because it has cut major supply lines.",
+          "source_id": "reuters-1214"
+        },
+        {
+          "side": "resistance",
+          "who": "Kachin Independence Army spokesperson",
+          "claim": "The group has received no new notice or offer of talks.",
+          "source_id": "reuters-1214"
+        },
+        {
+          "side": "resistance",
+          "who": "Arakan Army and National Unity Government",
+          "claim": "Did not respond to requests for comment.",
+          "source_id": "reuters-1214"
+        }
+      ],
+      "source_ids": [
+        "reuters-1214"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "reuters-1214",
+      "name": "Reuters, via bdnews24",
+      "origin": "UK-based news agency, carried by a Bangladeshi news site",
+      "date": "2026-12-14",
+      "title": "Myanmar's military-backed government drafts peace plan",
+      "url": "https://bdnews24.com/neighbours/b25d0tqyxv"
+    },
+    {
+      "id": "khonumthung-2501",
+      "name": "Khonumthung News",
+      "origin": "Chin community news outlet (resistance-held area)",
+      "side": "resistance",
+      "date": "2025-01-03",
+      "title": "Kanpetlet under local control",
+      "url": "https://khonumthung.org/english/?p=6470"
+    }
+  ],
+  "caveats": [
+    "Few dated, checkable battlefield reports from December 2026 were found. The daily update should add military and resistance accounts as they appear.",
+    "Government and resistance media each tend to report their own side's gains."
+  ]
+}

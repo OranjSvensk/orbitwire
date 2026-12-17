@@ -1,0 +1,255 @@
+{
+  "id": "iran-gulf",
+  "name": "Iran war and the Strait of Hormuz",
+  "region": "Middle East",
+  "as_of": "2026-12-17",
+  "status": "US and Iranian forces still exchange fire around the Strait of Hormuz under a US naval blockade, while talks stay stalled.",
+  "summary": "The war began on 28 February 2026 with US and Israeli strikes on Iran. A ceasefire and a June memorandum of understanding broke down in July, and the US reimposed a naval blockade of Iran on 14 July. Iran says the Strait of Hormuz stays closed until its conditions are met, and ships in and near the strait keep being hit. The conflict also reaches Saudi Arabia through Houthi missile fire, and Lebanon and Iraq through Iran-aligned groups.",
+  "view": {
+    "bbox": [
+      33.5,
+      12.0,
+      63.0,
+      39.0
+    ]
+  },
+  "parties": [
+    {
+      "id": "iran",
+      "name": "Iran and aligned groups",
+      "color": "a",
+      "note": "Iran's armed forces and Revolutionary Guard (IRGC). The Houthis in Yemen and Hezbollah in Lebanon are aligned with Iran."
+    },
+    {
+      "id": "us-israel",
+      "name": "United States and Israel",
+      "color": "b",
+      "note": "The US runs the naval blockade. Israel struck Iran with the US at the start of the war."
+    }
+  ],
+  "areas": [],
+  "places": [
+    {
+      "name": "Strait of Hormuz",
+      "lat": 26.6,
+      "lon": 56.4,
+      "kind": "contested",
+      "note": "US blockade of Iran since 14 July. Iran says the strait stays closed until its conditions are met. Tankers keep being hit by mines and unidentified objects.",
+      "source_ids": [
+        "jinsa-1204",
+        "aj-1208"
+      ]
+    },
+    {
+      "name": "Tehran",
+      "lat": 35.69,
+      "lon": 51.39,
+      "kind": "city",
+      "note": "Iran's foreign minister says Tehran's offer of a negotiated settlement is still on the table.",
+      "source_ids": [
+        "aj-1208"
+      ]
+    },
+    {
+      "name": "Riyadh",
+      "lat": 24.71,
+      "lon": 46.72,
+      "kind": "strike",
+      "note": "Saudi air defences intercepted Houthi missiles over the city on 3 Dec and 8 Dec. Debris injured four people on 3 Dec.",
+      "source_ids": [
+        "jinsa-1204",
+        "aj-1208"
+      ]
+    },
+    {
+      "name": "Baghdad",
+      "lat": 33.31,
+      "lon": 44.37,
+      "kind": "city",
+      "note": "Iraq's prime minister is moving to curb Iran-backed militias, and tens of thousands rallied in support on 4 Dec.",
+      "source_ids": [
+        "jinsa-1204"
+      ]
+    },
+    {
+      "name": "Beirut",
+      "lat": 33.89,
+      "lon": 35.5,
+      "kind": "city",
+      "note": "Hezbollah supporters have blocked roads since 1 Dec over a court referral of suspected explosives smugglers.",
+      "source_ids": [
+        "jinsa-1204",
+        "aj-1208"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "label": "Commercial ships attacked in the Middle East",
+      "value": "150+, 26 crew killed",
+      "claimed_by": "International Maritime Organization, via the UN (as cited by JINSA)",
+      "source_id": "jinsa-1204"
+    },
+    {
+      "label": "Gulf crude exports in November",
+      "value": "About 88% of pre-war levels",
+      "claimed_by": "Reuters (as cited by JINSA)",
+      "source_id": "jinsa-1204"
+    },
+    {
+      "label": "Brent crude",
+      "value": "$90.75 a barrel",
+      "note": "8 Dec.",
+      "source_id": "aj-1208",
+      "claimed_by": "Al Jazeera's market report"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-16",
+      "title": "Commentary: the blockade holds and strikes continue",
+      "summary": "A commentary by Vijay Prashad says US forces are still striking Iranian ships and oil sites, that Iran calls the US blockade an unlawful use of force, and that Iran and Oman reportedly let ships pass for a fee. This is an opinion piece and its claims are not independently confirmed.",
+      "places": [
+        "Strait of Hormuz"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "iran",
+          "who": "Iranian government (as reported in the commentary)",
+          "claim": "The US naval blockade is an unlawful use of force.",
+          "source_id": "btn-1216"
+        }
+      ],
+      "source_ids": [
+        "btn-1216"
+      ]
+    },
+    {
+      "date": "2026-12-08",
+      "title": "New US sanctions, a Qatari tanker hit, and Iran says its offer stands",
+      "summary": "The US added sanctions on dozens of Iran-linked people, companies and ships. Qatar's LNG tanker Umm Slal was hit by an unidentified object, and Iran's navy said two tankers struck mines in the eastern Strait of Hormuz.",
+      "places": [
+        "Strait of Hormuz",
+        "Tehran",
+        "Riyadh"
+      ],
+      "accounts": [
+        {
+          "side": "iran",
+          "who": "Foreign Minister Abbas Araghchi",
+          "claim": "Tehran's proposal for a negotiated settlement is still on the table, and it is up to Washington to choose peace.",
+          "source_id": "aj-1208"
+        },
+        {
+          "side": "iran",
+          "who": "IRGC spokesman Hossein Mohebbi",
+          "claim": "Iran has defeated the US military \"100 percent\".",
+          "source_id": "aj-1208"
+        },
+        {
+          "side": "us-israel",
+          "who": "US Treasury and US mission to the UN",
+          "claim": "More than 280 targets sanctioned; Iran hasn't loaded oil onto ships since 25 Aug; pressure continues until Iran is isolated.",
+          "source_id": "aj-1208"
+        },
+        {
+          "side": null,
+          "who": "Qatar",
+          "claim": "Blames Iran for the attack on its tanker and has written to the UN.",
+          "source_id": "aj-1208"
+        }
+      ],
+      "source_ids": [
+        "aj-1208"
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Iran sets seven conditions and says Hormuz stays closed",
+      "summary": "Iran's top security official said Tehran's seven conditions for a ceasefire, including an end to the blockade and war compensation, are not negotiable. A tanker caught fire about 9 nautical miles off the UAE. US forces had struck Iranian air defence and missile sites near Hormuz nearly every other day for 10 days.",
+      "places": [
+        "Strait of Hormuz"
+      ],
+      "accounts": [
+        {
+          "side": "iran",
+          "who": "Iranian security council chief Mohsen Rezaei",
+          "claim": "The Strait of Hormuz will remain closed until Iran's seven conditions are met.",
+          "source_id": "jinsa-1204"
+        },
+        {
+          "side": "iran",
+          "who": "IRGC",
+          "claim": "Three tankers hit mines. JINSA notes Iran often exaggerates such incidents.",
+          "source_id": "jinsa-1204"
+        },
+        {
+          "side": "us-israel",
+          "who": "US Central Command",
+          "claim": "The blockade has kept more than $33 billion in oil revenue from Iran and has turned back 163 ships.",
+          "source_id": "jinsa-1204"
+        },
+        {
+          "side": "us-israel",
+          "who": "President Trump",
+          "claim": "An Israeli strike on Iran \"would certainly make sense\" once Israel has its new government.",
+          "source_id": "jinsa-1204"
+        }
+      ],
+      "source_ids": [
+        "jinsa-1204"
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Houthi missile intercepted over Riyadh",
+      "summary": "Saudi forces intercepted a Houthi missile over Riyadh, and debris injured four people. The Houthis also claimed attacks on Riyadh's airport, a pipeline station and military camps in Jazan and Asir.",
+      "places": [
+        "Riyadh"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "iran",
+          "who": "Houthis",
+          "claim": "Attacks hit King Khalid International Airport, an East-West pipeline station and military camps.",
+          "source_id": "jinsa-1204"
+        }
+      ],
+      "source_ids": [
+        "jinsa-1204"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "btn-1216",
+      "name": "BreakThrough News (commentary by Vijay Prashad)",
+      "origin": "US left-wing outlet, opinion",
+      "date": "2026-12-16",
+      "title": "The war that cannot finish: Washington's strategic bind in West Asia",
+      "url": "https://breakthroughnews.org/2026/12/16/the-war-that-cannot-finish-washingtons-strategic-bind-in-west-asia/"
+    },
+    {
+      "id": "aj-1208",
+      "name": "Al Jazeera live updates",
+      "origin": "Qatari state-funded broadcaster",
+      "date": "2026-12-08",
+      "title": "Iran war live: Tehran wants real peace deal; missile downed over Riyadh",
+      "url": "https://www.aljazeera.com/amp/news/liveblog/2026/12/8/iran-war-live-tehran-wants-real-peace-deal-missile-downed-over-riyadh"
+    },
+    {
+      "id": "jinsa-1204",
+      "name": "JINSA Iran War Update",
+      "origin": "US pro-Israel security think tank, summarising press reports",
+      "date": "2026-12-04",
+      "title": "Iran War Update 12.4.26",
+      "url": "https://jinsa.org/wp-content/uploads/2026/12/Iran-War-Update-12.4.26.pdf"
+    }
+  ],
+  "caveats": [
+    "Iranian, US and Israeli figures on strikes and losses are claims. Ship incidents are often reported first by one side.",
+    "This map shows places, not areas of control, because this is mostly an air and sea war."
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "id": "drc",
+  "name": "Eastern DR Congo",
+  "region": "Africa",
+  "as_of": "2026-12-17",
+  "status": "A new rebel coalition is pushing down the Ruzizi Plain toward Uvira, and refugees are crossing into Burundi.",
+  "summary": "Rebels led by M23, which Rwanda backs, hold large parts of North and South Kivu. In October 2026 former president Joseph Kabila launched the Front for the Refoundation of the Nation (FRN), which says it succeeds the M23-linked Congo River Alliance. Since late November the FRN has advanced on the Ruzizi Plain north of Uvira, fighting the Congolese army, allied Wazalendo militias and, by some accounts, Burundian troops.",
+  "view": {
+    "bbox": [
+      26.8,
+      -4.6,
+      30.6,
+      0.4
+    ]
+  },
+  "parties": [
+    {
+      "id": "frn",
+      "name": "FRN / M23 coalition",
+      "color": "a",
+      "note": "Front for the Refoundation of the Nation, led by Joseph Kabila and including M23. Backed by Rwanda, Human Rights Watch says."
+    },
+    {
+      "id": "government",
+      "name": "Congolese army and allies",
+      "color": "b",
+      "note": "Congolese army (FARDC), Wazalendo militias and Burundian troops."
+    }
+  ],
+  "areas": [
+    {
+      "id": "frn-held",
+      "party": "frn",
+      "label": "Mostly FRN/M23-held (rough outline)",
+      "clip": [
+        "Dem. Rep. Congo"
+      ],
+      "note": "Rough outline for orientation, including the Ruzizi Plain towns reported taken in late November and early December. Control of several places is disputed.",
+      "source_ids": [
+        "aj-1206",
+        "ctp-1202"
+      ],
+      "polygon": [
+        [
+          29.6,
+          -0.45
+        ],
+        [
+          29.0,
+          -0.8
+        ],
+        [
+          28.65,
+          -1.5
+        ],
+        [
+          28.6,
+          -2.1
+        ],
+        [
+          28.6,
+          -2.55
+        ],
+        [
+          28.85,
+          -2.95
+        ],
+        [
+          29.0,
+          -3.05
+        ],
+        [
+          29.25,
+          -3.0
+        ],
+        [
+          30.2,
+          -3.0
+        ],
+        [
+          30.2,
+          -0.45
+        ]
+      ]
+    }
+  ],
+  "places": [
+    {
+      "name": "Uvira",
+      "lat": -3.4,
+      "lon": 29.14,
+      "kind": "contested",
+      "note": "Government-held. M23 took it in December 2025 and withdrew in January 2026. Fighting is now on the plain to the north.",
+      "source_ids": [
+        "hrw-1211",
+        "aj-1206"
+      ]
+    },
+    {
+      "name": "Sange",
+      "lat": -3.09,
+      "lon": 29.12,
+      "kind": "contested",
+      "note": "Still under government control as of 6 Dec, Reuters reported.",
+      "source_ids": [
+        "aj-1206"
+      ]
+    },
+    {
+      "name": "Luvungi",
+      "lat": -2.87,
+      "lon": 29.04,
+      "kind": "contested",
+      "note": "Reported captured by the FRN in early December (AP and Reuters).",
+      "source_ids": [
+        "aj-1206"
+      ]
+    },
+    {
+      "name": "Goma",
+      "lat": -1.68,
+      "lon": 29.22,
+      "kind": "city",
+      "note": "Where the FRN was founded on 12 October and where Kabila holds news conferences.",
+      "source_ids": [
+        "aj-1206"
+      ]
+    },
+    {
+      "name": "Lemera",
+      "lat": -3.0,
+      "lon": 28.96,
+      "kind": "contested",
+      "note": "Location approximate. Reported taken by the FRN on 1 Dec.",
+      "source_ids": [
+        "ctp-1202"
+      ]
+    }
+  ],
+  "figures": [
+    {
+      "label": "People who crossed into Burundi in one week",
+      "value": "1,725+",
+      "claimed_by": "International Rescue Committee, via Al Jazeera",
+      "note": "Most were children.",
+      "source_id": "aj-1206"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2026-12-11",
+      "title": "Rights group warns of drone and artillery attacks on civilians",
+      "summary": "Human Rights Watch said the new offensive began exactly a year after M23 captured Uvira. It warned that heavy artillery in towns and widespread armed drones raise concerns about unlawful attacks, and that people who fled a year ago are being displaced again.",
+      "places": [
+        "Uvira"
+      ],
+      "accounts": [
+        {
+          "side": null,
+          "who": "Human Rights Watch",
+          "claim": "Rwanda's control over M23 makes it a party to the conflict; Congo and Rwanda should stop supporting abusive armed groups.",
+          "source_id": "hrw-1211"
+        }
+      ],
+      "source_ids": [
+        "hrw-1211"
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "title": "FRN takes Luvungi and the advance toward Uvira pauses",
+      "summary": "Fighting spread across the Ruzizi Plain. AP and Reuters reported FRN fighters captured Luvungi, and local accounts said they also took Luberizi and Bwegera, though control of several places is disputed. Reuters reported the advance south toward Uvira had paused, with Sange still government-held.",
+      "places": [
+        "Luvungi",
+        "Sange",
+        "Uvira"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "government",
+          "who": "Congolese army",
+          "claim": "An FRN drone attack in the Abala area killed at least 12 civilians.",
+          "source_id": "aj-1206"
+        },
+        {
+          "side": "frn",
+          "who": "FRN",
+          "claim": "Rejects the accusation and blames Kinshasa for civilian deaths.",
+          "source_id": "aj-1206"
+        },
+        {
+          "side": "government",
+          "who": "Congolese government, to the UN Security Council",
+          "claim": "The FRN is a continuation of the AFC-M23 coalition.",
+          "source_id": "aj-1206"
+        }
+      ],
+      "source_ids": [
+        "aj-1206"
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Fighting near Lemera; claims about Burundian troops",
+      "summary": "The FRN reportedly took Lemera and Mulenge on 1 Dec after halting at Mutarule. Fighting continued near Luberizi, Bwegera and Sange with government counterattacks. Most battlefield claims come from one side or the other.",
+      "places": [
+        "Lemera",
+        "Sange"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "government",
+          "who": "Congolese government",
+          "claim": "The army is \"improving\" operationally in South Kivu.",
+          "source_id": "ctp-1202"
+        },
+        {
+          "side": "frn",
+          "who": "FRN-aligned sources",
+          "claim": "Thousands of Burundian troops have crossed into South Kivu. Unconfirmed.",
+          "source_id": "ctp-1202"
+        },
+        {
+          "side": "government",
+          "who": "Burundian army",
+          "claim": "It has deployed only ground troops to Congo.",
+          "source_id": "ctp-1202"
+        }
+      ],
+      "source_ids": [
+        "ctp-1202"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "hrw-1211",
+      "name": "Human Rights Watch",
+      "origin": "US-based international rights group",
+      "date": "2026-12-11",
+      "title": "New fighting in DR Congo renews concerns for protection of civilians",
+      "url": "https://www.hrw.org/news/2026/12/11/new-fighting-in-dr-congo-renews-concerns-for-protection-of-civilians"
+    },
+    {
+      "id": "aj-1206",
+      "name": "Al Jazeera",
+      "origin": "Qatari state-funded broadcaster, citing AP and Reuters",
+      "date": "2026-12-06",
+      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
+      "url": "https://www.aljazeera.com/amp/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira"
+    },
+    {
+      "id": "ctp-1202",
+      "name": "Critical Threats, Congo War Security Review",
+      "origin": "US think tank (American Enterprise Institute), summarising reports from both sides",
+      "date": "2026-12-02",
+      "title": "Congo War Security Review, December 2, 2026",
+      "url": "https://www.criticalthreats.org/briefs/congo-war-security-review/december-2-2026"
+    }
+  ],
+  "caveats": [
+    "Independent reporting from the front is limited, so many claims come from FRN-aligned or government-aligned sources.",
+    "Town locations on the Ruzizi Plain are approximate."
+  ]
+}

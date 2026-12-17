@@ -1,0 +1,165 @@
+{
+  "id": "sahel",
+  "name": "Mali and the central Sahel",
+  "region": "Africa",
+  "as_of": "2026-12-17",
+  "status": "The al-Qaeda-linked group JNIM keeps attacking army posts and blockading towns, while Mali's army answers with air strikes.",
+  "summary": "Mali's military government, backed by Russia's Africa Corps, is fighting the al-Qaeda-linked group JNIM and Tuareg-led rebels of the Azawad Liberation Front. JNIM has blockaded fuel and roads, including routes to the capital Bamako, and on 25 April 2026 the two groups launched coordinated attacks in which the defence minister was killed. JNIM now blockades smaller towns and has imposed levies and closed schools in some areas, RFI reports.",
+  "view": {
+    "bbox": [
+      -12.5,
+      10.0,
+      4.5,
+      21.0
+    ]
+  },
+  "parties": [
+    {
+      "id": "mali",
+      "name": "Malian army and Africa Corps",
+      "color": "b",
+      "note": "Mali's armed forces (FAMa), Russia's Africa Corps and allied militias such as the Dozo hunters' Dan Na Ambassagou."
+    },
+    {
+      "id": "jnim",
+      "name": "JNIM and rebel groups",
+      "color": "a",
+      "note": "JNIM is linked to al-Qaeda. The Azawad Liberation Front is a separate, Tuareg-led rebel group that has fought alongside it."
+    }
+  ],
+  "areas": [],
+  "places": [
+    {
+      "name": "Bamako",
+      "lat": 12.64,
+      "lon": -8.0,
+      "kind": "city",
+      "note": "Capital. JNIM's fuel and road blockades led to nationwide fuel rationing in January 2026.",
+      "source_ids": [
+        "wiki-mali-2026"
+      ]
+    },
+    {
+      "name": "Tonka",
+      "lat": 16.09,
+      "lon": -3.03,
+      "kind": "contested",
+      "note": "Location approximate. JNIM began a blockade on 28 Nov; the army and Africa Corps are still there.",
+      "source_ids": [
+        "rfi-1201"
+      ]
+    },
+    {
+      "name": "Léré",
+      "lat": 15.72,
+      "lon": -4.91,
+      "kind": "strike",
+      "note": "Army and Africa Corps camp hit by kamikaze drones on 30 Nov, local sources said.",
+      "source_ids": [
+        "rfi-1201"
+      ]
+    },
+    {
+      "name": "Sofara",
+      "lat": 14.02,
+      "lon": -4.23,
+      "kind": "strike",
+      "note": "Army and Africa Corps camp shelled on 30 Nov, local sources said.",
+      "source_ids": [
+        "rfi-1201"
+      ]
+    },
+    {
+      "name": "Diambia (near Douentza)",
+      "lat": 15.0,
+      "lon": -2.95,
+      "kind": "strike",
+      "note": "Location approximate. JNIM raided a militia leader's home on 29 Nov; the army says its air strike nearby killed four militants, while locals say it killed civilian builders.",
+      "source_ids": [
+        "rfi-1201"
+      ]
+    },
+    {
+      "name": "San",
+      "lat": 13.3,
+      "lon": -4.9,
+      "kind": "strike",
+      "note": "JNIM attacked the army garrison on 9 Aug.",
+      "source_ids": [
+        "wiki-mali-2026"
+      ]
+    }
+  ],
+  "figures": [],
+  "updates": [
+    {
+      "date": "2026-12-01",
+      "title": "JNIM claims attacks on army posts; an army air strike is disputed",
+      "summary": "JNIM claimed three attacks on army positions on 30 Nov and began a blockade of Tonka on 28 Nov. Drones and shelling hit army and Africa Corps camps at Léré and Sofara. JNIM fighters also raided the home of a pro-army militia leader near Douentza, and closed schools in Banamba and Koro.",
+      "places": [
+        "Tonka",
+        "Léré",
+        "Sofara",
+        "Diambia (near Douentza)"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "jnim",
+          "who": "JNIM",
+          "claim": "Claimed three attacks on army positions and the temporary capture of a post at the Djenné junction.",
+          "source_id": "rfi-1201"
+        },
+        {
+          "side": "mali",
+          "who": "Malian army",
+          "claim": "Air strikes near Diambia killed four \"terrorists\"; more strikes hit groups near Tessalit and Tonka. No comment on Léré or Sofara.",
+          "source_id": "rfi-1201"
+        },
+        {
+          "side": null,
+          "who": "Local sources, to RFI",
+          "claim": "The drone strike near Diambia killed civilian builders and wounded three.",
+          "source_id": "rfi-1201"
+        }
+      ],
+      "source_ids": [
+        "rfi-1201"
+      ]
+    },
+    {
+      "date": "2026-04-25",
+      "title": "Coordinated attacks across Mali kill the defence minister",
+      "summary": "JNIM and the Azawad Liberation Front launched coordinated attacks across the country, including on the capital. Defence Minister Sadio Camara was killed, and the junta leader Assimi Goïta took over the defence ministry on 4 May.",
+      "places": [
+        "Bamako"
+      ],
+      "accounts": [],
+      "source_ids": [
+        "wiki-mali-2026"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "rfi-1201",
+      "name": "RFI, via allAfrica",
+      "origin": "French public broadcaster",
+      "date": "2026-12-01",
+      "title": "Mali: Série d'attaques jihadistes contre l'armée et au domicile de Youssouf Toloba, chef militaire dozo",
+      "url": "https://fr.allafrica.com/stories/202612020242.html"
+    },
+    {
+      "id": "wiki-mali-2026",
+      "name": "Wikipedia, 2026 in Mali",
+      "origin": "Encyclopedia summary of news reports",
+      "date": "2026-10-19",
+      "title": "2026 in Mali",
+      "url": "https://en.wikipedia.org/wiki/2026_in_Mali"
+    }
+  ],
+  "caveats": [
+    "Mali's army did not comment on several of these attacks, so many December accounts come from JNIM claims and local sources speaking to foreign media.",
+    "Places show events, not areas of control, because control in central Mali shifts village by village."
+  ]
+}
