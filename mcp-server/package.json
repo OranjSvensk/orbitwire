@@ -1,0 +1,19 @@
+{
+  "name": "orbitwire-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Orbitwire's MCP server for Cloudflare Workers: read the site's data and send items to its inbox.",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "^4.175.0"
+  }
+}

@@ -1,0 +1,19 @@
+# Cloudflare Workers settings for Orbitwire's MCP server.
+# Setup steps: docs/ai-access.md, "The MCP server".
+
+name = "orbitwire-mcp"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+compatibility_flags = ["nodejs_compat"]
+
+# Settings that aren't secret. A fork changes these to point at itself.
+[vars]
+SITE_URL = "https://oranjsvensk.github.io/orbitwire/"
+GITHUB_REPO = "OranjSvensk/orbitwire"
+GITHUB_BRANCH = "main"
+# The News tab's section ids, from settings.json, comma separated.
+CATEGORIES = "local,metro,us,europe,middle-east,asia-pacific,africa,americas,sports,world-finance"
+
+# Two secrets are set with wrangler, never written here:
+#   GITHUB_TOKEN  a fine-grained GitHub token with Contents read and write on this repo only
+#   WRITE_KEY     the key AI apps send to use the write tools

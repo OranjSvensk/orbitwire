@@ -1,0 +1,4 @@
+# Copy this file to .dev.vars for "npm run dev" on your computer.
+# .dev.vars is ignored by git, so your real values never get committed.
+GITHUB_TOKEN=github_pat_your_fine_grained_token
+WRITE_KEY=make-up-a-long-random-key
