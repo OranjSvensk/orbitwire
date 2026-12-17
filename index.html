@@ -43,6 +43,13 @@
     </div>
   </header>
 
+  <section class="ticker" id="ticker" aria-label="Market ticker" hidden>
+    <div class="ticker-viewport"><div class="ticker-track"></div></div>
+    <button class="ticker-pause" type="button" aria-pressed="false" aria-label="Pause the ticker">
+      <span class="ticker-pause-icon" aria-hidden="true"></span>
+    </button>
+  </section>
+
   <nav class="tabs" role="tablist" aria-label="Sections">
     <button class="tab" role="tab" id="tab-news" aria-controls="panel-news" aria-selected="true">News</button>
     <button class="tab" role="tab" id="tab-markets" aria-controls="panel-markets" aria-selected="false" tabindex="-1">Markets</button>
@@ -57,6 +64,7 @@
         <figure class="map-card globe-card">
           <div class="globe" id="globe" aria-label="Globe with a pin for each story. Drag to spin."></div>
           <figcaption>World <span class="hint">Drag to spin. Tap a pin to open its story.</span></figcaption>
+          <ul class="globe-places" id="globe-places" aria-label="Places in today's news"></ul>
         </figure>
         <figure class="map-card local-card">
           <div class="local-map" id="local-map"></div>
@@ -73,8 +81,18 @@
       <div class="sample-banner" id="markets-sample" hidden>Showing sample prices. Real prices arrive once the live layer is running.</div>
       <p class="summary" id="markets-summary"></p>
 
-      <h2 class="section-title">Watchlist</h2>
-      <div class="stock-grid" id="stock-grid"></div>
+      <section id="pulse-section" aria-labelledby="pulse-title">
+        <h2 class="section-title" id="pulse-title">Market pulse</h2>
+        <ul class="chip-row" id="pulse-chips" aria-label="Pick a symbol to chart"></ul>
+        <div class="card pulse" id="pulse"></div>
+        <p class="muted small" id="prices-note"></p>
+
+        <h2 class="section-title">Today's moves</h2>
+        <ul class="movers" id="movers" aria-label="Today's change for each symbol, biggest gain first"></ul>
+      </section>
+
+      <h2 class="section-title">Market overview</h2>
+      <div id="stock-groups"></div>
 
       <h2 class="section-title">Worth a closer look</h2>
       <ul class="picks-list" id="picks-today"></ul>

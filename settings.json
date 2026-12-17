@@ -7,90 +7,192 @@
   "region": {
     "name": "Northern Colorado",
     "country": "US",
-    "center": { "name": "Loveland", "lat": 40.3978, "lon": -105.075 }
+    "center": {
+      "name": "Loveland",
+      "lat": 40.3978,
+      "lon": -105.075
+    }
   },
   "local_places": [
-    { "name": "Loveland", "lat": 40.3978, "lon": -105.075 },
-    { "name": "Fort Collins", "lat": 40.5853, "lon": -105.0844 },
-    { "name": "Denver", "lat": 39.7392, "lon": -104.9903 }
+    {
+      "name": "Loveland",
+      "lat": 40.3978,
+      "lon": -105.075
+    },
+    {
+      "name": "Fort Collins",
+      "lat": 40.5853,
+      "lon": -105.0844
+    },
+    {
+      "name": "Denver",
+      "lat": 39.7392,
+      "lon": -104.9903
+    }
   ],
   "news": {
     "stories_per_category": 6,
     "max_age_hours": 48,
-    "skip_words": ["promo code", "betting promo", "bonus bets", "sportsbook", "sponsored"],
+    "skip_words": [
+      "promo code",
+      "betting promo",
+      "bonus bets",
+      "sportsbook",
+      "sponsored"
+    ],
     "categories": [
       {
         "id": "local",
         "label": "Loveland and Fort Collins",
         "max_age_hours": 120,
-        "location": { "name": "Loveland", "lat": 40.3978, "lon": -105.075 },
+        "location": {
+          "name": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075
+        },
         "feeds": [
-          { "name": "North Forty News", "url": "https://northfortynews.com/feed/" },
-          { "name": "BizWest", "url": "https://bizwest.com/feed/" }
+          {
+            "name": "North Forty News",
+            "url": "https://northfortynews.com/feed/"
+          },
+          {
+            "name": "BizWest",
+            "url": "https://bizwest.com/feed/"
+          }
         ]
       },
       {
         "id": "metro",
         "label": "Denver metro",
         "max_age_hours": 72,
-        "location": { "name": "Denver", "lat": 39.7392, "lon": -104.9903 },
+        "location": {
+          "name": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903
+        },
         "feeds": [
-          { "name": "The Colorado Sun", "url": "https://coloradosun.com/feed/" },
-          { "name": "Denverite", "url": "https://denverite.com/feed/" }
+          {
+            "name": "The Colorado Sun",
+            "url": "https://coloradosun.com/feed/"
+          },
+          {
+            "name": "Denverite",
+            "url": "https://denverite.com/feed/"
+          }
         ]
       },
       {
         "id": "us",
         "label": "United States",
-        "location": { "name": "Washington, DC", "lat": 38.9072, "lon": -77.0369 },
+        "location": {
+          "name": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369
+        },
         "feeds": [
-          { "name": "NPR", "url": "https://feeds.npr.org/1003/rss.xml" },
-          { "name": "PBS News", "url": "https://www.pbs.org/newshour/feeds/rss/headlines" }
+          {
+            "name": "NPR",
+            "url": "https://feeds.npr.org/1003/rss.xml"
+          },
+          {
+            "name": "PBS News",
+            "url": "https://www.pbs.org/newshour/feeds/rss/headlines"
+          }
         ]
       },
       {
         "id": "europe",
         "label": "Europe",
-        "location": { "name": "Europe", "lat": 50.1, "lon": 9.7 },
+        "location": {
+          "name": "Europe",
+          "lat": 50.1,
+          "lon": 9.7
+        },
         "feeds": [
-          { "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml" },
-          { "name": "The Guardian", "url": "https://www.theguardian.com/world/europe-news/rss" }
+          {
+            "name": "BBC News",
+            "url": "https://feeds.bbci.co.uk/news/world/europe/rss.xml"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/europe-news/rss"
+          }
         ]
       },
       {
         "id": "middle-east",
         "label": "Middle East",
-        "location": { "name": "Middle East", "lat": 29.3, "lon": 42.5 },
+        "location": {
+          "name": "Middle East",
+          "lat": 29.3,
+          "lon": 42.5
+        },
         "feeds": [
-          { "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml" },
-          { "name": "The Guardian", "url": "https://www.theguardian.com/world/middleeast/rss" }
+          {
+            "name": "BBC News",
+            "url": "https://feeds.bbci.co.uk/news/world/middle_east/rss.xml"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/middleeast/rss"
+          }
         ]
       },
       {
         "id": "asia-pacific",
         "label": "Asia-Pacific",
-        "location": { "name": "Asia-Pacific", "lat": 22.0, "lon": 110.0 },
+        "location": {
+          "name": "Asia-Pacific",
+          "lat": 22.0,
+          "lon": 110.0
+        },
         "feeds": [
-          { "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml" },
-          { "name": "The Guardian", "url": "https://www.theguardian.com/world/asia-pacific/rss" }
+          {
+            "name": "BBC News",
+            "url": "https://feeds.bbci.co.uk/news/world/asia/rss.xml"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/asia-pacific/rss"
+          }
         ]
       },
       {
         "id": "africa",
         "label": "Africa",
-        "location": { "name": "Africa", "lat": 4.0, "lon": 20.0 },
+        "location": {
+          "name": "Africa",
+          "lat": 4.0,
+          "lon": 20.0
+        },
         "feeds": [
-          { "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml" },
-          { "name": "The Guardian", "url": "https://www.theguardian.com/world/africa/rss" }
+          {
+            "name": "BBC News",
+            "url": "https://feeds.bbci.co.uk/news/world/africa/rss.xml"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/africa/rss"
+          }
         ]
       },
       {
         "id": "americas",
         "label": "Americas",
-        "location": { "name": "Latin America", "lat": -8.0, "lon": -60.0 },
+        "location": {
+          "name": "Latin America",
+          "lat": -8.0,
+          "lon": -60.0
+        },
         "feeds": [
-          { "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml" },
-          { "name": "The Guardian", "url": "https://www.theguardian.com/world/americas/rss" }
+          {
+            "name": "BBC News",
+            "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/americas/rss"
+          }
         ]
       },
       {
@@ -98,8 +200,14 @@
         "label": "Sports",
         "location": null,
         "feeds": [
-          { "name": "CBS Sports", "url": "https://www.cbssports.com/rss/headlines/" },
-          { "name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml" }
+          {
+            "name": "CBS Sports",
+            "url": "https://www.cbssports.com/rss/headlines/"
+          },
+          {
+            "name": "BBC Sport",
+            "url": "https://feeds.bbci.co.uk/sport/rss.xml"
+          }
         ]
       },
       {
@@ -107,18 +215,166 @@
         "label": "World finance",
         "location": null,
         "feeds": [
-          { "name": "BBC News", "url": "https://feeds.bbci.co.uk/news/business/rss.xml" },
-          { "name": "The Guardian", "url": "https://www.theguardian.com/business/rss" },
-          { "name": "CNBC", "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html" }
+          {
+            "name": "BBC News",
+            "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/business/rss"
+          },
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html"
+          }
         ]
       }
     ]
   },
   "markets": {
-    "watchlist": ["AAPL", "MSFT", "NVDA", "SPY"],
-    "names": {
-      "SPY": "SPDR S&P 500 ETF"
-    },
+    "ticker": [
+      {
+        "symbol": "SPY",
+        "name": "SPDR S&P 500 ETF",
+        "about": "Follows the S&P 500, about 500 of the biggest US companies",
+        "group": "Indexes"
+      },
+      {
+        "symbol": "QQQ",
+        "name": "Invesco QQQ Trust",
+        "about": "Follows the Nasdaq-100, heavy on big tech",
+        "group": "Indexes"
+      },
+      {
+        "symbol": "DIA",
+        "name": "SPDR Dow Jones Industrial Average ETF",
+        "about": "Follows the Dow, 30 well-known US companies",
+        "group": "Indexes"
+      },
+      {
+        "symbol": "IWM",
+        "name": "iShares Russell 2000 ETF",
+        "about": "Follows the Russell 2000, smaller US companies",
+        "group": "Indexes"
+      },
+      {
+        "symbol": "AAPL",
+        "name": "Apple",
+        "group": "Big companies",
+        "news_words": [
+          "Apple"
+        ]
+      },
+      {
+        "symbol": "MSFT",
+        "name": "Microsoft",
+        "group": "Big companies",
+        "news_words": [
+          "Microsoft"
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "name": "Nvidia",
+        "group": "Big companies",
+        "news_words": [
+          "Nvidia",
+          "NVIDIA"
+        ]
+      },
+      {
+        "symbol": "AMZN",
+        "name": "Amazon",
+        "group": "Big companies",
+        "news_words": [
+          "Amazon"
+        ]
+      },
+      {
+        "symbol": "GOOGL",
+        "name": "Alphabet (Google)",
+        "group": "Big companies",
+        "news_words": [
+          "Alphabet",
+          "Google"
+        ]
+      },
+      {
+        "symbol": "META",
+        "name": "Meta Platforms",
+        "group": "Big companies",
+        "news_words": [
+          "Meta",
+          "Facebook",
+          "Instagram"
+        ]
+      },
+      {
+        "symbol": "TSLA",
+        "name": "Tesla",
+        "group": "Big companies",
+        "news_words": [
+          "Tesla"
+        ]
+      },
+      {
+        "symbol": "AVGO",
+        "name": "Broadcom",
+        "group": "Big companies",
+        "news_words": [
+          "Broadcom"
+        ]
+      },
+      {
+        "symbol": "JPM",
+        "name": "JPMorgan Chase",
+        "group": "Big companies",
+        "news_words": [
+          "JPMorgan",
+          "JP Morgan"
+        ]
+      },
+      {
+        "symbol": "XLK",
+        "name": "Technology Select Sector SPDR",
+        "about": "Follows US tech companies",
+        "group": "Sectors and more"
+      },
+      {
+        "symbol": "XLF",
+        "name": "Financial Select Sector SPDR",
+        "about": "Follows US banks and insurers",
+        "group": "Sectors and more"
+      },
+      {
+        "symbol": "XLE",
+        "name": "Energy Select Sector SPDR",
+        "about": "Follows US oil and gas companies",
+        "group": "Sectors and more"
+      },
+      {
+        "symbol": "XLV",
+        "name": "Health Care Select Sector SPDR",
+        "about": "Follows US health care companies",
+        "group": "Sectors and more"
+      },
+      {
+        "symbol": "GLD",
+        "name": "SPDR Gold Shares",
+        "about": "Follows the price of gold",
+        "group": "Sectors and more"
+      },
+      {
+        "symbol": "TLT",
+        "name": "iShares 20+ Year Treasury Bond ETF",
+        "about": "Follows long-term US government bonds",
+        "group": "Sectors and more"
+      }
+    ],
+    "news_categories": [
+      "us",
+      "world-finance"
+    ],
     "history_points": 240
   }
 }

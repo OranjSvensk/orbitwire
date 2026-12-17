@@ -1,12 +1,14 @@
 """Orbitwire live layer: refreshes headlines and stock prices with no AI.
 
 What it does, in order:
-  1. Reads settings.json for your news feeds and stock watchlist.
+  1. Reads settings.json for your news feeds and the symbols in your
+     market ticker.
   2. News: downloads each RSS or Atom feed, keeps the newest stories in each
      category, gives each story a place on the globe when its headline names
      one (see scripts/places.json), and writes data/news.json.
   3. Markets: if a Finnhub API key is set (FINNHUB_API_KEY), gets the latest
-     price for each symbol, adds it to that stock's chart history, and writes
+     price for each ticker symbol, adds it (and its time) to that symbol's
+     chart history, and writes
      data/markets.json. With no key, this part is skipped and the
      headlines still update.
   4. A file is only rewritten when its contents really changed, so the
@@ -304,8 +306,11 @@ def update_markets(settings, key):
         return False
 
     market_settings = settings.get("markets", {})
-    watchlist = market_settings.get("watchlist", [])
-    names = market_settings.get("names", {})
+    ticker = market_settings.get("ticker", [])
+    # "watchlist" and "names" are the older way to list symbols. Still read
+    # them, so a fork made before the ticker keeps working.
+    watchlist = [t["symbol"] for t in ticker] + market_settings.get("watchlist", [])
+    names = {**market_settings.get("names", {}), **{t["symbol"]: t["name"] for t in ticker if t.get("name")}}
     max_points = market_settings.get("history_points", 240)
 
     old = read_json(MARKETS_FILE, {})
@@ -314,7 +319,7 @@ def update_markets(settings, key):
 
     picks = read_json(PICKS_FILE, {})
     pick_symbols = [] if picks.get("sample") else [p["symbol"] for p in picks.get("picks", [])]
-    # Picks can be stocks that aren't on the watchlist. Price those too.
+    # Picks can be stocks that aren't in the ticker. Price those too.
     symbols = list(dict.fromkeys(watchlist + pick_symbols))
 
     stocks, prices = [], {}
@@ -341,11 +346,17 @@ def update_markets(settings, key):
         # the quote time doesn't change, so nothing is added and the chart
         # doesn't fill up with flat lines overnight.
         history = list(previous.get("history", []))
+        # history_at holds the time of each price in history. Files from
+        # before it existed have no times, so pad the front with None.
+        history_at = list(previous.get("history_at", []))[-len(history):] if history else []
+        history_at = [None] * (len(history) - len(history_at)) + history_at
         if not history and quote.get("pc"):
-            history = [round(quote["pc"], 2)]  # start from yesterday's close
+            history, history_at = [round(quote["pc"], 2)], [None]  # start from yesterday's close
         if quote_at != previous.get("quote_at"):
             history.append(price)
+            history_at.append(quote_at)
         history = history[-max_points:]
+        history_at = history_at[-max_points:]
 
         name = names.get(symbol) or previous.get("name")
         if not name:
@@ -362,6 +373,7 @@ def update_markets(settings, key):
             "change_pct": round(quote.get("dp") or 0, 2),
             "quote_at": quote_at,
             "history": history,
+            "history_at": history_at,
             # The AI pass writes these. Keep whatever it wrote.
             "why_it_moved": previous.get("why_it_moved"),
             "past_mentions": previous.get("past_mentions", []),
