@@ -140,6 +140,7 @@ export function createGlobe3D(container, { groups, land, center, onPin, isPaused
 
   // ----- Pins -----
   const pinMaterial = new THREE.MeshBasicMaterial();
+  const conflictMaterial = new THREE.MeshBasicMaterial(); // pins from the Conflicts tab
   const stemGeometry = new THREE.CylinderGeometry(0.0055, 0.0055, 1, 6).translate(0, 0.5, 0);
   const headGeometry = new THREE.SphereGeometry(0.024, 16, 12);
   const ringGeometry = new THREE.RingGeometry(0.022, 0.032, 40).rotateX(-Math.PI / 2);
@@ -148,13 +149,14 @@ export function createGlobe3D(container, { groups, land, center, onPin, isPaused
   const pins = groups.map((group) => {
     const normal = toVector(group.lat, group.lon).normalize();
     const height = 0.06 + 0.03 * Math.min(group.stories.length, 6);
+    const material = group.kind === "conflict" ? conflictMaterial : pinMaterial;
     const holder = new THREE.Group();
     holder.position.copy(normal);
     holder.quaternion.setFromUnitVectors(UP, normal); // the pin's "up" points out of the globe
 
-    const stem = new THREE.Mesh(stemGeometry, pinMaterial);
+    const stem = new THREE.Mesh(stemGeometry, material);
     stem.scale.y = height;
-    const head = new THREE.Mesh(headGeometry, pinMaterial);
+    const head = new THREE.Mesh(headGeometry, material);
     head.position.y = height;
     const ringMaterial = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide });
     const ring = new THREE.Mesh(ringGeometry, ringMaterial);
@@ -172,8 +174,10 @@ export function createGlobe3D(container, { groups, land, center, onPin, isPaused
     glowMaterial.uniforms.glow.value = cssColor(container, "--globe-glow", "#f58220");
     glowMaterial.uniforms.strength.value = document.documentElement.dataset.theme === "dark" ? 1 : 0.7;
     const accent = cssColor(container, "--accent", "#f58220");
+    const conflictColor = cssColor(container, "--conflict", "#d32f2f");
     pinMaterial.color = accent;
-    for (const pin of pins) pin.ring.material.color = accent;
+    conflictMaterial.color = conflictColor;
+    for (const pin of pins) pin.ring.material.color = pin.group.kind === "conflict" ? conflictColor : accent;
     requestDraw();
   }
   const themeWatcher = new MutationObserver(applyTheme);
@@ -278,7 +282,7 @@ export function createGlobe3D(container, { groups, land, center, onPin, isPaused
         hovered = pin;
         canvas.style.cursor = pin ? "pointer" : "";
         tip.hidden = !pin;
-        if (pin) tip.textContent = `${pin.group.place} · ${pin.group.stories.length}`;
+        if (pin) tip.textContent = pin.group.kind === "conflict" ? `${pin.group.place} · ${pin.group.stories[0].label}` : `${pin.group.place} · ${pin.group.stories.length}`;
         requestDraw();
       }
       if (pin) {

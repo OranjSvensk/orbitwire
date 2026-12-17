@@ -13,12 +13,14 @@ import { loadLand } from "./land.js";
 
 const RAD = Math.PI / 180;
 
-// Stories that happen in the same place share one pin.
+// Stories that happen in the same place share one pin. Conflict pins
+// (kind "conflict", from the Conflicts tab) get pins of their own.
 export function groupPins(pins) {
   const groups = new Map();
   for (const pin of pins) {
-    const key = `${pin.place}|${pin.lat.toFixed(2)}|${pin.lon.toFixed(2)}`;
-    if (!groups.has(key)) groups.set(key, { key, place: pin.place, lat: pin.lat, lon: pin.lon, stories: [] });
+    const kind = pin.kind || "story";
+    const key = `${kind}|${pin.place}|${pin.lat.toFixed(2)}|${pin.lon.toFixed(2)}`;
+    if (!groups.has(key)) groups.set(key, { key, kind, place: pin.place, lat: pin.lat, lon: pin.lon, stories: [] });
     groups.get(key).stories.push({ id: pin.id, label: pin.label });
   }
   return [...groups.values()].sort((a, b) => b.stories.length - a.stories.length);
@@ -104,11 +106,12 @@ function createPanel(container, onSelect) {
 
   function show(group, highlightId) {
     const count = group.stories.length;
+    const what = group.kind === "conflict" ? "Conflict" : `${count} ${count === 1 ? "story" : "stories"}`;
     panel.replaceChildren(
       el("div", { class: "globe-panel-head" },
         el("p", { class: "globe-panel-place" },
           group.place,
-          el("span", { class: "muted" }, ` · ${count} ${count === 1 ? "story" : "stories"}`),
+          el("span", { class: "muted" }, ` · ${what}`),
         ),
         el("button", { class: "globe-panel-close", type: "button", "aria-label": "Close", onclick: hide }, "×"),
       ),
@@ -143,9 +146,11 @@ function renderPlaces(list, groups, onPick) {
   list.replaceChildren(
     ...groups.map((group) =>
       el("li", {},
-        el("button", { type: "button", class: "chip", onclick: () => onPick(group) },
+        el("button", { type: "button", class: group.kind === "conflict" ? "chip chip-conflict" : "chip", onclick: () => onPick(group) },
           group.place,
-          el("span", { class: "chip-count" }, String(group.stories.length)),
+          group.kind === "conflict"
+            ? el("span", { class: "chip-count" }, "Conflict")
+            : el("span", { class: "chip-count" }, String(group.stories.length)),
         ),
       ),
     ),
@@ -216,7 +221,13 @@ function createSvgGlobe(container, { groups, land, center, onPin, isPaused }) {
   }
 
   const pinNodes = groups.map((group) => {
-    const node = svg("g", { class: "pin", tabindex: "0", role: "button", "aria-label": `${group.place}, ${group.stories.length} stories` },
+    const conflict = group.kind === "conflict";
+    const node = svg("g", {
+      class: conflict ? "pin pin-conflict" : "pin",
+      tabindex: "0",
+      role: "button",
+      "aria-label": conflict ? `${group.place}, conflict: ${group.stories[0].label}` : `${group.place}, ${group.stories.length} stories`,
+    },
       svg("title", {}, group.place),
       svg("circle", { class: "pin-pulse", r: 7 + Math.min(group.stories.length, 6) }),
       svg("circle", { class: "pin-dot", r: 4.5 }),

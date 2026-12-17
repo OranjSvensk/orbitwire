@@ -1,0 +1,274 @@
+/* Conflicts tab (js/conflicts.js and js/conflict-map.js).
+   Colors for the two main sides of each conflict, and for conflict pins on
+   the globe, live here as variables so light and dark mode can swap them.
+   The sides use plum ("a") and teal ("b") rather than red and blue, so the
+   colors don't hint at who is in the right. */
+
+:root {
+  --side-a: #a8438f;
+  --side-b: #1d8a8f;
+  --side-neutral: #8a8a8a;
+  --conflict: #d23a32;             /* conflict pins on the globe */
+  --cmap-sea: #e7eef3;
+  --cmap-land: #f1ece6;
+  --cmap-focus: #fffaf4;
+  --cmap-border: #9a8f85;
+}
+
+:root[data-theme="dark"] {
+  --side-a: #e07ac8;
+  --side-b: #4cc7cc;
+  --side-neutral: #9a9a9a;
+  --conflict: #ff6257;
+  --cmap-sea: #141a1f;
+  --cmap-land: #262321;
+  --cmap-focus: #302b27;
+  --cmap-border: #6f665e;
+}
+
+/* Four tabs need a little less room each on a phone. */
+@media (max-width: 520px) {
+  .tabs { overflow-x: auto; scrollbar-width: none; padding-left: 12px; padding-right: 12px; gap: 2px; }
+  .tabs::-webkit-scrollbar { display: none; }
+  .tab { padding: 8px 12px; flex: none; }
+}
+
+/* ---------- Picking a conflict ---------- */
+
+.conflict-chips { margin-top: 4px; }
+.conflict-view[aria-busy="true"] { opacity: 0.6; transition: opacity 0.2s ease; }
+
+.conflict-head { margin: 18px 0 6px; }
+.conflict-title { margin: 0; font-size: 1.45rem; letter-spacing: -0.015em; }
+.conflict-meta { margin: 2px 0 8px; }
+.conflict-status {
+  margin: 0;
+  padding: 10px 14px;
+  border-left: 4px solid var(--conflict);
+  border-radius: 0 10px 10px 0;
+  background: var(--surface-2);
+  font-weight: 600;
+}
+.conflict > p { max-width: 70ch; }
+.conflict-section { margin-top: 8px; }
+
+/* ---------- The map ---------- */
+
+.conflict-map-card { margin-top: 16px; }
+.cmap-box {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--cmap-sea);
+}
+.cmap {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 70vh;
+  touch-action: pan-y;          /* the page still scrolls until you zoom in */
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+.cmap:active { cursor: grabbing; }
+
+.cmap-sea { fill: var(--cmap-sea); }
+.cmap-land { fill: var(--cmap-land); }
+.cmap-land.is-focus { fill: var(--cmap-focus); }
+.cmap-borders path {
+  fill: none;
+  stroke: var(--cmap-border);
+  stroke-width: 0.8;
+  vector-effect: non-scaling-stroke;
+  stroke-linejoin: round;
+}
+.cmap-area {
+  fill-opacity: 0.32;
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+  vector-effect: non-scaling-stroke;
+}
+.cmap-area.side-a { fill: var(--side-a); stroke: var(--side-a); }
+.cmap-area.side-b { fill: var(--side-b); stroke: var(--side-b); }
+.cmap-area.side-neutral { fill: var(--side-neutral); stroke: var(--side-neutral); }
+
+.cmap-place { cursor: pointer; outline: none; }
+.cmap-hit { fill: transparent; }
+.cmap-mark { stroke: var(--surface); stroke-width: 2; paint-order: stroke; }
+.kind-city .cmap-mark { fill: var(--text); }
+.kind-contested .cmap-mark { fill: var(--accent); }
+.kind-strike .cmap-mark { fill: var(--conflict); }
+.cmap-label {
+  fill: var(--text);
+  font: 600 12px var(--font);
+  paint-order: stroke;
+  stroke: var(--surface);
+  stroke-width: 3.5px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+.cmap-place.is-selected .cmap-mark,
+.cmap-place:focus-visible .cmap-mark { stroke: var(--accent); stroke-width: 3; }
+.cmap-place.is-selected .cmap-label { font-weight: 800; }
+
+.cmap-controls {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cmap-btn {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1.2rem;
+  line-height: 1;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.cmap-btn:disabled { opacity: 0.4; cursor: default; }
+
+.conflict-map-card .chip-row { margin-top: 10px; }
+.cmap-detail {
+  min-height: 3em;
+  padding: 10px 12px;
+  border-radius: 10px;
+  background: var(--surface-2);
+}
+.cmap-detail p { margin: 0 0 4px; }
+.cmap-detail-title { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+.cmap-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  margin: 10px 0 6px;
+  padding: 0;
+  list-style: none;
+}
+.cmap-legend li { display: inline-flex; align-items: center; gap: 6px; }
+.conflict-map-card > p.small { margin: 4px 0; }
+.cmap-credit { margin-top: 8px !important; }
+
+.link-button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--accent-text);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Small color keys */
+.swatch {
+  display: inline-block;
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  vertical-align: -1px;
+  margin-right: 6px;
+}
+.swatch.side-a { background: var(--side-a); }
+.swatch.side-b { background: var(--side-b); }
+.swatch.side-neutral { background: var(--side-neutral); }
+.kind-dot {
+  display: inline-block;
+  flex: none;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--text);
+}
+.kind-dot.kind-contested { background: var(--accent); border-radius: 2px; transform: rotate(45deg); }
+.kind-dot.kind-strike { background: var(--conflict); }
+
+/* ---------- Sides, figures, updates, sources ---------- */
+
+.conflict-sides { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.conflict-sides li { line-height: 1.45; }
+
+.conflict-figures {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.conflict-figures .card { padding: 12px 14px; }
+.figure-value { margin: 0; font-size: 1.35rem; font-weight: 800; letter-spacing: -0.01em; }
+.figure-label { margin: 2px 0 6px; font-weight: 600; }
+.conflict-figures .small { margin: 0; }
+
+.conflict-updates { margin: 0; padding: 0; list-style: none; display: grid; gap: 12px; }
+.update { padding: 14px 16px; }
+.update > p { margin: 0 0 8px; }
+.update-date { display: flex; align-items: center; gap: 8px; color: var(--text-muted); font-weight: 600; }
+.update-title { margin: 0 0 6px; font-size: 1.02rem; line-height: 1.35; }
+
+.accounts {
+  display: grid;
+  gap: 8px;
+  margin: 10px 0;
+  padding: 0;
+  list-style: none;
+}
+.account {
+  padding: 8px 12px;
+  border-left: 3px solid var(--side-neutral);
+  border-radius: 0 8px 8px 0;
+  background: var(--surface-2);
+}
+.account.side-a { border-left-color: var(--side-a); }
+.account.side-b { border-left-color: var(--side-b); }
+.account p { margin: 0 0 4px; }
+.account p:last-child { margin-bottom: 0; }
+.account-who { display: flex; align-items: center; flex-wrap: wrap; }
+.account-claim { line-height: 1.45; }
+
+.cite { color: var(--accent-text); }
+.cites { color: var(--text-muted); }
+.chip-small { min-height: 32px; font-size: 0.8rem; }
+.chip-place::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--conflict); }
+
+.badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+.badge-disputed { border-color: var(--accent); color: var(--accent-text); }
+.badge-side.side-a { border-color: var(--side-a); color: var(--side-a); }
+.badge-side.side-b { border-color: var(--side-b); color: var(--side-b); }
+
+.conflict-sources { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+.conflict-sources li { line-height: 1.45; }
+.source-tags { display: inline-flex; flex-wrap: wrap; gap: 4px; margin-left: 6px; }
+
+.conflict-caveats { margin: 0; padding-left: 20px; }
+.conflict-caveats li { margin-bottom: 6px; }
+
+/* Conflict pins on the globe and their chips */
+.pin-conflict .pin-dot { fill: var(--conflict); }
+.pin-conflict .pin-pulse { fill: var(--conflict); }
+.chip-conflict { border-color: var(--conflict); }
+.chip-conflict .chip-count { color: var(--conflict); }
+
+@media (max-width: 520px) {
+  .conflict-title { font-size: 1.25rem; }
+  .conflict-figures { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .figure-value { font-size: 1.1rem; }
+  .update { padding: 12px; }
+}

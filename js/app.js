@@ -1,7 +1,7 @@
 // Orbitwire's starting point. It runs once the page loads:
 //   1. turn on the dark mode switch and the tabs
 //   2. load settings.json and the data files
-//   3. build the ticker and the News, Markets and Archive tabs from them
+//   3. build the ticker and the News, Markets, Conflicts and Archive tabs from them
 //   4. keep checking for fresh data while the page is open (refresh.js)
 
 import { el } from "./dom.js";
@@ -17,6 +17,7 @@ import { renderTicker } from "./ticker.js";
 import { renderBriefing, renderMarketsBrief, renderPicksToday, renderTracker, whyItMoved, pastMentions } from "./ai.js";
 import { renderArchive } from "./archive.js";
 import { watchForUpdates } from "./refresh.js";
+import { renderConflicts, conflictPins } from "./conflicts.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -25,7 +26,7 @@ const tabs = initTabs();
 
 // Loads everything at the same time instead of one after another.
 async function loadAll() {
-  const [settings, news, markets, aiDay, picksLog, archiveIndex] = await Promise.all([
+  const [settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex] = await Promise.all([
     loadJSON("settings.json"),
     loadOptional("data/news.json", { stories: [] }),
     loadOptional("data/markets.json", { stocks: [] }),
@@ -33,14 +34,28 @@ async function loadAll() {
     loadOptional("data/ai/today.json", null),
     loadOptional("data/ai/picks.json", { picks: [] }),
     loadOptional("data/archive/index.json", { days: [], weekly_reports: [] }),
+    loadOptional("data/conflicts/index.json", { conflicts: [] }),
   ]);
-  return { settings, news, markets, aiDay, picksLog, archiveIndex };
+  return { settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex };
 }
 
 let globeReady = null; // the globe that's on screen, once it has loaded
+let conflictsView = null; // the Conflicts tab, once it's built
+let conflictsShown = ""; // the conflict list it was built from
+
+// Conflict pins on the globe open that conflict on the Conflicts tab;
+// every other pin is a news story.
+function openPin(id) {
+  if (id.startsWith("conflict:")) {
+    tabs.select("conflicts");
+    conflictsView?.open(id.slice("conflict:".length));
+  } else {
+    openStory(id);
+  }
+}
 
 // Builds (or rebuilds) every part of the page from one set of data.
-function render({ settings, news, markets, aiDay, picksLog, archiveIndex }) {
+function render({ settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex }) {
   const timeZone = settings.site?.timezone;
 
   // Header
@@ -59,7 +74,12 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex }) {
   // On a refresh, the old globe is cleared away first.
   const oldGlobe = globeReady;
   globeReady = (oldGlobe ? oldGlobe.then((globe) => globe.destroy()).catch(() => {}) : Promise.resolve())
-    .then(() => createGlobe($("globe"), { pins, center, onSelect: openStory, placesList: $("globe-places") }));
+    .then(() => createGlobe($("globe"), {
+      pins: [...pins, ...conflictPins(conflictIndex)],
+      center,
+      onSelect: openPin,
+      placesList: $("globe-places"),
+    }));
   const locate = (id) => globeReady.then((globe) => globe.locate(id));
   createLocalMap($("local-map"), {
     places: settings.local_places || [],
@@ -73,6 +93,21 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex }) {
     timeZone,
     onLocate: locate,
   });
+
+  // Conflicts tab. It's only rebuilt when the conflict list itself changes,
+  // so a refresh of the news doesn't jump you back to the first conflict.
+  // "Show on the globe" jumps to News and points at the conflict's pin.
+  const conflictKey = JSON.stringify(conflictIndex);
+  if (conflictKey !== conflictsShown) {
+    conflictsShown = conflictKey;
+    conflictsView = renderConflicts($("conflicts"), {
+      index: conflictIndex,
+      onShowOnGlobe: (id) => {
+        tabs.select("news");
+        locate(`conflict:${id}`);
+      },
+    });
+  }
 
   // Markets tab
   $("markets-sample").hidden = !markets.sample;
