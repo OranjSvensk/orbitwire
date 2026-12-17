@@ -7,7 +7,7 @@
 // Every part here has an empty state, so a fresh fork with no AI pass
 // still works. Everything is for learning, never a buy or sell call.
 
-import { el } from "./dom.js";
+import { el, phoneLayout } from "./dom.js";
 import { formatChange, formatDate, formatPrice } from "./format.js";
 
 // Only normal web links, so a data file can't add javascript: links.
@@ -85,8 +85,12 @@ export function renderBriefing(container, { day, timeZone }) {
       el("p", { class: "ai-kicker" }, "Today's briefing"),
       news.headline && el("h2", { class: "ai-headline" }, news.headline),
       freshness(day, timeZone, "briefing"),
-      // All closed to start, so the globe stays near the top on a phone.
-      sectionList(news.sections),
+      // On a phone the regions fold away behind one tap, so the briefing
+      // stays a short card under the globe. On wider screens they show.
+      el("details", { class: "briefing-more", open: !phoneLayout.matches },
+        el("summary", {}, `All ${news.sections.length} regions`),
+        sectionList(news.sections),
+      ),
     ),
   );
 }

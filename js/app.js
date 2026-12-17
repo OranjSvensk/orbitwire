@@ -18,11 +18,13 @@ import { renderBriefing, renderMarketsBrief, renderPicksToday, renderTracker, wh
 import { renderArchive } from "./archive.js";
 import { watchForUpdates } from "./refresh.js";
 import { renderConflicts, conflictPins } from "./conflicts.js";
+import { globeFirstOnPhones } from "./phone-layout.js";
 
 const $ = (id) => document.getElementById(id);
 
 initTheme($("theme-toggle"));
 const tabs = initTabs();
+globeFirstOnPhones($("news-briefing"), document.querySelector("#panel-news .maps"));
 
 // Loads everything at the same time instead of one after another.
 async function loadAll() {

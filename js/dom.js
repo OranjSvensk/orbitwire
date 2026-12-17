@@ -38,3 +38,6 @@ export function svg(tag, attrs = {}, ...children) {
 
 // Does this person want less motion? (A setting on their phone or computer.)
 export const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+// Phone-sized screens, where the News tab stacks into one column.
+export const phoneLayout = window.matchMedia("(max-width: 759px)");

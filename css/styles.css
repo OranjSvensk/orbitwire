@@ -733,6 +733,23 @@ main {
 /* ---------- AI briefings (written by the AI pass) ---------- */
 
 .briefing { margin: 4px 0 20px; }
+/* Under the globe on a phone (js/phone-layout.js), so space it from the maps. */
+.maps + .briefing { margin-top: 16px; }
+
+/* "All 10 regions": folds the briefing's sections on a phone. */
+.briefing-more > summary {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  border-top: 1px solid var(--border);
+  list-style: none;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--accent-text);
+}
+.briefing-more > summary::-webkit-details-marker { display: none; }
+.briefing-more > summary::after { content: "Show"; margin-left: auto; font-weight: 400; font-size: 0.85rem; color: var(--text-muted); }
+.briefing-more[open] > summary::after { content: "Hide"; }
 .ai-card { padding: 16px 18px; }
 .ai-card:hover { transform: none; }
 .ai-card.is-empty { box-shadow: none; background: transparent; border-style: dashed; }
