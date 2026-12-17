@@ -21,10 +21,12 @@ import { renderConflicts, conflictPins } from "./conflicts.js";
 import { globeFirstOnPhones } from "./phone-layout.js";
 import { createStoryFilter } from "./story-filter.js";
 import { initInstall } from "./install.js";
+import { initMotion } from "./motion.js";
 
 const $ = (id) => document.getElementById(id);
 
 initTheme($("theme-toggle"));
+initMotion($("motion-toggle"));
 const tabs = initTabs();
 initInstall({ installButton: $("install-button"), updated: $("updated") });
 globeFirstOnPhones($("news-briefing"), document.querySelector("#panel-news .maps"));

@@ -3,7 +3,7 @@
 // brief, picks and tracker) are in ai.js.
 // Everything here is for learning, never a buy or sell call.
 
-import { el } from "./dom.js";
+import { el, scrollBehavior } from "./dom.js";
 import { formatChange, formatDate, formatPrice } from "./format.js";
 import { sourceLine } from "./ai.js";
 import { sparkline, drawOnScroll, createPulseChart, moversChart } from "./charts.js";
@@ -104,8 +104,8 @@ export function renderMarkets(refs, { marketSettings, markets, stories, timeZone
     for (const [s, chip] of chips) chip.setAttribute("aria-pressed", String(s === symbol));
     // Slide the chip row so the chosen chip shows, without moving the page.
     const chip = chips.get(symbol);
-    if (chip) refs.pulseChips.scrollTo({ left: chip.offsetLeft - refs.pulseChips.offsetLeft - 16, behavior: "smooth" });
-    if (scroll) refs.pulse.scrollIntoView({ behavior: "smooth", block: "center" });
+    if (chip) refs.pulseChips.scrollTo({ left: chip.offsetLeft - refs.pulseChips.offsetLeft - 16, behavior: scrollBehavior() });
+    if (scroll) refs.pulse.scrollIntoView({ behavior: scrollBehavior(), block: "center" });
   }
   const onChart = (symbol) => select(symbol, { scroll: true });
 

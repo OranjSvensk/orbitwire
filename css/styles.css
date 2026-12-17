@@ -939,7 +939,8 @@ main {
   .stock-name { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 }
 
-/* People who ask their device for less motion get a still page. */
+/* People who ask their device for less motion, or turn on "Calm motion"
+   at the bottom of the page, get a still page. */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation: none !important;
@@ -953,3 +954,26 @@ main {
   .ticker-viewport { overflow-x: auto; }
   .ticker-list[aria-hidden="true"], .ticker-pause { display: none; }
 }
+:root[data-motion="calm"] *, :root[data-motion="calm"] *::before, :root[data-motion="calm"] *::after {
+  animation: none !important;
+  transition: none !important;
+}
+:root[data-motion="calm"] .spark-line, :root[data-motion="calm"] .pulse-line { stroke-dashoffset: 0; }
+:root[data-motion="calm"] .spark-area { opacity: 0.12; }
+:root[data-motion="calm"] .pulse-area, :root[data-motion="calm"] .pulse-end { opacity: 1; }
+:root[data-motion="calm"] .mover-bar { width: calc(var(--share) * 50%); }
+:root[data-motion="calm"] .ticker-viewport { overflow-x: auto; }
+:root[data-motion="calm"] .ticker-list[aria-hidden="true"], :root[data-motion="calm"] .ticker-pause { display: none; }
+
+.motion-toggle {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+  cursor: pointer;
+}
+.motion-toggle[aria-pressed="true"] { border-color: var(--accent); }
+.motion-toggle:disabled { cursor: default; color: var(--text-muted); }

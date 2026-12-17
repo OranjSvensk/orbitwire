@@ -9,7 +9,7 @@
 // Every claim names who made it. Where the sides disagree, their accounts
 // are shown next to each other instead of picking one. See docs/conflicts.md.
 
-import { el } from "./dom.js";
+import { el, scrollBehavior } from "./dom.js";
 import { loadJSON } from "./data.js";
 import { formatDate } from "./format.js";
 import { createConflictMap, kindName } from "./conflict-map.js";
@@ -96,7 +96,7 @@ export function renderConflicts(container, { index, onShowOnGlobe }) {
     currentMap?.destroy();
     currentMap = renderConflict(view, data, { onShowOnGlobe: () => onShowOnGlobe?.(entry.id) });
     view.setAttribute("aria-busy", "false");
-    if (scroll) view.scrollIntoView({ block: "start", behavior: "smooth" });
+    if (scroll) view.scrollIntoView({ block: "start", behavior: scrollBehavior() });
   }
 
   open(list[0].id, { scroll: false });
@@ -245,7 +245,7 @@ function renderConflict(view, { conflict, basemap }, { onShowOnGlobe }) {
                   type: "button",
                   class: "chip chip-small chip-place",
                   onclick: () => {
-                    figure.scrollIntoView({ block: "start", behavior: "smooth" });
+                    figure.scrollIntoView({ block: "start", behavior: scrollBehavior() });
                     map.focus(name);
                   },
                 }, name))))

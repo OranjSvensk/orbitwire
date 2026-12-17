@@ -403,6 +403,8 @@ export function createGlobe3D(container, { groups, land, center, onPin, isPaused
   visibility.observe(container);
   const onVisibilityChange = () => { if (!document.hidden) requestDraw(); };
   document.addEventListener("visibilitychange", onVisibilityChange);
+  // Turning "Calm motion" off starts the spin and pulses again.
+  document.addEventListener("motionchange", requestDraw);
 
   // Swap the canvas in, fading it up over the flat globe it replaces.
   canvas.classList.add("globe-canvas");
@@ -419,6 +421,7 @@ export function createGlobe3D(container, { groups, land, center, onPin, isPaused
       sizeWatcher.disconnect();
       themeWatcher.disconnect();
       document.removeEventListener("visibilitychange", onVisibilityChange);
+      document.removeEventListener("motionchange", requestDraw);
       if (frame !== null) cancelAnimationFrame(frame);
       renderer.dispose();
     },

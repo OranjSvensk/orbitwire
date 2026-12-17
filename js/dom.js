@@ -36,8 +36,21 @@ export function svg(tag, attrs = {}, ...children) {
   return node;
 }
 
-// Does this person want less motion? (A setting on their phone or computer.)
-export const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+// Does this person want less motion? Either their phone or computer asks
+// for it (the "reduce motion" setting), or they turned on "Calm motion" at
+// the bottom of the page (js/motion.js). Read reducedMotion.matches each
+// time, since either one can change while the page is open.
+export const deviceReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+export const reducedMotion = {
+  get matches() {
+    return deviceReducedMotion.matches || document.documentElement.dataset.motion === "calm";
+  },
+};
+
+// "smooth" scrolling, or a plain jump when motion is turned down.
+export function scrollBehavior() {
+  return reducedMotion.matches ? "auto" : "smooth";
+}
 
 // Phone-sized screens, where the News tab stacks into one column.
 export const phoneLayout = window.matchMedia("(max-width: 759px)");

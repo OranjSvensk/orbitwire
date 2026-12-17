@@ -143,6 +143,7 @@ css/styles.css      all styles; colors are variables at the top (light and dark)
 js/app.js           starting point: loads the data and builds both tabs
 js/tabs.js          News / Markets tabs (keyboard friendly, remembers the tab in the URL)
 js/theme.js         dark mode switch, saved between visits
+js/motion.js        "Calm motion" switch; also follows the device's reduce motion setting
 js/news.js          story cards and map pins
 js/story-filter.js  search box and topic chips on the News tab
 js/globe.js         the globe: picks the 3D one or the flat fallback, pins and place list

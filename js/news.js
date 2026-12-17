@@ -1,7 +1,7 @@
 // Builds the News tab: story cards grouped by category, plus the pins
 // that the globe and the local map show.
 
-import { el } from "./dom.js";
+import { el, scrollBehavior } from "./dom.js";
 import { formatTime } from "./format.js";
 
 const LOCAL_CATEGORIES = ["local", "metro"];
@@ -81,7 +81,7 @@ export function openStory(id) {
   const card = document.getElementById(`story-${id}`);
   if (!card) return;
   card.open = true;
-  card.scrollIntoView({ behavior: "smooth", block: "center" });
+  card.scrollIntoView({ behavior: scrollBehavior(), block: "center" });
   card.classList.add("is-highlighted");
   setTimeout(() => card.classList.remove("is-highlighted"), 1800);
 }

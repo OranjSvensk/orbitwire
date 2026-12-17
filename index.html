@@ -12,13 +12,16 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Orbitwire">
   <meta name="theme-color" content="#171717">
-  <!-- Pick the saved theme before the page paints, so it never flashes the wrong colors. -->
+  <!-- Pick the saved theme and motion setting before the page paints, so it never flashes the wrong colors. -->
   <script>
     (function () {
       var saved = null;
       try { saved = localStorage.getItem("orbitwire-theme"); } catch (e) {}
       var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
       document.documentElement.dataset.theme = saved || (prefersDark ? "dark" : "light");
+      var motion = null;
+      try { motion = localStorage.getItem("orbitwire-motion"); } catch (e) {}
+      if (motion === "calm") document.documentElement.dataset.motion = "calm";
     })();
   </script>
   <link rel="stylesheet" href="css/styles.css">
@@ -148,6 +151,7 @@
   <footer class="site-footer">
     <p>Orbitwire is for learning and staying informed. Nothing here is investment advice, and it never tells you to buy or sell anything.</p>
     <p><a href="https://github.com/OranjSvensk/orbitwire">Source on GitHub</a> · Fork it to run your own region.</p>
+    <p><button class="motion-toggle" id="motion-toggle" type="button" aria-pressed="false">Calm motion: off</button></p>
   </footer>
 </body>
 </html>

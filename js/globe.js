@@ -8,7 +8,7 @@
 //
 // Add ?globe=flat to the page address to see the SVG globe on any device.
 
-import { el, svg, reducedMotion } from "./dom.js";
+import { el, svg, reducedMotion, scrollBehavior } from "./dom.js";
 import { loadLand } from "./land.js";
 
 const RAD = Math.PI / 180;
@@ -80,7 +80,7 @@ export async function createGlobe(container, { pins = [], center = { lat: 20, lo
     locate(storyId) {
       const group = groups.find((g) => g.stories.some((s) => s.id === storyId));
       if (!group) return;
-      container.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth", block: "center" });
+      container.scrollIntoView({ behavior: scrollBehavior(), block: "center" });
       view.focus(group.lat, group.lon);
       panel.show(group, storyId);
     },
