@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:03:20Z",
+  "updated_at": "2026-12-17T17:04:21Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -272,7 +272,7 @@
     {
       "id": "rss-92faf9e71e8c",
       "category": "us",
-      "title": "After taking abortion pills, most who go to the doctor want to be sure it worked",
+      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
       "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
       "details": null,
       "location": {
@@ -356,7 +356,7 @@
         "lat": 54.0,
         "lon": -2.0
       },
-      "published_at": "2026-12-17T16:44:37Z",
+      "published_at": "2026-12-17T16:52:54Z",
       "sources": [
         {
           "name": "The Guardian",
@@ -367,8 +367,8 @@
     {
       "id": "rss-21bed021720d",
       "category": "europe",
-      "title": "Macron condemns antisemitism and lauds Holocaust survivor at tribute attended by National Rally",
-      "summary": "French president says Ginette Kolinka, who died last week aged 101, was a ‘voice against oblivion’ Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last Holocaust survivors…",
+      "title": "Macron condemns Holocaust remarks of Le Pen’s father at ceremony for survivor",
+      "summary": "Ginette Kolinka, who died aged 101, was a ‘voice against oblivion’, French president tells tribute attended by National Rally Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of…",
       "details": null,
       "location": {
         "name": "France",
@@ -485,9 +485,9 @@
       "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
       "details": null,
       "location": {
-        "name": "India",
-        "lat": 20.59,
-        "lon": 78.96
+        "name": "Djibouti",
+        "lat": 11.83,
+        "lon": 42.59
       },
       "published_at": "2026-12-17T14:42:20Z",
       "sources": [
@@ -884,9 +884,9 @@
       "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy…",
       "details": null,
       "location": {
-        "name": "Germany",
-        "lat": 51.17,
-        "lon": 10.45
+        "name": "Peru",
+        "lat": -9.19,
+        "lon": -75.02
       },
       "published_at": "2026-12-17T05:00:05Z",
       "sources": [
@@ -916,96 +916,115 @@
       ]
     },
     {
-      "id": "rss-a5f5e185788b",
+      "id": "rss-89a55a539205",
       "category": "sports",
-      "title": "World Darts Championship schedule and results",
-      "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T16:29:31Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-a8d11ac38558",
-      "category": "sports",
-      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-      "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T16:29:22Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-51b2b76a2898",
-      "category": "sports",
-      "title": "High stakes for 'different animal' Cacace in Ball title bout",
-      "summary": "The possibility of an undisputed super-featherweight showdown may be tantalisingly close, yet neither Anthony Cacace or Nick Ball are focussing on anything but their title bout in Belfast.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T16:22:48Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-906f4b54eb76",
-      "category": "sports",
-      "title": "Edwards in Norwich frame as Canaries assess options",
-      "summary": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T14:54:53Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-d7ae06b2a108",
-      "category": "sports",
-      "title": "Rangers' Neil out for two months after operation",
-      "summary": "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T14:20:42Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-30793605b035",
-      "category": "sports",
-      "title": "Talksport apologises for Nicholas' suicide remark",
-      "summary": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+      "title": "Bunting wins scrappy affair to reach round two",
+      "summary": "Stephen Bunting comes through a scrappy affair against Japan's Motomu Sakai to reach the second round of the PDC World Championship.",
       "details": null,
       "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
+        "name": "Japan",
+        "lat": 36.2,
+        "lon": 138.25
       },
-      "published_at": "2026-12-17T13:17:53Z",
+      "published_at": "2026-12-17T16:58:12Z",
       "sources": [
         {
           "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-998f6326e534",
+      "category": "sports",
+      "title": "Chargers vs. 49ers prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
+      "summary": "SportsLine's model reveals its San Francisco 49ers vs. Los Angeles Chargers picks for 'Thursday Night Football'",
+      "details": null,
+      "location": {
+        "name": "San Francisco",
+        "lat": 37.7749,
+        "lon": -122.4194
+      },
+      "published_at": "2026-12-17T16:47:23Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/chargers-49ers-prediction-odds-time-week-15-nfl-thursday-night-football-picks-tnf-bets/"
+        }
+      ]
+    },
+    {
+      "id": "rss-6604695a64a4",
+      "category": "sports",
+      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for 49ers vs. Chargers, Thursday Night Football picks",
+      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's top games",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:43:44Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-49ers-vs-chargers-thursday-night-football-picks/"
+        }
+      ]
+    },
+    {
+      "id": "rss-98239edd46a2",
+      "category": "sports",
+      "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 15 from proven model",
+      "summary": "SportsLine's model reveals its Week 15 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:43:41Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-playoffs-lineup-picks-advice-week-15-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a6d080ffac44",
+      "category": "sports",
+      "title": "Fantasy football rankings Week 15: Dave Richard's tough start/sit calls for the first round of the playoffs",
+      "summary": "Every NFL team is playing as the postseason draws near, making key backfield splits, target distributions, and matchup trends essential for setting lineups",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:33:25Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-15-dave-richards-tough-startsit-calls-for-the-first-round-of-the-playoffs/"
+        }
+      ]
+    },
+    {
+      "id": "rss-d310bfe93f9e",
+      "category": "sports",
+      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks, December 17",
+      "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:29:35Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-december-17/"
+        }
+      ]
+    },
+    {
+      "id": "rss-29bde826c37b",
+      "category": "world-finance",
+      "title": "Nike is set to report earnings after the bell. Here's what to expect",
+      "summary": "Nike is expected to report its fiscal second-quarter earnings on Thursday as it tries to prove to investors that it's rightsizing its business.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T17:00:01Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
         }
       ]
     },
@@ -1089,21 +1108,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-d0b80d2dc06e",
-      "category": "world-finance",
-      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T16:17:21Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
         }
       ]
     }
