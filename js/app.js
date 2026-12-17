@@ -1,7 +1,7 @@
 // Orbitwire's starting point. It runs once the page loads:
 //   1. turn on the dark mode switch and the tabs
 //   2. load settings.json and the data files
-//   3. build the ticker and the News and Markets tabs from them
+//   3. build the ticker and the News, Markets and Archive tabs from them
 
 import { el } from "./dom.js";
 import { loadJSON, loadOptional } from "./data.js";
@@ -13,6 +13,8 @@ import { createLocalMap } from "./local-map.js";
 import { renderNews, storyPins, openStory } from "./news.js";
 import { renderMarkets } from "./markets.js";
 import { renderTicker } from "./ticker.js";
+import { renderBriefing, renderMarketsBrief, renderPicksToday, renderTracker, whyItMoved, pastMentions } from "./ai.js";
+import { renderArchive } from "./archive.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -21,11 +23,14 @@ const tabs = initTabs();
 
 async function start() {
   // Load everything at the same time instead of one after another.
-  const [settings, news, markets, picks] = await Promise.all([
+  const [settings, news, markets, aiDay, picksLog, archiveIndex] = await Promise.all([
     loadJSON("settings.json"),
     loadOptional("data/news.json", { stories: [] }),
     loadOptional("data/markets.json", { stocks: [] }),
-    loadOptional("data/picks.json", { picks: [] }),
+    // Written by the AI pass. A fresh fork won't have these yet.
+    loadOptional("data/ai/today.json", null),
+    loadOptional("data/ai/picks.json", { picks: [] }),
+    loadOptional("data/archive/index.json", { days: [], weekly_reports: [] }),
   ]);
 
   const timeZone = settings.site?.timezone;
@@ -37,7 +42,7 @@ async function start() {
 
   // News tab
   $("news-sample").hidden = !news.sample;
-  $("news-summary").textContent = news.summary || "";
+  renderBriefing($("news-briefing"), { day: aiDay, timeZone });
   const stories = news.stories || [];
   const pins = storyPins(stories);
   const center = settings.region?.center || { lat: 20, lon: 0 };
@@ -59,7 +64,7 @@ async function start() {
 
   // Markets tab
   $("markets-sample").hidden = !markets.sample;
-  $("markets-summary").textContent = markets.summary || "";
+  renderMarketsBrief($("markets-brief"), { day: aiDay, timeZone });
   const newestQuote = (markets.stocks || []).map((s) => s.quote_at).filter(Boolean).sort().pop();
   $("prices-note").textContent = newestQuote
     ? `Prices from Finnhub as of ${formatTime(newestQuote, timeZone)}. For learning only, not advice.`
@@ -71,20 +76,28 @@ async function start() {
       pulseChips: $("pulse-chips"),
       movers: $("movers"),
       grid: $("stock-groups"),
-      picksToday: $("picks-today"),
-      picksTable: $("picks-table"),
     },
     {
       marketSettings: settings.markets || {},
       markets,
-      picks,
       stories,
       timeZone,
+      why: whyItMoved(aiDay),
+      mentionsFor: (symbol) => pastMentions(picksLog, symbol),
       onOpenStory: (id) => {
         tabs.select("news");
         openStory(id);
       },
     },
+  );
+
+  renderPicksToday($("picks-today"), { day: aiDay });
+  renderTracker($("picks-table"), { log: picksLog, bySymbol: marketsView.bySymbol });
+
+  // Archive tab
+  renderArchive(
+    { weekly: $("archive-weekly"), days: $("archive-days") },
+    { index: archiveIndex, timeZone, bySymbol: marketsView.bySymbol },
   );
 
   // Ticker: tapping a symbol opens its chart on the Markets tab.

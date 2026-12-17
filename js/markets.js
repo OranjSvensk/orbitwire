@@ -1,10 +1,11 @@
-// Builds the Markets tab: the big "Market pulse" chart, today's moves,
-// a card for every symbol in the ticker, today's "Worth a closer look"
-// picks and the picks tracker.
+// Builds the Markets tab: the big "Market pulse" chart, today's moves and
+// a card for every symbol in the ticker. The AI pass's parts (markets
+// brief, picks and tracker) are in ai.js.
 // Everything here is for learning, never a buy or sell call.
 
 import { el } from "./dom.js";
 import { formatChange, formatDate, formatPrice } from "./format.js";
+import { sourceLine } from "./ai.js";
 import { sparkline, drawOnScroll, createPulseChart, moversChart } from "./charts.js";
 
 function direction(change) {
@@ -34,7 +35,7 @@ function newsFor(entry, stories, categories) {
     .slice(0, 2);
 }
 
-function stockCard(entry, stock, headlines, { onChart, onOpenStory }) {
+function stockCard(entry, stock, headlines, { why, mentions, onChart, onOpenStory }) {
   const symbol = entry.symbol;
   if (!stock) {
     return el("article", { class: "card stock" },
@@ -46,7 +47,6 @@ function stockCard(entry, stock, headlines, { onChart, onOpenStory }) {
   const dir = direction(stock.change);
   const chart = sparkline(stock.history, dir);
   drawOnScroll(chart);
-  const mentions = stock.past_mentions || [];
 
   return el("article", { class: "card stock", "aria-labelledby": `stock-${symbol}` },
     el("button", { type: "button", class: "stock-top", onclick: () => onChart(symbol), "aria-describedby": `stock-${symbol}-hint` },
@@ -65,16 +65,22 @@ function stockCard(entry, stock, headlines, { onChart, onOpenStory }) {
       el("span", { class: "badge" }, "In the news"),
       headlines.map((story) => el("button", { type: "button", class: "link-button", onclick: () => onOpenStory(story.id) }, story.title)),
     ),
-    stock.why_it_moved && el("p", { class: "stock-why" }, stock.why_it_moved),
+    why && el("div", { class: "stock-why" },
+      el("span", { class: "badge badge-quiet" }, "Why it moved"),
+      el("p", {}, why.text),
+      sourceLine(why.sources),
+    ),
     mentions.length > 0 && el("details", {},
-      el("summary", {}, `Past mentions (${mentions.length})`),
+      el("summary", {}, `Past picks (${mentions.length})`),
       el("ul", { class: "sources" }, mentions.map((m) => el("li", {}, `${formatDate(m.date)}: ${m.note}`))),
     ),
   );
 }
 
 // Returns { select(symbol) } so the ticker can open a symbol's chart.
-export function renderMarkets(refs, { marketSettings, markets, picks, stories, timeZone, onOpenStory }) {
+// why: Map of symbol -> { text, sources } from the AI pass.
+// mentionsFor(symbol): earlier picks of that symbol, newest first.
+export function renderMarkets(refs, { marketSettings, markets, stories, timeZone, why = new Map(), mentionsFor = () => [], onOpenStory }) {
   const entries = tickerEntries(marketSettings);
   const bySymbol = new Map((markets.stocks || []).map((s) => [s.symbol, s]));
   const priced = entries.filter((e) => bySymbol.has(e.symbol));
@@ -123,32 +129,16 @@ export function renderMarkets(refs, { marketSettings, markets, picks, stories, t
         el("h3", { class: "stock-group-title" }, group.label),
         el("div", { class: "stock-grid" },
           group.entries.map((entry) =>
-            stockCard(entry, bySymbol.get(entry.symbol), newsFor(entry, stories, categories), { onChart, onOpenStory }))),
+            stockCard(entry, bySymbol.get(entry.symbol), newsFor(entry, stories, categories), {
+              // An older file may still hold a plain-text note from before the AI pass had its own files.
+              why: why.get(entry.symbol) || (bySymbol.get(entry.symbol)?.why_it_moved ? { text: bySymbol.get(entry.symbol).why_it_moved } : null),
+              mentions: mentionsFor(entry.symbol),
+              onChart,
+              onOpenStory,
+            }))),
       ),
     ),
   );
 
-  // ----- Picks -----
-  const today = markets.worth_a_closer_look || [];
-  refs.picksToday.replaceChildren(
-    ...(today.length
-      ? today.map((p) => el("li", {}, el("strong", {}, p.symbol), ` · ${formatDate(p.date)} · ${p.reason}`))
-      : [el("li", { class: "muted" }, "No picks today.")]),
-  );
-
-  const rows = (picks.picks || []).map((p) => {
-    const change = p.latest_price - p.price_when_picked;
-    const pct = p.price_when_picked ? (change / p.price_when_picked) * 100 : null;
-    return el("tr", {},
-      el("td", {}, el("strong", {}, p.symbol)),
-      el("td", {}, formatDate(p.first_picked)),
-      el("td", { class: `is-${direction(change)}` }, formatChange(change, pct)),
-      el("td", {}, String(p.times_picked ?? 1)),
-    );
-  });
-  refs.picksTable.querySelector("tbody").replaceChildren(
-    ...(rows.length ? rows : [el("tr", {}, el("td", { colspan: "4", class: "muted" }, "No picks tracked yet."))]),
-  );
-
-  return { select: (symbol) => select(symbol, { scroll: true }), priced: priced.map((e) => ({ ...bySymbol.get(e.symbol), name: e.name || bySymbol.get(e.symbol).name })) };
+  return { bySymbol, select: (symbol) => select(symbol, { scroll: true }), priced: priced.map((e) => ({ ...bySymbol.get(e.symbol), name: e.name || bySymbol.get(e.symbol).name })) };
 }

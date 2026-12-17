@@ -1,0 +1,199 @@
+// The AI pass's parts of the page: today's briefing on the News tab, the
+// markets brief, "why it moved" notes, today's "Worth a closer look" picks
+// and the picks tracker on the Markets tab.
+//
+// The AI pass writes its own files (data/ai/today.json and
+// data/ai/picks.json), so it never touches the files the live layer writes.
+// Every part here has an empty state, so a fresh fork with no AI pass
+// still works. Everything is for learning, never a buy or sell call.
+
+import { el } from "./dom.js";
+import { formatChange, formatDate, formatPrice } from "./format.js";
+
+// Only normal web links, so a data file can't add javascript: links.
+function safeUrl(url) {
+  try {
+    const parsed = new URL(url);
+    return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.href : null;
+  } catch {
+    return null;
+  }
+}
+
+// "Sources: NPR · BBC News", each one a link when it has one.
+export function sourceLine(sources = []) {
+  const list = sources.filter((s) => s && s.name);
+  if (!list.length) return null;
+  const items = [];
+  list.forEach((source, i) => {
+    if (i > 0) items.push(" · ");
+    const url = source.url && safeUrl(source.url);
+    items.push(url ? el("a", { href: url, target: "_blank", rel: "noopener" }, source.name) : source.name);
+  });
+  return el("p", { class: "ai-sources" }, list.length === 1 ? "Source: " : "Sources: ", items);
+}
+
+// Today's date where the reader's region is, as YYYY-MM-DD.
+export function todayIn(timeZone) {
+  return new Intl.DateTimeFormat("en-CA", { timeZone, year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+}
+
+// "Written Dec 17" note, which also says when the briefing is from an
+// earlier day (the morning run hasn't happened yet, or was missed).
+function freshness(day, timeZone, what) {
+  if (!day.date) return null;
+  const stale = day.date !== todayIn(timeZone);
+  return el("p", { class: `ai-when${stale ? " is-stale" : ""}` },
+    stale
+      ? `This ${what} is from ${formatDate(day.date)}. Today's arrives after the morning AI pass.`
+      : `Written by the AI pass for ${formatDate(day.date)}.`);
+}
+
+// A list of { title, points: [{ text, sources }] } sections. The daily
+// briefing and the weekly report share this shape. Each section opens
+// with a tap (openFirst opens the first one to start with).
+export function sectionList(sections = [], { openFirst = false } = {}) {
+  return el("div", { class: "ai-sections" },
+    sections.map((section, i) =>
+      el("details", { class: "ai-section", open: openFirst && i === 0 },
+        el("summary", {},
+          el("span", { class: "ai-section-title" }, section.title || section.category || "More"),
+          el("span", { class: "ai-section-count" }, `${(section.points || []).length}`),
+        ),
+        el("ul", { class: "ai-points" },
+          (section.points || []).map((point) =>
+            el("li", {}, el("p", {}, point.text), sourceLine(point.sources)))),
+      )),
+  );
+}
+
+// ----- News tab -----
+
+export function renderBriefing(container, { day, timeZone }) {
+  const news = day?.news;
+  if (!news || !(news.sections || []).length) {
+    container.replaceChildren(
+      el("div", { class: "card ai-card is-empty" },
+        el("p", { class: "ai-kicker" }, "Today's briefing"),
+        el("p", { class: "muted" }, "No briefing yet. The AI pass writes one each morning, with a short summary for every region and its sources."),
+      ),
+    );
+    return;
+  }
+  container.replaceChildren(
+    el("article", { class: "card ai-card" },
+      el("p", { class: "ai-kicker" }, "Today's briefing"),
+      news.headline && el("h2", { class: "ai-headline" }, news.headline),
+      freshness(day, timeZone, "briefing"),
+      // All closed to start, so the globe stays near the top on a phone.
+      sectionList(news.sections),
+    ),
+  );
+}
+
+// ----- Markets tab -----
+
+export function renderMarketsBrief(container, { day, timeZone }) {
+  const brief = day?.markets;
+  if (!brief || !brief.summary) {
+    container.replaceChildren(
+      el("div", { class: "card ai-card is-empty" },
+        el("p", { class: "ai-kicker" }, "Markets brief"),
+        el("p", { class: "muted" }, "No markets brief yet. The AI pass writes one each morning: what moved, and why."),
+      ),
+    );
+    return;
+  }
+  container.replaceChildren(
+    el("article", { class: "card ai-card" },
+      el("p", { class: "ai-kicker" }, "Markets brief"),
+      brief.headline && el("h2", { class: "ai-headline" }, brief.headline),
+      freshness(day, timeZone, "brief"),
+      el("p", { class: "ai-summary" }, brief.summary),
+      sourceLine(brief.sources),
+    ),
+  );
+}
+
+// "Why it moved" notes by symbol, from today's AI file.
+export function whyItMoved(day) {
+  const notes = new Map();
+  for (const note of day?.markets?.why_it_moved || []) {
+    if (note.symbol && note.text) notes.set(note.symbol, note);
+  }
+  return notes;
+}
+
+// Earlier picks of a symbol, newest first, for "Past mentions" on its card.
+export function pastMentions(log, symbol) {
+  return (log.picks || [])
+    .filter((p) => p.symbol === symbol)
+    .map((p) => ({ date: p.date, note: p.reason }))
+    .reverse();
+}
+
+function direction(change) {
+  return change < 0 ? "down" : "up";
+}
+
+// One pick, with its reason, sources and the price when it was picked.
+export function pickItem(pick, latest) {
+  const now = latest?.price;
+  const then = pick.price_when_picked;
+  const change = typeof now === "number" && typeof then === "number" ? now - then : null;
+  return el("li", { class: "pick" },
+    el("div", { class: "pick-top" },
+      el("span", { class: "pick-id" },
+        el("strong", { class: "pick-symbol" }, pick.symbol),
+        pick.name && el("span", { class: "muted" }, ` ${pick.name}`),
+      ),
+      typeof then === "number" && el("span", { class: "pick-price muted" }, `${formatPrice(then)} when picked`),
+    ),
+    el("p", { class: "pick-reason" }, pick.reason),
+    change !== null && change !== 0 && el("p", { class: `pick-since is-${direction(change)}` },
+      `Since then: ${formatChange(change, (change / then) * 100)}`),
+    sourceLine(pick.sources),
+  );
+}
+
+export function renderPicksToday(list, { day }) {
+  const picks = day?.markets?.worth_a_closer_look || [];
+  list.replaceChildren(
+    ...(picks.length
+      ? picks.map((p) => pickItem({ ...p, date: day.date }, null))
+      : [el("li", { class: "muted is-empty" }, "No picks yet today. The AI pass adds a few each weekday morning, each with its reason and sources. They're things worth reading about, not tips to buy or sell.")]),
+  );
+}
+
+// The tracker: every symbol ever picked, how its price has moved since
+// its first pick, using the prices the live layer already collects.
+export function renderTracker(table, { log, bySymbol }) {
+  const bySym = new Map();
+  for (const pick of log.picks || []) {
+    const entry = bySym.get(pick.symbol);
+    if (!entry) bySym.set(pick.symbol, { first: pick, last: pick, times: 1 });
+    else {
+      entry.last = pick;
+      entry.times += 1;
+    }
+  }
+  const rows = [...bySym.values()]
+    .sort((a, b) => (a.last.date < b.last.date ? 1 : -1))
+    .map(({ first, last, times }) => {
+      const now = bySymbol.get(first.symbol)?.price;
+      const then = first.price_when_picked;
+      const has = typeof now === "number" && typeof then === "number" && then > 0;
+      const change = has ? now - then : null;
+      return el("tr", {},
+        el("th", { scope: "row", title: last.reason }, el("strong", {}, first.symbol)),
+        el("td", {}, formatDate(first.date)),
+        el("td", {}, formatPrice(then)),
+        el("td", {}, has ? formatPrice(now) : "—"),
+        el("td", { class: has ? `is-${direction(change)}` : "muted" }, has ? formatChange(change, (change / then) * 100) : "No price yet"),
+        el("td", {}, String(times)),
+      );
+    });
+  table.querySelector("tbody").replaceChildren(
+    ...(rows.length ? rows : [el("tr", {}, el("td", { colspan: "6", class: "muted" }, "No picks tracked yet. Each pick shows up here with how its price moved afterwards."))]),
+  );
+}

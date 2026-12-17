@@ -1,0 +1,660 @@
+{
+  "date": "2026-12-17",
+  "news": {
+    "headline": "Tech stocks bounce back hard, the House overrides Trump's Epstein files veto, and the Philippines removes Sara Duterte from office.",
+    "sections": [
+      {
+        "category": "local",
+        "title": "Loveland and Fort Collins",
+        "points": [
+          {
+            "text": "Northern Colorado fire crews treated 746 acres in five prescribed burns this fall, more than double last year, to cut wildfire risk.",
+            "sources": [
+              {
+                "name": "North Forty News",
+                "url": "https://northfortynews.com/category/news/northern-colorado-fire-crews-more-than-double-prescribed-burn-acreage/"
+              }
+            ],
+            "story_ids": [
+              "rss-e30e82c02912"
+            ]
+          },
+          {
+            "text": "Xcimer Energy and Platte River Power Authority, which supplies Fort Collins and Loveland, are exploring a commercial laser-fusion power plant.",
+            "sources": [
+              {
+                "name": "BizWest",
+                "url": "https://bizwest.com/2026/12/17/xcimer-prpa-explore-developing-commercial-laser-fusion-power-plant/"
+              }
+            ],
+            "story_ids": [
+              "rss-e3f8835c42fd"
+            ]
+          },
+          {
+            "text": "Loveland police sent officers, detectives, K9 units and drones to a reported crime that turned out to be made up.",
+            "sources": [
+              {
+                "name": "North Forty News",
+                "url": "https://northfortynews.com/category/news/fabricated-crime-report-triggers-massive-loveland-police-response/"
+              }
+            ],
+            "story_ids": [
+              "rss-c700384ffd5e"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "metro",
+        "title": "Denver metro",
+        "points": [
+          {
+            "text": "State regulators let Xcel keep Pueblo's Comanche 2 coal plant running through 2027, citing rising demand for power.",
+            "sources": [
+              {
+                "name": "The Colorado Sun",
+                "url": "https://coloradosun.com/2026/12/17/comanche-2-pueblo-data-center-demands-xcel-energy/"
+              }
+            ],
+            "story_ids": [
+              "rss-58e85d864b4a"
+            ]
+          },
+          {
+            "text": "A new Romer Institute report says Colorado's water conservation programs are having only small effects, and suggests policy fixes.",
+            "sources": [
+              {
+                "name": "The Colorado Sun",
+                "url": "https://coloradosun.com/2026/12/17/colorado-water-conservation-policy-romer-institute-report/"
+              }
+            ],
+            "story_ids": [
+              "rss-fce12e846e6b"
+            ]
+          },
+          {
+            "text": "A Denver broker who bought four empty downtown office buildings in 60 days is betting very cheap rent will fill them.",
+            "sources": [
+              {
+                "name": "Denverite",
+                "url": "https://denverite.com/2026/12/17/downtown-office-buildings-malman-real-estate/"
+              }
+            ],
+            "story_ids": [
+              "rss-f647106ed2d2"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "us",
+        "title": "United States",
+        "points": [
+          {
+            "text": "The House voted overwhelmingly to override Trump's veto of the second Epstein files bill, less than 12 hours after the veto arrived. The Senate votes next, and the Justice Department plans to challenge the law.",
+            "sources": [
+              {
+                "name": "PBS News",
+                "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next"
+              },
+              {
+                "name": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+              }
+            ],
+            "story_ids": [
+              "rss-195750bfc477",
+              "rss-cf8ebc7ab4f8"
+            ]
+          },
+          {
+            "text": "Census figures show US population growth slowed sharply through mid-2026, with 17 states and Washington, DC losing people.",
+            "sources": [
+              {
+                "name": "NPR",
+                "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
+              }
+            ],
+            "story_ids": [
+              "rss-a8ed5e5a3b3a"
+            ]
+          },
+          {
+            "text": "Commerce Secretary Howard Lutnick told the Senate Banking Committee he expects indictments soon in the Nvidia chip smuggling case, as senators pressed him on his own role.",
+            "sources": [
+              {
+                "name": "PBS News",
+                "url": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon"
+              },
+              {
+                "name": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+              }
+            ],
+            "story_ids": [
+              "rss-b2d76b60ebd4"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "europe",
+        "title": "Europe",
+        "points": [
+          {
+            "text": "UK Prime Minister Andy Burnham says the unelected House of Lords will be abolished before 2030 and replaced by an indirectly elected senate.",
+            "sources": [
+              {
+                "name": "PBS News",
+                "url": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030"
+              },
+              {
+                "name": "The Guardian",
+                "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates"
+              }
+            ],
+            "story_ids": [
+              "rss-feec91793562",
+              "rss-ff9b599f1e3a"
+            ]
+          },
+          {
+            "text": "Zelensky called Trump's claim that Ukraine doesn't want a peace deal \"nonsense\" and said it showed Trump taking Russia's side.",
+            "sources": [
+              {
+                "name": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o"
+              }
+            ],
+            "story_ids": [
+              "rss-c10984618c59"
+            ]
+          },
+          {
+            "text": "Sicily will pay young people €500 a month to stay, its latest try at slowing emigration from one of Italy's poorest regions.",
+            "sources": [
+              {
+                "name": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o"
+              }
+            ],
+            "story_ids": [
+              "rss-5e5f07106023"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "middle-east",
+        "title": "Middle East",
+        "points": [
+          {
+            "text": "Israeli artillery killed four Nepalese UN peacekeepers in the Golan Heights. Israel's military called it inadvertent, and the new prime minister ordered an investigation.",
+            "sources": [
+              {
+                "name": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no"
+              },
+              {
+                "name": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+              }
+            ],
+            "story_ids": [
+              "rss-85d62c0eb5e4",
+              "rss-1095e6566eac"
+            ]
+          },
+          {
+            "text": "Israel's new government is being criticised for advancing plans for 3,000 homes in settlements.",
+            "sources": [
+              {
+                "name": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
+              }
+            ],
+            "story_ids": [
+              "rss-e4daf7d33d47"
+            ]
+          },
+          {
+            "text": "Seven people are missing after a fire on a Saudi-linked tanker off Djibouti. Djibouti says the cause is unknown; India says the ship was attacked.",
+            "sources": [
+              {
+                "name": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o"
+              }
+            ],
+            "story_ids": [
+              "rss-fab2d4342ea6"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "asia-pacific",
+        "title": "Asia-Pacific",
+        "points": [
+          {
+            "text": "The Philippine Senate convicted Vice President Sara Duterte of unexplained wealth, removing her from office and banning her from politics, which ends her 2028 presidential bid.",
+            "sources": [
+              {
+                "name": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+              },
+              {
+                "name": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+              }
+            ],
+            "story_ids": [
+              "rss-8265865313ca",
+              "rss-3205ee512036"
+            ]
+          },
+          {
+            "text": "India and the EU signed a landmark trade deal that opens markets on both sides, amid US tariff fights.",
+            "sources": [
+              {
+                "name": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do"
+              }
+            ],
+            "story_ids": [
+              "rss-a601ed24888b"
+            ]
+          },
+          {
+            "text": "Thousands gathered in Bangkok for the five-day cremation ceremony of Queen Sirikit, the Queen Mother.",
+            "sources": [
+              {
+                "name": "The Guardian",
+                "url": "https://www.theguardian.com/world/gallery/2026/dec/17/thailand-says-goodbye-to-queen-sirikit-in-pictures"
+              }
+            ],
+            "story_ids": [
+              "rss-9b09c2273777"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "africa",
+        "title": "Africa",
+        "points": [
+          {
+            "text": "Nigeria's power grid collapsed, causing a nationwide blackout.",
+            "sources": [
+              {
+                "name": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo"
+              }
+            ],
+            "story_ids": [
+              "rss-520f6c06212c"
+            ]
+          },
+          {
+            "text": "A UN climate fund picked Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu for its first-ever payouts, out of 119 countries.",
+            "sources": [
+              {
+                "name": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo"
+              }
+            ],
+            "story_ids": [
+              "rss-1c3f7530ff29"
+            ]
+          },
+          {
+            "text": "The US plans to end deportation protections for Sudanese nationals from February, despite Sudan's civil war.",
+            "sources": [
+              {
+                "name": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/cwe899ypnm4qo"
+              }
+            ],
+            "story_ids": [
+              "rss-18e63cbe888c"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "americas",
+        "title": "Americas",
+        "points": [
+          {
+            "text": "Former Venezuelan president Nicolás Maduro was back in a Manhattan court pressing his immunity claim against drug-trafficking and torture charges.",
+            "sources": [
+              {
+                "name": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
+              }
+            ],
+            "story_ids": [
+              "rss-c900f571d1f0"
+            ]
+          },
+          {
+            "text": "Canada's ethics commissioner fined Prime Minister Mark Carney C$100 for not disclosing a friendship with Telesat's CEO.",
+            "sources": [
+              {
+                "name": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship"
+              }
+            ],
+            "story_ids": [
+              "rss-2e4e500de1ab"
+            ]
+          },
+          {
+            "text": "Canada's spy chief says Iran was probably behind attacks on synagogues and a US consulate, carried out by a gun-for-hire network.",
+            "sources": [
+              {
+                "name": "The Guardian",
+                "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
+              }
+            ],
+            "story_ids": [
+              "rss-1b5d4f9f8757"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "sports",
+        "title": "Sports",
+        "points": [
+          {
+            "text": "NFL Week 15 opens Thursday night with the 49ers at the Chargers, with playoff spots starting to be clinched.",
+            "sources": [
+              {
+                "name": "CBS Sports",
+                "url": "https://www.cbssports.com/"
+              }
+            ],
+            "story_ids": [
+              "rss-cfe5a542f966"
+            ]
+          },
+          {
+            "text": "Cricket: South Africa's Anrich Nortje cut short England's solid start in the first series under new coach Stephen Fleming.",
+            "sources": [
+              {
+                "name": "BBC Sport",
+                "url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o"
+              }
+            ],
+            "story_ids": [
+              "rss-22640d9f4877"
+            ]
+          },
+          {
+            "text": "The UFC's 2027 schedule is out, starting with Joshua Van vs. Manel Kape and Sean Strickland vs. Nassourdine Imavov.",
+            "sources": [
+              {
+                "name": "CBS Sports",
+                "url": "https://www.cbssports.com/ufc/news/ufc-event-schedule-2027-joshua-van-vs-manel-kape-sean-strickland-vs-nassourdine-imavov/"
+              }
+            ],
+            "story_ids": [
+              "rss-059b070b67ea"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "world-finance",
+        "title": "World finance",
+        "points": [
+          {
+            "text": "OpenAI posted a job to lead how retail investors understand the company, a sign it is preparing for an expected stock market listing.",
+            "sources": [
+              {
+                "name": "CNBC",
+                "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+              }
+            ],
+            "story_ids": [
+              "rss-24e2662b400b"
+            ]
+          },
+          {
+            "text": "US lawmakers voted to ban Chinese vehicle sales until 2042, a mostly symbolic step since tariffs already keep them out.",
+            "sources": [
+              {
+                "name": "BBC News",
+                "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko"
+              }
+            ],
+            "story_ids": [
+              "rss-16dc57122493"
+            ]
+          },
+          {
+            "text": "The European Central Bank raised its main rate to 2.75%, adding to pressure from higher borrowing costs worldwide.",
+            "sources": [
+              {
+                "name": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+              }
+            ],
+            "story_ids": []
+          }
+        ]
+      }
+    ]
+  },
+  "markets": {
+    "headline": "A broad rebound led by chip stocks",
+    "summary": "US stocks jumped on Thursday, led by tech. By midday the Nasdaq was up about 3.5%, the S&P 500 about 2.7% and the Dow about 1.8%. Chip stocks drove it: investors were encouraged by Commerce Secretary Lutnick's Senate testimony and talk of US-China chip cooperation, and Nvidia rose about 10%, though it is still far below its October high. Jobless claims came in lower than expected. Long-term Treasury yields rose to near 5%, which is why the bond fund TLT fell while almost everything else rose.",
+    "sources": [
+      {
+        "name": "The Motley Fool",
+        "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+      }
+    ],
+    "why_it_moved": [
+      {
+        "symbol": "NVDA",
+        "text": "Up about 10% after Lutnick's Senate hearing and hopes for US-China chip cooperation eased worries about the chip smuggling case. It is still well below its October record.",
+        "sources": [
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+          },
+          {
+            "name": "The Motley Fool",
+            "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
+          }
+        ]
+      },
+      {
+        "symbol": "QQQ",
+        "text": "The Nasdaq-100 led the indexes as big tech and chip stocks rebounded together.",
+        "sources": [
+          {
+            "name": "The Motley Fool",
+            "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
+          }
+        ]
+      },
+      {
+        "symbol": "TLT",
+        "text": "Down as the 10-year Treasury yield rose about 8 basis points to near 5%. When yields rise, existing bonds lose value.",
+        "sources": [
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+          }
+        ]
+      }
+    ],
+    "worth_a_closer_look": [
+      {
+        "symbol": "MU",
+        "name": "Micron Technology",
+        "reason": "Reports earnings after the close today, a test of whether AI demand for memory chips is holding up. It also announced a $25 billion packaging plant in New York and a chip deal with Wolfspeed.",
+        "sources": [
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+          },
+          {
+            "name": "The Motley Fool",
+            "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
+          }
+        ],
+        "price_when_picked": null
+      },
+      {
+        "symbol": "NKE",
+        "name": "Nike",
+        "reason": "Reports quarterly earnings after the close today, while trying to show investors it is resizing its business.",
+        "sources": [
+          {
+            "name": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+          }
+        ],
+        "price_when_picked": null
+      },
+      {
+        "symbol": "MRNA",
+        "name": "Moderna",
+        "reason": "Jumped on bladder cancer trial data, a reminder of how much a single trial result can move a drug company.",
+        "sources": [
+          {
+            "name": "The Motley Fool",
+            "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
+          }
+        ],
+        "price_when_picked": null
+      }
+    ],
+    "snapshot": [
+      {
+        "symbol": "SPY",
+        "price": 715.4,
+        "change_pct": 2.77,
+        "quote_at": "2026-12-17T17:29:49Z"
+      },
+      {
+        "symbol": "QQQ",
+        "price": 663.02,
+        "change_pct": 3.77,
+        "quote_at": "2026-12-17T17:29:48Z"
+      },
+      {
+        "symbol": "DIA",
+        "price": 488.49,
+        "change_pct": 1.89,
+        "quote_at": "2026-12-17T17:29:46Z"
+      },
+      {
+        "symbol": "IWM",
+        "price": 264.24,
+        "change_pct": 2.2,
+        "quote_at": "2026-12-17T17:29:43Z"
+      },
+      {
+        "symbol": "AAPL",
+        "price": 329.2,
+        "change_pct": 0.81,
+        "quote_at": "2026-12-17T17:29:47Z"
+      },
+      {
+        "symbol": "MSFT",
+        "price": 440.35,
+        "change_pct": 4.28,
+        "quote_at": "2026-12-17T17:29:49Z"
+      },
+      {
+        "symbol": "NVDA",
+        "price": 135.69,
+        "change_pct": 10.07,
+        "quote_at": "2026-12-17T17:29:49Z"
+      },
+      {
+        "symbol": "AMZN",
+        "price": 259.28,
+        "change_pct": 3.59,
+        "quote_at": "2026-12-17T17:29:48Z"
+      },
+      {
+        "symbol": "GOOGL",
+        "price": 277.73,
+        "change_pct": 4.41,
+        "quote_at": "2026-12-17T17:29:49Z"
+      },
+      {
+        "symbol": "META",
+        "price": 707.87,
+        "change_pct": 4.42,
+        "quote_at": "2026-12-17T17:29:48Z"
+      },
+      {
+        "symbol": "TSLA",
+        "price": 375.94,
+        "change_pct": 3.41,
+        "quote_at": "2026-12-17T17:29:48Z"
+      },
+      {
+        "symbol": "AVGO",
+        "price": 381.29,
+        "change_pct": 5.71,
+        "quote_at": "2026-12-17T17:29:49Z"
+      },
+      {
+        "symbol": "JPM",
+        "price": 300.18,
+        "change_pct": 2.8,
+        "quote_at": "2026-12-17T17:29:48Z"
+      },
+      {
+        "symbol": "XLK",
+        "price": 163.96,
+        "change_pct": 4.74,
+        "quote_at": "2026-12-17T17:29:46Z"
+      },
+      {
+        "symbol": "XLF",
+        "price": 54.06,
+        "change_pct": 1.67,
+        "quote_at": "2026-12-17T17:29:43Z"
+      },
+      {
+        "symbol": "XLE",
+        "price": 58.56,
+        "change_pct": 2.4,
+        "quote_at": "2026-12-17T17:29:47Z"
+      },
+      {
+        "symbol": "XLV",
+        "price": 177.4,
+        "change_pct": 0.6,
+        "quote_at": "2026-12-17T17:29:46Z"
+      },
+      {
+        "symbol": "GLD",
+        "price": 338.01,
+        "change_pct": 0.87,
+        "quote_at": "2026-12-17T17:29:49Z"
+      },
+      {
+        "symbol": "TLT",
+        "price": 80.74,
+        "change_pct": -1.1,
+        "quote_at": "2026-12-17T17:29:48Z"
+      }
+    ],
+    "prices_as_of": "2026-12-17T17:30:22Z"
+  },
+  "written_at": "2026-12-17T18:08:52Z"
+}

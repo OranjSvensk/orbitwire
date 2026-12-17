@@ -1,9 +1,10 @@
 # Orbitwire
 
-Orbitwire is a daily news and markets page you can make your own. One page, two tabs:
+Orbitwire is a daily news and markets page you can make your own. One page, three tabs:
 
-- **News**: a 3D globe you can spin with a pin for every story, a local map for your area, and story cards you can open to read more and see the sources.
-- **Markets**: a scrolling ticker of major market symbols, a big chart you can drag across to read prices, today's moves, and cards with mini charts that draw themselves as you scroll. Cards link to headlines that mention the company, and a daily "Worth a closer look" list and tracker follow picks over time.
+- **News**: today's briefing (a headline for the day and a few short points for each region, each with its sources), a 3D globe you can spin with a pin for every story, a local map for your area, and story cards you can open to read more and see the sources.
+- **Markets**: a markets brief, a scrolling ticker of major market symbols, a big chart you can drag across to read prices, today's moves, and cards with mini charts that draw themselves as you scroll. Cards link to headlines that mention the company and say why it moved. A daily "Worth a closer look" list and a tracker follow picks over time.
+- **Archive**: every past day's briefing, markets brief and picks, and the Saturday weekly report.
 
 It's a plain static site: HTML, CSS and JavaScript with no build step and no framework. The page reads a few JSON files in this repo, so anything that can write those files (a script, a GitHub Action, an AI assistant) can keep it up to date.
 
@@ -14,8 +15,7 @@ It's a plain static site: HTML, CSS and JavaScript with no build step and no fra
 - **Page**: done. Both tabs, the settings file and the data files.
 - **Live layer**: done. A GitHub Action refreshes headlines from RSS feeds and stock prices from Finnhub about every 30 minutes. No AI needed. See [Live updates](#live-updates).
 - **Globe, charts and ticker**: done. A WebGL globe (three.js) with story pins, charts that draw as you scroll, and a market ticker.
-- **Next, the AI pass**: a daily run that adds summaries, "why it moved" notes and the "Worth a closer look" picks.
-- **Later**: a daily archive and a Saturday weekly report.
+- **AI pass**: done. A daily run writes the briefing, the markets brief, "why it moved" notes and the "Worth a closer look" picks, keeps a dated archive, and writes a weekly report on Saturdays. See [The AI pass](#the-ai-pass).
 
 ## Run it on your computer
 
@@ -141,7 +141,9 @@ js/globe-3d.js      the 3D globe drawn with three.js (WebGL)
 js/land.js          reads the land dots the globe draws
 js/ticker.js        the scrolling market ticker
 js/local-map.js     the local map beside the globe
-js/markets.js       Markets tab: big chart, today's moves, cards, picks and tracker
+js/markets.js       Markets tab: big chart, today's moves and cards
+js/ai.js            the AI pass's parts: briefing, markets brief, picks and tracker
+js/archive.js       Archive tab: past days and weekly reports
 js/charts.js        the charts, all drawn as they scroll into view
 js/dom.js           small helpers for building HTML and SVG safely
 js/format.js        dates, prices and percentages
@@ -150,12 +152,23 @@ settings.json       your region, places, news feeds and ticker symbols
 assets/land-dots.json    where land is, as a dot pattern for the globe
 assets/vendor/three/     three.js, kept in the repo so there's no build step
 data/               the data files the page reads
-docs/               notes on the data format
+docs/               the data format and the AI pass's daily instructions
 scripts/update_live.py   the live layer: headlines and prices, no AI
 scripts/places.json      places the live layer can pin on the globe
+scripts/ai_pass.py       bookkeeping for the AI pass: context, checks, archive, picks log
 scripts/make-land-dots.mjs   rebuilds assets/land-dots.json from map data
 .github/workflows/live-update.yml   runs the live layer every 30 minutes
 ```
+
+## The AI pass
+
+Once a day (8:45 AM in Orbitwire's home time zone), an AI assistant reads the day's headlines and prices, does a little reading of its own, and writes `data/ai/today.json`: a headline for the day, a few points per region with sources, a markets brief, "why it moved" notes and two to four picks worth reading about. On Saturdays it also writes a weekly report. `scripts/ai_pass.py` does the bookkeeping around that writing (checking the file, filling in prices, archiving the day and logging the picks), and the page reads the results.
+
+The AI pass never writes the live layer's files, and the live layer never writes the AI pass's, so they can't overwrite each other.
+
+The full instructions the daily run follows are in [docs/ai-pass-prompt.md](docs/ai-pass-prompt.md). Any assistant that can read the web and push to the repo can follow them, or you can write the files yourself. A fork with no AI pass still works: the AI parts show a short note instead.
+
+Picks are things worth reading about, with their reasons and sources. They're never buy or sell calls.
 
 ## The globe
 

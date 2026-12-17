@@ -1,0 +1,48 @@
+{
+  "picks": [
+    {
+      "date": "2026-12-17",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "reason": "Reports earnings after the close today, a test of whether AI demand for memory chips is holding up. It also announced a $25 billion packaging plant in New York and a chip deal with Wolfspeed.",
+      "price_when_picked": null,
+      "sources": [
+        {
+          "name": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+        },
+        {
+          "name": "The Motley Fool",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "NKE",
+      "name": "Nike",
+      "reason": "Reports quarterly earnings after the close today, while trying to show investors it is resizing its business.",
+      "price_when_picked": null,
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-17",
+      "symbol": "MRNA",
+      "name": "Moderna",
+      "reason": "Jumped on bladder cancer trial data, a reminder of how much a single trial result can move a drug company.",
+      "price_when_picked": null,
+      "sources": [
+        {
+          "name": "The Motley Fool",
+          "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
+        }
+      ]
+    }
+  ],
+  "updated_at": "2026-12-17T18:08:52Z"
+}

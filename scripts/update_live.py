@@ -43,7 +43,9 @@ SETTINGS_FILE = ROOT / "settings.json"
 PLACES_FILE = ROOT / "scripts" / "places.json"
 NEWS_FILE = ROOT / "data" / "news.json"
 MARKETS_FILE = ROOT / "data" / "markets.json"
-PICKS_FILE = ROOT / "data" / "picks.json"
+# The AI pass's log of "Worth a closer look" picks. The live layer only
+# reads it, to price picked stocks that aren't in the ticker.
+AI_PICKS_FILE = ROOT / "data" / "ai" / "picks.json"
 
 USER_AGENT = "Orbitwire live layer (+https://github.com/OranjSvensk/orbitwire)"
 FINNHUB_URL = "https://finnhub.io/api/v1"
@@ -317,9 +319,9 @@ def update_markets(settings, key):
     was_sample = old.get("sample", False)
     old_by_symbol = {} if was_sample else {s["symbol"]: s for s in old.get("stocks", [])}
 
-    picks = read_json(PICKS_FILE, {})
-    pick_symbols = [] if picks.get("sample") else [p["symbol"] for p in picks.get("picks", [])]
-    # Picks can be stocks that aren't in the ticker. Price those too.
+    # Picks can be stocks that aren't in the ticker. Price those too, so the
+    # picks tracker on the page can show how they moved.
+    pick_symbols = [p["symbol"] for p in read_json(AI_PICKS_FILE, {}).get("picks", []) if p.get("symbol")]
     symbols = list(dict.fromkeys(watchlist + pick_symbols))
 
     stocks, prices = [], {}
@@ -374,7 +376,8 @@ def update_markets(settings, key):
             "quote_at": quote_at,
             "history": history,
             "history_at": history_at,
-            # The AI pass writes these. Keep whatever it wrote.
+            # Older AI fields, kept so the file keeps its shape. The AI pass
+            # now writes its notes to data/ai/ instead.
             "why_it_moved": previous.get("why_it_moved"),
             "past_mentions": previous.get("past_mentions", []),
         }
@@ -393,20 +396,7 @@ def update_markets(settings, key):
         "stocks": stocks,
         "worth_a_closer_look": [] if was_sample else old.get("worth_a_closer_look", []),
     }
-    changed = write_if_changed(MARKETS_FILE, data)
-
-    # The sample pick would look real next to real prices, so clear it.
-    if picks.get("sample"):
-        changed = write_if_changed(PICKS_FILE, {"updated_at": iso(now_utc()), "picks": []}) or changed
-
-    # Keep the picks tracker's latest prices current. The AI pass adds picks.
-    if pick_symbols:
-        for pick in picks["picks"]:
-            if pick["symbol"] in prices:
-                pick["latest_price"] = prices[pick["symbol"]]
-        picks["updated_at"] = iso(now_utc())
-        changed = write_if_changed(PICKS_FILE, picks) or changed
-    return changed
+    return write_if_changed(MARKETS_FILE, data)
 
 
 # ---------------------------------------------------------------------------

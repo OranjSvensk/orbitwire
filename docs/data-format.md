@@ -1,6 +1,11 @@
 # Data format
 
-The page is built from `settings.json` and the files in `data/`. The live layer and the AI pass write these files, and the page only reads them. Any file can be missing: the page shows an empty state instead of breaking.
+The page is built from `settings.json` and the files in `data/`. The page only reads them. Two things write them, and each has its own files so they never overwrite each other:
+
+- the **live layer** (`scripts/update_live.py`, run by a GitHub Action) writes `data/news.json` and `data/markets.json`;
+- the **AI pass** (a daily run by an AI assistant, see [ai-pass-prompt.md](ai-pass-prompt.md)) writes everything in `data/ai/` and `data/archive/`, with help from `scripts/ai_pass.py`.
+
+Any file can be missing: the page shows an empty state instead of breaking.
 
 Times are ISO 8601 in UTC, like `2026-12-17T15:00:00Z`. Dates are `YYYY-MM-DD`.
 
@@ -11,9 +16,9 @@ Set `"sample": true` on a file to show the "sample data" banner. Real data leave
 | Field | Type | Written by | Notes |
 | --- | --- | --- | --- |
 | `updated_at` | time | live layer | When headlines were last refreshed. |
-| `ai_updated_at` | time or `null` | AI pass | When summaries were last written. |
-| `summary` | text | AI pass | A line or two about the day. |
-| `stories` | list | both | See below. |
+| `ai_updated_at` | time or `null` | older | Kept for older forks. The AI pass now writes `data/ai/today.json`. |
+| `summary` | text | older | Same. |
+| `stories` | list | live layer | See below. |
 
 Each story:
 
@@ -27,7 +32,7 @@ Each story:
 | `location` | `{ name, lat, lon }` or `null` | Adds a pin on the globe. `local` and `metro` stories also get a pin on the local map. |
 | `published_at` | time | |
 | `sources` | list of `{ name, url }` | `url` can be `null`. |
-| `ai_written` | `true` or missing | The AI pass sets this when it rewrites a story's `summary`. The live layer then keeps that summary instead of the feed's. `details` is always kept. |
+| `ai_written` | `true` or missing | Older: marks a summary written by AI, which the live layer then keeps. `details` is always kept. |
 
 The live layer makes each story's `id` from its link (`rss-` and 12 letters and numbers), so the same story keeps the same `id` from run to run.
 
@@ -36,10 +41,8 @@ The live layer makes each story's `id` from its link (`rss-` and 12 letters and 
 | Field | Type | Written by | Notes |
 | --- | --- | --- | --- |
 | `updated_at` | time | live layer | |
-| `ai_updated_at` | time or `null` | AI pass | |
-| `summary` | text | AI pass | |
-| `stocks` | list | both | See below. Only symbols in `markets.ticker` are shown. |
-| `worth_a_closer_look` | list of `{ symbol, date, reason }` | AI pass | Today's picks. |
+| `ai_updated_at`, `summary`, `worth_a_closer_look` | | older | Kept for older forks. The AI pass now writes `data/ai/`. |
+| `stocks` | list | live layer | See below. Cards show the symbols in `markets.ticker`. Picked stocks outside the ticker are priced too, for the picks tracker. |
 
 Each stock:
 
@@ -51,23 +54,94 @@ Each stock:
 | `history` | list of numbers | live layer | Oldest first. Drawn as the mini chart. Starts at the previous close, then grows by one price each time the quote changes, up to `markets.history_points` in `settings.json`. |
 | `history_at` | list of times or `null`s | live layer | Same length as `history`: when each price was taken. The previous close, and prices saved before this field existed, are `null`. The big chart uses it to show times. |
 | `quote_at` | time | live layer | When Finnhub last priced the stock. A new price is only added to `history` when this changes. |
-| `why_it_moved` | text or `null` | AI pass | |
-| `past_mentions` | list of `{ date, note }` | AI pass | |
+| `why_it_moved`, `past_mentions` | | older | Kept for older forks. The page reads "why it moved" from `data/ai/today.json` and past picks from `data/ai/picks.json`. |
 
-## data/picks.json
+## data/ai/today.json
 
-The tracker for "Worth a closer look" picks.
+Written by the AI pass each morning. It holds the day's briefing for the News tab and the markets brief, "why it moved" notes and "Worth a closer look" picks for the Markets tab. When `date` isn't today, the page says the briefing is from an earlier day.
+
+```json
+{
+  "date": "2026-12-17",
+  "written_at": "2026-12-17T15:45:00Z",
+  "news": {
+    "headline": "One sentence on the day.",
+    "sections": [
+      {
+        "category": "local",
+        "title": "Loveland and Fort Collins",
+        "points": [
+          {
+            "text": "One or two plain sentences.",
+            "sources": [{ "name": "North Forty News", "url": "https://..." }],
+            "story_ids": ["rss-e30e82c02912"]
+          }
+        ]
+      }
+    ]
+  },
+  "markets": {
+    "headline": "A few words on the day in markets",
+    "summary": "Three to five sentences: what moved and why.",
+    "sources": [{ "name": "...", "url": "https://..." }],
+    "why_it_moved": [
+      { "symbol": "NVDA", "text": "One or two sentences.", "sources": [{ "name": "...", "url": "https://..." }] }
+    ],
+    "worth_a_closer_look": [
+      {
+        "symbol": "MU",
+        "name": "Micron Technology",
+        "reason": "Why it's worth reading about. Never a buy or sell call.",
+        "price_when_picked": 837.84,
+        "sources": [{ "name": "...", "url": "https://..." }]
+      }
+    ],
+    "snapshot": [{ "symbol": "SPY", "price": 715.4, "change_pct": 2.77, "quote_at": "..." }],
+    "prices_as_of": "2026-12-17T17:30:22Z"
+  }
+}
+```
+
+- Every point, note, pick and the markets summary needs at least one source. `url` can be `null` for a source with no link.
+- `category` matches an `id` in `settings.json` → `news.categories`. `story_ids` (optional) are ids from `data/news.json`.
+- `why_it_moved` notes show on the matching stock card.
+- `snapshot`, `prices_as_of` and `price_when_picked` are filled in by `python scripts/ai_pass.py finish` from `data/markets.json`. A picked stock outside the ticker has no price until the live layer has run once after the pick.
+
+## data/ai/picks.json
+
+Every "Worth a closer look" pick ever made, oldest first. `scripts/ai_pass.py finish` adds each day's picks. The Markets tab's tracker groups them by symbol and compares the first pick's price with the latest price in `data/markets.json`. The live layer reads this file to know which extra symbols to price.
 
 | Field | Type | Notes |
 | --- | --- | --- |
 | `updated_at` | time | |
-| `picks` | list | Each: `symbol`, `first_picked` (date), `price_when_picked`, `latest_price`, `times_picked`. The live layer keeps `latest_price` current; the AI pass adds picks. |
+| `picks` | list | Each: `date`, `symbol`, `name`, `reason`, `price_when_picked` (number or `null`), `sources`. |
 
-## data/archive/index.json
+## data/archive/
 
-Not shown on the page yet. Planned shape:
+| Path | Notes |
+| --- | --- |
+| `data/archive/index.json` | `{ "updated_at", "days": [dates, newest first], "weekly_reports": [dates, newest first] }`. Rebuilt by `scripts/ai_pass.py` from the folders. |
+| `data/archive/<date>/ai.json` | A copy of that day's `data/ai/today.json`. |
+| `data/archive/weekly/<date>.json` | The Saturday weekly report, below. |
 
-| Field | Type | Notes |
-| --- | --- | --- |
-| `days` | list of dates | Each day gets a folder like `data/archive/2026-12-17/` with that day's `news.json` and `markets.json`. |
-| `weekly_reports` | list of dates | Saturday reports. |
+The Archive tab lists the days and weekly reports and loads each one when it's picked. `?day=2026-12-17#archive` opens a given day.
+
+### Weekly report
+
+```json
+{
+  "date": "2026-12-19",
+  "week_start": "2026-12-13",
+  "week_end": "2026-12-19",
+  "headline": "One sentence on the week.",
+  "sections": [{ "title": "...", "points": [{ "text": "...", "sources": [{ "name": "...", "url": "https://..." }] }] }],
+  "markets": {
+    "summary": "How the week went.",
+    "sources": [{ "name": "...", "url": "https://..." }],
+    "week_moves": [{ "symbol": "SPY", "from": 690.1, "to": 715.4, "change_pct": 3.67 }]
+  },
+  "picks_review": [
+    { "symbol": "MU", "picked_on": "2026-12-17", "price_when_picked": 837.84, "price_at_report": 850.2, "change_pct": 1.48, "note": "What happened since." }
+  ]
+}
+```

@@ -53,12 +53,16 @@
   <nav class="tabs" role="tablist" aria-label="Sections">
     <button class="tab" role="tab" id="tab-news" aria-controls="panel-news" aria-selected="true">News</button>
     <button class="tab" role="tab" id="tab-markets" aria-controls="panel-markets" aria-selected="false" tabindex="-1">Markets</button>
+    <button class="tab" role="tab" id="tab-archive" aria-controls="panel-archive" aria-selected="false" tabindex="-1">Archive</button>
   </nav>
 
   <main id="main">
     <!-- News tab -->
     <section class="panel" role="tabpanel" id="panel-news" aria-labelledby="tab-news">
       <div class="sample-banner" id="news-sample" hidden>Showing sample data. Real stories arrive once the live layer is running.</div>
+
+      <!-- Today's briefing, written by the AI pass (data/ai/today.json) -->
+      <section class="briefing" id="news-briefing" aria-label="Today's briefing"></section>
 
       <div class="maps">
         <figure class="map-card globe-card">
@@ -72,14 +76,14 @@
         </figure>
       </div>
 
-      <p class="summary" id="news-summary"></p>
       <div id="story-groups"></div>
     </section>
 
     <!-- Markets tab -->
     <section class="panel" role="tabpanel" id="panel-markets" aria-labelledby="tab-markets" hidden>
       <div class="sample-banner" id="markets-sample" hidden>Showing sample prices. Real prices arrive once the live layer is running.</div>
-      <p class="summary" id="markets-summary"></p>
+      <!-- Markets brief, written by the AI pass (data/ai/today.json) -->
+      <section class="briefing" id="markets-brief" aria-label="Markets brief"></section>
 
       <section id="pulse-section" aria-labelledby="pulse-title">
         <h2 class="section-title" id="pulse-title">Market pulse</h2>
@@ -95,20 +99,27 @@
       <div id="stock-groups"></div>
 
       <h2 class="section-title">Worth a closer look</h2>
+      <p class="muted small">Things worth reading about, picked by the AI pass with its reasons and sources. Not tips to buy or sell.</p>
       <ul class="picks-list" id="picks-today"></ul>
 
       <h2 class="section-title">Picks tracker</h2>
       <div class="table-wrap">
         <table class="picks-table" id="picks-table">
           <thead>
-            <tr><th scope="col">Stock</th><th scope="col">First picked</th><th scope="col">Since then</th><th scope="col">Times picked</th></tr>
+            <tr><th scope="col">Stock</th><th scope="col">First picked</th><th scope="col">Price then</th><th scope="col">Now</th><th scope="col">Since then</th><th scope="col">Times picked</th></tr>
           </thead>
           <tbody></tbody>
         </table>
       </div>
+    </section>
 
-      <h2 class="section-title">Archive</h2>
-      <p class="muted" id="archive-note">Past days and the Saturday weekly report will be listed here.</p>
+    <!-- Archive tab -->
+    <section class="panel" role="tabpanel" id="panel-archive" aria-labelledby="tab-archive" hidden>
+      <h2 class="section-title">Weekly report</h2>
+      <div id="archive-weekly"></div>
+
+      <h2 class="section-title">Past days</h2>
+      <div id="archive-days"></div>
     </section>
   </main>
 
