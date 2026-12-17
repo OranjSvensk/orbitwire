@@ -1,18 +1,19 @@
 {
-  "updated_at": "2026-12-17T17:12:19Z",
+  "updated_at": "2026-12-17T17:14:00Z",
   "ai_updated_at": null,
   "summary": "",
   "stocks": [
     {
       "symbol": "AAPL",
       "name": "Apple Inc.",
-      "price": 329.03,
-      "change": 2.46,
-      "change_pct": 0.75,
-      "quote_at": "2026-12-17T17:11:48Z",
+      "price": 329.16,
+      "change": 2.59,
+      "change_pct": 0.79,
+      "quote_at": "2026-12-17T17:13:40Z",
       "history": [
         326.57,
-        329.03
+        329.03,
+        329.16
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -20,13 +21,14 @@
     {
       "symbol": "MSFT",
       "name": "Microsoft Corporation",
-      "price": 440.72,
-      "change": 18.43,
-      "change_pct": 4.36,
-      "quote_at": "2026-12-17T17:11:47Z",
+      "price": 440.53,
+      "change": 18.24,
+      "change_pct": 4.32,
+      "quote_at": "2026-12-17T17:13:39Z",
       "history": [
         422.29,
-        440.72
+        440.72,
+        440.53
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -34,13 +36,14 @@
     {
       "symbol": "NVDA",
       "name": "NVIDIA Corporation",
-      "price": 135.99,
-      "change": 12.71,
-      "change_pct": 10.31,
-      "quote_at": "2026-12-17T17:12:11Z",
+      "price": 135.87,
+      "change": 12.59,
+      "change_pct": 10.21,
+      "quote_at": "2026-12-17T17:13:40Z",
       "history": [
         123.28,
-        135.99
+        135.99,
+        135.87
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -48,13 +51,14 @@
     {
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
-      "price": 715.64,
-      "change": 19.49,
-      "change_pct": 2.8,
-      "quote_at": "2026-12-17T17:12:11Z",
+      "price": 715.4,
+      "change": 19.25,
+      "change_pct": 2.77,
+      "quote_at": "2026-12-17T17:13:40Z",
       "history": [
         696.15,
-        715.64
+        715.64,
+        715.4
       ],
       "why_it_moved": null,
       "past_mentions": []
