@@ -445,7 +445,135 @@
           }
         ]
       }
-    ]
+    ],
+    "lens": {
+      "story": "The Philippine Senate convicts Vice President Sara Duterte",
+      "why": "The day's most widely covered world story. Here's how outlets in five regions put it in their headlines.",
+      "story_ids": [
+        "rss-8265865313ca",
+        "rss-3205ee512036"
+      ],
+      "headlines": [
+        {
+          "region": "Philippines",
+          "outlet": "The Philippine Star",
+          "based_in": "Manila",
+          "headline": "Sara Duterte convicted, barred from office in historic impeachment vote",
+          "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote",
+          "published_at": "2026-12-17T08:58:00Z",
+          "leads_with": "the lifetime ban"
+        },
+        {
+          "region": "United States",
+          "outlet": "The Associated Press",
+          "based_in": "New York",
+          "headline": "Unexplained wealth of Philippines VP leads to guilty verdict in Senate impeachment trial",
+          "url": "https://www.ctvnews.ca/world/article/unexplained-wealth-of-philippines-vp-leads-to-guilty-verdict-in-senate-impeachment-trial/",
+          "via": "CTV News",
+          "leads_with": "the charge"
+        },
+        {
+          "region": "Europe",
+          "outlet": "BBC News",
+          "based_in": "London",
+          "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o",
+          "published_at": "2026-12-17T11:20:14Z",
+          "leads_with": "the removal and ban"
+        },
+        {
+          "region": "Europe",
+          "outlet": "The Guardian",
+          "based_in": "London",
+          "headline": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+          "published_at": "2026-12-17T15:09:39Z",
+          "leads_with": "the 2028 election"
+        },
+        {
+          "region": "Middle East",
+          "outlet": "Gulf News",
+          "based_in": "Dubai",
+          "headline": "Philippines: Vice President Sara Duterte convicted in impeachment trial, removed from office",
+          "url": "https://gulfnews.com/world/asia/philippines/philippines-vice-president-sara-duterte-convicted-in-impeachment-trial-removed-from-office-1.500787167",
+          "leads_with": "the removal"
+        },
+        {
+          "region": "Asia-Pacific",
+          "outlet": "ABC News",
+          "based_in": "Sydney",
+          "headline": "Philippines Senate convicts Vice-President Sara Duterte over unexplained wealth",
+          "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604",
+          "published_at": "2026-12-17T09:15:00Z",
+          "leads_with": "the charge"
+        }
+      ],
+      "differences": [
+        {
+          "text": "The Philippine and British headlines lead with what she loses: the office, a lifetime ban and, in The Guardian's, her 2028 run for president. The AP and Australia's ABC lead with the charge itself, unexplained wealth.",
+          "sources": [
+            {
+              "name": "The Philippine Star",
+              "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
+            },
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+            },
+            {
+              "name": "The Associated Press (via CTV News)",
+              "url": "https://www.ctvnews.ca/world/article/unexplained-wealth-of-philippines-vp-leads-to-guilty-verdict-in-senate-impeachment-trial/"
+            },
+            {
+              "name": "ABC News (Australia)",
+              "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+            }
+          ]
+        },
+        {
+          "text": "The vote count differs. ABC and Gulf News report 14 votes to convict, the number needed. The Philippine Star and the Inquirer report 15 to 4, and The Philippine Star adds that one senator voted for a mistrial.",
+          "sources": [
+            {
+              "name": "ABC News (Australia)",
+              "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+            },
+            {
+              "name": "Gulf News",
+              "url": "https://gulfnews.com/world/asia/philippines/philippines-vice-president-sara-duterte-convicted-in-impeachment-trial-removed-from-office-1.500787167"
+            },
+            {
+              "name": "The Philippine Star",
+              "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
+            },
+            {
+              "name": "Philippine Daily Inquirer",
+              "url": "https://newsinfo.inquirer.net/2358384/sara-duterte-ousted-disqualified-from-running-in-2028"
+            }
+          ]
+        },
+        {
+          "text": "ABC places the verdict in the story of the Duterte family, noting that her father, former president Rodrigo Duterte, is on trial at The Hague. The Philippine Star and Gulf News stick to the vote and what it means for her office.",
+          "sources": [
+            {
+              "name": "ABC News (Australia)",
+              "url": "https://www.abc.net.au/news/2026-12-17/philippines-vice-president-sara-duterte-impeachment-vote/107509604"
+            },
+            {
+              "name": "The Philippine Star",
+              "url": "https://www.philstar.com/headlines/2026/12/17/2577479/sara-duterte-convicted-barred-office-historic-impeachment-vote"
+            },
+            {
+              "name": "Gulf News",
+              "url": "https://gulfnews.com/world/asia/philippines/philippines-vice-president-sara-duterte-convicted-in-impeachment-trial-removed-from-office-1.500787167"
+            }
+          ]
+        }
+      ]
+    }
   },
   "markets": {
     "headline": "A broad rebound led by chip stocks",

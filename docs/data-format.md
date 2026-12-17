@@ -109,6 +109,38 @@ Written by the AI pass each morning. It holds the day's briefing for the News ta
 - `why_it_moved` notes show on the matching stock card.
 - `snapshot`, `prices_as_of` and `price_when_picked` are filled in by `python scripts/ai_pass.py finish` from `data/markets.json`. A picked stock outside the ticker has no price until the live layer has run once after the pick.
 
+### news.lens: same story, different lens (optional)
+
+The day's biggest story as outlets in different regions headlined it. The News tab shows the headlines side by side under the globe, then the notes on what differs. Leave `lens` out and the section stays hidden.
+
+```json
+"lens": {
+  "story": "The Philippine Senate convicts Vice President Sara Duterte",
+  "why": "One line on why this story was picked.",
+  "story_ids": ["rss-8265865313ca"],
+  "headlines": [
+    {
+      "region": "Europe",
+      "outlet": "BBC News",
+      "based_in": "London",
+      "headline": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "url": "https://...",
+      "published_at": "2026-12-17T11:20:14Z",
+      "leads_with": "the removal and ban",
+      "via": "CTV News"
+    }
+  ],
+  "differences": [
+    { "text": "What one group of outlets stresses that others don't.", "sources": [{ "name": "...", "url": "https://..." }] }
+  ]
+}
+```
+
+- `headline` is quoted exactly as the outlet ran it, and `url` (required) links to that article.
+- Use at least two regions, and ideally four or more (for example the US, Europe, the Middle East and Asia, plus the place the story happened). `region` is the outlet's region, not the story's.
+- `based_in`, `published_at`, `leads_with` (a few words on what the headline puts first) and `via` (the site it was read on, for a wire story) are optional.
+- `differences` describe differences in emphasis, facts and framing. They never say which outlet is right, and each one cites its sources.
+
 ## data/ai/picks.json
 
 Every "Worth a closer look" pick ever made, oldest first. `scripts/ai_pass.py finish` adds each day's picks. The Markets tab's tracker groups them by symbol and compares the first pick's price with the latest price in `data/markets.json`. The live layer reads this file to know which extra symbols to price.

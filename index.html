@@ -24,7 +24,7 @@
       if (motion === "calm") document.documentElement.dataset.motion = "calm";
     })();
   </script>
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=2">
   <link rel="stylesheet" href="css/conflicts.css?v=2">
   <script type="module" src="js/app.js"></script>
 </head>
@@ -86,6 +86,9 @@
           <figcaption id="local-caption">Local</figcaption>
         </figure>
       </div>
+
+      <!-- Same story, different lens: one story's headlines from several regions (js/lens.js) -->
+      <section class="lens-section" id="news-lens" aria-label="Same story, different lens" hidden></section>
 
       <!-- Search box and topic chips (js/story-filter.js) -->
       <div class="story-filter" id="story-filter" role="search" aria-label="Filter stories"></div>

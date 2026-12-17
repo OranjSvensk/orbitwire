@@ -16,6 +16,7 @@ import { renderMarkets, tickerEntries } from "./markets.js";
 import { renderTicker } from "./ticker.js";
 import { renderBriefing, renderMarketsBrief, renderPicksToday, renderTracker, whyItMoved, pastMentions } from "./ai.js";
 import { renderArchive } from "./archive.js";
+import { renderLens } from "./lens.js";
 import { watchForUpdates } from "./refresh.js";
 import { renderConflicts, conflictPins } from "./conflicts.js";
 import { globeFirstOnPhones } from "./phone-layout.js";
@@ -78,6 +79,7 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
   // News tab
   $("news-sample").hidden = !news.sample;
   renderBriefing($("news-briefing"), { day: aiDay, timeZone });
+  renderLens($("news-lens"), { day: aiDay, timeZone });
   const stories = news.stories || [];
   const pins = storyPins(stories);
   const center = settings.region?.center || { lat: 20, lon: 0 };

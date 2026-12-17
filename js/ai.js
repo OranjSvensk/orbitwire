@@ -11,7 +11,7 @@ import { el, phoneLayout } from "./dom.js";
 import { formatChange, formatDate, formatPrice } from "./format.js";
 
 // Only normal web links, so a data file can't add javascript: links.
-function safeUrl(url) {
+export function safeUrl(url) {
   try {
     const parsed = new URL(url);
     return parsed.protocol === "https:" || parsed.protocol === "http:" ? parsed.href : null;

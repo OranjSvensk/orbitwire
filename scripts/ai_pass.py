@@ -121,6 +121,34 @@ def check_text(text, where, warnings):
         warnings.append(f"{where}: reads like advice ({ADVICE_RE.search(text).group(0)!r}). Reword it as information.")
 
 
+def check_lens(lens, problems, warnings):
+    """news.lens (optional): one story's headlines from several regions."""
+    if not lens:
+        return
+    if not lens.get("story"):
+        problems.append("news.lens: needs story")
+    headlines = lens.get("headlines") or []
+    if len(headlines) < 2:
+        problems.append("news.lens: needs at least two headlines")
+    regions = {h.get("region") for h in headlines}
+    if len(regions) < 2:
+        problems.append("news.lens: headlines should come from at least two regions")
+    for i, h in enumerate(headlines):
+        where = f"news.lens.headlines[{i}] ({h.get('outlet')})"
+        for key in ("region", "outlet", "headline"):
+            if not h.get(key):
+                problems.append(f"{where}: needs {key}")
+        url = h.get("url")
+        if not url or urlparse(url).scheme not in ("http", "https"):
+            problems.append(f"{where}: needs a link to the article (http or https)")
+    for i, d in enumerate(lens.get("differences") or []):
+        where = f"news.lens.differences[{i}]"
+        if not d.get("text"):
+            problems.append(f"{where}: needs text")
+        check_text(d.get("text"), where, warnings)
+        check_sources(d.get("sources"), where, problems)
+
+
 def check_day(day):
     """Returns (problems, warnings). Problems stop the run; warnings don't."""
     problems, warnings = [], []
@@ -145,6 +173,8 @@ def check_day(day):
                 problems.append(f"{where}.points[{j}]: needs text")
             check_text(point.get("text"), f"{where}.points[{j}]", warnings)
             check_sources(point.get("sources"), f"{where}.points[{j}]", problems)
+
+    check_lens(news.get("lens"), problems, warnings)
 
     m = day.get("markets") or {}
     if not m.get("summary"):

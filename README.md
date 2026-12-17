@@ -2,7 +2,7 @@
 
 Orbitwire is a daily news and markets page you can make your own. One page, four tabs:
 
-- **News**: today's briefing (a headline for the day and a few short points for each region, each with its sources), a 3D globe you can spin with a pin for every story, a local map for your area, and story cards you can open to read more and see the sources.
+- **News**: today's briefing (a headline for the day and a few short points for each region, each with its sources), a 3D globe you can spin with a pin for every story, a local map for your area, "Same story, different lens" (how outlets in different regions headlined the day's biggest story, side by side), and story cards you can open to read more and see the sources.
 - **Markets**: a markets brief, a scrolling ticker of major market symbols, a big chart you can drag across to read prices, today's moves, and cards with mini charts that draw themselves as you scroll. Cards link to headlines that mention the company and say why it moved. A daily "Worth a closer look" list and a tracker follow picks over time. Tap a symbol's "?" or an underlined word like "today" or "Since then" for a one-line explanation, and a word list at the bottom explains the rest.
 - **Conflicts**: the world's major wars, each with a zoomable map, a short overview, key figures and dated updates. Every claim names who made it, and each side's account is shown next to the others and next to independent trackers. Conflict zones also get red pins on the News globe.
 - **Archive**: every past day's briefing, markets brief and picks, and the Saturday weekly report.
@@ -165,6 +165,7 @@ js/local-map.js     the local map beside the globe
 js/markets.js       Markets tab: big chart, today's moves and cards
 js/market-help.js   plain-English help for market words and symbols, and the word list
 js/ai.js            the AI pass's parts: briefing, markets brief, picks and tracker
+js/lens.js          "Same story, different lens": one story's headlines from several regions
 js/archive.js       Archive tab: past days and weekly reports
 js/conflicts.js     Conflicts tab: overview, figures, updates and sources
 js/conflict-map.js  the zoomable map for one conflict

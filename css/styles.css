@@ -1052,3 +1052,40 @@ main {
 }
 .motion-toggle[aria-pressed="true"] { border-color: var(--accent); }
 .motion-toggle:disabled { cursor: default; color: var(--text-muted); }
+
+/* ---------- Same story, different lens (js/lens.js) ---------- */
+
+.lens-section { margin: 16px 0 4px; }
+.lens-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 10px;
+  margin: 12px 0 4px;
+  padding: 0;
+  list-style: none;
+}
+.lens-item {
+  display: grid;
+  align-content: start;
+  gap: 4px;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
+  border-radius: 10px;
+  background: var(--surface-2);
+}
+.lens-region {
+  margin: 0;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+.lens-outlet { margin: 0; font-weight: 600; font-size: 0.9rem; }
+.lens-link { color: var(--text); text-decoration: none; }
+.lens-link:hover .lens-quote { text-decoration: underline; }
+.lens-quote { font-size: 1rem; line-height: 1.35; quotes: "\201C" "\201D"; }
+.lens-meta { margin: 0; font-size: 0.78rem; }
+.lens-differences .ai-subtitle { margin-top: 14px; }
+.lens-note { margin: 10px 0 0; }
