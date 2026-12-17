@@ -65,7 +65,9 @@ export function renderLocalStrip(container, { local, timeZone, now = new Date() 
   const warnings = alerts(weather);
 
   container.hidden = false;
-  container.replaceChildren(
+  // replaceChildren would print false as text, so the blocks are
+  // gathered first and the empty ones dropped.
+  const blocks = [
     warnings.length > 0 && el("ul", { class: "local-alerts", "aria-label": "Weather alerts" },
       warnings.map((alert) =>
         el("li", { class: `local-alert is-${(alert.severity || "unknown").toLowerCase()}` },
@@ -98,5 +100,6 @@ export function renderLocalStrip(container, { local, timeZone, now = new Date() 
             event.published_at && formatDate(event.published_at.slice(0, 10)),
           ].filter(Boolean).join(" · "))))),
     ),
-  );
+  ].filter(Boolean);
+  container.replaceChildren(...blocks);
 }

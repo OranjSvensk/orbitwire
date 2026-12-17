@@ -124,8 +124,10 @@ export function renderMarketLinks(container, { links, bySymbol, globeCard, locat
     current = symbol;
     entry.chip.setAttribute("aria-pressed", "true");
     caption.replaceChildren(
-      el("p", {}, el("strong", {}, `${symbol}: `), entry.move.text),
-      sourceLine(entry.link.sources),
+      ...[
+        el("p", {}, el("strong", {}, `${symbol}: `), entry.move.text),
+        sourceLine(entry.link.sources),
+      ].filter(Boolean),
     );
     clearLine();
     Promise.resolve(locate(entry.link.pinId)).then(() => {
