@@ -1,71 +1,1111 @@
 {
-  "sample": true,
-  "updated_at": "2026-12-17T15:00:00Z",
+  "updated_at": "2026-12-17T17:03:20Z",
   "ai_updated_at": null,
-  "summary": "Sample data. The live layer will replace this file with real headlines, and the daily AI pass will add a short summary here.",
+  "summary": "",
   "stories": [
     {
-      "id": "sample-local-1",
+      "id": "rss-e30e82c02912",
       "category": "local",
-      "title": "Sample local story",
-      "summary": "A short summary of a Loveland or Fort Collins story goes here. Tap the card to see more and where it came from.",
-      "details": "Longer notes for the story go here, written by the daily AI pass. The live layer only fills in the title, link and time.",
-      "location": { "name": "Fort Collins", "lat": 40.5853, "lon": -105.0844 },
-      "published_at": "2026-12-17T14:10:00Z",
-      "sources": [{ "name": "Example source", "url": null }]
-    },
-    {
-      "id": "sample-metro-1",
-      "category": "metro",
-      "title": "Sample Denver metro story",
-      "summary": "A Denver-area story shows up here with its place pinned on the local map.",
+      "title": "Northern Colorado Fire Crews More Than Double Prescribed Burn Acreage",
+      "summary": "Northern Colorado fire crews treated 746 acres through five prescribed burns this fall, more than doubling last year's acreage and reducing regional wildfire risk. → Read the full story: Northern Colorado Fire Crews More Than Double Prescribed Burn Acreage",
       "details": null,
-      "location": { "name": "Denver", "lat": 39.7392, "lon": -104.9903 },
-      "published_at": "2026-12-17T13:30:00Z",
-      "sources": [{ "name": "Example source", "url": null }]
-    },
-    {
-      "id": "sample-us-1",
-      "category": "us",
-      "title": "Sample national story",
-      "summary": "A national story gets a pin on the globe where it happened.",
-      "details": null,
-      "location": { "name": "Washington, DC", "lat": 38.9072, "lon": -77.0369 },
-      "published_at": "2026-12-17T12:45:00Z",
-      "sources": [{ "name": "Example source", "url": null }]
-    },
-    {
-      "id": "sample-europe-1",
-      "category": "europe",
-      "title": "Sample Europe story",
-      "summary": "World stories are grouped by region, and each one adds a pin to the globe.",
-      "details": null,
-      "location": { "name": "Brussels", "lat": 50.8503, "lon": 4.3517 },
-      "published_at": "2026-12-17T11:00:00Z",
-      "sources": [{ "name": "Example source", "url": null }]
-    },
-    {
-      "id": "sample-asia-1",
-      "category": "asia-pacific",
-      "title": "Sample Asia-Pacific story",
-      "summary": "Stories can list more than one source so you can compare how outlets covered it.",
-      "details": null,
-      "location": { "name": "Tokyo", "lat": 35.6762, "lon": 139.6503 },
-      "published_at": "2026-12-17T09:20:00Z",
+      "location": {
+        "name": "Colorado",
+        "lat": 39.0,
+        "lon": -105.5
+      },
+      "published_at": "2026-12-17T17:00:00Z",
       "sources": [
-        { "name": "Example source", "url": null },
-        { "name": "Second example source", "url": null }
+        {
+          "name": "North Forty News",
+          "url": "https://northfortynews.com/category/news/northern-colorado-fire-crews-more-than-double-prescribed-burn-acreage/"
+        }
       ]
     },
     {
-      "id": "sample-finance-1",
-      "category": "world-finance",
-      "title": "Sample world finance story",
-      "summary": "Finance stories can link over to the Markets tab when they mention a stock on the watchlist.",
+      "id": "rss-e3f8835c42fd",
+      "category": "local",
+      "title": "Xcimer, PRPA explore developing commercial laser-fusion power plant",
+      "summary": "Xcimer Energy, a developer of commercial fusion energy and advanced laser technologies, and Platte...",
       "details": null,
-      "location": { "name": "London", "lat": 51.5072, "lon": -0.1276 },
-      "published_at": "2026-12-17T08:05:00Z",
-      "sources": [{ "name": "Example source", "url": null }]
+      "location": {
+        "name": "Loveland",
+        "lat": 40.3978,
+        "lon": -105.075
+      },
+      "published_at": "2026-12-17T15:09:31Z",
+      "sources": [
+        {
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/17/xcimer-prpa-explore-developing-commercial-laser-fusion-power-plant/"
+        }
+      ]
+    },
+    {
+      "id": "rss-db886d19af4c",
+      "category": "local",
+      "title": "New FAA approvals expand Gogo Galileo access for business aircraft",
+      "summary": "Gogo Inc., a Broomfield-based company that provides broadband connectivity services for business...",
+      "details": null,
+      "location": {
+        "name": "Loveland",
+        "lat": 40.3978,
+        "lon": -105.075
+      },
+      "published_at": "2026-12-17T15:03:58Z",
+      "sources": [
+        {
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/17/new-faa-approvals-expand-gogo-galileo-access-for-business-aircraft/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a1d6e153b658",
+      "category": "local",
+      "title": "Boulder sends nearly $7 million to area nonprofits",
+      "summary": "Nearly $7 million has been awarded by the City of Boulder to local nonprofit agencies, the city...",
+      "details": null,
+      "location": {
+        "name": "Boulder",
+        "lat": 40.015,
+        "lon": -105.2705
+      },
+      "published_at": "2026-12-17T14:57:01Z",
+      "sources": [
+        {
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/17/boulder-sends-nearly-7-million-to-area-nonprofits/"
+        }
+      ]
+    },
+    {
+      "id": "rss-1e365f0e81ad",
+      "category": "local",
+      "title": "Three Apprehended in Suspected Weld County Copper Theft",
+      "summary": "Two adults and a juvenile face charges following an investigation into an alleged attempted copper theft near Brighton in southern Weld County. → Read the full story: Three Apprehended in Suspected Weld County Copper Theft",
+      "details": null,
+      "location": {
+        "name": "Loveland",
+        "lat": 40.3978,
+        "lon": -105.075
+      },
+      "published_at": "2026-12-17T14:50:15Z",
+      "sources": [
+        {
+          "name": "North Forty News",
+          "url": "https://northfortynews.com/category/news/three-apprehended-in-suspected-weld-county-copper-theft/"
+        }
+      ]
+    },
+    {
+      "id": "rss-c700384ffd5e",
+      "category": "local",
+      "title": "Fabricated Crime Report Triggers Massive Loveland Police Response",
+      "summary": "Loveland police deployed officers, detectives, K9 units and drones before discovering a reported criminal incident was fabricated. → Read the full story: Fabricated Crime Report Triggers Massive Loveland Police Response",
+      "details": null,
+      "location": {
+        "name": "Loveland",
+        "lat": 40.3978,
+        "lon": -105.075
+      },
+      "published_at": "2026-12-17T02:19:54Z",
+      "sources": [
+        {
+          "name": "North Forty News",
+          "url": "https://northfortynews.com/category/news/fabricated-crime-report-triggers-massive-loveland-police-response/"
+        }
+      ]
+    },
+    {
+      "id": "rss-c049193f9f9f",
+      "category": "metro",
+      "title": "What to do in Colorado this week: RL Grime and Ullr Fest in Breckenridge",
+      "summary": "Plus: Holiday card printmaking in Fort Collins, cookies and crafts in Carbondale and a sensory-friendly “Nutcracker” performance in Denver",
+      "details": null,
+      "location": {
+        "name": "Colorado",
+        "lat": 39.0,
+        "lon": -105.5
+      },
+      "published_at": "2026-12-17T15:00:00Z",
+      "sources": [
+        {
+          "name": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/17/whats-happening-in-colorado-rockstar-energy-open-ullr-fest/"
+        }
+      ]
+    },
+    {
+      "id": "rss-58e85d864b4a",
+      "category": "metro",
+      "title": "Colorado regulators reluctantly extend life of coal-fired power plant in Pueblo",
+      "summary": "Comanche 2 will keep burning coal to make electricity through 2027. Xcel Energy wanted another year to ensure generating capacity as demands rise.",
+      "details": null,
+      "location": {
+        "name": "Colorado",
+        "lat": 39.0,
+        "lon": -105.5
+      },
+      "published_at": "2026-12-17T11:19:00Z",
+      "sources": [
+        {
+          "name": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/17/comanche-2-pueblo-data-center-demands-xcel-energy/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f647106ed2d2",
+      "category": "metro",
+      "title": "This Denver landlord is betting that dirt cheap rent is the answer to filling empty downtown office buildings",
+      "summary": "Real estate broker has closed on four Denver office building in past 60 days. Now he's looking for tenants.",
+      "details": null,
+      "location": {
+        "name": "Denver",
+        "lat": 39.7392,
+        "lon": -104.9903
+      },
+      "published_at": "2026-12-17T11:05:00Z",
+      "sources": [
+        {
+          "name": "Denverite",
+          "url": "https://denverite.com/2026/12/17/downtown-office-buildings-malman-real-estate/"
+        }
+      ]
+    },
+    {
+      "id": "rss-fce12e846e6b",
+      "category": "metro",
+      "title": "Colorado’s water conservation efforts aren’t doing enough, report shows",
+      "summary": "The Romer Institute’s new report outlines small impacts of conservation programs and shares policy ideas and fixes",
+      "details": null,
+      "location": {
+        "name": "Colorado",
+        "lat": 39.0,
+        "lon": -105.5
+      },
+      "published_at": "2026-12-17T11:00:00Z",
+      "sources": [
+        {
+          "name": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/17/colorado-water-conservation-policy-romer-institute-report/"
+        }
+      ]
+    },
+    {
+      "id": "rss-fe590b1dd5b6",
+      "category": "metro",
+      "title": "Nederland slashes budget, borrowing from water, sewer, community funds to cover Eldora acquisition debt",
+      "summary": "Town officials got emotional detailing the two-year struggle with the $2.8 million acquisition cost for Eldora ski area.",
+      "details": null,
+      "location": {
+        "name": "Denver",
+        "lat": 39.7392,
+        "lon": -104.9903
+      },
+      "published_at": "2026-12-17T11:00:00Z",
+      "sources": [
+        {
+          "name": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/17/nederland-slashes-town-budget-to-cover-eldora-acquisition-debt/"
+        }
+      ]
+    },
+    {
+      "id": "rss-131ea2b8a7be",
+      "category": "metro",
+      "title": "Here’s a list of Denver’s biggest concerts of 2027",
+      "summary": "The Broncos’ stadium, Ball Arena, Coors Field and Dick’s Sporting Goods Park will all host big acts.",
+      "details": null,
+      "location": {
+        "name": "Denver",
+        "lat": 39.7392,
+        "lon": -104.9903
+      },
+      "published_at": "2026-12-17T11:00:00Z",
+      "sources": [
+        {
+          "name": "Denverite",
+          "url": "https://denverite.com/2026/12/17/2027-denver-big-concerts-guide/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a8ed5e5a3b3a",
+      "category": "us",
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+      "summary": "A new Census report found the U.S. population grew slightly through the middle of 2026, but the nation also saw the largest number of states losing ground in a single year since World War II.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-17T16:34:58Z",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
+        }
+      ]
+    },
+    {
+      "id": "rss-195750bfc477",
+      "category": "us",
+      "title": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next",
+      "summary": "The override came with remarkable speed as Democrats and Republicans united against Trump less than 12 hours after his veto message was received.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-17T16:13:05Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next"
+        }
+      ]
+    },
+    {
+      "id": "rss-92faf9e71e8c",
+      "category": "us",
+      "title": "After taking abortion pills, most who go to the doctor want to be sure it worked",
+      "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-17T16:00:00Z",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher"
+        }
+      ]
+    },
+    {
+      "id": "rss-04469fcb0a74",
+      "category": "us",
+      "title": "Read Trump's full statement on vetoing the 2nd Epstein files release bill",
+      "summary": "President Donald Trump vetoed a bill late Wednesday that would require his administration to release more files related to the late convicted sex offender, Jeffrey Epstein.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-17T15:59:59Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill"
+        }
+      ]
+    },
+    {
+      "id": "rss-feec91793562",
+      "category": "us",
+      "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
+      "summary": "The U.K. will sweep away 700 years of tradition by abolishing Parliament's unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday.",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-17T15:28:56Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030"
+        }
+      ]
+    },
+    {
+      "id": "rss-b2d76b60ebd4",
+      "category": "us",
+      "title": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'",
+      "summary": "Commerce Secretary Howard Lutnick told lawmakers he expects Alice Huang, who had an affair with Nvidia CEO Jensen Huang, and her husband Kang Wei to be indicted \"very, very soon\" during his opening remarks in a Senate Banking hearing Thursday.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-17T14:46:08Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon"
+        }
+      ]
+    },
+    {
+      "id": "rss-ff9b599f1e3a",
+      "category": "europe",
+      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+      "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the…",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-17T16:44:37Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates"
+        }
+      ]
+    },
+    {
+      "id": "rss-21bed021720d",
+      "category": "europe",
+      "title": "Macron condemns antisemitism and lauds Holocaust survivor at tribute attended by National Rally",
+      "summary": "French president says Ginette Kolinka, who died last week aged 101, was a ‘voice against oblivion’ Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of France’s last Holocaust survivors…",
+      "details": null,
+      "location": {
+        "name": "France",
+        "lat": 46.23,
+        "lon": 2.21
+      },
+      "published_at": "2026-12-17T16:09:50Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally"
+        }
+      ]
+    },
+    {
+      "id": "rss-5e5f07106023",
+      "category": "europe",
+      "title": "Sicily to offer €500 a month to stop young people leaving",
+      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+      "details": null,
+      "location": {
+        "name": "Italy",
+        "lat": 41.87,
+        "lon": 12.57
+      },
+      "published_at": "2026-12-17T15:54:00Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-4811e94dd90c",
+      "category": "europe",
+      "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
+      "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware…",
+      "details": null,
+      "location": {
+        "name": "France",
+        "lat": 46.23,
+        "lon": 2.21
+      },
+      "published_at": "2026-12-17T15:49:29Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france"
+        }
+      ]
+    },
+    {
+      "id": "rss-2c22103ac2bc",
+      "category": "europe",
+      "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+      "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’ The aim, as one city councillor put it, was to “aspire to that traditional Christmas, that Christian…",
+      "details": null,
+      "location": {
+        "name": "Spain",
+        "lat": 40.46,
+        "lon": -3.75
+      },
+      "published_at": "2026-12-17T15:12:49Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict"
+        }
+      ]
+    },
+    {
+      "id": "rss-c10984618c59",
+      "category": "europe",
+      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
+      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
+      "details": null,
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17
+      },
+      "published_at": "2026-12-17T14:55:05Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-e4daf7d33d47",
+      "category": "middle-east",
+      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
+      "details": null,
+      "location": {
+        "name": "Israel",
+        "lat": 31.05,
+        "lon": 34.85
+      },
+      "published_at": "2026-12-17T15:55:52Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-fab2d4342ea6",
+      "category": "middle-east",
+      "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
+      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
+      "details": null,
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "published_at": "2026-12-17T14:42:20Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-6927c212c4cf",
+      "category": "middle-east",
+      "title": "The west wants to believe Israel’s new prime minister is a moderate. Tell that to the Palestinians | Owen Jones",
+      "summary": "To think Gadi Eisenkot will effect radical change is delusional. We need to end western complicity in enabling Israel’s atrocities “Judge us by our actions,” said Gadi Eisenkot, on the day he took office. So yes, let’s. On Eisenkot’s first full day as prime minister, an Israeli…",
+      "details": null,
+      "location": {
+        "name": "Israel",
+        "lat": 31.05,
+        "lon": 34.85
+      },
+      "published_at": "2026-12-17T11:13:54Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/gadi-eisenkot-israel-moderate-western-complicity"
+        }
+      ]
+    },
+    {
+      "id": "rss-286bd3afa925",
+      "category": "middle-east",
+      "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+      "summary": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in strikes against targets in Iraq in 2001 after the bombs had already begun to fall, it has emerged…",
+      "details": null,
+      "location": {
+        "name": "Iraq",
+        "lat": 33.22,
+        "lon": 43.68
+      },
+      "published_at": "2026-12-17T10:00:10Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives"
+        }
+      ]
+    },
+    {
+      "id": "rss-85d62c0eb5e4",
+      "category": "middle-east",
+      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+      "details": null,
+      "location": {
+        "name": "Israel",
+        "lat": 31.05,
+        "lon": 34.85
+      },
+      "published_at": "2026-12-17T04:43:02Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1095e6566eac",
+      "category": "middle-east",
+      "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+      "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently” struck a UN post with artillery in southern Syria. The Israeli military…",
+      "details": null,
+      "location": {
+        "name": "Israel",
+        "lat": 31.05,
+        "lon": 34.85
+      },
+      "published_at": "2026-12-16T20:19:39Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+        }
+      ]
+    },
+    {
+      "id": "rss-3205ee512036",
+      "category": "asia-pacific",
+      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+      "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her…",
+      "details": null,
+      "location": {
+        "name": "Philippines",
+        "lat": 12.88,
+        "lon": 121.77
+      },
+      "published_at": "2026-12-17T15:09:39Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+        }
+      ]
+    },
+    {
+      "id": "rss-c28741b0ea79",
+      "category": "asia-pacific",
+      "title": "Philippines' Sara Duterte has been impeached - what happens next?",
+      "summary": "South East Asia correspondent Jonathan Head explains what could be next for Duterte as she is ousted as vice-president and banned from politics.",
+      "details": null,
+      "location": {
+        "name": "Philippines",
+        "lat": 12.88,
+        "lon": 121.77
+      },
+      "published_at": "2026-12-17T12:42:13Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-8265865313ca",
+      "category": "asia-pacific",
+      "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+      "summary": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
+      "details": null,
+      "location": {
+        "name": "Philippines",
+        "lat": 12.88,
+        "lon": 121.77
+      },
+      "published_at": "2026-12-17T11:20:14Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-956570181df3",
+      "category": "asia-pacific",
+      "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+      "summary": "Wayne Brown launched expletives and a death threat against a journalist who questioned him about his views on China.",
+      "details": null,
+      "location": {
+        "name": "New Zealand",
+        "lat": -40.9,
+        "lon": 174.89
+      },
+      "published_at": "2026-12-17T07:58:48Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-9b09c2273777",
+      "category": "asia-pacific",
+      "title": "Thailand says goodbye to Queen Sirikit – in pictures",
+      "summary": "Thousands have gathered in Bangkok for the five-day cremation ceremony for Queen Sirikit the Queen Mother, who died in October 2025 at the age of 93. A mourning period of one year was declared for members of the royal family and household after her death. The royal crematorium…",
+      "details": null,
+      "location": {
+        "name": "Thailand",
+        "lat": 15.87,
+        "lon": 100.99
+      },
+      "published_at": "2026-12-17T06:42:37Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/gallery/2026/dec/17/thailand-says-goodbye-to-queen-sirikit-in-pictures"
+        }
+      ]
+    },
+    {
+      "id": "rss-a601ed24888b",
+      "category": "asia-pacific",
+      "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+      "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
+      "details": null,
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "published_at": "2026-12-17T06:22:05Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-520f6c06212c",
+      "category": "africa",
+      "title": "Nigeria hit by nationwide blackout after power grid collapse",
+      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+      "details": null,
+      "location": {
+        "name": "Nigeria",
+        "lat": 9.08,
+        "lon": 8.68
+      },
+      "published_at": "2026-12-17T16:49:08Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1c3f7530ff29",
+      "category": "africa",
+      "title": "Five countries to receive first ever payouts from UN climate fund",
+      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "details": null,
+      "location": {
+        "name": "Armenia",
+        "lat": 40.07,
+        "lon": 45.04
+      },
+      "published_at": "2026-12-17T16:38:34Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-22640d9f4877",
+      "category": "africa",
+      "title": "South Africa's Nortje derails England's solid start",
+      "summary": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+      "details": null,
+      "location": {
+        "name": "South Africa",
+        "lat": -30.56,
+        "lon": 22.94
+      },
+      "published_at": "2026-12-17T15:43:03Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-a13608dfee87",
+      "category": "africa",
+      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+      "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
+      "details": null,
+      "location": {
+        "name": "South Africa",
+        "lat": -30.56,
+        "lon": 22.94
+      },
+      "published_at": "2026-12-17T10:55:00Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-a0e6770ea85f",
+      "category": "africa",
+      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+      "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial…",
+      "details": null,
+      "location": {
+        "name": "Uganda",
+        "lat": 1.37,
+        "lon": 32.29
+      },
+      "published_at": "2026-12-17T09:45:09Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws"
+        }
+      ]
+    },
+    {
+      "id": "rss-18e63cbe888c",
+      "category": "africa",
+      "title": "US plans to end deportation protections for Sudanese nationals",
+      "summary": "The decision, which takes effect in February, comes despite an ongoing civil war and humanitarian crisis in Sudan.",
+      "details": null,
+      "location": {
+        "name": "Sudan",
+        "lat": 12.86,
+        "lon": 30.22
+      },
+      "published_at": "2026-12-17T02:00:21Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cwe899ypnm4qo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-2e4e500de1ab",
+      "category": "americas",
+      "title": "Mark Carney fined $100 for failing to disclose friendship with Telesat CEO",
+      "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The…",
+      "details": null,
+      "location": {
+        "name": "Canada",
+        "lat": 56.13,
+        "lon": -106.35
+      },
+      "published_at": "2026-12-17T16:38:44Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship"
+        }
+      ]
+    },
+    {
+      "id": "rss-c900f571d1f0",
+      "category": "americas",
+      "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
+      "summary": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity…",
+      "details": null,
+      "location": {
+        "name": "Venezuela",
+        "lat": 6.42,
+        "lon": -66.59
+      },
+      "published_at": "2026-12-17T13:24:54Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
+        }
+      ]
+    },
+    {
+      "id": "rss-a1155fbb9fd5",
+      "category": "americas",
+      "title": "She had already decided to die. Then she fell in love",
+      "summary": "April Hubbard had been planning her assisted death for months when she met Jeff. They discussed their final moments together … but what would happen if she lived? Seven weeks before April Hubbard planned to die, she fell in love. She had already received permission from Canadian…",
+      "details": null,
+      "location": {
+        "name": "Canada",
+        "lat": 56.13,
+        "lon": -106.35
+      },
+      "published_at": "2026-12-17T11:00:40Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/society/2026/dec/17/medical-assistance-dying-love-story"
+        }
+      ]
+    },
+    {
+      "id": "rss-c7baabd21432",
+      "category": "americas",
+      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+      "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for…",
+      "details": null,
+      "location": {
+        "name": "Latin America",
+        "lat": -8.0,
+        "lon": -60.0
+      },
+      "published_at": "2026-12-17T11:00:40Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession"
+        }
+      ]
+    },
+    {
+      "id": "rss-13c11414749d",
+      "category": "americas",
+      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+      "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting are bringing the latest in a series of climate damages claims against the German energy…",
+      "details": null,
+      "location": {
+        "name": "Germany",
+        "lat": 51.17,
+        "lon": 10.45
+      },
+      "published_at": "2026-12-17T05:00:05Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company"
+        }
+      ]
+    },
+    {
+      "id": "rss-1b5d4f9f8757",
+      "category": "americas",
+      "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+      "summary": "Dan Rogers detailed biggest threats facing Canada, including foreign interference by China and Russia The head of Canada ’s spy agency says a gun-for-hire network that targeted synagogues and the US consulate in Toronto is probably linked to the Iranian government. On Wednesday…",
+      "details": null,
+      "location": {
+        "name": "Canada",
+        "lat": 56.13,
+        "lon": -106.35
+      },
+      "published_at": "2026-12-16T20:48:09Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china"
+        }
+      ]
+    },
+    {
+      "id": "rss-a5f5e185788b",
+      "category": "sports",
+      "title": "World Darts Championship schedule and results",
+      "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:29:31Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-a8d11ac38558",
+      "category": "sports",
+      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+      "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:29:22Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-51b2b76a2898",
+      "category": "sports",
+      "title": "High stakes for 'different animal' Cacace in Ball title bout",
+      "summary": "The possibility of an undisputed super-featherweight showdown may be tantalisingly close, yet neither Anthony Cacace or Nick Ball are focussing on anything but their title bout in Belfast.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:22:48Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/ck5y11ve2wz8o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-906f4b54eb76",
+      "category": "sports",
+      "title": "Edwards in Norwich frame as Canaries assess options",
+      "summary": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T14:54:53Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-d7ae06b2a108",
+      "category": "sports",
+      "title": "Rangers' Neil out for two months after operation",
+      "summary": "Rangers vice-captain Dan Neil faces around eight weeks after having an operation on a broken collarbone.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T14:20:42Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-30793605b035",
+      "category": "sports",
+      "title": "Talksport apologises for Nicholas' suicide remark",
+      "summary": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-17T13:17:53Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-5a920970822d",
+      "category": "world-finance",
+      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+      "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:47:41Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-8df39a17b77d",
+      "category": "world-finance",
+      "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+      "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:47:40Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-cf8ebc7ab4f8",
+      "category": "world-finance",
+      "title": "House votes to override Trump veto of Epstein files bill",
+      "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:32:44Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-16dc57122493",
+      "category": "world-finance",
+      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+      "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
+      "details": null,
+      "location": {
+        "name": "China",
+        "lat": 35.86,
+        "lon": 104.2
+      },
+      "published_at": "2026-12-17T16:30:26Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-f21be80d1aeb",
+      "category": "world-finance",
+      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+      "details": null,
+      "location": {
+        "name": "China",
+        "lat": 35.86,
+        "lon": 104.2
+      },
+      "published_at": "2026-12-17T16:18:27Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-d0b80d2dc06e",
+      "category": "world-finance",
+      "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:17:21Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
+        }
+      ]
     }
   ]
 }
