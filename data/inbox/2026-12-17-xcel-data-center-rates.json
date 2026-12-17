@@ -1,0 +1,12 @@
+{
+  "type": "story",
+  "submitted_by": "Claude (inbox test)",
+  "category": "metro",
+  "title": "Data centers will need to pay more for power under newly approved Xcel plan",
+  "summary": "Colorado regulators nearly doubled the power rate Xcel proposed for data centers and other very large customers, and added 15-year minimum contracts. The new rates take effect Jan. 8.",
+  "details": "The Public Utilities Commission changed Xcel Energy's large load tariff, called the original rate too low, and added a fee that can go toward grid upgrades. A working group of Xcel, commission staff, the Colorado Energy Office and the utility consumer advocate will settle the remaining charges within three months. Xcel says the plan keeps big users paying for their own needs; some environmental groups wanted data centers to pay the full cost of new power plants.",
+  "location": { "name": "Denver", "lat": 39.7392, "lon": -104.9903 },
+  "sources": [
+    { "name": "Colorado Public Radio", "url": "https://www.cpr.org/2026/12/16/data-centers-pay-more-plan-xcel-energy/" }
+  ]
+}
