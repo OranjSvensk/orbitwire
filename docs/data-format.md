@@ -75,6 +75,47 @@ Written by the live layer. The time slider under the globe reads it to show one 
 | `days` | seven days, newest first | A day can have an empty `stories` list. Up to 6 stories per section per day. Only stories with a place are kept. |
 | `conflicts` | the dated updates from `data/conflicts/` in the same seven days | Copied by the live layer, which only reads the conflict files. On the slider, a conflict's pin lights up on days it has an update and stays faded on the others. |
 
+## data/local.json
+
+Written by the live layer for the local strip under the local map. Weather comes from the [National Weather Service API](https://www.weather.gov/documentation/services-web-api) (free, no key, US only) for each town in `settings.json`'s `local_places`. Roads and events come from `settings.json`'s `local` block.
+
+```json
+{
+  "updated_at": "2026-12-17T19:37:00Z",
+  "weather": [
+    {
+      "name": "Loveland",
+      "lat": 40.3978,
+      "lon": -105.075,
+      "forecast_api": "https://api.weather.gov/gridpoints/BOU/.../forecast",
+      "link": "https://forecast.weather.gov/MapClick.php?lat=40.3978&lon=-105.0750",
+      "forecast_updated_at": "2026-12-17T18:50:00+00:00",
+      "periods": [
+        { "name": "This Afternoon", "is_day": true, "temp": 48, "unit": "F", "short": "Sunny", "wind": "10 mph W", "rain_chance": null }
+      ],
+      "alerts": [
+        { "id": "urn:oid:...", "event": "Winter Weather Advisory", "headline": "...", "severity": "Moderate", "ends": "2026-12-18T12:00:00-07:00" }
+      ]
+    }
+  ],
+  "roads": [
+    { "name": "I-25 and other Colorado roads", "note": "Live conditions, closures and cameras on CDOT's COtrip", "url": "https://www.cotrip.org/" }
+  ],
+  "events": [
+    { "title": "Things to do in Denver this weekend", "url": "https://...", "source": "Denverite", "area": "Denver", "published_at": "2026-12-11T13:00:00Z" }
+  ]
+}
+```
+
+| Field | What it holds | Notes |
+| --- | --- | --- |
+| `weather[].periods` | the next four forecast periods | The strip shows the first as the big number and the second underneath. When a fetch fails, the last good forecast stays. |
+| `weather[].alerts` | active NWS alerts for that spot | The strip shows each alert once, with the towns it covers. |
+| `roads` | links, copied from `settings.json` | CDOT's road data feed needs a registered key, so the strip links to COtrip instead of copying its data. |
+| `events` | up to four weekend guides from the last week | Articles from `local.events.feeds` whose headline contains one of `local.events.match`. Links to the outlet, never a copy of its calendar. |
+
+Outside the US, the weather part finds nothing (the NWS only covers the US) and the strip shows roads and events alone.
+
 ## data/markets.json
 
 | Field | Type | Written by | Notes |

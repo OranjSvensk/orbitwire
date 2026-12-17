@@ -30,6 +30,41 @@
       "lon": -104.9903
     }
   ],
+  "local": {
+    "roads": [
+      {
+        "name": "I-25 and other Colorado roads",
+        "note": "Live conditions, closures and cameras on CDOT's COtrip",
+        "url": "https://www.cotrip.org/"
+      }
+    ],
+    "events": {
+      "max_age_days": 7,
+      "match": [
+        "this weekend",
+        "things to do",
+        "weekend events",
+        "events in northern colorado"
+      ],
+      "feeds": [
+        {
+          "name": "Denverite",
+          "area": "Denver",
+          "url": "https://denverite.com/feed/"
+        },
+        {
+          "name": "North Forty News",
+          "area": "Northern Colorado",
+          "url": "https://northfortynews.com/feed/"
+        },
+        {
+          "name": "KUNC",
+          "area": "Northern Colorado",
+          "url": "https://www.kunc.org/news.rss"
+        }
+      ]
+    }
+  },
   "news": {
     "stories_per_category": 6,
     "max_age_hours": 48,

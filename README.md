@@ -2,7 +2,7 @@
 
 Orbitwire is a daily news and markets page you can make your own. One page, four tabs:
 
-- **News**: today's briefing (a headline for the day and a few short points for each region, each with its sources), a 3D globe you can spin with a pin for every story and a time slider to look back over the last seven days, a local map for your area, "Same story, different lens" (how outlets in different regions headlined the day's biggest story, side by side), and story cards you can open to read more and see the sources. The **Plain words** switch on the briefing rewrites it in simpler words and lets you tap harder terms like "tariff" to see what they mean. **Listen** reads the headline and the top story in each region aloud (about two minutes), or every point, using the voice built into your browser or phone, so nothing is sent anywhere.
+- **News**: today's briefing (a headline for the day and a few short points for each region, each with its sources), a 3D globe you can spin with a pin for every story and a time slider to look back over the last seven days, a local map for your area with the weather for each town, a road conditions link and this weekend's event guides, "Same story, different lens" (how outlets in different regions headlined the day's biggest story, side by side), and story cards you can open to read more and see the sources. The **Plain words** switch on the briefing rewrites it in simpler words and lets you tap harder terms like "tariff" to see what they mean. **Listen** reads the headline and the top story in each region aloud (about two minutes), or every point, using the voice built into your browser or phone, so nothing is sent anywhere.
 - **Markets**: a markets brief, a scrolling ticker of major market symbols, a big chart you can drag across to read prices, today's moves, and cards with mini charts that draw themselves as you scroll. Cards link to headlines that mention the company and say why it moved. A daily "Worth a closer look" list and a tracker follow picks over time. Tap a symbol's "?" or an underlined word like "today" or "Since then" for a one-line explanation, and a word list at the bottom explains the rest.
 - **Conflicts**: the world's major wars, each with a zoomable map, a short overview, key figures and dated updates. Every claim names who made it, and each side's account is shown next to the others and next to independent trackers. Conflict zones also get red pins on the News globe.
 - **Archive**: every past day's briefing, markets brief and picks, and the Saturday weekly report.
@@ -37,7 +37,8 @@ Then open http://localhost:8000 in your browser.
 1. Fork this repo.
 2. Edit `settings.json`:
    - `region`: the name of your area and the point the globe starts on.
-   - `local_places`: the towns for your local map, with latitude and longitude.
+   - `local_places`: the towns for your local map, with latitude and longitude. The local strip shows the weather for each one.
+   - `local`: the road links and the weekend-events feeds for the local strip under the local map.
    - `news.categories`: the sections your stories are grouped into, in order, and the news feeds for each one (see below).
    - `markets.ticker`: the symbols in the ticker, the big chart and the cards (see below).
    - `site.timezone`: your time zone, like `America/Denver` or `Europe/London`.
@@ -81,8 +82,9 @@ Once you've opened it, it also works with no connection: you see the last news a
 The workflow in `.github/workflows/live-update.yml` runs `scripts/update_live.py` at minutes 7 and 37 of every hour. The script:
 
 1. Reads every news feed in `settings.json`, keeps the newest few stories in each section, drops repeats, and gives each story a pin on the globe when its headline names a place it knows (`scripts/places.json`). It also keeps `data/news-week.json`, the last seven days of located stories and conflict updates, for the globe's time slider.
-2. Gets the latest price for each symbol in `markets.ticker` from [Finnhub](https://finnhub.io). Finnhub's free plan has no past prices, so each run adds its price to the stock's stored history, and the mini chart grows from there. Nothing is added while the market is closed.
-3. Commits the files in `data/` to `main`, but only when something in them changed.
+2. Writes `data/local.json` for the local strip: the National Weather Service forecast and alerts for each town in `local_places` (free, no key), and this week's "things to do this weekend" articles from the feeds in `local.events`.
+3. Gets the latest price for each symbol in `markets.ticker` from [Finnhub](https://finnhub.io). Finnhub's free plan has no past prices, so each run adds its price to the stock's stored history, and the mini chart grows from there. Nothing is added while the market is closed.
+4. Commits the files in `data/` to `main`, but only when something in them changed.
 
 It uses only Python's standard library, so there's nothing to install. GitHub sometimes runs scheduled jobs late when it's busy, so expect "about every 30 minutes", not exactly.
 
@@ -166,6 +168,7 @@ js/market-links.js  market moves under the globe, with a line to the story that 
 js/land.js          reads the land dots the globe draws
 js/ticker.js        the scrolling market ticker
 js/local-map.js     the local map beside the globe
+js/local-strip.js   weather, road links and weekend events under the local map
 js/markets.js       Markets tab: big chart, today's moves and cards
 js/market-help.js   plain-English help for market words and symbols, and the word list
 js/ai.js            the AI pass's parts: briefing, markets brief, picks and tracker

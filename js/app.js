@@ -11,6 +11,7 @@ import { initTabs } from "./tabs.js";
 import { formatTime } from "./format.js";
 import { createGlobe } from "./globe.js";
 import { createLocalMap } from "./local-map.js";
+import { renderLocalStrip } from "./local-strip.js";
 import { renderNews, storyPins, openStory } from "./news.js";
 import { renderMarkets, tickerEntries } from "./markets.js";
 import { renderTicker } from "./ticker.js";
@@ -41,7 +42,7 @@ globeFirstOnPhones($("news-briefing"), document.querySelector("#panel-news .maps
 
 // Loads everything at the same time instead of one after another.
 async function loadAll() {
-  const [settings, liveNews, contributed, markets, aiDay, picksLog, archiveIndex, conflictIndex, week] = await Promise.all([
+  const [settings, liveNews, contributed, markets, aiDay, picksLog, archiveIndex, conflictIndex, week, local] = await Promise.all([
     loadJSON("settings.json"),
     loadOptional("data/news.json", { stories: [] }),
     // Stories added through the inbox (see js/contributed.js).
@@ -54,9 +55,11 @@ async function loadAll() {
     loadOptional("data/conflicts/index.json", { conflicts: [] }),
     // The last seven days, for the time slider under the globe.
     loadOptional("data/news-week.json", { days: [] }),
+    // Weather, roads and weekend events for the local strip.
+    loadOptional("data/local.json", null),
   ]);
   const news = withContributed(liveNews, contributed, settings);
-  return { settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex, week };
+  return { settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex, week, local };
 }
 
 let globeReady = null; // the globe that's on screen, once it has loaded
@@ -79,7 +82,7 @@ function openPin(id) {
 }
 
 // Builds (or rebuilds) every part of the page from one set of data.
-function render({ settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex, week }) {
+function render({ settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex, week, local }) {
   const timeZone = settings.site?.timezone;
 
   // Header
@@ -127,6 +130,7 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
     onSelect: openStory,
   });
   $("local-caption").textContent = settings.region?.name ? `Local · ${settings.region.name}` : "Local";
+  renderLocalStrip($("local-strip"), { local, timeZone });
   renderNews($("story-groups"), {
     stories,
     categories: settings.news?.categories || [],

@@ -23,6 +23,7 @@ FILES = {
     "settings": ["settings.json"],
     "news": ["data/news.json"],
     "news-week": ["data/news-week.json"],
+    "local": ["data/local.json"],
     "markets": ["data/markets.json"],
     "ai-today": ["data/ai/today.json", "data/archive/*/ai.json"],
     "ai-picks": ["data/ai/picks.json"],

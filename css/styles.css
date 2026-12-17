@@ -1229,3 +1229,30 @@ main {
   border-radius: 6px;
   box-shadow: 0 0 0 6px color-mix(in srgb, var(--accent) 14%, transparent);
 }
+
+/* ---------- Local strip (js/local-strip.js) ---------- */
+
+.local-strip { display: grid; gap: 14px; margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 0.9rem; }
+.local-heading { margin: 0 0 6px; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent-text); }
+.local-block { min-width: 0; }
+.local-towns { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; }
+.local-town { padding: 8px 10px; border-radius: 10px; background: var(--surface-2); }
+.local-town-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.local-town-name { font-weight: 600; }
+.local-town-name a { color: inherit; text-decoration: none; }
+.local-town-name a:hover { color: var(--accent-text); text-decoration: underline; }
+.local-town-temp { font-size: 1.35rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+.local-town-short, .local-town-next { margin: 2px 0 0; line-height: 1.35; }
+.local-town-next { color: var(--text-muted); font-size: 0.8rem; }
+.local-source { margin: 6px 0 0; font-size: 0.75rem; color: var(--text-muted); }
+.local-source a { color: inherit; }
+.local-links { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.local-links li { display: grid; gap: 1px; }
+.local-links a { color: var(--text); font-weight: 600; text-decoration: none; }
+.local-links a:hover { color: var(--accent-text); text-decoration: underline; }
+.local-links a::after { content: " ↗"; color: var(--text-muted); font-weight: 400; }
+.local-note { font-size: 0.78rem; color: var(--text-muted); }
+.local-alerts { margin: 0; padding: 0; list-style: none; display: grid; gap: 6px; }
+.local-alert { padding: 8px 10px; border-left: 3px solid var(--accent); border-radius: 6px; background: color-mix(in srgb, var(--accent) 12%, transparent); }
+.local-alert.is-extreme, .local-alert.is-severe { border-left-color: var(--down, #d33); background: color-mix(in srgb, var(--down, #d33) 12%, transparent); }
+.local-alert-ends { color: var(--text-muted); }

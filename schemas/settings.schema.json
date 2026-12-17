@@ -22,6 +22,76 @@
     "local_places": {
       "type": "array"
     },
+    "local": {
+      "type": "object",
+      "description": "The local strip under the local map: road links and the feeds for weekend events.",
+      "properties": {
+        "roads": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "name",
+              "url"
+            ],
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "pattern": "^https?://"
+              },
+              "note": {
+                "type": "string"
+              },
+              "area": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "events": {
+          "type": "object",
+          "properties": {
+            "max_age_days": {
+              "type": "number"
+            },
+            "match": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "feeds": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "name",
+                  "url"
+                ],
+                "properties": {
+                  "name": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string",
+                    "pattern": "^https?://"
+                  },
+                  "note": {
+                    "type": "string"
+                  },
+                  "area": {
+                    "type": "string"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
     "news": {
       "type": "object",
       "required": [

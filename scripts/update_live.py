@@ -9,12 +9,16 @@ What it does, in order:
      It also keeps data/news-week.json: the located stories of the last
      seven days, one list per day, plus the dated conflict updates from
      data/conflicts/, for the time slider under the globe.
-  3. Markets: if a Finnhub API key is set (FINNHUB_API_KEY), gets the latest
+  3. Local strip: the National Weather Service forecast and any active
+     alerts for each town in settings.json's local_places (free, no key),
+     plus this week's "things to do this weekend" articles from the
+     local.events feeds, written to data/local.json.
+  4. Markets: if a Finnhub API key is set (FINNHUB_API_KEY), gets the latest
      price for each ticker symbol, adds it (and its time) to that symbol's
      chart history, and writes
      data/markets.json. With no key, this part is skipped and the
      headlines still update.
-  4. A file is only rewritten when its contents really changed, so the
+  5. A file is only rewritten when its contents really changed, so the
      GitHub Action only makes a commit when there is something new.
 
 It uses only Python's standard library, so there is nothing to install.
@@ -51,6 +55,10 @@ CONFLICTS_DIR = ROOT / "data" / "conflicts"
 WEEK_DAYS = 7              # how many days the time slider covers, today included
 WEEK_PER_CATEGORY = 6      # stories kept per category per day
 MARKETS_FILE = ROOT / "data" / "markets.json"
+LOCAL_FILE = ROOT / "data" / "local.json"
+NWS_URL = "https://api.weather.gov"
+FORECAST_PERIODS = 4      # periods kept per town: today, tonight, tomorrow, ...
+EVENTS_MAX = 4            # weekend guides shown in the local strip
 # The AI pass's log of "Worth a closer look" picks. The live layer only
 # reads it, to price picked stocks that aren't in the ticker.
 AI_PICKS_FILE = ROOT / "data" / "ai" / "picks.json"
@@ -98,9 +106,12 @@ def write_if_changed(path, data):
     return True
 
 
-def fetch(url, timeout=20):
+def fetch(url, timeout=20, accept=None):
     """Download a URL and return the raw bytes."""
-    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    headers = {"User-Agent": USER_AGENT}
+    if accept:
+        headers["Accept"] = accept
+    request = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(request, timeout=timeout) as response:
         return response.read()
 
@@ -377,6 +388,136 @@ def update_week(settings, items, places, skip_words):
 
 
 # ---------------------------------------------------------------------------
+# Local strip: weather, alerts and weekend events
+# ---------------------------------------------------------------------------
+
+def nws(url):
+    """GET a National Weather Service API URL and return its JSON."""
+    return json.loads(fetch(url, accept="application/geo+json"))
+
+
+def forecast_link(lat, lon):
+    """The human forecast page for a spot, on weather.gov."""
+    return f"https://forecast.weather.gov/MapClick.php?lat={lat:.4f}&lon={lon:.4f}"
+
+
+def town_weather(place, previous):
+    """Forecast periods and active alerts for one town, from api.weather.gov.
+
+    The NWS needs two steps: /points/lat,lon says which forecast office
+    and grid square covers the spot, then that grid square's /forecast has
+    the periods. The first answer rarely changes, so it's kept from the
+    last run in data/local.json.
+    """
+    lat, lon = round(place["lat"], 4), round(place["lon"], 4)
+    forecast_api = previous.get("forecast_api") if previous.get("lat") == lat and previous.get("lon") == lon else None
+    if not forecast_api:
+        point = nws(f"{NWS_URL}/points/{lat},{lon}")
+        forecast_api = point["properties"]["forecast"]
+    forecast = nws(forecast_api)["properties"]
+    periods = []
+    for period in (forecast.get("periods") or [])[:FORECAST_PERIODS]:
+        rain = (period.get("probabilityOfPrecipitation") or {}).get("value")
+        periods.append({
+            "name": period.get("name"),
+            "is_day": bool(period.get("isDaytime")),
+            "temp": period.get("temperature"),
+            "unit": period.get("temperatureUnit") or "F",
+            "short": period.get("shortForecast"),
+            "wind": " ".join(x for x in [period.get("windSpeed"), period.get("windDirection")] if x),
+            "rain_chance": rain,
+        })
+    alerts = []
+    for feature in nws(f"{NWS_URL}/alerts/active?point={lat},{lon}").get("features") or []:
+        props = feature.get("properties") or {}
+        if props.get("status") not in (None, "Actual"):
+            continue
+        alerts.append({
+            "id": props.get("id") or feature.get("id"),
+            "event": props.get("event"),
+            "headline": props.get("headline"),
+            "severity": props.get("severity"),
+            "ends": props.get("ends") or props.get("expires"),
+        })
+    return {
+        "name": place["name"],
+        "lat": lat,
+        "lon": lon,
+        "forecast_api": forecast_api,
+        "link": forecast_link(lat, lon),
+        "forecast_updated_at": forecast.get("updated") or forecast.get("generatedAt"),
+        "periods": periods,
+        "alerts": alerts,
+    }
+
+
+def weekend_events(settings, now):
+    """This week's "things to do" guides from the local.events feeds.
+
+    These are articles from local outlets that round up the weekend's
+    events, matched by words in the headline (local.events.match). They're
+    links to the outlet, not a calendar copied from it.
+    """
+    config = (settings.get("local") or {}).get("events") or {}
+    words = [w.lower() for w in config.get("match") or []]
+    oldest = now - timedelta(days=config.get("max_age_days", 7))
+    found = []
+    for feed in config.get("feeds") or []:
+        try:
+            stories = read_feed(feed)
+        except Exception as error:  # one broken feed shouldn't stop the rest
+            print(f"  events feed {feed['name']}: skipped ({error})")
+            continue
+        for story in stories:
+            published = story["published"]
+            if published and published < oldest:
+                continue
+            if words and not any(w in story["title"].lower() for w in words):
+                continue
+            found.append({
+                "title": story["title"],
+                "url": story["link"],
+                "source": story["source"],
+                "area": feed.get("area"),
+                "published_at": iso(published) if published else None,
+            })
+    found.sort(key=lambda e: e["published_at"] or "", reverse=True)
+    seen, events = set(), []
+    for event in found:
+        key = same_story_key(event["title"])
+        if key in seen:
+            continue
+        seen.add(key)
+        events.append(event)
+    return events[:EVENTS_MAX]
+
+
+def update_local(settings):
+    print("Local strip:")
+    now = now_utc()
+    previous = read_json(LOCAL_FILE, {})
+    old_towns = {t.get("name"): t for t in previous.get("weather") or []}
+    towns = []
+    for place in settings.get("local_places") or []:
+        old = old_towns.get(place["name"], {})
+        try:
+            towns.append(town_weather(place, old))
+        except Exception as error:
+            # Keep the last forecast we had rather than an empty box.
+            print(f"  weather for {place['name']}: kept the last one ({error})")
+            if old:
+                towns.append(old)
+    local = settings.get("local") or {}
+    data = {
+        "updated_at": iso(now),
+        "weather": towns,
+        "roads": local.get("roads") or [],
+        "events": weekend_events(settings, now) or previous.get("events") or [],
+    }
+    write_if_changed(LOCAL_FILE, data)
+
+
+# ---------------------------------------------------------------------------
 # Markets
 # ---------------------------------------------------------------------------
 
@@ -491,6 +632,10 @@ def main():
     if settings is None:
         sys.exit("Couldn't read settings.json")
     update_news(settings)
+    try:
+        update_local(settings)
+    except Exception as error:  # the local strip is extra; never block news or prices
+        print(f"Local strip skipped: {error}")
     update_markets(settings, os.environ.get("FINNHUB_API_KEY", "").strip())
     print("Done.")
 
