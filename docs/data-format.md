@@ -5,6 +5,8 @@ The page is built from `settings.json` and the files in `data/`. The page only r
 - the **live layer** (`scripts/update_live.py`, run by a GitHub Action) writes `data/news.json` and `data/markets.json`;
 - the **AI pass** (a daily run by an AI assistant, see [ai-pass-prompt.md](ai-pass-prompt.md)) writes everything in `data/ai/` and `data/archive/`, with help from `scripts/ai_pass.py`.
 
+The Conflicts tab reads `data/conflicts/`, which the AI pass also updates. Its format and update rules are in [conflicts.md](conflicts.md).
+
 Any file can be missing: the page shows an empty state instead of breaking.
 
 Times are ISO 8601 in UTC, like `2026-12-17T15:00:00Z`. Dates are `YYYY-MM-DD`.

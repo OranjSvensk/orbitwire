@@ -1,9 +1,10 @@
 # Orbitwire
 
-Orbitwire is a daily news and markets page you can make your own. One page, three tabs:
+Orbitwire is a daily news and markets page you can make your own. One page, four tabs:
 
 - **News**: today's briefing (a headline for the day and a few short points for each region, each with its sources), a 3D globe you can spin with a pin for every story, a local map for your area, and story cards you can open to read more and see the sources.
 - **Markets**: a markets brief, a scrolling ticker of major market symbols, a big chart you can drag across to read prices, today's moves, and cards with mini charts that draw themselves as you scroll. Cards link to headlines that mention the company and say why it moved. A daily "Worth a closer look" list and a tracker follow picks over time.
+- **Conflicts**: the world's major wars, each with a zoomable map, a short overview, key figures and dated updates. Every claim names who made it, and each side's account is shown next to the others and next to independent trackers. Conflict zones also get red pins on the News globe.
 - **Archive**: every past day's briefing, markets brief and picks, and the Saturday weekly report.
 
 It's a plain static site: HTML, CSS and JavaScript with no build step and no framework. The page reads a few JSON files in this repo, so anything that can write those files (a script, a GitHub Action, an AI assistant) can keep it up to date.
@@ -144,6 +145,9 @@ js/local-map.js     the local map beside the globe
 js/markets.js       Markets tab: big chart, today's moves and cards
 js/ai.js            the AI pass's parts: briefing, markets brief, picks and tracker
 js/archive.js       Archive tab: past days and weekly reports
+js/conflicts.js     Conflicts tab: overview, figures, updates and sources
+js/conflict-map.js  the zoomable map for one conflict
+css/conflicts.css   styles for the Conflicts tab
 js/charts.js        the charts, all drawn as they scroll into view
 js/dom.js           small helpers for building HTML and SVG safely
 js/format.js        dates, prices and percentages
@@ -157,6 +161,8 @@ scripts/update_live.py   the live layer: headlines and prices, no AI
 scripts/places.json      places the live layer can pin on the globe
 scripts/ai_pass.py       bookkeeping for the AI pass: context, checks, archive, picks log
 scripts/make-land-dots.mjs   rebuilds assets/land-dots.json from map data
+scripts/make-conflict-basemaps.mjs   makes the country outlines for each conflict map
+scripts/check_conflicts.py   checks the conflict files before a commit
 .github/workflows/live-update.yml   runs the live layer every 30 minutes
 ```
 
@@ -175,6 +181,10 @@ Picks are things worth reading about, with their reasons and sources. They're ne
 The News tab draws a 3D globe with [three.js](https://threejs.org) when the browser supports WebGL. Drag sideways to spin it (a flick keeps it turning), and scroll up and down past it as usual. Tap a pin to open its story, or a place with several stories to pick one. Without WebGL, the page draws a flat SVG globe instead. Add `?globe=flat` to the address to see that version.
 
 three.js (MIT license) is copied into `assets/vendor/three/` so the site works without a build step or an outside CDN. The globe only loads it when WebGL is there.
+
+## Conflicts
+
+The Conflicts tab reads `data/conflicts/`: a list in `index.json` and one file per conflict. Reporting on wars is often one-sided, so every claim says who made it, the sides' accounts sit next to each other, and each source is labelled with where it comes from (a side's own outlet, an independent tracker, an international agency). Shaded areas on the maps are rough outlines for orientation, not exact front lines. The file format, and the steps the daily AI pass follows to add updates, are in [docs/conflicts.md](docs/conflicts.md). Country outlines come from [Natural Earth](https://www.naturalearthdata.com/) (public domain).
 
 ## Colors
 

@@ -49,15 +49,22 @@ Replace the whole file with today's pass. Keep the shape in `docs/data-format.md
 - `markets.worth_a_closer_look`: 2 to 4 picks. Each has `symbol`, `name`, `reason` (why it's worth reading about today, not whether to buy it) and `sources`. Leave `price_when_picked` out; the helper fills it.
 - Leave `markets.snapshot` and `markets.prices_as_of` out too; the helper fills them.
 
-<!-- CONFLICTS: the conflicts section's daily-update steps go here. Another part of Orbitwire is adding conflict maps with per-conflict updates in their own files (likely data/conflicts/). When those instructions are ready, they go in this spot as "## 4. Update the conflicts", and the later steps get renumbered. Until then, skip this. -->
+## 4. Update the conflicts
 
-## 4. Finish, commit and push
+The Conflicts tab follows the world's major wars, one file per conflict in `data/conflicts/`. Read the "Updating a conflict" section of `docs/conflicts.md` and follow it for each conflict in `data/conflicts/index.json`. In short:
+
+- Look for news since each conflict's `as_of` date in sources from each side and from outside it: each side's own outlets and officials, independent trackers (ISW, ACLED, UN agencies, rights groups) and international agencies from several regions. Never rely on one side's outlets, or on one outlet.
+- Add an update only when something changed. Every claim says who made it, each side's account goes in `accounts` labelled with its side, contradictions get `disputed: true`, and every source is listed with its `origin` and a link you read today.
+- Move a map area only when several sources, including an independent one, agree that control changed.
+- Run `python3 scripts/check_conflicts.py` and fix everything it lists. A quiet day with no changes is fine; leave the files alone.
+
+## 5. Finish, commit and push
 
 1. Run `python3 scripts/ai_pass.py finish`. It checks the file, fills in prices, adds the picks to `data/ai/picks.json`, copies the day to `data/archive/DATE/ai.json` and updates `data/archive/index.json`. If it lists problems, fix `data/ai/today.json` and run it again. Treat any advice warning as a problem: reword the line.
 2. Commit and push:
 
    ```bash
-   git add data/ai data/archive
+   git add data/ai data/archive data/conflicts
    git commit -m "AI pass for DATE"
    git pull --rebase origin main && git push origin main
    ```
@@ -71,22 +78,22 @@ Replace the whole file with today's pass. Keep the shape in `docs/data-format.md
 
    Wait about 90 seconds, check the run finished (`gh api "repos/OranjSvensk/orbitwire/actions/runs?per_page=1" --jq '.workflow_runs[0].status'` says completed), then `git pull --rebase origin main`, run `finish` again, and commit "Fill in prices for the DATE picks" the same way. If a price still won't come, leave it; the page shows "No price yet".
 
-## 5. Saturdays only: the weekly report
+## 6. Saturdays only: the weekly report
 
-When DATE is a Saturday, after step 4:
+When DATE is a Saturday, after step 5:
 
 1. Run `python3 scripts/ai_pass.py week DATE`. It prints the week's archived briefings, picks and price moves.
 2. Write `data/archive/weekly/DATE.json` in the "Weekly report" shape from `docs/data-format.md`: a headline on the week, 3 to 6 sections of the week's biggest threads with sources, a markets summary with `week_moves`, and `picks_review` with what happened to each pick since it was picked (facts only, no verdicts on whether it was a good pick).
-3. Run `python3 scripts/ai_pass.py finish-week DATE`, fix anything it lists, then commit "Weekly report for the week ending DATE" and push as in step 4.
+3. Run `python3 scripts/ai_pass.py finish-week DATE`, fix anything it lists, then commit "Weekly report for the week ending DATE" and push as in step 5.
 
-## 6. Check it
+## 7. Check it
 
 - `python3 -m json.tool data/ai/today.json > /dev/null` passes, and `finish` (and `finish-week` on Saturdays) ran clean.
 - `git log origin/main -3` shows your commits.
 - Check that GitHub Pages deployed your commit: `gh api "repos/OranjSvensk/orbitwire/actions/runs?per_page=5" --jq '.workflow_runs[]|.name+" "+.status+" "+(.conclusion//"")+" "+.head_sha[0:7]'` should show "pages build and deployment completed success" for your latest commit (or a later one). It usually takes a minute or two.
 - Then read `https://oranjsvensk.github.io/orbitwire/data/ai/today.json` with your web fetch tool (the shell may not be allowed to reach that host) and confirm its `date` is DATE. If Pages is still behind after a few minutes, say so in the heads-up.
 
-## 7. Heads-up post
+## 8. Heads-up post
 
 Post one short message in this channel, three lines at most: the day's headline in your own words, the picks by symbol (and "Weekly report is up" on Saturdays), then the link https://oranjsvensk.github.io/orbitwire/ as the last line. No advice, no extra detail; the site has it.
 
@@ -94,4 +101,4 @@ Post one short message in this channel, three lines at most: the day's headline 
 
 - If you can't clone, pull or push, write nothing else and post one line saying the AI pass couldn't reach the repo today and what the error said, with the site link.
 - If the research comes up thin, write a shorter pass rather than an unsourced one.
-- Never force-push, rewrite history, or touch files outside `data/ai` and `data/archive`.
+- Never force-push, rewrite history, or touch files outside `data/ai`, `data/archive` and `data/conflicts`.
