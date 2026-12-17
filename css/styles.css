@@ -800,6 +800,52 @@ main {
 #archive-weekly .chip-row { margin-bottom: 12px; }
 .week-moves { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; font-variant-numeric: tabular-nums; }
 
+/* ---------- New data notice ---------- */
+
+.refresh-notice {
+  position: fixed;
+  left: 50%;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 20;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 6px 6px 16px;
+  border-radius: 999px;
+  background: var(--text);
+  color: var(--bg);
+  box-shadow: var(--shadow);
+  font-size: 0.9rem;
+  white-space: nowrap;
+  animation: notice-in 0.3s ease;
+}
+.refresh-notice[hidden] { display: none; }
+@keyframes notice-in {
+  from { opacity: 0; transform: translate(-50%, 12px); }
+  to { opacity: 1; transform: translateX(-50%); }
+}
+.refresh-notice button {
+  min-height: 36px;
+  border: 0;
+  border-radius: 999px;
+  font: inherit;
+  cursor: pointer;
+}
+.refresh-notice-show {
+  margin-left: 6px;
+  padding: 0 14px;
+  background: var(--accent);
+  color: var(--carbon);
+  font-weight: 600;
+}
+.refresh-notice-close {
+  width: 36px;
+  background: transparent;
+  color: inherit;
+  font-size: 1.2rem;
+}
+
 /* ---------- Footer ---------- */
 
 .site-footer {

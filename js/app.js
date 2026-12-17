@@ -2,6 +2,7 @@
 //   1. turn on the dark mode switch and the tabs
 //   2. load settings.json and the data files
 //   3. build the ticker and the News, Markets and Archive tabs from them
+//   4. keep checking for fresh data while the page is open (refresh.js)
 
 import { el } from "./dom.js";
 import { loadJSON, loadOptional } from "./data.js";
@@ -15,14 +16,15 @@ import { renderMarkets } from "./markets.js";
 import { renderTicker } from "./ticker.js";
 import { renderBriefing, renderMarketsBrief, renderPicksToday, renderTracker, whyItMoved, pastMentions } from "./ai.js";
 import { renderArchive } from "./archive.js";
+import { watchForUpdates } from "./refresh.js";
 
 const $ = (id) => document.getElementById(id);
 
 initTheme($("theme-toggle"));
 const tabs = initTabs();
 
-async function start() {
-  // Load everything at the same time instead of one after another.
+// Loads everything at the same time instead of one after another.
+async function loadAll() {
   const [settings, news, markets, aiDay, picksLog, archiveIndex] = await Promise.all([
     loadJSON("settings.json"),
     loadOptional("data/news.json", { stories: [] }),
@@ -32,13 +34,19 @@ async function start() {
     loadOptional("data/ai/picks.json", { picks: [] }),
     loadOptional("data/archive/index.json", { days: [], weekly_reports: [] }),
   ]);
+  return { settings, news, markets, aiDay, picksLog, archiveIndex };
+}
 
+let globeReady = null; // the globe that's on screen, once it has loaded
+
+// Builds (or rebuilds) every part of the page from one set of data.
+function render({ settings, news, markets, aiDay, picksLog, archiveIndex }) {
   const timeZone = settings.site?.timezone;
 
   // Header
   if (settings.site?.tagline) $("tagline").textContent = settings.site.tagline;
   const newest = [news.updated_at, markets.updated_at].filter(Boolean).sort().pop();
-  if (newest) $("updated").textContent = `Updated ${formatTime(newest, timeZone)}`;
+  $("updated").textContent = newest ? `Updated ${formatTime(newest, timeZone)}` : "";
 
   // News tab
   $("news-sample").hidden = !news.sample;
@@ -48,7 +56,11 @@ async function start() {
   const center = settings.region?.center || { lat: 20, lon: 0 };
 
   // The globe loads three.js in the background, so don't wait for it.
-  const globeReady = createGlobe($("globe"), { pins, center, onSelect: openStory, placesList: $("globe-places") });
+  // On a refresh, the old globe is cleared away first.
+  const oldGlobe = globeReady;
+  globeReady = (oldGlobe ? oldGlobe.then((globe) => globe.destroy()).catch(() => {}) : Promise.resolve())
+    .then(() => createGlobe($("globe"), { pins, center, onSelect: openStory, placesList: $("globe-places") }));
+  const locate = (id) => globeReady.then((globe) => globe.locate(id));
   createLocalMap($("local-map"), {
     places: settings.local_places || [],
     pins: pins.filter((p) => p.local),
@@ -59,7 +71,7 @@ async function start() {
     stories,
     categories: settings.news?.categories || [],
     timeZone,
-    onLocate: (id) => globeReady.then((globe) => globe.locate(id)),
+    onLocate: locate,
   });
 
   // Markets tab
@@ -107,6 +119,21 @@ async function start() {
       tabs.select("markets");
       marketsView.select(symbol);
     },
+  });
+}
+
+async function start() {
+  let shown = await loadAll();
+  render(shown);
+
+  watchForUpdates({
+    load: loadAll,
+    shown: () => shown,
+    apply: (fresh) => {
+      shown = fresh;
+      render(fresh);
+    },
+    notice: $("refresh-notice"),
   });
 }
 

@@ -35,7 +35,8 @@ function supportsWebGL() {
 }
 
 // Builds the globe inside `container`, the place chips inside `placesList`,
-// and returns { locate(storyId) } so a story card can point at its pin.
+// and returns { locate(storyId), destroy() }: locate lets a story card point
+// at its pin, and destroy clears it away when fresh data brings new pins.
 export async function createGlobe(container, { pins = [], center = { lat: 20, lon: 0 }, onSelect, placesList } = {}) {
   const groups = groupPins(pins);
   const panel = createPanel(container, onSelect);
@@ -81,6 +82,11 @@ export async function createGlobe(container, { pins = [], center = { lat: 20, lo
       view.focus(group.lat, group.lon);
       panel.show(group, storyId);
     },
+    destroy() {
+      view.destroy();
+      panel.destroy();
+      if (placesList) placesList.replaceChildren();
+    },
   };
 }
 
@@ -122,8 +128,13 @@ function createPanel(container, onSelect) {
     open = true;
   }
 
-  document.addEventListener("keydown", (event) => { if (event.key === "Escape" && open) hide(); });
-  return { show, hide, isOpen: () => open };
+  const onKey = (event) => { if (event.key === "Escape" && open) hide(); };
+  document.addEventListener("keydown", onKey);
+  function destroy() {
+    document.removeEventListener("keydown", onKey);
+    panel.remove();
+  }
+  return { show, hide, destroy, isOpen: () => open };
 }
 
 // ----- Place chips under the globe (also the keyboard way to reach pins) -----

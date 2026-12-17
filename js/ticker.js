@@ -49,7 +49,10 @@ export function renderTicker(root, { items, onSelect }) {
     if (width) track.style.setProperty("--ticker-duration", `${(width / SPEED).toFixed(1)}s`);
   };
   setDuration();
-  new ResizeObserver(setDuration).observe(track.firstElementChild);
+  // When fresh data rebuilds the strip, stop watching the old list.
+  if (root._sizeWatcher) root._sizeWatcher.disconnect();
+  root._sizeWatcher = new ResizeObserver(setDuration);
+  root._sizeWatcher.observe(track.firstElementChild);
 
   const pause = root.querySelector(".ticker-pause");
   pause.onclick = () => {
