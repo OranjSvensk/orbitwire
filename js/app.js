@@ -24,6 +24,7 @@ import { createStoryFilter } from "./story-filter.js";
 import { initInstall } from "./install.js";
 import { initMotion } from "./motion.js";
 import { markNewStories } from "./seen.js";
+import { withContributed } from "./contributed.js";
 import { initMarketHelp, setSymbolHelp, renderGlossary } from "./market-help.js";
 
 const $ = (id) => document.getElementById(id);
@@ -38,9 +39,11 @@ globeFirstOnPhones($("news-briefing"), document.querySelector("#panel-news .maps
 
 // Loads everything at the same time instead of one after another.
 async function loadAll() {
-  const [settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex] = await Promise.all([
+  const [settings, liveNews, contributed, markets, aiDay, picksLog, archiveIndex, conflictIndex] = await Promise.all([
     loadJSON("settings.json"),
     loadOptional("data/news.json", { stories: [] }),
+    // Stories added through the inbox (see js/contributed.js).
+    loadOptional("data/contributed/stories.json", { stories: [] }),
     loadOptional("data/markets.json", { stocks: [] }),
     // Written by the AI pass. A fresh fork won't have these yet.
     loadOptional("data/ai/today.json", null),
@@ -48,6 +51,7 @@ async function loadAll() {
     loadOptional("data/archive/index.json", { days: [], weekly_reports: [] }),
     loadOptional("data/conflicts/index.json", { conflicts: [] }),
   ]);
+  const news = withContributed(liveNews, contributed, settings);
   return { settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex };
 }
 
