@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:20:29Z",
+  "updated_at": "2026-12-17T19:22:02Z",
   "weather": [
     {
       "name": "Loveland",
@@ -7,15 +7,15 @@
       "lon": -105.075,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/62,92/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.3978&lon=-105.0750",
-      "forecast_updated_at": "2026-12-17T13:31:07+00:00",
+      "forecast_updated_at": "2026-12-17T19:22:03+00:00",
       "periods": [
         {
-          "name": "Today",
+          "name": "This Afternoon",
           "is_day": true,
           "temp": 49,
           "unit": "F",
           "short": "Mostly Sunny",
-          "wind": "2 to 12 mph NNW",
+          "wind": "3 to 13 mph N",
           "rain_chance": 1
         },
         {
@@ -24,7 +24,7 @@
           "temp": 19,
           "unit": "F",
           "short": "Mostly Clear",
-          "wind": "3 to 12 mph WNW",
+          "wind": "5 to 13 mph WNW",
           "rain_chance": 1
         },
         {
@@ -33,13 +33,13 @@
           "temp": 45,
           "unit": "F",
           "short": "Sunny",
-          "wind": "5 mph SSW",
+          "wind": "5 mph S",
           "rain_chance": 0
         },
         {
           "name": "Friday Night",
           "is_day": false,
-          "temp": 29,
+          "temp": 31,
           "unit": "F",
           "short": "Partly Cloudy",
           "wind": "3 mph W",
@@ -54,7 +54,7 @@
       "lon": -105.0844,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,100/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.5853&lon=-105.0844",
-      "forecast_updated_at": "2026-12-17T19:00:05+00:00",
+      "forecast_updated_at": "2026-12-17T19:22:03+00:00",
       "periods": [
         {
           "name": "This Afternoon",
@@ -101,7 +101,7 @@
       "lon": -104.9903,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,62/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=39.7392&lon=-104.9903",
-      "forecast_updated_at": "2026-12-17T13:47:50+00:00",
+      "forecast_updated_at": "2026-12-17T13:35:44+00:00",
       "periods": [
         {
           "name": "Today",
