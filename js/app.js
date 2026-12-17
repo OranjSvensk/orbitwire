@@ -20,11 +20,13 @@ import { watchForUpdates } from "./refresh.js";
 import { renderConflicts, conflictPins } from "./conflicts.js";
 import { globeFirstOnPhones } from "./phone-layout.js";
 import { createStoryFilter } from "./story-filter.js";
+import { initInstall } from "./install.js";
 
 const $ = (id) => document.getElementById(id);
 
 initTheme($("theme-toggle"));
 const tabs = initTabs();
+initInstall({ installButton: $("install-button"), updated: $("updated") });
 globeFirstOnPhones($("news-briefing"), document.querySelector("#panel-news .maps"));
 
 // Loads everything at the same time instead of one after another.

@@ -6,6 +6,11 @@
   <title>Orbitwire</title>
   <meta name="description" content="Daily news and markets on one interactive page.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Orbitwire">
   <meta name="theme-color" content="#171717">
   <!-- Pick the saved theme before the page paints, so it never flashes the wrong colors. -->
   <script>
@@ -37,6 +42,7 @@
     </div>
     <div class="header-tools">
       <p class="updated" id="updated" aria-live="polite"></p>
+      <button class="install-button" id="install-button" type="button" hidden>Install</button>
       <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
         <span class="theme-toggle-icon" aria-hidden="true"></span>
         <span class="theme-toggle-label">Dark mode</span>

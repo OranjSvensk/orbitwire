@@ -109,6 +109,27 @@ button { font: inherit; color: inherit; }
 .header-tools { display: flex; align-items: center; gap: 12px; }
 .updated { margin: 0; font-size: 0.8rem; color: var(--text-muted); text-align: right; }
 
+/* "Offline" in front of the update time when there's no connection. */
+.updated.is-offline::before {
+  content: "Offline · ";
+  color: var(--accent-text);
+  font-weight: 600;
+}
+
+/* Shows when the browser offers to install the site as an app. */
+.install-button {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--carbon);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.install-button[hidden] { display: none; }
+
 .theme-toggle {
   display: inline-flex;
   align-items: center;

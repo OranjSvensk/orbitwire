@@ -69,6 +69,12 @@ Finnhub's free plan has no quotes for indexes like the S&P 500 itself, so the li
 
 The empty `.nojekyll` file tells GitHub Pages to serve the files as they are, without running them through Jekyll.
 
+## Install it as an app
+
+Orbitwire can sit on your home screen and open full screen like an app. On Android in Chrome, tap **Install** at the top of the page (or the menu, then **Add to Home screen**). On an iPhone in Safari, tap **Share**, then **Add to Home Screen**.
+
+Once you've opened it, it also works with no connection: you see the last news and prices you loaded, with "Offline" next to the update time.
+
 ## Live updates
 
 The workflow in `.github/workflows/live-update.yml` runs `scripts/update_live.py` at minutes 7 and 37 of every hour. The script:
@@ -154,6 +160,9 @@ js/charts.js        the charts, all drawn as they scroll into view
 js/dom.js           small helpers for building HTML and SVG safely
 js/format.js        dates, prices and percentages
 js/data.js          loading the JSON files
+js/install.js       installing as an app, the offline note and the service worker
+sw.js               service worker: saves what you load so the site opens offline
+manifest.webmanifest   the app's name, colors and icons (assets/icons/)
 settings.json       your region, places, news feeds and ticker symbols
 assets/land-dots.json    where land is, as a dot pattern for the globe
 assets/vendor/three/     three.js, kept in the repo so there's no build step

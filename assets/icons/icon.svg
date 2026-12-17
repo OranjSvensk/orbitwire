@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- The app icon: the favicon's planet and orbit on a full square, kept
+       inside the middle of the tile so phones can crop it to any shape. -->
+  <rect width="32" height="32" fill="#171717"/>
+  <g transform="translate(16 16) scale(0.74) translate(-16 -16)">
+    <circle cx="16" cy="16" r="6.5" fill="#F5F5F5"/>
+    <ellipse cx="16" cy="16" rx="12.5" ry="5.5" fill="none" stroke="#F58220" stroke-width="2.2" transform="rotate(-25 16 16)"/>
+    <circle cx="27.2" cy="10.8" r="2.4" fill="#F58220"/>
+  </g>
+</svg>
