@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:04:21Z",
+  "updated_at": "2026-12-17T17:05:12Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -804,7 +804,7 @@
     {
       "id": "rss-2e4e500de1ab",
       "category": "americas",
-      "title": "Mark Carney fined $100 for failing to disclose friendship with Telesat CEO",
+      "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
       "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The…",
       "details": null,
       "location": {
@@ -954,21 +954,6 @@
       ]
     },
     {
-      "id": "rss-6604695a64a4",
-      "category": "sports",
-      "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for 49ers vs. Chargers, Thursday Night Football picks",
-      "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Thursday's top games",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T16:43:44Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-49ers-vs-chargers-thursday-night-football-picks/"
-        }
-      ]
-    },
-    {
       "id": "rss-98239edd46a2",
       "category": "sports",
       "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 15 from proven model",
@@ -999,17 +984,32 @@
       ]
     },
     {
-      "id": "rss-d310bfe93f9e",
+      "id": "rss-a5f5e185788b",
       "category": "sports",
-      "title": "2026 NBA betting promos: Get almost $4,000 in bonuses for top online betting apps, sportsbooks, December 17",
-      "summary": "Top NBA betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+      "title": "World Darts Championship schedule and results",
+      "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T16:29:35Z",
+      "published_at": "2026-12-17T16:29:31Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/2026-nba-betting-promos-get-almost-4000-in-bonuses-for-top-online-betting-apps-sportsbooks-december-17/"
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-a8d11ac38558",
+      "category": "sports",
+      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
+      "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T16:29:22Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
