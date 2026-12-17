@@ -38,7 +38,7 @@ The live layer makes each story's `id` from its link (`rss-` and 12 letters and 
 | `updated_at` | time | live layer | |
 | `ai_updated_at` | time or `null` | AI pass | |
 | `summary` | text | AI pass | |
-| `stocks` | list | both | See below. Only symbols on the watchlist are shown. |
+| `stocks` | list | both | See below. Only symbols in `markets.ticker` are shown. |
 | `worth_a_closer_look` | list of `{ symbol, date, reason }` | AI pass | Today's picks. |
 
 Each stock:
@@ -49,6 +49,7 @@ Each stock:
 | `name` | text | live layer | |
 | `price`, `change`, `change_pct` | number | live layer | `change_pct` is a percent, so `1.27` means 1.27%. |
 | `history` | list of numbers | live layer | Oldest first. Drawn as the mini chart. Starts at the previous close, then grows by one price each time the quote changes, up to `markets.history_points` in `settings.json`. |
+| `history_at` | list of times or `null`s | live layer | Same length as `history`: when each price was taken. The previous close, and prices saved before this field existed, are `null`. The big chart uses it to show times. |
 | `quote_at` | time | live layer | When Finnhub last priced the stock. A new price is only added to `history` when this changes. |
 | `why_it_moved` | text or `null` | AI pass | |
 | `past_mentions` | list of `{ date, note }` | AI pass | |

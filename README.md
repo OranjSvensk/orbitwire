@@ -2,8 +2,8 @@
 
 Orbitwire is a daily news and markets page you can make your own. One page, two tabs:
 
-- **News**: a spinnable globe with a pin for every story, a local map for your area, and story cards you can open to read more and see the sources.
-- **Markets**: cards for the stocks on your watchlist with mini charts that draw themselves as you scroll, a short note on why each one moved, a daily "Worth a closer look" list, and a tracker that follows those picks over time.
+- **News**: a 3D globe you can spin with a pin for every story, a local map for your area, and story cards you can open to read more and see the sources.
+- **Markets**: a scrolling ticker of major market symbols, a big chart you can drag across to read prices, today's moves, and cards with mini charts that draw themselves as you scroll. Cards link to headlines that mention the company, and a daily "Worth a closer look" list and tracker follow picks over time.
 
 It's a plain static site: HTML, CSS and JavaScript with no build step and no framework. The page reads a few JSON files in this repo, so anything that can write those files (a script, a GitHub Action, an AI assistant) can keep it up to date.
 
@@ -13,8 +13,9 @@ It's a plain static site: HTML, CSS and JavaScript with no build step and no fra
 
 - **Page**: done. Both tabs, the settings file and the data files.
 - **Live layer**: done. A GitHub Action refreshes headlines from RSS feeds and stock prices from Finnhub about every 30 minutes. No AI needed. See [Live updates](#live-updates).
+- **Globe, charts and ticker**: done. A WebGL globe (three.js) with story pins, charts that draw as you scroll, and a market ticker.
 - **Next, the AI pass**: a daily run that adds summaries, "why it moved" notes and the "Worth a closer look" picks.
-- **Later**: a real 3D globe with land and textures, a daily archive and a Saturday weekly report.
+- **Later**: a daily archive and a Saturday weekly report.
 
 ## Run it on your computer
 
@@ -37,10 +38,26 @@ Then open http://localhost:8000 in your browser.
    - `region`: the name of your area and the point the globe starts on.
    - `local_places`: the towns for your local map, with latitude and longitude.
    - `news.categories`: the sections your stories are grouped into, in order, and the news feeds for each one (see below).
-   - `markets.watchlist`: the stock symbols you want cards for.
+   - `markets.ticker`: the symbols in the ticker, the big chart and the cards (see below).
    - `site.timezone`: your time zone, like `America/Denver` or `Europe/London`.
 3. Turn on GitHub Pages (below).
 4. Set up live updates (below). Until the first update runs, the files in `data/` hold sample data marked `"sample": true`. Their shapes are described in [docs/data-format.md](docs/data-format.md).
+
+### Pick your ticker symbols
+
+`markets.ticker` lists every symbol the page shows, in order:
+
+```json
+{ "symbol": "NVDA", "name": "NVIDIA", "group": "Big companies", "news_words": ["Nvidia", "NVIDIA"] }
+```
+
+- `symbol`: the ticker symbol Finnhub uses.
+- `name`: the full name shown on the card.
+- `group`: the heading the card sits under on the Markets tab.
+- `about`: optional, a short line saying what the symbol tracks. Handy for funds, like `"Tracks the S&P 500"`.
+- `news_words`: optional, words that mark a headline as being about this company. Matching headlines get an "In the news" link on the card. Only sections listed in `markets.news_categories` are checked.
+
+Finnhub's free plan has no quotes for indexes like the S&P 500 itself, so the list uses funds that track them (SPY, QQQ, DIA, IWM). The free plan allows about 60 calls a minute and the live layer makes one call per symbol, a second apart, so keep the list under about 50.
 
 ## Put it online with GitHub Pages
 
@@ -56,7 +73,7 @@ The empty `.nojekyll` file tells GitHub Pages to serve the files as they are, wi
 The workflow in `.github/workflows/live-update.yml` runs `scripts/update_live.py` at minutes 7 and 37 of every hour. The script:
 
 1. Reads every news feed in `settings.json`, keeps the newest few stories in each section, drops repeats, and gives each story a pin on the globe when its headline names a place it knows (`scripts/places.json`).
-2. Gets the latest price for each stock on your watchlist from [Finnhub](https://finnhub.io). Finnhub's free plan has no past prices, so each run adds its price to the stock's stored history, and the mini chart grows from there. Nothing is added while the market is closed.
+2. Gets the latest price for each symbol in `markets.ticker` from [Finnhub](https://finnhub.io). Finnhub's free plan has no past prices, so each run adds its price to the stock's stored history, and the mini chart grows from there. Nothing is added while the market is closed.
 3. Commits the files in `data/` to `main`, but only when something in them changed.
 
 It uses only Python's standard library, so there's nothing to install. GitHub sometimes runs scheduled jobs late when it's busy, so expect "about every 30 minutes", not exactly.
@@ -119,20 +136,32 @@ js/app.js           starting point: loads the data and builds both tabs
 js/tabs.js          News / Markets tabs (keyboard friendly, remembers the tab in the URL)
 js/theme.js         dark mode switch, saved between visits
 js/news.js          story cards and map pins
-js/globe.js         the globe (a light SVG stand-in for the 3D globe to come)
+js/globe.js         the globe: picks the 3D one or the flat fallback, pins and place list
+js/globe-3d.js      the 3D globe drawn with three.js (WebGL)
+js/land.js          reads the land dots the globe draws
+js/ticker.js        the scrolling market ticker
 js/local-map.js     the local map beside the globe
-js/markets.js       stock cards, picks and the picks tracker
-js/charts.js        mini charts that draw on scroll
+js/markets.js       Markets tab: big chart, today's moves, cards, picks and tracker
+js/charts.js        the charts, all drawn as they scroll into view
 js/dom.js           small helpers for building HTML and SVG safely
 js/format.js        dates, prices and percentages
 js/data.js          loading the JSON files
-settings.json       your region, places, news feeds and watchlist
+settings.json       your region, places, news feeds and ticker symbols
+assets/land-dots.json    where land is, as a dot pattern for the globe
+assets/vendor/three/     three.js, kept in the repo so there's no build step
 data/               the data files the page reads
 docs/               notes on the data format
 scripts/update_live.py   the live layer: headlines and prices, no AI
 scripts/places.json      places the live layer can pin on the globe
+scripts/make-land-dots.mjs   rebuilds assets/land-dots.json from map data
 .github/workflows/live-update.yml   runs the live layer every 30 minutes
 ```
+
+## The globe
+
+The News tab draws a 3D globe with [three.js](https://threejs.org) when the browser supports WebGL. Drag sideways to spin it (a flick keeps it turning), and scroll up and down past it as usual. Tap a pin to open its story, or a place with several stories to pick one. Without WebGL, the page draws a flat SVG globe instead. Add `?globe=flat` to the address to see that version.
+
+three.js (MIT license) is copied into `assets/vendor/three/` so the site works without a build step or an outside CDN. The globe only loads it when WebGL is there.
 
 ## Colors
 
