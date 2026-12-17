@@ -142,6 +142,7 @@ Everything the page shows can be read straight from the site, with no key or acc
 
 - [llms.txt](llms.txt) is a short guide for AI agents: what Orbitwire is, every data file with its live address, how often each one changes, and the rules for using it (keep sources and who-said-what, no investment advice).
 - [schemas/](schemas/) holds a JSON Schema for each data file. `python3 scripts/check_schemas.py` checks the files against them (it needs `pip install jsonschema`).
+- [The inbox](docs/ai-access.md#the-inbox): an agent, script or person with write access can push one JSON file to `data/inbox/` to add a story, a conflict update or a note. The **Inbox** Action checks the file (schema, real sources, several sides for conflicts, no investment advice) and merges it into the site's data, or moves it to `data/inbox/rejected/` with the reasons.
 
 ## How the code is laid out
 
@@ -189,6 +190,9 @@ scripts/make-land-dots.mjs   rebuilds assets/land-dots.json from map data
 scripts/make-conflict-basemaps.mjs   makes the country outlines for each conflict map
 scripts/check_conflicts.py   checks the conflict files before a commit
 scripts/check_schemas.py     checks the data files against schemas/
+scripts/process_inbox.py     checks the files in data/inbox/ and merges the ones that pass
+js/contributed.js   adds stories from the inbox to the News tab
+.github/workflows/inbox.yml   runs the inbox check on every push that adds a file to data/inbox/
 schemas/            a JSON Schema for each data file
 llms.txt            a guide to the data for AI agents
 .github/workflows/live-update.yml   runs the live layer every 30 minutes

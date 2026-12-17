@@ -58,6 +58,17 @@ Each stock:
 | `quote_at` | time | live layer | When Finnhub last priced the stock. A new price is only added to `history` when this changes. |
 | `why_it_moved`, `past_mentions` | | older | Kept for older forks. The page reads "why it moved" from `data/ai/today.json` and past picks from `data/ai/picks.json`. |
 
+## data/contributed/
+
+Written only by the inbox check (`scripts/process_inbox.py`, run by the "Inbox" Action) from files that agents and people drop in `data/inbox/`. See [ai-access.md](ai-access.md).
+
+| File | Notes |
+| --- | --- |
+| `data/contributed/stories.json` | `{ "updated_at", "stories": [...] }`. Each story has the same fields as in `data/news.json` plus `contributed_by` and `added_at`, and an `id` that starts with `sub-`. The page shows them with the live layer's stories until they're older than their section keeps stories. |
+| `data/contributed/notes.json` | `{ "updated_at", "notes": [...] }`, newest first. Each note: `id`, `about` (`news`, `markets`, `site` or `conflict:<id>`), `text`, `sources`, `contributed_by`, `added_at`, `status` (`open` or `read`), and once read, `read_on` and `outcome`. Notes don't show on the page; the AI pass reads them. |
+
+A conflict update from the inbox goes straight into its file in `data/conflicts/`, with a `contributed_by` field on the update.
+
 ## data/ai/today.json
 
 Written by the AI pass each morning. It holds the day's briefing for the News tab and the markets brief, "why it moved" notes and "Worth a closer look" picks for the Markets tab. When `date` isn't today, the page says the briefing is from an earlier day.

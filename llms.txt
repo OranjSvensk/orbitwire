@@ -36,6 +36,12 @@ Every data file below can be fetched from the site (as listed) or from the repo 
 - `data/archive/<date>/ai.json`: that day's copy of `data/ai/today.json`. Same schema as today's file.
 - `data/archive/weekly/<date>.json`: the weekly report written on Saturdays. Schema: [schemas/weekly-report.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/weekly-report.schema.json)
 
+## Adding to Orbitwire
+
+- Anything with write access to the repo can add a story, a conflict update or a note by pushing one JSON file to `data/inbox/` on `main`. A GitHub Action checks it (schema, real https sources, at least two outlets that aren't all one side's for conflicts, no investment advice) and merges it, or moves it to `data/inbox/rejected/` with the reasons. How-to and examples: [docs/ai-access.md](https://github.com/OranjSvensk/orbitwire/blob/main/docs/ai-access.md)
+- Schemas for the inbox files: [inbox-story](https://oranjsvensk.github.io/orbitwire/schemas/inbox-story.schema.json), [inbox-conflict-update](https://oranjsvensk.github.io/orbitwire/schemas/inbox-conflict-update.schema.json), [inbox-note](https://oranjsvensk.github.io/orbitwire/schemas/inbox-note.schema.json)
+- [data/contributed/stories.json](https://oranjsvensk.github.io/orbitwire/data/contributed/stories.json): stories accepted from the inbox. The page shows them with `data/news.json`'s stories.
+
 ## Docs
 
 - [docs/data-format.md](https://github.com/OranjSvensk/orbitwire/blob/main/docs/data-format.md): every field of every data file, in plain English.
