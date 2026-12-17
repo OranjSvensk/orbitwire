@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-17T18:12:02Z",
+  "updated_at": "2026-12-17T19:08:13Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
+    {
+      "id": "rss-63a82dd23ab7",
+      "category": "local",
+      "title": "T-Mobile Donates $5,000 to Fort Collins Youth.",
+      "summary": "T-Mobile delivered $5,000 in furniture, arcade games and supplies to Boys & Girls Clubs of Larimer County during a Fort Collins holiday donation event. → Read the full story: T-Mobile Donates $5,000 to Fort Collins Youth.",
+      "details": null,
+      "location": {
+        "name": "Fort Collins",
+        "lat": 40.5853,
+        "lon": -105.0844
+      },
+      "published_at": "2026-12-17T19:00:00Z",
+      "sources": [
+        {
+          "name": "North Forty News",
+          "url": "https://northfortynews.com/category/life-in-noco/t-mobile-donates-5000-to-fort-collins-youth/"
+        }
+      ]
+    },
     {
       "id": "rss-e30e82c02912",
       "category": "local",
@@ -95,25 +114,6 @@
         {
           "name": "North Forty News",
           "url": "https://northfortynews.com/category/news/three-apprehended-in-suspected-weld-county-copper-theft/"
-        }
-      ]
-    },
-    {
-      "id": "rss-c700384ffd5e",
-      "category": "local",
-      "title": "Fabricated Crime Report Triggers Massive Loveland Police Response",
-      "summary": "Loveland police deployed officers, detectives, K9 units and drones before discovering a reported criminal incident was fabricated. → Read the full story: Fabricated Crime Report Triggers Massive Loveland Police Response",
-      "details": null,
-      "location": {
-        "name": "Loveland",
-        "lat": 40.3978,
-        "lon": -105.075
-      },
-      "published_at": "2026-12-17T02:19:54Z",
-      "sources": [
-        {
-          "name": "North Forty News",
-          "url": "https://northfortynews.com/category/news/fabricated-crime-report-triggers-massive-loveland-police-response/"
         }
       ]
     },
@@ -232,6 +232,44 @@
       ]
     },
     {
+      "id": "rss-e1f5825e3ad0",
+      "category": "us",
+      "title": "Report says Learjet turned to avoid bad weather before fatal crash but flew into turbulence",
+      "summary": "The Learjet that crashed in Florida last month, killing nine people, had turned to avoid the worst of the weather in its original path, but its pilots didn't heed additional warnings about storms ahead and flew into severe turbulence and icy conditions before plummeting from the…",
+      "details": null,
+      "location": {
+        "name": "Florida",
+        "lat": 27.6648,
+        "lon": -81.5158
+      },
+      "published_at": "2026-12-17T18:41:02Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/nation/report-says-learjet-turned-to-avoid-bad-weather-before-fatal-crash-but-flew-into-turbulence"
+        }
+      ]
+    },
+    {
+      "id": "rss-66cf33dffcf1",
+      "category": "us",
+      "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
+      "summary": "President Donald Trump's administration said Wednesday it was ending a temporary status that had protected nearly 1,800 nationals of Sudan from deportation and allowed them to work legally in the United States for nearly three decades.",
+      "details": null,
+      "location": {
+        "name": "Sudan",
+        "lat": 12.86,
+        "lon": 30.22
+      },
+      "published_at": "2026-12-17T18:17:44Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals"
+        }
+      ]
+    },
+    {
       "id": "rss-3183020ab5b1",
       "category": "us",
       "title": "EU fines TikTok $2 billion as regulators target features that keep users scrolling",
@@ -308,40 +346,21 @@
       ]
     },
     {
-      "id": "rss-195750bfc477",
-      "category": "us",
-      "title": "House votes overwhelmingly to override Trump's Epstein transparency bill veto. Senate comes next",
-      "summary": "The override came with remarkable speed as Democrats and Republicans united against Trump less than 12 hours after his veto message was received.",
+      "id": "rss-9deaec77fb9a",
+      "category": "europe",
+      "title": "The Guardian view on the final demise of the Paris Métro ticket: a thin strip of slimline chic that will be missed | Editorial",
+      "summary": "The phasing out of a functional object that evoked a city is a melancholy moment. Paperless ticketing may be convenient, but it lacks romance “I’m the ticket-puncher at Lilas [station],” explains an imagined Paris Métro employee in a 1950s Serge Gainsbourg song . “I make holes…",
       "details": null,
       "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
+        "name": "France",
+        "lat": 46.23,
+        "lon": 2.21
       },
-      "published_at": "2026-12-17T16:13:05Z",
+      "published_at": "2026-12-17T18:42:39Z",
       "sources": [
         {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next"
-        }
-      ]
-    },
-    {
-      "id": "rss-92faf9e71e8c",
-      "category": "us",
-      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-      "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
-      "details": null,
-      "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
-      },
-      "published_at": "2026-12-17T16:00:00Z",
-      "sources": [
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-the-final-demise-of-the-paris-metro-ticket-a-thin-strip-of-slimline-chic-that-will-be-missed"
         }
       ]
     },
@@ -356,7 +375,7 @@
         "lat": 54.0,
         "lon": -2.0
       },
-      "published_at": "2026-12-17T18:00:13Z",
+      "published_at": "2026-12-17T18:33:36Z",
       "sources": [
         {
           "name": "The Guardian",
@@ -437,25 +456,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict"
-        }
-      ]
-    },
-    {
-      "id": "rss-c10984618c59",
-      "category": "europe",
-      "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-      "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-      "details": null,
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.38,
-        "lon": 31.17
-      },
-      "published_at": "2026-12-17T14:55:05Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -916,100 +916,160 @@
       ]
     },
     {
-      "id": "rss-959d03a7f744",
+      "id": "rss-aa823b6afcd4",
       "category": "sports",
-      "title": "Kings landing spots: Best fits as Sacramento reportedly takes calls on Domantas Sabonis, Zach LaVine, more",
-      "summary": "The Sacramento Kings have been open for business since Scott Perry took over as general manager in 2025",
+      "title": "Pick Six: Full NFL Week 15 picks, plus playoff clinch scenarios and 49ers-Chargers predictions for TNF",
+      "summary": "Here's everything you need to know about the NFL for Dec. 17",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T18:06:33Z",
+      "published_at": "2026-12-17T18:38:01Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nba/news/kings-landing-spots-best-fits-domantas-sabonis-zach-lavine-more/"
+          "url": "https://www.cbssports.com/nfl/news/pick-six-full-nfl-week-15-picks-playoff-clinch-scenarios-49ers-chargers-predictions-tnf/"
         }
       ]
     },
     {
-      "id": "rss-73a13742fe03",
+      "id": "rss-18aff0d93628",
       "category": "sports",
-      "title": "USWNT names roster for January camp, friendly vs. Panama: Trinity Rodman back in fold after injury",
-      "summary": "Emma Hayes has named a roster of 26 NWSL players for the unofficial international window",
+      "title": "All-in-one CBS Sports Classic preview: Keys, X-Factors, early grades for Kansas-Ohio State, Kentucky-UNC",
+      "summary": "A blue blood showdown between surging Kentucky and North Carolina headlines Saturday's CBS Sports Classic, featuring an appetizer of potential No. 1 pick Tyran Stokes and Kansas vs. Ohio State.",
       "details": null,
       "location": {
-        "name": "Panama",
-        "lat": 8.54,
-        "lon": -80.78
+        "name": "North Carolina",
+        "lat": 35.76,
+        "lon": -79.02
       },
-      "published_at": "2026-12-17T18:05:57Z",
+      "published_at": "2026-12-17T18:35:54Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/soccer/news/uswnt-names-roster-for-january-camp-friendly-vs-panama-trinity-rodman-back-in-fold-after-injury/"
+          "url": "https://www.cbssports.com/college-basketball/news/cbs-sports-classic-preview-kansas-ohio-state-kentucky-north-carolina-tyran-stokes/"
         }
       ]
     },
     {
-      "id": "rss-f36c6db8ab36",
+      "id": "rss-6d4fae12d4d2",
       "category": "sports",
-      "title": "Week 15 NFL score predictions, best picks today: Expert reveals exact scores for each game",
-      "summary": "SportsLine expert Eric Cohen reveals his score predictions for every game on the Week 15 NFL schedule",
+      "title": "Luka Dončić's 'absurd' first quarter breaks Kobe Bryant's Lakers record, makes point guard history",
+      "summary": "Dončić outscored the Timberwolves by himself in the opening frame on Wednesday",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T17:44:07Z",
+      "published_at": "2026-12-17T18:34:23Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/nfl-score-predictions-picks-bets-today-week-15-2026/"
+          "url": "https://www.cbssports.com/nba/news/luka-doncic-first-quarter-lakers-record-kobe-bryant-timberwolves/"
         }
       ]
     },
     {
-      "id": "rss-1060557e0827",
+      "id": "rss-a2036bff4b54",
       "category": "sports",
-      "title": "College Basketball Rankings: Big man Matas Vokietaitis leads Texas to 12-0 mark, top spot in Top 25 & 1",
-      "summary": "The Longhorns are building quite the resume with a nation-best four Quad 1 victories, setting up a massive New Year's weekend showdown with Florida",
+      "title": "Is Polymarket Legal in California? December 2026 Status",
+      "summary": "Find out if Polymarket is legal in California, how it's regulated, and what you can trade there in 2026.",
       "details": null,
       "location": {
-        "name": "Texas",
-        "lat": 31.0,
-        "lon": -99.0
+        "name": "California",
+        "lat": 36.7783,
+        "lon": -119.4179
       },
-      "published_at": "2026-12-17T17:40:57Z",
+      "published_at": "2026-12-17T18:22:24Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-matas-vokietaitis-texas-12-0-top-25-1/"
+          "url": "https://www.cbssports.com/prediction/news/polymarket-california/"
         }
       ]
     },
     {
-      "id": "rss-7e36dc1bd6cb",
+      "id": "rss-e611bebdb282",
       "category": "sports",
-      "title": "Buccaneers' Bucky Irving says he's 'not a football player no more' in latest Instagram Live",
-      "summary": "The Buccaneers running back made his strongest statement yet about his NFL future during an Instagram Live on Thursday",
+      "title": "MLB CBA negotiations timeline: Where everything stands as the lockout drags on",
+      "summary": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T17:38:47Z",
+      "published_at": "2026-12-17T18:19:25Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/buccaneers-bucky-irving-retirement-news-instagram-live-2026/"
+          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
         }
       ]
     },
     {
-      "id": "rss-092f65059846",
+      "id": "rss-646248772c67",
       "category": "sports",
-      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
-      "summary": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "title": "MLB, MLBPA meet again for CBA negotiations, but no movement on salary cap",
+      "summary": "This was the second meeting of the lockout and likely final one of the year for the two sides",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T17:35:39Z",
+      "published_at": "2026-12-17T18:17:33Z",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss"
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-salary-cap-transactions-sports-betting/"
+        }
+      ]
+    },
+    {
+      "id": "rss-cf8ebc7ab4f8",
+      "category": "world-finance",
+      "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+      "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T19:03:33Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-8df39a17b77d",
+      "category": "world-finance",
+      "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+      "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T18:51:56Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-14b12ad40f48",
+      "category": "world-finance",
+      "title": "Christmas joy for Poundland workers after jobs are saved",
+      "summary": "Some Poundland staff in Paisley gave their reactions after finding out the retailer has been saved.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T18:35:47Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/ckjwjjyy3v8yo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-24e2662b400b",
+      "category": "world-finance",
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T18:13:56Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
         }
       ]
     },
@@ -1044,66 +1104,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-3fd80df1bac6",
-      "category": "world-finance",
-      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-      "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T18:01:52Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-cf8ebc7ab4f8",
-      "category": "world-finance",
-      "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
-      "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T17:40:41Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-24e2662b400b",
-      "category": "world-finance",
-      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-      "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T17:15:05Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-5a920970822d",
-      "category": "world-finance",
-      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-      "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T17:08:07Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
         }
       ]
     }

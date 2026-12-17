@@ -1,0 +1,2395 @@
+{
+  "updated_at": "2026-12-17T19:08:14Z",
+  "timezone": "America/Denver",
+  "days": [
+    {
+      "date": "2026-12-17",
+      "stories": [
+        {
+          "id": "rss-63a82dd23ab7",
+          "category": "local",
+          "title": "T-Mobile Donates $5,000 to Fort Collins Youth.",
+          "place": "Fort Collins",
+          "lat": 40.5853,
+          "lon": -105.0844,
+          "published_at": "2026-12-17T19:00:00Z",
+          "url": "https://northfortynews.com/category/life-in-noco/t-mobile-donates-5000-to-fort-collins-youth/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-9deaec77fb9a",
+          "category": "europe",
+          "title": "The Guardian view on the final demise of the Paris Métro ticket: a thin strip of slimline chic that will be missed | Editorial",
+          "place": "France",
+          "lat": 46.23,
+          "lon": 2.21,
+          "published_at": "2026-12-17T18:42:39Z",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-the-final-demise-of-the-paris-metro-ticket-a-thin-strip-of-slimline-chic-that-will-be-missed",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-e1f5825e3ad0",
+          "category": "us",
+          "title": "Report says Learjet turned to avoid bad weather before fatal crash but flew into turbulence",
+          "place": "Florida",
+          "lat": 27.6648,
+          "lon": -81.5158,
+          "published_at": "2026-12-17T18:41:02Z",
+          "url": "https://www.pbs.org/newshour/nation/report-says-learjet-turned-to-avoid-bad-weather-before-fatal-crash-but-flew-into-turbulence",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-18aff0d93628",
+          "category": "sports",
+          "title": "All-in-one CBS Sports Classic preview: Keys, X-Factors, early grades for Kansas-Ohio State, Kentucky-UNC",
+          "place": "North Carolina",
+          "lat": 35.76,
+          "lon": -79.02,
+          "published_at": "2026-12-17T18:35:54Z",
+          "url": "https://www.cbssports.com/college-basketball/news/cbs-sports-classic-preview-kansas-ohio-state-kentucky-north-carolina-tyran-stokes/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-ff9b599f1e3a",
+          "category": "europe",
+          "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-17T18:33:36Z",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-a2036bff4b54",
+          "category": "sports",
+          "title": "Is Polymarket Legal in California? December 2026 Status",
+          "place": "California",
+          "lat": 36.7783,
+          "lon": -119.4179,
+          "published_at": "2026-12-17T18:22:24Z",
+          "url": "https://www.cbssports.com/prediction/news/polymarket-california/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-66cf33dffcf1",
+          "category": "us",
+          "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
+          "place": "Sudan",
+          "lat": 12.86,
+          "lon": 30.22,
+          "published_at": "2026-12-17T18:17:44Z",
+          "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-b4351c79bb1b",
+          "category": "sports",
+          "title": "Five breakout players stepping up early in the 2026-27 NCAA women's basketball season",
+          "place": "Michigan",
+          "lat": 44.31,
+          "lon": -85.6,
+          "published_at": "2026-12-17T18:15:14Z",
+          "url": "https://www.cbssports.com/womens-college-basketball/news/five-breakout-players-2026-27-ncaa-womens-basketball-season/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-73a13742fe03",
+          "category": "sports",
+          "title": "USWNT names roster for January camp, friendly vs. Panama: Trinity Rodman back in fold after injury",
+          "place": "Panama",
+          "lat": 8.54,
+          "lon": -80.78,
+          "published_at": "2026-12-17T18:05:57Z",
+          "url": "https://www.cbssports.com/soccer/news/uswnt-names-roster-for-january-camp-friendly-vs-panama-trinity-rodman-back-in-fold-after-injury/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-f21be80d1aeb",
+          "category": "world-finance",
+          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-17T18:03:06Z",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+          "source": "CNBC"
+        },
+        {
+          "id": "rss-c900f571d1f0",
+          "category": "americas",
+          "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+          "place": "New York",
+          "lat": 40.7128,
+          "lon": -74.006,
+          "published_at": "2026-12-17T17:52:54Z",
+          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-520f6c06212c",
+          "category": "africa",
+          "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+          "place": "Nigeria",
+          "lat": 9.08,
+          "lon": 8.68,
+          "published_at": "2026-12-17T17:46:04Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-1060557e0827",
+          "category": "sports",
+          "title": "College Basketball Rankings: Big man Matas Vokietaitis leads Texas to 12-0 mark, top spot in Top 25 & 1",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-17T17:40:57Z",
+          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-matas-vokietaitis-texas-12-0-top-25-1/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-3183020ab5b1",
+          "category": "us",
+          "title": "EU fines TikTok $2 billion as regulators target features that keep users scrolling",
+          "place": "EU",
+          "lat": 50.8503,
+          "lon": 4.3517,
+          "published_at": "2026-12-17T17:39:38Z",
+          "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-9419c2e51cd7",
+          "category": "us",
+          "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+          "place": "Philippines",
+          "lat": 12.88,
+          "lon": 121.77,
+          "published_at": "2026-12-17T17:32:13Z",
+          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-4b089ac37998",
+          "category": "sports",
+          "title": "Aaron Gordon's Nuggets tenure should be remembered as one of the all-time great player transformations",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-17T17:30:42Z",
+          "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-all-time-great-player-transformations-nikola-jokic/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-75dc107713c7",
+          "category": "us",
+          "title": "AP source: Trump fires Tammy Bruce as his deputy UN ambassador following turmoil",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-17T17:19:43Z",
+          "url": "https://www.pbs.org/newshour/politics/ap-source-trump-fires-tammy-bruce-as-his-deputy-un-ambassador-following-turmoil",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-e30e82c02912",
+          "category": "local",
+          "title": "Northern Colorado Fire Crews More Than Double Prescribed Burn Acreage",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-17T17:00:00Z",
+          "url": "https://northfortynews.com/category/news/northern-colorado-fire-crews-more-than-double-prescribed-burn-acreage/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-2e4e500de1ab",
+          "category": "americas",
+          "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
+          "place": "Canada",
+          "lat": 56.13,
+          "lon": -106.35,
+          "published_at": "2026-12-17T16:38:44Z",
+          "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-1c3f7530ff29",
+          "category": "africa",
+          "title": "Five countries first to receive cash from UN loss and damage climate fund",
+          "place": "Armenia",
+          "lat": 40.07,
+          "lon": 45.04,
+          "published_at": "2026-12-17T16:38:34Z",
+          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-a8ed5e5a3b3a",
+          "category": "us",
+          "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-17T16:34:58Z",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
+          "source": "NPR"
+        },
+        {
+          "id": "rss-16dc57122493",
+          "category": "world-finance",
+          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-17T16:30:26Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-21bed021720d",
+          "category": "europe",
+          "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
+          "place": "Europe",
+          "lat": 50.1,
+          "lon": 9.7,
+          "published_at": "2026-12-17T16:09:50Z",
+          "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-fc4f47b112e1",
+          "category": "world-finance",
+          "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+          "place": "Iran",
+          "lat": 32.43,
+          "lon": 53.69,
+          "published_at": "2026-12-17T16:04:38Z",
+          "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+          "source": "CNBC"
+        },
+        {
+          "id": "rss-e4daf7d33d47",
+          "category": "middle-east",
+          "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-17T15:55:52Z",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-5e5f07106023",
+          "category": "europe",
+          "title": "Sicily to offer €500 a month to stop young people leaving",
+          "place": "Italy",
+          "lat": 41.87,
+          "lon": 12.57,
+          "published_at": "2026-12-17T15:54:00Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-4811e94dd90c",
+          "category": "europe",
+          "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
+          "place": "France",
+          "lat": 46.23,
+          "lon": 2.21,
+          "published_at": "2026-12-17T15:49:29Z",
+          "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-22640d9f4877",
+          "category": "africa",
+          "title": "South Africa's Nortje derails England's solid start",
+          "place": "South Africa",
+          "lat": -30.56,
+          "lon": 22.94,
+          "published_at": "2026-12-17T15:43:03Z",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-2c22103ac2bc",
+          "category": "europe",
+          "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
+          "place": "Spain",
+          "lat": 40.46,
+          "lon": -3.75,
+          "published_at": "2026-12-17T15:12:49Z",
+          "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-49687c54f018",
+          "category": "world-finance",
+          "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-17T15:09:51Z",
+          "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+          "source": "CNBC"
+        },
+        {
+          "id": "rss-3205ee512036",
+          "category": "asia-pacific",
+          "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
+          "place": "Philippines",
+          "lat": 12.88,
+          "lon": 121.77,
+          "published_at": "2026-12-17T15:09:39Z",
+          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-e3f8835c42fd",
+          "category": "local",
+          "title": "Xcimer, PRPA explore developing commercial laser-fusion power plant",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-17T15:09:31Z",
+          "url": "https://bizwest.com/2026/12/17/xcimer-prpa-explore-developing-commercial-laser-fusion-power-plant/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-db886d19af4c",
+          "category": "local",
+          "title": "New FAA approvals expand Gogo Galileo access for business aircraft",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-17T15:03:58Z",
+          "url": "https://bizwest.com/2026/12/17/new-faa-approvals-expand-gogo-galileo-access-for-business-aircraft/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-c049193f9f9f",
+          "category": "metro",
+          "title": "What to do in Colorado this week: RL Grime and Ullr Fest in Breckenridge",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-17T15:00:00Z",
+          "url": "https://coloradosun.com/2026/12/17/whats-happening-in-colorado-rockstar-energy-open-ullr-fest/",
+          "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-a1d6e153b658",
+          "category": "local",
+          "title": "Boulder sends nearly $7 million to area nonprofits",
+          "place": "Boulder",
+          "lat": 40.015,
+          "lon": -105.2705,
+          "published_at": "2026-12-17T14:57:01Z",
+          "url": "https://bizwest.com/2026/12/17/boulder-sends-nearly-7-million-to-area-nonprofits/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-1e365f0e81ad",
+          "category": "local",
+          "title": "Three Apprehended in Suspected Weld County Copper Theft",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-17T14:50:15Z",
+          "url": "https://northfortynews.com/category/news/three-apprehended-in-suspected-weld-county-copper-theft/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-fab2d4342ea6",
+          "category": "middle-east",
+          "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
+          "place": "Djibouti",
+          "lat": 11.83,
+          "lon": 42.59,
+          "published_at": "2026-12-17T14:42:20Z",
+          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-d98c24c54f1e",
+          "category": "world-finance",
+          "title": "New York City Council votes on delivery bill Amazon has fought for months",
+          "place": "New York",
+          "lat": 40.7128,
+          "lon": -74.006,
+          "published_at": "2026-12-17T14:39:23Z",
+          "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+          "source": "CNBC"
+        },
+        {
+          "id": "rss-175fcf022cbb",
+          "category": "world-finance",
+          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-17T14:04:59Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-c28741b0ea79",
+          "category": "asia-pacific",
+          "title": "Philippines' Sara Duterte has been impeached - what happens next?",
+          "place": "Philippines",
+          "lat": 12.88,
+          "lon": 121.77,
+          "published_at": "2026-12-17T12:42:13Z",
+          "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-8265865313ca",
+          "category": "asia-pacific",
+          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "place": "Philippines",
+          "lat": 12.88,
+          "lon": 121.77,
+          "published_at": "2026-12-17T11:20:14Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-58e85d864b4a",
+          "category": "metro",
+          "title": "Colorado regulators reluctantly extend life of coal-fired power plant in Pueblo",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-17T11:19:00Z",
+          "url": "https://coloradosun.com/2026/12/17/comanche-2-pueblo-data-center-demands-xcel-energy/",
+          "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-6927c212c4cf",
+          "category": "middle-east",
+          "title": "The west wants to believe Israel’s new prime minister is a moderate. Tell that to the Palestinians | Owen Jones",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-17T11:13:54Z",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/gadi-eisenkot-israel-moderate-western-complicity",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-f647106ed2d2",
+          "category": "metro",
+          "title": "This Denver landlord is betting that dirt cheap rent is the answer to filling empty downtown office buildings",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-17T11:05:00Z",
+          "url": "https://denverite.com/2026/12/17/downtown-office-buildings-malman-real-estate/",
+          "source": "Denverite"
+        },
+        {
+          "id": "rss-a1155fbb9fd5",
+          "category": "americas",
+          "title": "She had already decided to die. Then she fell in love",
+          "place": "Canada",
+          "lat": 56.13,
+          "lon": -106.35,
+          "published_at": "2026-12-17T11:00:40Z",
+          "url": "https://www.theguardian.com/society/2026/dec/17/medical-assistance-dying-love-story",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-c7baabd21432",
+          "category": "americas",
+          "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
+          "place": "Latin America",
+          "lat": -8.0,
+          "lon": -60.0,
+          "published_at": "2026-12-17T11:00:40Z",
+          "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-fce12e846e6b",
+          "category": "metro",
+          "title": "Colorado’s water conservation efforts aren’t doing enough, report shows",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-17T11:00:00Z",
+          "url": "https://coloradosun.com/2026/12/17/colorado-water-conservation-policy-romer-institute-report/",
+          "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-fe590b1dd5b6",
+          "category": "metro",
+          "title": "Nederland slashes budget, borrowing from water, sewer, community funds to cover Eldora acquisition debt",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-17T11:00:00Z",
+          "url": "https://coloradosun.com/2026/12/17/nederland-slashes-town-budget-to-cover-eldora-acquisition-debt/",
+          "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-131ea2b8a7be",
+          "category": "metro",
+          "title": "Here’s a list of Denver’s biggest concerts of 2027",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-17T11:00:00Z",
+          "url": "https://denverite.com/2026/12/17/2027-denver-big-concerts-guide/",
+          "source": "Denverite"
+        },
+        {
+          "id": "rss-a13608dfee87",
+          "category": "africa",
+          "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
+          "place": "South Africa",
+          "lat": -30.56,
+          "lon": 22.94,
+          "published_at": "2026-12-17T10:55:00Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-286bd3afa925",
+          "category": "middle-east",
+          "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
+          "place": "Iraq",
+          "lat": 33.22,
+          "lon": 43.68,
+          "published_at": "2026-12-17T10:00:10Z",
+          "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-a0e6770ea85f",
+          "category": "africa",
+          "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+          "place": "Uganda",
+          "lat": 1.37,
+          "lon": 32.29,
+          "published_at": "2026-12-17T09:45:09Z",
+          "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-956570181df3",
+          "category": "asia-pacific",
+          "title": "New Zealand mayor to undergo conflict resolution training after threat to kill journalist",
+          "place": "New Zealand",
+          "lat": -40.9,
+          "lon": 174.89,
+          "published_at": "2026-12-17T07:58:48Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77ej24e6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "stories": [
+        {
+          "id": "rss-9b09c2273777",
+          "category": "asia-pacific",
+          "title": "Thailand says goodbye to Queen Sirikit – in pictures",
+          "place": "Thailand",
+          "lat": 15.87,
+          "lon": 100.99,
+          "published_at": "2026-12-17T06:42:37Z",
+          "url": "https://www.theguardian.com/world/gallery/2026/dec/17/thailand-says-goodbye-to-queen-sirikit-in-pictures",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-a601ed24888b",
+          "category": "europe",
+          "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
+          "place": "India",
+          "lat": 20.59,
+          "lon": 78.96,
+          "published_at": "2026-12-17T06:22:05Z",
+          "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-29c896b4364c",
+          "category": "sports",
+          "title": "Evans named BBC Wales Sports Personality of the Year 2026",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-17T06:00:20Z",
+          "url": "https://www.bbc.co.uk/sport/motorsport/articles/c6rmg0mx341po?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-559fc1607629",
+          "category": "asia-pacific",
+          "title": "Stuck in a call centre doom loop? Gaslit by an AI chatbot? I blame Jensen Huang syndrome | Stefan Stern",
+          "place": "Asia-Pacific",
+          "lat": 22.0,
+          "lon": 110.0,
+          "published_at": "2026-12-17T06:00:05Z",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/jensen-huang-syndrome-ai-nvidia",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-13c11414749d",
+          "category": "americas",
+          "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+          "place": "Peru",
+          "lat": -9.19,
+          "lon": -75.02,
+          "published_at": "2026-12-17T05:00:05Z",
+          "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-85d62c0eb5e4",
+          "category": "middle-east",
+          "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-17T04:43:02Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-80d496685446",
+          "category": "asia-pacific",
+          "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-17T04:40:14Z",
+          "url": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-df6f6793b056",
+          "category": "metro",
+          "title": "Here’s what the Broncos want all that tax money for",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-17T04:02:33Z",
+          "url": "https://denverite.com/2026/12/16/heres-what-the-broncos-want-all-that-tax-money-for/",
+          "source": "Denverite"
+        },
+        {
+          "id": "rss-26665689f501",
+          "category": "world-finance",
+          "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+          "place": "Singapore",
+          "lat": 1.3521,
+          "lon": 103.8198,
+          "published_at": "2026-12-17T03:52:12Z",
+          "url": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+          "source": "CNBC"
+        },
+        {
+          "id": "rss-dbb2546d6efd",
+          "category": "world-finance",
+          "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+          "place": "Singapore",
+          "lat": 1.3521,
+          "lon": 103.8198,
+          "published_at": "2026-12-17T03:40:41Z",
+          "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+          "source": "CNBC"
+        },
+        {
+          "id": "rss-eb887cb657e3",
+          "category": "world-finance",
+          "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-17T02:23:09Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-c700384ffd5e",
+          "category": "local",
+          "title": "Fabricated Crime Report Triggers Massive Loveland Police Response",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-17T02:19:54Z",
+          "url": "https://northfortynews.com/category/news/fabricated-crime-report-triggers-massive-loveland-police-response/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-aab60c6ea2ab",
+          "category": "asia-pacific",
+          "title": "Former Bachelor Australia star pleads guilty to strangling wife",
+          "place": "Australia",
+          "lat": -25.27,
+          "lon": 133.78,
+          "published_at": "2026-12-17T02:00:49Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmx288nrnrr2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-18e63cbe888c",
+          "category": "africa",
+          "title": "US plans to end deportation protections for Sudanese nationals",
+          "place": "Sudan",
+          "lat": 12.86,
+          "lon": 30.22,
+          "published_at": "2026-12-17T02:00:21Z",
+          "url": "https://www.bbc.co.uk/news/articles/cwe899ypnm4qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-769fcad1af30",
+          "category": "asia-pacific",
+          "title": "Covid disrupted Radhika's schooling at 10. Five years on, has she caught up?",
+          "place": "India",
+          "lat": 20.59,
+          "lon": 78.96,
+          "published_at": "2026-12-17T01:42:43Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6gm304ey2yko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-830f88c8ad29",
+          "category": "asia-pacific",
+          "title": "Young Africans hired to play video games for Chinese players",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-17T01:28:36Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-4f1457e28784",
+          "category": "world-finance",
+          "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-17T01:22:57Z",
+          "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+          "source": "CNBC"
+        },
+        {
+          "id": "rss-adc3188a25df",
+          "category": "world-finance",
+          "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+          "place": "India",
+          "lat": 20.59,
+          "lon": 78.96,
+          "published_at": "2026-12-17T01:14:18Z",
+          "url": "https://www.cnbc.com/2026/12/17/trump-boeing-airbus-india-aviation-.html",
+          "source": "CNBC"
+        },
+        {
+          "id": "rss-ea69d7ea08ff",
+          "category": "europe",
+          "title": "Blair was keen to build relationship with Putin, new files containing 1999 phone call reveal",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-17T00:59:09Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq98xz602kepo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-e9db133c913b",
+          "category": "europe",
+          "title": "Vulnerable girls groomed by Russia to poison soldiers in Ukraine",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-17T00:30:57Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck86824g8351o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-65249aadb0d9",
+          "category": "local",
+          "title": "Fort Collins Metal Scene Amplifies Mental Health Awareness",
+          "place": "Fort Collins",
+          "lat": 40.5853,
+          "lon": -105.0844,
+          "published_at": "2026-12-17T00:01:26Z",
+          "url": "https://northfortynews.com/category/art-lifestyle/fort-collins-metal-scene-amplifies-mental-health-awareness/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-c24ed0221eef",
+          "category": "world-finance",
+          "title": "How Trump's tariffs are reshaping Irish whiskey sales",
+          "place": "Ireland",
+          "lat": 53.41,
+          "lon": -8.24,
+          "published_at": "2026-12-17T00:01:02Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-fba8df5f0812",
+          "category": "us",
+          "title": "Minnesota charges against agent in Pretti killing set up state-federal legal battle",
+          "place": "Minnesota",
+          "lat": 46.73,
+          "lon": -94.69,
+          "published_at": "2026-12-16T23:55:52Z",
+          "url": "https://www.pbs.org/newshour/show/minnesota-charges-against-agent-in-pretti-killing-set-up-state-federal-legal-battle",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-6443af779491",
+          "category": "us",
+          "title": "News Wrap: Supreme Court will hear Trump's appeal of E. Jean Carroll judgment",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-16T23:50:12Z",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-supreme-court-will-hear-trumps-appeal-of-e-jean-carroll-judgment",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-58d0647bd2f9",
+          "category": "us",
+          "title": "Trump signals openness to AI cooperation with China after dinner with Xi",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-16T23:45:00Z",
+          "url": "https://www.pbs.org/newshour/show/trump-signals-openness-to-ai-cooperation-with-china-after-dinner-with-xi",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-ff8be7844da6",
+          "category": "us",
+          "title": "What's in the farm bill Congress is racing to pass before the year ends",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-16T23:40:35Z",
+          "url": "https://www.pbs.org/newshour/show/whats-in-the-farm-bill-congress-is-racing-to-pass-before-the-year-ends",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-f87e60f1570f",
+          "category": "us",
+          "title": "Documentary 'NAZA' examines the civilian casualties of Israel's war in Gaza",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-16T23:35:00Z",
+          "url": "https://www.pbs.org/newshour/show/documentary-naza-examines-the-civilian-casualties-of-israels-war-in-gaza",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-c02a9c71edd5",
+          "category": "us",
+          "title": "The debate over America's role in a changing world",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-16T23:30:11Z",
+          "url": "https://www.pbs.org/newshour/show/the-debate-over-americas-role-in-a-changing-world",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-14f5bedb761f",
+          "category": "metro",
+          "title": "South Broadway celebrates as judge forces ICE to release La Lotería owner Edgar Silvestre",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-16T22:35:10Z",
+          "url": "https://denverite.com/2026/12/16/edgar-silvestre-la-loteria-ice-release/",
+          "source": "Denverite"
+        },
+        {
+          "id": "rss-3d13ffcea1e1",
+          "category": "metro",
+          "title": "Former National Western Center CEO gets $88K severance after five-month stint",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-16T22:19:34Z",
+          "url": "https://denverite.com/2026/12/16/former-national-western-center-ceo-88k-severance/",
+          "source": "Denverite"
+        },
+        {
+          "id": "rss-f8602e692291",
+          "category": "europe",
+          "title": "Latvian security guard jailed for spying for Russia",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-16T22:15:30Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-1e1cc6eb3480",
+          "category": "africa",
+          "title": "Yvette Derrington obituary",
+          "place": "Africa",
+          "lat": 4.0,
+          "lon": 20.0,
+          "published_at": "2026-12-16T20:48:15Z",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/16/yvette-derrington-obituary",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-1b5d4f9f8757",
+          "category": "americas",
+          "title": "Canada spy chief says Iran probably behind attacks on synagogues and US consulate",
+          "place": "Canada",
+          "lat": 56.13,
+          "lon": -106.35,
+          "published_at": "2026-12-16T20:48:09Z",
+          "url": "https://www.theguardian.com/world/2026/dec/16/canada-spy-chief-iran-russia-china",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-1095e6566eac",
+          "category": "middle-east",
+          "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-16T20:19:39Z",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-22b03685735f",
+          "category": "middle-east",
+          "title": "Israel approves new settlement expansion in occupied West Bank",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-16T19:45:50Z",
+          "url": "https://www.theguardian.com/world/2026/dec/16/israel-settlement-expansion-west-bank-eisenkot-government",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-3cf55d54a512",
+          "category": "metro",
+          "title": "Michael Bennet loses out to Sherrod Brown in battle over chair of Senate Agriculture Committee",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-16T19:42:05Z",
+          "url": "https://coloradosun.com/2026/12/16/michael-bennet-senate-agriculture-committee-chair/",
+          "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-c260243a924d",
+          "category": "metro",
+          "title": "State boosts Colorado EV rebates with new lottery for 600 people",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-16T18:31:46Z",
+          "url": "https://coloradosun.com/2026/12/16/colorado-ev-rebates-boosted/",
+          "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-775d341f6419",
+          "category": "europe",
+          "title": "Russia accused of using AI to lure foreigners into Ukraine war",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-16T18:09:42Z",
+          "url": "https://www.bbc.co.uk/news/videos/ck0jx0x48pejo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-e61c35bd3f53",
+          "category": "local",
+          "title": "Broomfield Town Square permits revoked",
+          "place": "Broomfield",
+          "lat": 39.9205,
+          "lon": -105.0867,
+          "published_at": "2026-12-16T18:03:37Z",
+          "url": "https://bizwest.com/2026/12/16/broomfield-town-square-permits-revoked/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-f478da8367ec",
+          "category": "local",
+          "title": "Northern Colorado Drug Task Force Leaders Earn Regional Honors",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-16T18:00:00Z",
+          "url": "https://northfortynews.com/category/news/northern-colorado-drug-task-force-leaders-earn-regional-honors/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-81491ea3c1f2",
+          "category": "africa",
+          "title": "'Injustice' and safety behind Senegal's Afcon final walk-off - Thiaw",
+          "place": "Senegal",
+          "lat": 14.5,
+          "lon": -14.45,
+          "published_at": "2026-12-16T17:57:44Z",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c962pyy8rz3ko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-8651d94131af",
+          "category": "local",
+          "title": "Fin-tech startup Straddle exits stealth to make moving money faster, more secure",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-16T17:53:40Z",
+          "url": "https://bizwest.com/2026/12/16/fin-tech-startup-straddle-exits-stealth-to-make-moving-money-faster-more-secure/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-98c3fd828890",
+          "category": "metro",
+          "title": "Colorado school bus driver cited after rollover seriously injures boy",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-16T17:52:25Z",
+          "url": "https://coloradosun.com/2026/12/16/school-bus-driver-cited-rollover-southern-colorado/",
+          "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-be48deaba81b",
+          "category": "local",
+          "title": "Ag-tech company Halter raises $255M, boosts valuation to $5.3B",
+          "place": "New Zealand",
+          "lat": -40.9,
+          "lon": 174.89,
+          "published_at": "2026-12-16T17:46:23Z",
+          "url": "https://bizwest.com/2026/12/16/ag-tech-company-halter-raises-255m-boosts-valuation-to-5-3b/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-2d578212f7cb",
+          "category": "americas",
+          "title": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+          "place": "Cuba",
+          "lat": 21.52,
+          "lon": -77.78,
+          "published_at": "2026-12-16T17:45:34Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-3bd2221eb7cb",
+          "category": "europe",
+          "title": "UK politics: New BBC licence fee will be £100 for poorer households and HQ should move out of London, Nandy says – as it happened",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-16T17:30:57Z",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/16/kemi-badenoch-conservatives-andy-burnham-bbc-licence-fee-uk-labour-pmqs-politics-latest-news",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-9c5d8e62c09c",
+          "category": "middle-east",
+          "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-16T16:31:39Z",
+          "url": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-078d750e68e0",
+          "category": "middle-east",
+          "title": "Israel PM condemns 'racist' attacks on Arabs at anti-government protest",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-16T16:02:12Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckj05l606jggo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-adcd3bae73e4",
+          "category": "sports",
+          "title": "Root reacts to Baker becoming IPL's most expensive England player",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-16T16:01:58Z",
+          "url": "https://www.bbc.co.uk/sport/cricket/videos/c60mdee4nrmzo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-93b501f21101",
+          "category": "africa",
+          "title": "‘I really like who I am here’: why are young Black people leaving the west for Africa?",
+          "place": "Africa",
+          "lat": 4.0,
+          "lon": 20.0,
+          "published_at": "2026-12-16T13:49:14Z",
+          "url": "https://www.theguardian.com/news/2026/dec/16/young-black-people-leaving-west-moving-to-africa",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-bbc1fda4e346",
+          "category": "americas",
+          "title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
+          "place": "Ohio",
+          "lat": 40.42,
+          "lon": -82.91,
+          "published_at": "2026-12-16T13:27:46Z",
+          "url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-fcd4a3a17452",
+          "category": "middle-east",
+          "title": "Family of Kurdish film-maker Yılmaz Güney fight for retrial over 1974 murder conviction",
+          "place": "Middle East",
+          "lat": 29.3,
+          "lon": 42.5,
+          "published_at": "2026-12-16T13:25:17Z",
+          "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-a3838441ba7b",
+          "category": "americas",
+          "title": "New gas-powered US datacenters could add equivalent emissions to Germany’s annual amount, study finds",
+          "place": "Germany",
+          "lat": 51.17,
+          "lon": 10.45,
+          "published_at": "2026-12-16T11:01:36Z",
+          "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-c7d976411c43",
+          "category": "americas",
+          "title": "Eat my F sharp, punk! Welcome to the Cumbia Keyboardist World Cup, the craziest contest in global music",
+          "place": "Argentina",
+          "lat": -38.42,
+          "lon": -63.62,
+          "published_at": "2026-12-16T10:25:50Z",
+          "url": "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-f94624fb4372",
+          "category": "africa",
+          "title": "Boxer Khelif wins first fight since Olympic controversy",
+          "place": "Africa",
+          "lat": 4.0,
+          "lon": 20.0,
+          "published_at": "2026-12-16T09:35:20Z",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/ck1l039m2l3ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-77e3d7b1b0c9",
+          "category": "sports",
+          "title": "From Man Utd exit to a 'good moment' - what Amorim did next",
+          "place": "Italy",
+          "lat": 41.87,
+          "lon": 12.57,
+          "published_at": "2026-12-16T07:28:27Z",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqkg7v19w9jeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "stories": [
+        {
+          "id": "rss-65f5161291e5",
+          "category": "middle-east",
+          "title": "Clashes erupt in Beirut amid Hezbollah crackdown threat",
+          "place": "Lebanon",
+          "lat": 33.85,
+          "lon": 35.86,
+          "published_at": "2026-12-16T06:13:18Z",
+          "url": "https://www.bbc.co.uk/news/videos/cwkgr51gxm90o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-286a0c28ab56",
+          "category": "middle-east",
+          "title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
+          "place": "Lebanon",
+          "lat": 33.85,
+          "lon": 35.86,
+          "published_at": "2026-12-16T06:09:13Z",
+          "url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-d2b07a8ca972",
+          "category": "asia-pacific",
+          "title": "New Zealand lays manslaughter charges over Pike River mine disaster",
+          "place": "New Zealand",
+          "lat": -40.9,
+          "lon": 174.89,
+          "published_at": "2026-12-16T06:00:47Z",
+          "url": "https://www.bbc.co.uk/news/articles/ckx27depy2p6o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-befc86859ec0",
+          "category": "europe",
+          "title": "Why CNews, France’s answer to Fox, should have its licence revoked | Rokhaya Diallo",
+          "place": "France",
+          "lat": 46.23,
+          "lon": 2.21,
+          "published_at": "2026-12-16T05:00:28Z",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/16/france-cnews-licence-revoked-regulators-presidential-elections",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-c663b69369be",
+          "category": "local",
+          "title": "Three Holiday Events to Enjoy Friday in Northern Colorado",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-16T03:20:00Z",
+          "url": "https://northfortynews.com/category/art-lifestyle/three-holiday-events-to-enjoy-friday-in-northern-colorado/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-aa56eb4007e3",
+          "category": "americas",
+          "title": "Did ChatGPT help plan a school shooting? – podcast",
+          "place": "Canada",
+          "lat": 56.13,
+          "lon": -106.35,
+          "published_at": "2026-12-16T03:00:26Z",
+          "url": "https://www.theguardian.com/news/audio/2026/dec/16/did-chatgpt-help-plan-a-school-shooting-podcast",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-97f4d41e9995",
+          "category": "local",
+          "title": "Six-Vehicle Crash Causes Major I-25 Delays Near Mead",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-16T02:43:20Z",
+          "url": "https://northfortynews.com/category/news/six-vehicle-crash-causes-major-i-25-delays-near-mead/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-f9ecd122e953",
+          "category": "local",
+          "title": "RCS buys D.C.-area office tower for $20.1M",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-16T02:34:23Z",
+          "url": "https://bizwest.com/2026/12/15/rcs-buys-d-c-area-office-tower-for-20-1m/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-540dde8d8a48",
+          "category": "europe",
+          "title": "G20 exposes rifts between Trump and allies on Russia",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-16T02:33:01Z",
+          "url": "https://www.bbc.co.uk/news/videos/c6lyw0z380x8o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-47b2df43169d",
+          "category": "asia-pacific",
+          "title": "Food, toilet paper and cash: New Zealanders advised to stockpile essentials amid wave of cyber-attacks",
+          "place": "New Zealand",
+          "lat": -40.9,
+          "lon": 174.89,
+          "published_at": "2026-12-16T01:50:29Z",
+          "url": "https://www.theguardian.com/world/2026/dec/16/new-zealanders-advised-to-stockpile-essentials-amid-wave-of-cyber-attacks",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-b8ac6d548d83",
+          "category": "local",
+          "title": "BizWest cybersecurity event set for Feb. 25",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-16T01:46:13Z",
+          "url": "https://bizwest.com/2026/12/15/bizwest-cybersecurity-event-set-for-feb-25/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-18f231cef6d3",
+          "category": "local",
+          "title": "Vail, Oasis remain at odds over board vote",
+          "place": "Vail",
+          "lat": 39.6403,
+          "lon": -106.3742,
+          "published_at": "2026-12-16T01:22:02Z",
+          "url": "https://bizwest.com/2026/12/15/vail-oasis-remain-at-odds-over-board-vote/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-f0b588e075b1",
+          "category": "asia-pacific",
+          "title": "India-US trade deal: What do both sides gain from the $500bn pact?",
+          "place": "India",
+          "lat": 20.59,
+          "lon": 78.96,
+          "published_at": "2026-12-16T00:42:39Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmge3ld1vvxdo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-d947f0118122",
+          "category": "africa",
+          "title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+          "place": "Kenya",
+          "lat": -0.02,
+          "lon": 37.91,
+          "published_at": "2026-12-16T00:25:42Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-d73a4a30eed8",
+          "category": "asia-pacific",
+          "title": "Japan’s bears are seen as ‘gifts’ from the gods. And as numbers soar, chefs are putting them on the menu",
+          "place": "Japan",
+          "lat": 36.2,
+          "lon": 138.25,
+          "published_at": "2026-12-16T00:18:40Z",
+          "url": "https://www.theguardian.com/world/2026/dec/16/japan-bears-gifts-from-the-gods-hunting-eating-bear-meat-wild-game",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-5815e680c09f",
+          "category": "asia-pacific",
+          "title": "Watch: Trying out South Korea's free official AI chatbot",
+          "place": "South Korea",
+          "lat": 35.91,
+          "lon": 127.77,
+          "published_at": "2026-12-15T23:08:57Z",
+          "url": "https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-6c3c40b4512c",
+          "category": "metro",
+          "title": "Purina to pay $2.55 million for upgrades and settlement in smelly Denver lawsuit",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-15T22:44:37Z",
+          "url": "https://denverite.com/2026/12/15/denver-purina-plant-odor-settlement/",
+          "source": "Denverite"
+        },
+        {
+          "id": "rss-cd40e2e2fad3",
+          "category": "metro",
+          "title": "Half of all Denver odor complaints are about dog food. Someone’s doing something about it",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-15T22:08:50Z",
+          "url": "https://denverite.com/2026/12/15/denver-odor-complaints-purina-pet-food-factory/",
+          "source": "Denverite"
+        },
+        {
+          "id": "rss-c6fba1c51e1b",
+          "category": "local",
+          "title": "Better Boulder hails Tayer’s contributions to city, region",
+          "place": "Boulder",
+          "lat": 40.015,
+          "lon": -105.2705,
+          "published_at": "2026-12-15T22:06:05Z",
+          "url": "https://bizwest.com/2026/12/15/better-boulder-hails-tayers-contributions-to-city-region/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-1e0fc9153737",
+          "category": "middle-east",
+          "title": "New Israeli foreign minister promises to crack down on settler violence",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-15T20:31:46Z",
+          "url": "https://www.theguardian.com/world/2026/dec/15/new-israeli-foreign-minister-settler-violence-west-bank-shame",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-374ad1c338cf",
+          "category": "europe",
+          "title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
+          "place": "Europe",
+          "lat": 50.1,
+          "lon": 9.7,
+          "published_at": "2026-12-15T17:42:03Z",
+          "url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-9d24481e0852",
+          "category": "americas",
+          "title": "UN decries Haiti raids that killed nearly 300 people",
+          "place": "Haiti",
+          "lat": 18.97,
+          "lon": -72.29,
+          "published_at": "2026-12-15T17:32:27Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-031f62f59088",
+          "category": "americas",
+          "title": "Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years",
+          "place": "Canada",
+          "lat": 56.13,
+          "lon": -106.35,
+          "published_at": "2026-12-15T17:31:49Z",
+          "url": "https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-e0e525b01b79",
+          "category": "europe",
+          "title": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "place": "Germany",
+          "lat": 51.17,
+          "lon": 10.45,
+          "published_at": "2026-12-15T17:02:38Z",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-29a24bb76c79",
+          "category": "europe",
+          "title": "Belgium confirms raids on houses linked to DR Congo president",
+          "place": "Belgium",
+          "lat": 50.5,
+          "lon": 4.47,
+          "published_at": "2026-12-15T16:49:17Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-61d3b91c29c1",
+          "category": "middle-east",
+          "title": "Israel and EU's top diplomats promise to repair strained relations",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-15T14:46:47Z",
+          "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-9f16523ae992",
+          "category": "europe",
+          "title": "Burnham will be shocked by ‘strategic defeat’ row about Russia. What he said was not new | Patrick Wintour",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-15T14:31:26Z",
+          "url": "https://www.theguardian.com/politics/2026/dec/15/burnham-strategic-defeat-russia-row-boris-johnson-mi6-nato",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-c7d77a8a7c92",
+          "category": "sports",
+          "title": "Norwegian Hana wins 21st Antarctic Ice Marathon",
+          "place": "Norway",
+          "lat": 60.47,
+          "lon": 8.47,
+          "published_at": "2026-12-15T14:11:31Z",
+          "url": "https://www.bbc.co.uk/sport/athletics/videos/cm894zyzz5jvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-60760594db27",
+          "category": "americas",
+          "title": "Nearly 300 killed in security operation against Haitian gangs in Carrefour",
+          "place": "Haiti",
+          "lat": 18.97,
+          "lon": -72.29,
+          "published_at": "2026-12-15T13:59:12Z",
+          "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-f8b15502f1b5",
+          "category": "americas",
+          "title": "Venezuela announces presidential pardon for more than 1,000 political prisoners",
+          "place": "Venezuela",
+          "lat": 6.42,
+          "lon": -66.59,
+          "published_at": "2026-12-15T13:52:00Z",
+          "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-100147875f1e",
+          "category": "middle-east",
+          "title": "NHS doctor ‘failed’ by UK visa rules as wife remains stuck in Gaza",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-15T12:00:07Z",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/15/nhs-doctor-failed-by-uk-visa-rules-wife-stuck-gaza",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-ef4a3a05d1c3",
+          "category": "americas",
+          "title": "Venezuela pardons more than 1,000 people detained over political protests",
+          "place": "Venezuela",
+          "lat": 6.42,
+          "lon": -66.59,
+          "published_at": "2026-12-15T11:21:45Z",
+          "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-113bc68b224c",
+          "category": "middle-east",
+          "title": "What does Netanyahu’s departure mean for the US? | Moustafa Bayoumi",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-15T11:00:06Z",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/15/netanyahu-eisenkot-us",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-5109d6573f9a",
+          "category": "sports",
+          "title": "The teen sprinter whose unusual style went viral",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-15T10:20:54Z",
+          "url": "https://www.bbc.co.uk/sport/athletics/videos/ck7v2pd36dr5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-50e64d751176",
+          "category": "asia-pacific",
+          "title": "Karan Johar on ending 'Koffee', single parenting and AI",
+          "place": "Asia-Pacific",
+          "lat": 22.0,
+          "lon": 110.0,
+          "published_at": "2026-12-15T10:00:20Z",
+          "url": "https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-be9168c096fd",
+          "category": "africa",
+          "title": "Nigeria has been ranked the world’s deadliest conflict zone after Ukraine. Can it turn the tide?",
+          "place": "Nigeria",
+          "lat": 9.08,
+          "lon": 8.68,
+          "published_at": "2026-12-15T09:31:49Z",
+          "url": "https://www.theguardian.com/world/2026/dec/15/nigeria-conflict-related-deaths",
+          "source": "The Guardian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "stories": [
+        {
+          "id": "rss-3c82562262ac",
+          "category": "asia-pacific",
+          "title": "Beijing to Balmoral: Is UK entering a new era with China?",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-15T06:10:48Z",
+          "url": "https://www.bbc.co.uk/news/articles/cje396zeqydeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-17ee7d3ab6aa",
+          "category": "middle-east",
+          "title": "Iran arrests militant hijab advocate in crackdown on perceived extremists",
+          "place": "Iran",
+          "lat": 32.43,
+          "lon": 53.69,
+          "published_at": "2026-12-15T06:00:12Z",
+          "url": "https://www.theguardian.com/world/2026/dec/15/iran-arrests-militant-hijab-advocate-in-crackdown-on-perceived-extremists",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-b4ea1732909a",
+          "category": "africa",
+          "title": "Survivors struggle to find help as sexual violence surges in DRC, doctors report",
+          "place": "DR Congo",
+          "lat": -4.04,
+          "lon": 21.76,
+          "published_at": "2026-12-15T05:00:12Z",
+          "url": "https://www.theguardian.com/global-development/2026/dec/15/survivors-struggle-to-find-help-as-sexual-violence-surges-in-drc-doctors-report",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-85418467fbb4",
+          "category": "americas",
+          "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "place": "Brazil",
+          "lat": -14.24,
+          "lon": -51.93,
+          "published_at": "2026-12-15T04:14:31Z",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-28bf0a49e407",
+          "category": "asia-pacific",
+          "title": "How India became the world's 'protest capital'",
+          "place": "India",
+          "lat": 20.59,
+          "lon": 78.96,
+          "published_at": "2026-12-15T00:31:52Z",
+          "url": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-0d5f042d927f",
+          "category": "metro",
+          "title": "Planned renovations at Ball Arena may have pushed Denver’s DNC from 2028 to 2032",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-14T23:51:41Z",
+          "url": "https://denverite.com/2026/12/14/denver-democratic-national-convention-ball-arena/",
+          "source": "Denverite"
+        },
+        {
+          "id": "rss-5a466527d7d8",
+          "category": "middle-east",
+          "title": "Morocco appoints first ambassador to Israel to deepen ties",
+          "place": "Morocco",
+          "lat": 31.79,
+          "lon": -7.09,
+          "published_at": "2026-12-14T22:54:23Z",
+          "url": "https://www.theguardian.com/world/2026/dec/14/morocco-appoints-first-israel-ambassador",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-5b4d016e6d01",
+          "category": "americas",
+          "title": "Revered Indigenous leader Raoni Metuktire dies in Brazil",
+          "place": "Brazil",
+          "lat": -14.24,
+          "lon": -51.93,
+          "published_at": "2026-12-14T20:12:46Z",
+          "url": "https://www.theguardian.com/world/2026/dec/14/indigenous-leader-raoni-metuktire-dies-brazil",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-2985c14198c5",
+          "category": "americas",
+          "title": "Thousands dress up as Santa for annual Mexico City race",
+          "place": "Mexico City",
+          "lat": 19.4326,
+          "lon": -99.1332,
+          "published_at": "2026-12-14T19:31:20Z",
+          "url": "https://www.bbc.co.uk/news/videos/c5gm3rke4ywro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-cd3a26c1c1f3",
+          "category": "europe",
+          "title": "The question for Burnham after BP’s exit: how many barrels do you want from the North Sea? | Nils Pratley",
+          "place": "Europe",
+          "lat": 50.1,
+          "lon": 9.7,
+          "published_at": "2026-12-14T19:04:35Z",
+          "url": "https://www.theguardian.com/business/nils-pratley-on-finance/2026/dec/14/andy-burnham-bp-oil-gas-north-sea",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-5f259319c8b9",
+          "category": "americas",
+          "title": "At least 13 killed in armed attack in Colombia, president says",
+          "place": "Colombia",
+          "lat": 4.57,
+          "lon": -74.3,
+          "published_at": "2026-12-14T18:16:02Z",
+          "url": "https://www.bbc.co.uk/news/articles/cjy5xz7y7y0do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-320d2b84f2f9",
+          "category": "africa",
+          "title": "Has Zambia's president gone from democratic darling to 'ruthless autocrat'?",
+          "place": "Zambia",
+          "lat": -13.13,
+          "lon": 27.85,
+          "published_at": "2026-12-14T17:53:53Z",
+          "url": "https://www.bbc.co.uk/news/articles/crz9dln5z720o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-bfaf6a2d7eb3",
+          "category": "europe",
+          "title": "How Russian hackers are targeting UK infrastructure – The Latest",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-14T17:39:05Z",
+          "url": "https://www.theguardian.com/news/video/2026/dec/14/how-russia-is-using-cyber-attacks-to-target-uk-infrastructure-the-latest",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-ad4fe45366e3",
+          "category": "africa",
+          "title": "Six-game ban is sad and weird - Springboks' Erasmus",
+          "place": "South Africa",
+          "lat": -30.56,
+          "lon": 22.94,
+          "published_at": "2026-12-14T16:25:43Z",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwp9d3pem08zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-9c58ec257337",
+          "category": "asia-pacific",
+          "title": "Rescuers race to find survivors after 5.4 magnitude earthquake in China - video",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-14T16:25:39Z",
+          "url": "https://www.theguardian.com/world/video/2026/dec/14/rescuers-race-to-find-survivors-after-54-magnitude-earthquake-in-china-video",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-a40ce60a15f3",
+          "category": "middle-east",
+          "title": "Campaigners welcome UK charity’s apology over cancelled screening of Gaza film",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-14T16:13:50Z",
+          "url": "https://www.theguardian.com/film/2026/dec/14/charity-apology-cancelled-screening-the-phoenix-of-gaza-documentary-midlands-arts-centre",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-22a6fce6075a",
+          "category": "middle-east",
+          "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-14T16:03:02Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-0404b0b036ac",
+          "category": "world-finance",
+          "title": "Did Russia really try to hack the UK’s energy network, and how do we know?",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-14T15:35:35Z",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/14/russia-cyber-attack-uk-energy-network-attribution-explainer",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-380ef4ad690f",
+          "category": "africa",
+          "title": "In pictures: Lagos holds pet carnival in bid for Guinness World Record",
+          "place": "Nigeria",
+          "lat": 9.08,
+          "lon": 8.68,
+          "published_at": "2026-12-14T14:56:59Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqlykmdj3w28o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-abec11411cff",
+          "category": "americas",
+          "title": "Gunmen kill at least 13 people in guerrilla-controlled region of Colombia",
+          "place": "Colombia",
+          "lat": 4.57,
+          "lon": -74.3,
+          "published_at": "2026-12-14T14:34:54Z",
+          "url": "https://www.theguardian.com/world/2026/dec/14/colombia-gunmen-attack-padilla",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-f4328ed1f1d9",
+          "category": "europe",
+          "title": "Ruins of Serbian explosives factory still smouldering days after fatal blast – video",
+          "place": "Serbia",
+          "lat": 44.02,
+          "lon": 21.01,
+          "published_at": "2026-12-14T14:08:43Z",
+          "url": "https://www.theguardian.com/world/video/2026/dec/14/ruins-of-serbian-explosives-factory-still-smouldering-days-after-fatal-blast-video",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-11ade33775f5",
+          "category": "middle-east",
+          "title": "Israel’s new government approves inquiry into 7 October 2023 attacks",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-14T14:07:45Z",
+          "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-2461f350cad0",
+          "category": "middle-east",
+          "title": "UK to oppose candidacy of UAE’s Lana Nusseibeh for UN secretary general",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-14T14:00:53Z",
+          "url": "https://www.theguardian.com/world/2026/dec/14/uk-burnham-lana-nusseibeh-uae-united-nations-secretary-general",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-b9a101a56b1d",
+          "category": "asia-pacific",
+          "title": "Japan sentences remote ringleader of tokuryū crime gang to death",
+          "place": "Japan",
+          "lat": 36.2,
+          "lon": 138.25,
+          "published_at": "2026-12-14T13:45:09Z",
+          "url": "https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-9a4f97b986fa",
+          "category": "africa",
+          "title": "Goons for hire: gangs using TikTok to advertise services to Kenyan politicians",
+          "place": "Kenya",
+          "lat": -0.02,
+          "lon": 37.91,
+          "published_at": "2026-12-14T13:33:39Z",
+          "url": "https://www.theguardian.com/world/2026/dec/14/violent-political-gangs-in-kenya-use-tiktok-to-advertise-their-services",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-9008fe9d42c8",
+          "category": "europe",
+          "title": "Kremlin 'categorically rejects' UK energy grid attack claim",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-14T12:28:16Z",
+          "url": "https://www.bbc.co.uk/news/videos/cmqlqwg7yr3go?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-7c908faa7431",
+          "category": "asia-pacific",
+          "title": "China earthquake kills at least 62 as rescuers race to find survivors in sub-zero temperatures",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-14T12:09:25Z",
+          "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-2bdd0f173422",
+          "category": "africa",
+          "title": "Somalia’s national airline takes off again 35 years after outbreak of civil war",
+          "place": "Somalia",
+          "lat": 5.15,
+          "lon": 46.2,
+          "published_at": "2026-12-14T09:57:54Z",
+          "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-73a2dff22744",
+          "category": "sports",
+          "title": "Battles England must win to have any chance of beating SA",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-14T07:32:21Z",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-904842d9f85e",
+          "category": "asia-pacific",
+          "title": "Two Seasons, Two Strangers review – pair of manga tales become an intriguing, intricate and intelligent character study",
+          "place": "Asia-Pacific",
+          "lat": 22.0,
+          "lon": 110.0,
+          "published_at": "2026-12-14T07:00:28Z",
+          "url": "https://www.theguardian.com/film/2026/dec/14/two-seasons-two-strangers-review",
+          "source": "The Guardian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "stories": [
+        {
+          "id": "rss-cb82f0e65c04",
+          "category": "middle-east",
+          "title": "Trump to host new Israeli PM in Florida next week",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-14T05:17:58Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-63a335b33e07",
+          "category": "africa",
+          "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+          "place": "EU",
+          "lat": 50.8503,
+          "lon": 4.3517,
+          "published_at": "2026-12-14T05:00:27Z",
+          "url": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-d0f7bc0f7df0",
+          "category": "americas",
+          "title": "Paul Martin, former Canadian PM and ‘father of G20’, dies aged 88",
+          "place": "Canada",
+          "lat": 56.13,
+          "lon": -106.35,
+          "published_at": "2026-12-14T01:24:02Z",
+          "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-9d9d5ea27649",
+          "category": "europe",
+          "title": "What we know about the deadly Serbia factory blast",
+          "place": "Serbia",
+          "lat": 44.02,
+          "lon": 21.01,
+          "published_at": "2026-12-13T20:26:25Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-984a5cc22da6",
+          "category": "sports",
+          "title": "Kane is crowned BBC's Sports Personality of the Year",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-13T20:11:30Z",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-cae402af3ad9",
+          "category": "asia-pacific",
+          "title": "A year on from Bondi shooting, a divided Australia looks for hope",
+          "place": "Australia",
+          "lat": -25.27,
+          "lon": 133.78,
+          "published_at": "2026-12-13T19:02:42Z",
+          "url": "https://www.bbc.co.uk/news/articles/c3dx1e4l99yno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-a88112d681bf",
+          "category": "middle-east",
+          "title": "Israel's new foreign minister says suffering of Gazans is 'human tragedy'",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-13T18:45:13Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d3n7981ro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-872af457e154",
+          "category": "world-finance",
+          "title": "‘Vitamin Valley’: the European firm taking a stand against Chinese dominance",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-13T13:00:07Z",
+          "url": "https://www.theguardian.com/business/2026/dec/13/vitamin-valley-european-china-germany-switzerland-imports",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-51936d7eafc4",
+          "category": "europe",
+          "title": "Inside Serbian town of Baric after deadly factory blast",
+          "place": "Europe",
+          "lat": 50.1,
+          "lon": 9.7,
+          "published_at": "2026-12-13T12:57:57Z",
+          "url": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-26036e974248",
+          "category": "europe",
+          "title": "Reform apologises for attack on Tory MP who missed EU vote to attend mother’s funeral",
+          "place": "EU",
+          "lat": 50.8503,
+          "lon": 4.3517,
+          "published_at": "2026-12-13T12:04:31Z",
+          "url": "https://www.theguardian.com/politics/2026/dec/13/reform-apologises-attack-tory-mp-richard-holden-missed-eu-vote",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-ab1acf6ff106",
+          "category": "world-finance",
+          "title": "Is the US economy struggling or booming? Depends on your subway stop",
+          "place": "New York",
+          "lat": 40.7128,
+          "lon": -74.006,
+          "published_at": "2026-12-13T12:00:05Z",
+          "url": "https://www.theguardian.com/business/2026/dec/13/economy-k-shaped-income-inequality",
+          "source": "The Guardian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "stories": [
+        {
+          "id": "rss-21049551ae5e",
+          "category": "africa",
+          "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
+          "place": "Nigeria",
+          "lat": 9.08,
+          "lon": 8.68,
+          "published_at": "2026-12-13T06:00:01Z",
+          "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-9c26491a41fa",
+          "category": "africa",
+          "title": "Nigeria immigration system breach - could your identity be at risk?",
+          "place": "Nigeria",
+          "lat": 9.08,
+          "lon": 8.68,
+          "published_at": "2026-12-13T05:33:03Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4erev2rxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-95368c3ba51d",
+          "category": "africa",
+          "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
+          "place": "Africa",
+          "lat": 4.0,
+          "lon": 20.0,
+          "published_at": "2026-12-13T04:13:21Z",
+          "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-25f248d78729",
+          "category": "world-finance",
+          "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-13T00:03:30Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-7577ac5d6815",
+          "category": "asia-pacific",
+          "title": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
+          "place": "Indonesia",
+          "lat": -0.79,
+          "lon": 113.92,
+          "published_at": "2026-12-12T19:00:43Z",
+          "url": "https://www.theguardian.com/fashion/ng-interactive/2026/dec/13/your-whole-body-finished-pain-free-while-you-sleep-inside-balis-anaesthesia-tattoo-tourism-boom",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-11fa03b33c97",
+          "category": "middle-east",
+          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
+          "place": "Gaza",
+          "lat": 31.35,
+          "lon": 34.31,
+          "published_at": "2026-12-12T12:44:39Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-87c7978c7804",
+          "category": "world-finance",
+          "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
+          "place": "New York",
+          "lat": 40.7128,
+          "lon": -74.006,
+          "published_at": "2026-12-12T12:00:33Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-2c24a87895a6",
+          "category": "europe",
+          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
+          "place": "Serbia",
+          "lat": 44.02,
+          "lon": 21.01,
+          "published_at": "2026-12-12T11:33:13Z",
+          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-f61e8171569b",
+          "category": "americas",
+          "title": "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
+          "place": "Latin America",
+          "lat": -8.0,
+          "lon": -60.0,
+          "published_at": "2026-12-12T07:00:29Z",
+          "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
+          "source": "The Guardian"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "stories": [
+        {
+          "id": "rss-226c2be00d80",
+          "category": "africa",
+          "title": "Can Nigeria's 'Obidient' movement turn their online energy into political power again?",
+          "place": "Nigeria",
+          "lat": 9.08,
+          "lon": 8.68,
+          "published_at": "2026-12-12T03:26:49Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck3wg3yd3yp4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-7feef1b16404",
+          "category": "middle-east",
+          "title": "What does Israel's new leader mean for the US and Trump?",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-11T21:52:18Z",
+          "url": "https://www.bbc.co.uk/news/videos/cmy86enw85g2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-3795c7955223",
+          "category": "africa",
+          "title": "Eritreans flee to the mountains as military call-up intensifies",
+          "place": "Africa",
+          "lat": 4.0,
+          "lon": 20.0,
+          "published_at": "2026-12-11T18:56:18Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-c5d7522b48bc",
+          "category": "africa",
+          "title": "England drawn with Morocco for 2027 Women's World Cup",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-11T17:44:45Z",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-d2238683993c",
+          "category": "africa",
+          "title": "Libya bids to host Afcon in 2031 or 2033",
+          "place": "Libya",
+          "lat": 26.34,
+          "lon": 17.23,
+          "published_at": "2026-12-11T13:44:45Z",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck05322ln8jro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-50831c48f6f8",
+          "category": "asia-pacific",
+          "title": "French journalist accused of making up visit to North Korea for new book",
+          "place": "France",
+          "lat": 46.23,
+          "lon": 2.21,
+          "published_at": "2026-12-11T13:29:19Z",
+          "url": "https://www.theguardian.com/world/2026/dec/11/french-journalist-anne-isabelle-tollet-north-korea-book-pyongyang-marathon",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-dcb8bc440844",
+          "category": "middle-east",
+          "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+          "place": "Middle East",
+          "lat": 29.3,
+          "lon": 42.5,
+          "published_at": "2026-12-11T13:18:53Z",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-1087fe3c9fae",
+          "category": "americas",
+          "title": "US shipped more than half a billion in cash to Venezuela after Maduro seizure",
+          "place": "Venezuela",
+          "lat": 6.42,
+          "lon": -66.59,
+          "published_at": "2026-12-11T12:00:06Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/venezuela-maduro-oil-cash-shipment-billions",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-5e01dc35112b",
+          "category": "africa",
+          "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+          "place": "Eritrea",
+          "lat": 15.18,
+          "lon": 39.78,
+          "published_at": "2026-12-11T11:48:18Z",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-d3ccf511cc7a",
+          "category": "middle-east",
+          "title": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-11T11:40:39Z",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-fa5e35073469",
+          "category": "asia-pacific",
+          "title": "Punch the monkey, who won hearts for bonding with cuddly toy, dies in Japan",
+          "place": "Japan",
+          "lat": 36.2,
+          "lon": 138.25,
+          "published_at": "2026-12-11T10:32:12Z",
+          "url": "https://www.theguardian.com/world/2026/dec/11/punch-the-monkey-dies-japan",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-b3bc03832a9b",
+          "category": "asia-pacific",
+          "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+          "place": "India",
+          "lat": 20.59,
+          "lon": 78.96,
+          "published_at": "2026-12-11T09:37:53Z",
+          "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+          "source": "The Guardian"
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    {
+      "conflict": "yemen",
+      "date": "2026-12-17",
+      "title": "Protests in Taiz as the UN rights chief warns of catastrophe"
+    },
+    {
+      "conflict": "ukraine",
+      "date": "2026-12-16",
+      "title": "Missiles hit Kyiv as the largest prisoner exchange of the war goes ahead"
+    },
+    {
+      "conflict": "iran-gulf",
+      "date": "2026-12-16",
+      "title": "Commentary: the blockade holds and strikes continue"
+    },
+    {
+      "conflict": "sudan",
+      "date": "2026-12-15",
+      "title": "Army bombs an RSF headquarters in Nyala"
+    },
+    {
+      "conflict": "ukraine",
+      "date": "2026-12-14",
+      "title": "Holiday ceasefires agreed, but talks stay stuck on Russia's conditions"
+    },
+    {
+      "conflict": "ukraine",
+      "date": "2026-12-14",
+      "title": "Fighting centres on Kostiantynivka, Dobropillia and the road to Zaporizhzhia"
+    },
+    {
+      "conflict": "myanmar",
+      "date": "2026-12-14",
+      "title": "Government drafts a peace plan while the offensive goes on"
+    },
+    {
+      "conflict": "gaza",
+      "date": "2026-12-14",
+      "title": "Eight countries condemn new strikes as Israel's new foreign minister backs the Gaza plan"
+    },
+    {
+      "conflict": "gaza",
+      "date": "2026-12-13",
+      "title": "Girl shot dead near Deir el-Balah; aid limits stay in place"
+    },
+    {
+      "conflict": "yemen",
+      "date": "2026-12-12",
+      "title": "Houthis say they hit five sites in Saudi Arabia"
+    },
+    {
+      "conflict": "yemen",
+      "date": "2026-12-12",
+      "title": "Drone attack on Aden's coastguard headquarters kills four"
+    },
+    {
+      "conflict": "gaza",
+      "date": "2026-12-12",
+      "title": "At least 15 killed over two days; Israel says it targeted fighters"
+    },
+    {
+      "conflict": "yemen",
+      "date": "2026-12-11",
+      "title": "Houthis tighten the Taiz siege and cut its phone lines"
+    },
+    {
+      "conflict": "sudan",
+      "date": "2026-12-11",
+      "title": "Army says special forces killed RSF commanders in West Kordofan"
+    },
+    {
+      "conflict": "drc",
+      "date": "2026-12-11",
+      "title": "Rights group warns of drone and artillery attacks on civilians"
+    }
+  ]
+}

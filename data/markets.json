@@ -1,22 +1,23 @@
 {
-  "updated_at": "2026-12-17T18:12:29Z",
+  "updated_at": "2026-12-17T19:08:44Z",
   "ai_updated_at": null,
   "summary": "",
   "stocks": [
     {
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
-      "price": 717.21,
-      "change": 21.06,
-      "change_pct": 3.03,
-      "quote_at": "2026-12-17T18:11:48Z",
+      "price": 716.31,
+      "change": 20.16,
+      "change_pct": 2.9,
+      "quote_at": "2026-12-17T19:08:01Z",
       "history": [
         696.15,
         715.64,
         715.4,
         715.4,
         717.28,
-        717.21
+        717.21,
+        716.31
       ],
       "history_at": [
         null,
@@ -24,7 +25,8 @@
         null,
         "2026-12-17T17:29:49Z",
         "2026-12-17T18:06:40Z",
-        "2026-12-17T18:11:48Z"
+        "2026-12-17T18:11:48Z",
+        "2026-12-17T19:08:01Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -32,21 +34,23 @@
     {
       "symbol": "QQQ",
       "name": "Invesco QQQ Trust",
-      "price": 664.8,
-      "change": 25.86,
-      "change_pct": 4.05,
-      "quote_at": "2026-12-17T18:11:48Z",
+      "price": 663.94,
+      "change": 25,
+      "change_pct": 3.91,
+      "quote_at": "2026-12-17T19:08:02Z",
       "history": [
         638.94,
         663.02,
         664.96,
-        664.8
+        664.8,
+        663.94
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:48Z",
         "2026-12-17T18:06:40Z",
-        "2026-12-17T18:11:48Z"
+        "2026-12-17T18:11:48Z",
+        "2026-12-17T19:08:02Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -54,21 +58,23 @@
     {
       "symbol": "DIA",
       "name": "SPDR Dow Jones Industrial Average ETF",
-      "price": 489.43,
-      "change": 10,
-      "change_pct": 2.09,
-      "quote_at": "2026-12-17T18:11:47Z",
+      "price": 488.64,
+      "change": 9.21,
+      "change_pct": 1.92,
+      "quote_at": "2026-12-17T19:08:00Z",
       "history": [
         479.43,
         488.49,
         489.51,
-        489.43
+        489.43,
+        488.64
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:46Z",
         "2026-12-17T18:06:39Z",
-        "2026-12-17T18:11:47Z"
+        "2026-12-17T18:11:47Z",
+        "2026-12-17T19:08:00Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -76,21 +82,23 @@
     {
       "symbol": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 264.52,
-      "change": 5.98,
-      "change_pct": 2.31,
-      "quote_at": "2026-12-17T18:11:48Z",
+      "price": 264.26,
+      "change": 5.72,
+      "change_pct": 2.21,
+      "quote_at": "2026-12-17T19:08:01Z",
       "history": [
         258.54,
         264.24,
         264.45,
-        264.52
+        264.52,
+        264.26
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:43Z",
         "2026-12-17T18:07:02Z",
-        "2026-12-17T18:11:48Z"
+        "2026-12-17T18:11:48Z",
+        "2026-12-17T19:08:01Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -98,17 +106,18 @@
     {
       "symbol": "AAPL",
       "name": "Apple",
-      "price": 329.83,
-      "change": 3.26,
-      "change_pct": 1.0,
-      "quote_at": "2026-12-17T18:11:47Z",
+      "price": 328.39,
+      "change": 1.82,
+      "change_pct": 0.56,
+      "quote_at": "2026-12-17T19:08:01Z",
       "history": [
         326.57,
         329.03,
         329.16,
         329.2,
         329.64,
-        329.83
+        329.83,
+        328.39
       ],
       "history_at": [
         null,
@@ -116,7 +125,8 @@
         null,
         "2026-12-17T17:29:47Z",
         "2026-12-17T18:07:02Z",
-        "2026-12-17T18:11:47Z"
+        "2026-12-17T18:11:47Z",
+        "2026-12-17T19:08:01Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -124,17 +134,18 @@
     {
       "symbol": "MSFT",
       "name": "Microsoft",
-      "price": 441.13,
-      "change": 18.84,
-      "change_pct": 4.46,
-      "quote_at": "2026-12-17T18:11:47Z",
+      "price": 439.8,
+      "change": 17.51,
+      "change_pct": 4.15,
+      "quote_at": "2026-12-17T19:08:01Z",
       "history": [
         422.29,
         440.72,
         440.53,
         440.35,
         441.28,
-        441.13
+        441.13,
+        439.8
       ],
       "history_at": [
         null,
@@ -142,7 +153,8 @@
         null,
         "2026-12-17T17:29:49Z",
         "2026-12-17T18:07:02Z",
-        "2026-12-17T18:11:47Z"
+        "2026-12-17T18:11:47Z",
+        "2026-12-17T19:08:01Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -150,17 +162,18 @@
     {
       "symbol": "NVDA",
       "name": "Nvidia",
-      "price": 137.07,
-      "change": 13.79,
-      "change_pct": 11.19,
-      "quote_at": "2026-12-17T18:11:48Z",
+      "price": 137.82,
+      "change": 14.54,
+      "change_pct": 11.79,
+      "quote_at": "2026-12-17T19:08:02Z",
       "history": [
         123.28,
         135.99,
         135.87,
         135.69,
         136.74,
-        137.07
+        137.07,
+        137.82
       ],
       "history_at": [
         null,
@@ -168,7 +181,8 @@
         null,
         "2026-12-17T17:29:49Z",
         "2026-12-17T18:07:02Z",
-        "2026-12-17T18:11:48Z"
+        "2026-12-17T18:11:48Z",
+        "2026-12-17T19:08:02Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -176,21 +190,23 @@
     {
       "symbol": "AMZN",
       "name": "Amazon",
-      "price": 260.06,
-      "change": 9.77,
-      "change_pct": 3.9,
-      "quote_at": "2026-12-17T18:11:47Z",
+      "price": 259.36,
+      "change": 9.07,
+      "change_pct": 3.62,
+      "quote_at": "2026-12-17T19:08:01Z",
       "history": [
         250.29,
         259.28,
         260.08,
-        260.06
+        260.06,
+        259.36
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:48Z",
         "2026-12-17T18:07:02Z",
-        "2026-12-17T18:11:47Z"
+        "2026-12-17T18:11:47Z",
+        "2026-12-17T19:08:01Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -198,21 +214,23 @@
     {
       "symbol": "GOOGL",
       "name": "Alphabet (Google)",
-      "price": 278.34,
-      "change": 12.34,
-      "change_pct": 4.64,
-      "quote_at": "2026-12-17T18:11:47Z",
+      "price": 279.5,
+      "change": 13.5,
+      "change_pct": 5.08,
+      "quote_at": "2026-12-17T19:08:01Z",
       "history": [
         266,
         277.73,
         278.15,
-        278.34
+        278.34,
+        279.5
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:49Z",
         "2026-12-17T18:07:00Z",
-        "2026-12-17T18:11:47Z"
+        "2026-12-17T18:11:47Z",
+        "2026-12-17T19:08:01Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -220,21 +238,23 @@
     {
       "symbol": "META",
       "name": "Meta Platforms",
-      "price": 708.5,
-      "change": 30.59,
-      "change_pct": 4.51,
-      "quote_at": "2026-12-17T18:11:47Z",
+      "price": 706.13,
+      "change": 28.22,
+      "change_pct": 4.16,
+      "quote_at": "2026-12-17T19:07:48Z",
       "history": [
         677.91,
         707.87,
         708.32,
-        708.5
+        708.5,
+        706.13
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:48Z",
         "2026-12-17T18:07:02Z",
-        "2026-12-17T18:11:47Z"
+        "2026-12-17T18:11:47Z",
+        "2026-12-17T19:07:48Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -242,21 +262,23 @@
     {
       "symbol": "TSLA",
       "name": "Tesla",
-      "price": 376.61,
-      "change": 13.05,
-      "change_pct": 3.59,
-      "quote_at": "2026-12-17T18:11:45Z",
+      "price": 374.61,
+      "change": 11.05,
+      "change_pct": 3.04,
+      "quote_at": "2026-12-17T19:08:01Z",
       "history": [
         363.56,
         375.94,
         376.84,
-        376.61
+        376.61,
+        374.61
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:48Z",
         "2026-12-17T18:07:01Z",
-        "2026-12-17T18:11:45Z"
+        "2026-12-17T18:11:45Z",
+        "2026-12-17T19:08:01Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -264,21 +286,23 @@
     {
       "symbol": "AVGO",
       "name": "Broadcom",
-      "price": 384.88,
-      "change": 24.2,
-      "change_pct": 6.71,
-      "quote_at": "2026-12-17T18:11:46Z",
+      "price": 384.04,
+      "change": 23.36,
+      "change_pct": 6.48,
+      "quote_at": "2026-12-17T19:08:23Z",
       "history": [
         360.68,
         381.29,
         384.59,
-        384.88
+        384.88,
+        384.04
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:49Z",
         "2026-12-17T18:07:02Z",
-        "2026-12-17T18:11:46Z"
+        "2026-12-17T18:11:46Z",
+        "2026-12-17T19:08:23Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -286,21 +310,23 @@
     {
       "symbol": "JPM",
       "name": "JPMorgan Chase",
-      "price": 300.99,
-      "change": 8.98,
-      "change_pct": 3.08,
-      "quote_at": "2026-12-17T18:11:47Z",
+      "price": 300.4,
+      "change": 8.39,
+      "change_pct": 2.87,
+      "quote_at": "2026-12-17T19:08:18Z",
       "history": [
         292.01,
         300.18,
         301.08,
-        300.99
+        300.99,
+        300.4
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:48Z",
         "2026-12-17T18:07:00Z",
-        "2026-12-17T18:11:47Z"
+        "2026-12-17T18:11:47Z",
+        "2026-12-17T19:08:18Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -308,21 +334,23 @@
     {
       "symbol": "XLK",
       "name": "Technology Select Sector SPDR",
-      "price": 164.65,
-      "change": 8.11,
-      "change_pct": 5.18,
-      "quote_at": "2026-12-17T18:11:45Z",
+      "price": 164.56,
+      "change": 8.02,
+      "change_pct": 5.12,
+      "quote_at": "2026-12-17T19:08:21Z",
       "history": [
         156.54,
         163.96,
         164.58,
-        164.65
+        164.65,
+        164.56
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:46Z",
         "2026-12-17T18:07:00Z",
-        "2026-12-17T18:11:45Z"
+        "2026-12-17T18:11:45Z",
+        "2026-12-17T19:08:21Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -330,21 +358,23 @@
     {
       "symbol": "XLF",
       "name": "Financial Select Sector SPDR",
-      "price": 54.16,
-      "change": 0.99,
-      "change_pct": 1.86,
-      "quote_at": "2026-12-17T18:11:46Z",
+      "price": 54.1,
+      "change": 0.93,
+      "change_pct": 1.75,
+      "quote_at": "2026-12-17T19:08:24Z",
       "history": [
         53.17,
         54.06,
         54.16,
-        54.16
+        54.16,
+        54.1
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:43Z",
         "2026-12-17T18:06:57Z",
-        "2026-12-17T18:11:46Z"
+        "2026-12-17T18:11:46Z",
+        "2026-12-17T19:08:24Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -352,21 +382,23 @@
     {
       "symbol": "XLE",
       "name": "Energy Select Sector SPDR",
-      "price": 58.62,
-      "change": 1.43,
-      "change_pct": 2.5,
-      "quote_at": "2026-12-17T18:11:48Z",
+      "price": 58.57,
+      "change": 1.38,
+      "change_pct": 2.41,
+      "quote_at": "2026-12-17T19:08:24Z",
       "history": [
         57.19,
         58.56,
         58.63,
-        58.62
+        58.62,
+        58.57
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:47Z",
         "2026-12-17T18:07:00Z",
-        "2026-12-17T18:11:48Z"
+        "2026-12-17T18:11:48Z",
+        "2026-12-17T19:08:24Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -374,21 +406,23 @@
     {
       "symbol": "XLV",
       "name": "Health Care Select Sector SPDR",
-      "price": 177.58,
-      "change": 1.24,
-      "change_pct": 0.7,
-      "quote_at": "2026-12-17T18:11:42Z",
+      "price": 177.04,
+      "change": 0.7,
+      "change_pct": 0.4,
+      "quote_at": "2026-12-17T19:08:23Z",
       "history": [
         176.34,
         177.4,
         177.6,
-        177.58
+        177.58,
+        177.04
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:46Z",
         "2026-12-17T18:07:00Z",
-        "2026-12-17T18:11:42Z"
+        "2026-12-17T18:11:42Z",
+        "2026-12-17T19:08:23Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -396,21 +430,23 @@
     {
       "symbol": "GLD",
       "name": "SPDR Gold Shares",
-      "price": 340.08,
-      "change": 4.99,
-      "change_pct": 1.49,
-      "quote_at": "2026-12-17T18:12:14Z",
+      "price": 339.34,
+      "change": 4.25,
+      "change_pct": 1.27,
+      "quote_at": "2026-12-17T19:08:20Z",
       "history": [
         335.09,
         338.01,
         339.92,
-        340.08
+        340.08,
+        339.34
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:49Z",
         "2026-12-17T18:07:00Z",
-        "2026-12-17T18:12:14Z"
+        "2026-12-17T18:12:14Z",
+        "2026-12-17T19:08:20Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -418,21 +454,23 @@
     {
       "symbol": "TLT",
       "name": "iShares 20+ Year Treasury Bond ETF",
-      "price": 80.7,
-      "change": -0.94,
-      "change_pct": -1.15,
-      "quote_at": "2026-12-17T18:12:15Z",
+      "price": 80.71,
+      "change": -0.93,
+      "change_pct": -1.14,
+      "quote_at": "2026-12-17T19:08:22Z",
       "history": [
         81.64,
         80.74,
         80.71,
-        80.7
+        80.7,
+        80.71
       ],
       "history_at": [
         null,
         "2026-12-17T17:29:48Z",
         "2026-12-17T18:07:02Z",
-        "2026-12-17T18:12:15Z"
+        "2026-12-17T18:12:15Z",
+        "2026-12-17T19:08:22Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -440,17 +478,19 @@
     {
       "symbol": "MU",
       "name": "Micron Technology, Inc.",
-      "price": 836.48,
-      "change": 34.69,
-      "change_pct": 4.33,
-      "quote_at": "2026-12-17T18:12:15Z",
+      "price": 834.64,
+      "change": 32.85,
+      "change_pct": 4.1,
+      "quote_at": "2026-12-17T19:08:24Z",
       "history": [
         801.79,
-        836.48
+        836.48,
+        834.64
       ],
       "history_at": [
         null,
-        "2026-12-17T18:12:15Z"
+        "2026-12-17T18:12:15Z",
+        "2026-12-17T19:08:24Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -458,17 +498,19 @@
     {
       "symbol": "NKE",
       "name": "NIKE, Inc.",
-      "price": 34.01,
-      "change": 0.42,
-      "change_pct": 1.25,
-      "quote_at": "2026-12-17T18:12:15Z",
+      "price": 33.92,
+      "change": 0.33,
+      "change_pct": 0.98,
+      "quote_at": "2026-12-17T19:08:22Z",
       "history": [
         33.59,
-        34.01
+        34.01,
+        33.92
       ],
       "history_at": [
         null,
-        "2026-12-17T18:12:15Z"
+        "2026-12-17T18:12:15Z",
+        "2026-12-17T19:08:22Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
@@ -476,17 +518,19 @@
     {
       "symbol": "MRNA",
       "name": "Moderna, Inc.",
-      "price": 268.28,
-      "change": 47.45,
-      "change_pct": 21.49,
-      "quote_at": "2026-12-17T18:12:15Z",
+      "price": 258.32,
+      "change": 37.49,
+      "change_pct": 16.98,
+      "quote_at": "2026-12-17T19:08:22Z",
       "history": [
         220.83,
-        268.28
+        268.28,
+        258.32
       ],
       "history_at": [
         null,
-        "2026-12-17T18:12:15Z"
+        "2026-12-17T18:12:15Z",
+        "2026-12-17T19:08:22Z"
       ],
       "why_it_moved": null,
       "past_mentions": []
