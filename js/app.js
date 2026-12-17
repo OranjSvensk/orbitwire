@@ -12,7 +12,7 @@ import { formatTime } from "./format.js";
 import { createGlobe } from "./globe.js";
 import { createLocalMap } from "./local-map.js";
 import { renderNews, storyPins, openStory } from "./news.js";
-import { renderMarkets } from "./markets.js";
+import { renderMarkets, tickerEntries } from "./markets.js";
 import { renderTicker } from "./ticker.js";
 import { renderBriefing, renderMarketsBrief, renderPicksToday, renderTracker, whyItMoved, pastMentions } from "./ai.js";
 import { renderArchive } from "./archive.js";
@@ -23,11 +23,14 @@ import { createStoryFilter } from "./story-filter.js";
 import { initInstall } from "./install.js";
 import { initMotion } from "./motion.js";
 import { markNewStories } from "./seen.js";
+import { initMarketHelp, setSymbolHelp, renderGlossary } from "./market-help.js";
 
 const $ = (id) => document.getElementById(id);
 
 initTheme($("theme-toggle"));
 initMotion($("motion-toggle"));
+initMarketHelp();
+renderGlossary($("market-glossary"));
 const tabs = initTabs();
 initInstall({ installButton: $("install-button"), updated: $("updated") });
 globeFirstOnPhones($("news-briefing"), document.querySelector("#panel-news .maps"));
@@ -153,6 +156,7 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
     },
   );
 
+  setSymbolHelp(tickerEntries(settings.markets || {}), marketsView.bySymbol);
   renderPicksToday($("picks-today"), { day: aiDay });
   renderTracker($("picks-table"), { log: picksLog, bySymbol: marketsView.bySymbol });
 

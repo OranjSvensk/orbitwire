@@ -99,12 +99,12 @@
       <section class="briefing" id="markets-brief" aria-label="Markets brief"></section>
 
       <section id="pulse-section" aria-labelledby="pulse-title">
-        <h2 class="section-title" id="pulse-title">Market pulse</h2>
+        <h2 class="section-title" id="pulse-title">Market pulse <button class="help-dot" type="button" data-help="term:chart" aria-expanded="false" aria-label="About the chart">?</button></h2>
         <ul class="chip-row" id="pulse-chips" aria-label="Pick a symbol to chart"></ul>
         <div class="card pulse" id="pulse"></div>
         <p class="muted small" id="prices-note"></p>
 
-        <h2 class="section-title">Today's moves</h2>
+        <h2 class="section-title"><button class="help-term" type="button" data-help="term:moves" aria-expanded="false">Today's moves</button></h2>
         <ul class="movers" id="movers" aria-label="Today's change for each symbol, biggest gain first"></ul>
       </section>
 
@@ -119,11 +119,14 @@
       <div class="table-wrap">
         <table class="picks-table" id="picks-table">
           <thead>
-            <tr><th scope="col">Stock</th><th scope="col">First picked</th><th scope="col">Price then</th><th scope="col">Now</th><th scope="col">Since then</th><th scope="col">Times picked</th></tr>
+            <tr><th scope="col">Stock</th><th scope="col">First picked</th><th scope="col"><button class="help-term" type="button" data-help="term:price-then" aria-expanded="false">Price then</button></th><th scope="col">Now</th><th scope="col"><button class="help-term" type="button" data-help="term:since-then" aria-expanded="false">Since then</button></th><th scope="col">Times picked</th></tr>
           </thead>
           <tbody></tbody>
         </table>
       </div>
+
+      <!-- Market words, in plain English (js/market-help.js) -->
+      <div class="market-glossary" id="market-glossary"></div>
     </section>
 
     <!-- Conflicts tab: built by js/conflicts.js from data/conflicts/ -->

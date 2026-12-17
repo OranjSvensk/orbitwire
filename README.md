@@ -3,7 +3,7 @@
 Orbitwire is a daily news and markets page you can make your own. One page, four tabs:
 
 - **News**: today's briefing (a headline for the day and a few short points for each region, each with its sources), a 3D globe you can spin with a pin for every story, a local map for your area, and story cards you can open to read more and see the sources.
-- **Markets**: a markets brief, a scrolling ticker of major market symbols, a big chart you can drag across to read prices, today's moves, and cards with mini charts that draw themselves as you scroll. Cards link to headlines that mention the company and say why it moved. A daily "Worth a closer look" list and a tracker follow picks over time.
+- **Markets**: a markets brief, a scrolling ticker of major market symbols, a big chart you can drag across to read prices, today's moves, and cards with mini charts that draw themselves as you scroll. Cards link to headlines that mention the company and say why it moved. A daily "Worth a closer look" list and a tracker follow picks over time. Tap a symbol's "?" or an underlined word like "today" or "Since then" for a one-line explanation, and a word list at the bottom explains the rest.
 - **Conflicts**: the world's major wars, each with a zoomable map, a short overview, key figures and dated updates. Every claim names who made it, and each side's account is shown next to the others and next to independent trackers. Conflict zones also get red pins on the News globe.
 - **Archive**: every past day's briefing, markets brief and picks, and the Saturday weekly report.
 
@@ -56,6 +56,7 @@ Then open http://localhost:8000 in your browser.
 - `name`: the full name shown on the card.
 - `group`: the heading the card sits under on the Markets tab.
 - `about`: optional, a short line saying what the symbol tracks. Handy for funds, like `"Tracks the S&P 500"`.
+- `help`: optional, your own one-line explanation for the symbol's "?" button. Without it, funds get one from `about` and companies one from their name.
 - `news_words`: optional, words that mark a headline as being about this company. Matching headlines get an "In the news" link on the card. Only sections listed in `markets.news_categories` are checked.
 
 Finnhub's free plan has no quotes for indexes like the S&P 500 itself, so the list uses funds that track them (SPY, QQQ, DIA, IWM). The free plan allows about 60 calls a minute and the live layer makes one call per symbol, a second apart, so keep the list under about 50.
@@ -153,6 +154,7 @@ js/land.js          reads the land dots the globe draws
 js/ticker.js        the scrolling market ticker
 js/local-map.js     the local map beside the globe
 js/markets.js       Markets tab: big chart, today's moves and cards
+js/market-help.js   plain-English help for market words and symbols, and the word list
 js/ai.js            the AI pass's parts: briefing, markets brief, picks and tracker
 js/archive.js       Archive tab: past days and weekly reports
 js/conflicts.js     Conflicts tab: overview, figures, updates and sources

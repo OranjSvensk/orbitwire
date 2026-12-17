@@ -7,6 +7,7 @@ import { el, scrollBehavior } from "./dom.js";
 import { formatChange, formatDate, formatPrice } from "./format.js";
 import { sourceLine } from "./ai.js";
 import { sparkline, drawOnScroll, createPulseChart, moversChart } from "./charts.js";
+import { helpTerm, termForLabel } from "./market-help.js";
 
 function direction(change) {
   return change < 0 ? "down" : "up";
@@ -126,7 +127,8 @@ export function renderMarkets(refs, { marketSettings, markets, stories, timeZone
   refs.grid.replaceChildren(
     ...groups.map((group) =>
       el("section", { class: "stock-group" },
-        el("h3", { class: "stock-group-title" }, group.label),
+        el("h3", { class: "stock-group-title" },
+          termForLabel(group.label) ? helpTerm(termForLabel(group.label), group.label) : group.label),
         el("div", { class: "stock-grid" },
           group.entries.map((entry) =>
             stockCard(entry, bySymbol.get(entry.symbol), newsFor(entry, stories, categories), {

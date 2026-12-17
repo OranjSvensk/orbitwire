@@ -874,6 +874,64 @@ main {
 .story.is-new { border-left: 3px solid var(--accent); }
 .filter-chips li[hidden] { display: none; }
 
+/* ---------- Market help (js/market-help.js) ---------- */
+
+/* A word you can tap for its meaning: dotted underline, otherwise plain text. */
+.help-term {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: inherit;
+  text-decoration: underline dotted;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  cursor: help;
+}
+.help-term:hover, .help-term[aria-expanded="true"] { text-decoration-color: var(--accent); }
+.help-dot {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  margin-left: 6px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--text-muted);
+  font: 600 0.75rem/1 var(--font);
+  vertical-align: middle;
+  cursor: help;
+}
+/* A bigger invisible tap area than the dot itself. */
+.help-dot { position: relative; }
+.help-dot::after { content: ""; position: absolute; inset: -11px; }
+.help-dot:hover, .help-dot[aria-expanded="true"] { border-color: var(--accent); color: var(--accent-text); }
+.pulse-title { display: flex; align-items: center; }
+.help-bubble {
+  position: absolute;
+  z-index: 30;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: var(--text);
+  color: var(--bg);
+  box-shadow: var(--shadow);
+  font-size: 0.85rem;
+  line-height: 1.45;
+}
+.help-bubble[hidden] { display: none; }
+.glossary { margin-top: 32px; padding: 14px 18px; }
+.glossary summary { cursor: pointer; font-weight: 600; min-height: 32px; display: flex; align-items: center; }
+.glossary dl { margin: 12px 0 0; display: grid; gap: 4px 16px; grid-template-columns: max-content 1fr; }
+.glossary dt { font-weight: 600; }
+.glossary dd { margin: 0 0 6px; color: var(--text-muted); }
+@media (max-width: 520px) {
+  .glossary dl { grid-template-columns: 1fr; }
+  .glossary dd { margin-bottom: 10px; }
+}
+
 /* ---------- New data notice ---------- */
 
 .refresh-notice {

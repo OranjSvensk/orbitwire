@@ -11,6 +11,7 @@
 
 import { el, svg } from "./dom.js";
 import { formatChange, formatPrice, formatTime } from "./format.js";
+import { helpTerm, symbolHelp } from "./market-help.js";
 
 // Marks a chart as drawn the first time most of it is on screen.
 const drawObserver = new IntersectionObserver((entries) => {
@@ -73,6 +74,7 @@ let gradientCount = 0;
 export function createPulseChart(root, { timeZone } = {}) {
   const gradientId = `pulse-fill-${++gradientCount}`;
   const symbol = el("h3", { class: "pulse-symbol" });
+  const symbolInfo = symbolHelp("");
   const name = el("p", { class: "pulse-name" });
   const price = el("p", { class: "pulse-price" });
   const change = el("p", { class: "pulse-change" });
@@ -103,7 +105,7 @@ export function createPulseChart(root, { timeZone } = {}) {
 
   root.replaceChildren(
     el("div", { class: "pulse-head" },
-      el("div", {}, symbol, name),
+      el("div", {}, el("div", { class: "pulse-title" }, symbol, symbolInfo), name),
       el("div", { class: "pulse-numbers" }, price, change),
     ),
     plot,
@@ -165,7 +167,10 @@ export function createPulseChart(root, { timeZone } = {}) {
     name.textContent = entry.about || stock.name || "";
     name.title = stock.name || "";
     price.textContent = formatPrice(stock.price);
-    change.textContent = `${formatChange(stock.change, stock.change_pct)} today`;
+    symbolInfo.dataset.help = `symbol:${stock.symbol}`;
+    symbolInfo.setAttribute("aria-label", `What is ${stock.symbol}?`);
+    // Tap the change for what it means.
+    change.replaceChildren(helpTerm("change", `${formatChange(stock.change, stock.change_pct)} today`));
     change.className = `pulse-change is-${dir}`;
     readout.textContent = latestText();
     const first = current.points.find((p) => p.at);
