@@ -112,7 +112,7 @@ Written by the live layer for the local strip under the local map. Weather comes
 | `weather[].periods` | the next four forecast periods | The strip shows the first as the big number and the second underneath. When a fetch fails, the last good forecast stays. |
 | `weather[].alerts` | active NWS alerts for that spot | The strip shows each alert once, with the towns it covers. |
 | `roads` | links, copied from `settings.json` | CDOT's road data feed needs a registered key, so the strip links to COtrip instead of copying its data. |
-| `events` | up to four weekend guides from the last week | Articles from `local.events.feeds` whose headline contains one of `local.events.match`. Links to the outlet, never a copy of its calendar. |
+| `events` | up to four weekend guides from the last `local.events.max_age_days` days | Articles from `local.events.feeds` whose headline contains one of `local.events.match`, newest first, shown with their date. A WordPress site's search feed (`/?s=things+to+do+this+weekend&feed=rss2`) finds a site's weekend round-ups even when its main feed has moved past them. Links to the outlet, never a copy of its calendar. |
 
 Outside the US, the weather part finds nothing (the NWS only covers the US) and the strip shows roads and events alone.
 

@@ -512,7 +512,7 @@ def update_local(settings):
         "updated_at": iso(now),
         "weather": towns,
         "roads": local.get("roads") or [],
-        "events": weekend_events(settings, now) or previous.get("events") or [],
+        "events": weekend_events(settings, now),
     }
     write_if_changed(LOCAL_FILE, data)
 

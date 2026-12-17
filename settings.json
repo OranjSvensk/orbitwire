@@ -39,7 +39,7 @@
       }
     ],
     "events": {
-      "max_age_days": 7,
+      "max_age_days": 8,
       "match": [
         "this weekend",
         "things to do",
@@ -50,12 +50,12 @@
         {
           "name": "Denverite",
           "area": "Denver",
-          "url": "https://denverite.com/feed/"
+          "url": "https://denverite.com/?s=things+to+do+this+weekend&feed=rss2"
         },
         {
           "name": "North Forty News",
           "area": "Northern Colorado",
-          "url": "https://northfortynews.com/feed/"
+          "url": "https://northfortynews.com/?s=this+weekend&feed=rss2"
         },
         {
           "name": "KUNC",

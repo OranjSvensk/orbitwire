@@ -10,7 +10,7 @@
 
 import { el } from "./dom.js";
 import { safeUrl } from "./ai.js";
-import { formatTime } from "./format.js";
+import { formatDate, formatTime } from "./format.js";
 
 const STALE_HOURS = 6;
 
@@ -87,12 +87,16 @@ export function renderLocalStrip(container, { local, timeZone, now = new Date() 
           link(road.url, road.name),
           road.note && el("span", { class: "local-note" }, road.note)))),
     ),
-    events.length && el("section", { class: "local-block", "aria-label": "This weekend" },
-      el("h3", { class: "local-heading" }, "This weekend"),
+    events.length && el("section", { class: "local-block", "aria-label": "Weekend guides" },
+      el("h3", { class: "local-heading" }, "Weekend guides"),
       el("ul", { class: "local-links" },
         events.map((event) => el("li", {},
           link(event.url, event.title),
-          el("span", { class: "local-note" }, [event.source, event.area].filter(Boolean).join(" · "))))),
+          el("span", { class: "local-note" }, [
+            event.source,
+            event.area,
+            event.published_at && formatDate(event.published_at.slice(0, 10)),
+          ].filter(Boolean).join(" · "))))),
     ),
   );
 }
