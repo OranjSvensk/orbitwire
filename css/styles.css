@@ -1,0 +1,375 @@
+/* Orbitwire styles
+   Colors follow the OranjWorks palette:
+   Signature Orange #F58220, Carbon #171717, Porcelain #F5F5F5.
+   Every color the page uses is a variable here, so light and dark mode
+   only have to swap these values. */
+
+:root {
+  --orange: #F58220;
+  --carbon: #171717;
+  --porcelain: #F5F5F5;
+
+  /* Light mode (the default) */
+  --bg: var(--porcelain);
+  --surface: #ffffff;
+  --surface-2: #ececec;
+  --text: var(--carbon);
+  --text-muted: #5c5c5c;
+  --border: #dcdcdc;
+  --accent: var(--orange);
+  --accent-text: #a34f00;   /* darker orange, readable as text on light backgrounds */
+  --up: #1a7f37;
+  --down: #c62828;
+  --globe-sea: #fff4ea;
+  --globe-line: #f3c9a3;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.06), 0 4px 16px rgba(0, 0, 0, 0.05);
+
+  --radius: 14px;
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: var(--carbon);
+  --surface: #202020;
+  --surface-2: #2b2b2b;
+  --text: var(--porcelain);
+  --text-muted: #a8a8a8;
+  --border: #333333;
+  --accent: var(--orange);
+  --accent-text: var(--orange);
+  --up: #4ade80;
+  --down: #f87171;
+  --globe-sea: #1d1d1d;
+  --globe-line: #3d3226;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 6px 20px rgba(0, 0, 0, 0.35);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  line-height: 1.5;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+a { color: var(--accent-text); }
+a:hover { text-decoration-thickness: 2px; }
+
+button { font: inherit; color: inherit; }
+
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 8px;
+  padding: 8px 12px;
+  background: var(--surface);
+  border-radius: 8px;
+  z-index: 10;
+}
+.skip-link:focus { left: 8px; }
+
+.muted { color: var(--text-muted); }
+
+/* ---------- Header ---------- */
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 16px 8px;
+}
+
+.brand { display: flex; align-items: center; gap: 12px; }
+.brand-mark { width: 40px; height: 40px; color: var(--text); flex: none; }
+.brand-name { margin: 0; font-size: 1.4rem; letter-spacing: -0.02em; }
+.brand-tagline { margin: 0; font-size: 0.85rem; color: var(--text-muted); }
+
+.header-tools { display: flex; align-items: center; gap: 12px; }
+.updated { margin: 0; font-size: 0.8rem; color: var(--text-muted); text-align: right; }
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;           /* big enough to tap on a phone */
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  cursor: pointer;
+}
+.theme-toggle-icon {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--accent);
+  /* In dark mode the circle becomes a crescent moon */
+  box-shadow: inset 0 0 0 0 var(--surface);
+  transition: box-shadow 0.3s ease;
+}
+:root[data-theme="dark"] .theme-toggle-icon { box-shadow: inset -6px -3px 0 0 var(--surface); }
+
+/* ---------- Tabs ---------- */
+
+.tabs {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  gap: 4px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 8px 16px;
+  background: var(--bg);
+}
+
+.tab {
+  position: relative;
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-muted);
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.tab:hover { color: var(--text); }
+.tab[aria-selected="true"] {
+  background: var(--text);
+  color: var(--bg);
+}
+
+/* ---------- Panels ---------- */
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 8px 16px 32px;
+}
+
+.panel { animation: panel-in 0.3s ease; }
+@keyframes panel-in {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+.sample-banner {
+  margin: 4px 0 16px;
+  padding: 10px 14px;
+  border-left: 4px solid var(--accent);
+  border-radius: 8px;
+  background: var(--surface-2);
+  font-size: 0.9rem;
+}
+
+.summary { font-size: 1.05rem; max-width: 70ch; }
+
+.section-title {
+  margin: 32px 0 12px;
+  font-size: 1.1rem;
+  letter-spacing: -0.01em;
+}
+
+/* ---------- Maps ---------- */
+
+.maps {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+@media (min-width: 760px) {
+  .maps { grid-template-columns: 3fr 2fr; }
+}
+
+.map-card {
+  margin: 0;
+  padding: 12px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.map-card figcaption {
+  margin-top: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.hint { font-weight: 400; color: var(--text-muted); margin-left: 6px; }
+
+.globe {
+  aspect-ratio: 1 / 1;
+  max-height: 420px;
+  margin: 0 auto;
+  touch-action: none;         /* lets a finger drag spin the globe instead of scrolling */
+  cursor: grab;
+}
+.globe:active { cursor: grabbing; }
+.globe svg, .local-map svg { display: block; width: 100%; height: 100%; }
+
+.globe-sea { fill: var(--globe-sea); stroke: var(--border); }
+.globe-grid { fill: none; stroke: var(--globe-line); stroke-width: 0.6; }
+
+.pin { cursor: pointer; }
+.pin-dot { fill: var(--accent); stroke: var(--surface); stroke-width: 1.5; }
+.pin-pulse { fill: var(--accent); opacity: 0.25; }
+.pin:hover .pin-dot, .pin:focus .pin-dot { fill: var(--text); }
+.pin:focus { outline: none; }
+.pin:focus-visible .pin-pulse { opacity: 0.6; }
+
+.local-map { aspect-ratio: 4 / 3; }
+.local-bg { fill: var(--globe-sea); }
+.local-place { fill: var(--text); }
+.local-label { fill: var(--text); font-size: 11px; font-family: var(--font); }
+
+/* ---------- Story cards ---------- */
+
+.story-group h2 {
+  margin: 28px 0 10px;
+  font-size: 1rem;
+  color: var(--accent-text);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 12px;
+}
+
+.card {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+.card:hover { transform: translateY(-2px); border-color: var(--accent); }
+.card.is-highlighted { border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent); }
+
+.story summary {
+  list-style: none;
+  padding: 14px 16px;
+  cursor: pointer;
+}
+.story summary::-webkit-details-marker { display: none; }
+.story-title { margin: 0 0 4px; font-size: 1rem; }
+.story-meta { margin: 0; font-size: 0.8rem; color: var(--text-muted); }
+.story-summary { margin: 8px 0 0; }
+.story-more { padding: 0 16px 14px; }
+.story-more p { margin: 0 0 8px; }
+.sources { margin: 0; padding-left: 18px; font-size: 0.9rem; }
+
+/* ---------- Stock cards ---------- */
+
+.stock-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.stock { padding: 14px 16px; }
+.stock-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.stock-symbol { margin: 0; font-size: 1.2rem; letter-spacing: 0.02em; }
+.stock-name { margin: 0; font-size: 0.8rem; color: var(--text-muted); }
+.stock-price { margin: 0; font-size: 1.1rem; font-variant-numeric: tabular-nums; text-align: right; }
+.stock-change { margin: 0; font-size: 0.85rem; font-variant-numeric: tabular-nums; text-align: right; }
+.is-up { color: var(--up); }
+.is-down { color: var(--down); }
+.stock-why { margin: 10px 0 0; font-size: 0.9rem; }
+.stock details { margin-top: 8px; font-size: 0.85rem; }
+.stock details summary { cursor: pointer; color: var(--accent-text); }
+.stock-waiting { color: var(--text-muted); font-size: 0.9rem; margin: 8px 0 0; }
+
+/* Sparkline that draws itself when it scrolls into view.
+   pathLength="1" on the line lets us animate the dash from 1 (hidden) to 0 (fully drawn). */
+.spark { display: block; width: 100%; height: 48px; margin-top: 10px; overflow: visible; }
+.spark-line {
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  transition: stroke-dashoffset 1.4s ease-out;
+}
+.spark-area { opacity: 0; transition: opacity 0.8s ease 0.9s; }
+.spark.is-drawn .spark-line { stroke-dashoffset: 0; }
+.spark.is-drawn .spark-area { opacity: 0.12; }
+.spark.is-up .spark-line { stroke: var(--up); }
+.spark.is-up .spark-area { fill: var(--up); }
+.spark.is-down .spark-line { stroke: var(--down); }
+.spark.is-down .spark-area { fill: var(--down); }
+
+/* ---------- Picks ---------- */
+
+.picks-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.picks-list li {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  border-radius: 10px;
+  background: var(--surface);
+}
+
+.table-wrap { overflow-x: auto; }
+.picks-table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.picks-table th, .picks-table td { padding: 10px 8px; border-bottom: 1px solid var(--border); text-align: left; }
+.picks-table th { font-size: 0.8rem; color: var(--text-muted); font-weight: 600; }
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px 16px 40px;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+/* ---------- Small screens ---------- */
+
+@media (max-width: 520px) {
+  .site-header { flex-wrap: wrap; }
+  .header-tools { width: 100%; justify-content: space-between; }
+  .updated { text-align: left; }
+  /* Icon only, to save space. The label stays for screen readers. */
+  .theme-toggle-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+  .cards, .stock-grid { grid-template-columns: 1fr; }
+}
+
+/* People who ask their device for less motion get a still page. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+  .spark-line { stroke-dashoffset: 0; }
+  .spark-area { opacity: 0.12; }
+}

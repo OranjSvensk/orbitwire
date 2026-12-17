@@ -1,0 +1,34 @@
+{
+  "site": {
+    "name": "Orbitwire",
+    "tagline": "Daily news and markets, one page.",
+    "timezone": "America/Denver"
+  },
+  "region": {
+    "name": "Northern Colorado",
+    "country": "US",
+    "center": { "name": "Loveland", "lat": 40.3978, "lon": -105.075 }
+  },
+  "local_places": [
+    { "name": "Loveland", "lat": 40.3978, "lon": -105.075 },
+    { "name": "Fort Collins", "lat": 40.5853, "lon": -105.0844 },
+    { "name": "Denver", "lat": 39.7392, "lon": -104.9903 }
+  ],
+  "news": {
+    "categories": [
+      { "id": "local", "label": "Loveland and Fort Collins" },
+      { "id": "metro", "label": "Denver metro" },
+      { "id": "us", "label": "United States" },
+      { "id": "europe", "label": "Europe" },
+      { "id": "middle-east", "label": "Middle East" },
+      { "id": "asia-pacific", "label": "Asia-Pacific" },
+      { "id": "africa", "label": "Africa" },
+      { "id": "americas", "label": "Americas" },
+      { "id": "sports", "label": "Sports" },
+      { "id": "world-finance", "label": "World finance" }
+    ]
+  },
+  "markets": {
+    "watchlist": ["AAPL", "MSFT", "NVDA", "SPY"]
+  }
+}

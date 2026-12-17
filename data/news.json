@@ -1,0 +1,71 @@
+{
+  "sample": true,
+  "updated_at": "2026-12-17T15:00:00Z",
+  "ai_updated_at": null,
+  "summary": "Sample data. The live layer will replace this file with real headlines, and the daily AI pass will add a short summary here.",
+  "stories": [
+    {
+      "id": "sample-local-1",
+      "category": "local",
+      "title": "Sample local story",
+      "summary": "A short summary of a Loveland or Fort Collins story goes here. Tap the card to see more and where it came from.",
+      "details": "Longer notes for the story go here, written by the daily AI pass. The live layer only fills in the title, link and time.",
+      "location": { "name": "Fort Collins", "lat": 40.5853, "lon": -105.0844 },
+      "published_at": "2026-12-17T14:10:00Z",
+      "sources": [{ "name": "Example source", "url": null }]
+    },
+    {
+      "id": "sample-metro-1",
+      "category": "metro",
+      "title": "Sample Denver metro story",
+      "summary": "A Denver-area story shows up here with its place pinned on the local map.",
+      "details": null,
+      "location": { "name": "Denver", "lat": 39.7392, "lon": -104.9903 },
+      "published_at": "2026-12-17T13:30:00Z",
+      "sources": [{ "name": "Example source", "url": null }]
+    },
+    {
+      "id": "sample-us-1",
+      "category": "us",
+      "title": "Sample national story",
+      "summary": "A national story gets a pin on the globe where it happened.",
+      "details": null,
+      "location": { "name": "Washington, DC", "lat": 38.9072, "lon": -77.0369 },
+      "published_at": "2026-12-17T12:45:00Z",
+      "sources": [{ "name": "Example source", "url": null }]
+    },
+    {
+      "id": "sample-europe-1",
+      "category": "europe",
+      "title": "Sample Europe story",
+      "summary": "World stories are grouped by region, and each one adds a pin to the globe.",
+      "details": null,
+      "location": { "name": "Brussels", "lat": 50.8503, "lon": 4.3517 },
+      "published_at": "2026-12-17T11:00:00Z",
+      "sources": [{ "name": "Example source", "url": null }]
+    },
+    {
+      "id": "sample-asia-1",
+      "category": "asia-pacific",
+      "title": "Sample Asia-Pacific story",
+      "summary": "Stories can list more than one source so you can compare how outlets covered it.",
+      "details": null,
+      "location": { "name": "Tokyo", "lat": 35.6762, "lon": 139.6503 },
+      "published_at": "2026-12-17T09:20:00Z",
+      "sources": [
+        { "name": "Example source", "url": null },
+        { "name": "Second example source", "url": null }
+      ]
+    },
+    {
+      "id": "sample-finance-1",
+      "category": "world-finance",
+      "title": "Sample world finance story",
+      "summary": "Finance stories can link over to the Markets tab when they mention a stock on the watchlist.",
+      "details": null,
+      "location": { "name": "London", "lat": 51.5072, "lon": -0.1276 },
+      "published_at": "2026-12-17T08:05:00Z",
+      "sources": [{ "name": "Example source", "url": null }]
+    }
+  ]
+}

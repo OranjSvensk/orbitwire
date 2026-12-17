@@ -1,0 +1,55 @@
+{
+  "sample": true,
+  "updated_at": "2026-12-17T15:00:00Z",
+  "ai_updated_at": null,
+  "summary": "Sample data. The live layer will fill in prices every 30 minutes, and the daily AI pass will explain the moves. For learning only, not investment advice.",
+  "stocks": [
+    {
+      "symbol": "AAPL",
+      "name": "Sample: Apple",
+      "price": 100.0,
+      "change": 1.25,
+      "change_pct": 1.27,
+      "history": [96.1, 96.8, 97.4, 96.9, 97.8, 98.2, 98.0, 98.75, 99.4, 100.0],
+      "why_it_moved": "A one or two sentence reason from the daily AI pass goes here.",
+      "past_mentions": [{ "date": "2026-12-15", "note": "Example of an earlier mention in a daily report." }]
+    },
+    {
+      "symbol": "MSFT",
+      "name": "Sample: Microsoft",
+      "price": 100.0,
+      "change": -0.8,
+      "change_pct": -0.79,
+      "history": [101.5, 101.9, 101.2, 100.9, 101.4, 100.8, 100.6, 100.8, 100.3, 100.0],
+      "why_it_moved": null,
+      "past_mentions": []
+    },
+    {
+      "symbol": "NVDA",
+      "name": "Sample: Nvidia",
+      "price": 100.0,
+      "change": 2.6,
+      "change_pct": 2.67,
+      "history": [94.2, 95.0, 94.6, 96.1, 97.0, 96.4, 97.4, 98.6, 99.1, 100.0],
+      "why_it_moved": "A one or two sentence reason from the daily AI pass goes here.",
+      "past_mentions": []
+    },
+    {
+      "symbol": "SPY",
+      "name": "Sample: S&P 500 ETF",
+      "price": 100.0,
+      "change": 0.3,
+      "change_pct": 0.3,
+      "history": [99.2, 99.5, 99.4, 99.6, 99.9, 99.7, 99.8, 99.9, 100.1, 100.0],
+      "why_it_moved": null,
+      "past_mentions": []
+    }
+  ],
+  "worth_a_closer_look": [
+    {
+      "symbol": "NVDA",
+      "date": "2026-12-17",
+      "reason": "Sample pick. The daily AI pass adds a few stocks worth learning about, and the picks tracker follows how they do over time."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sample": true,
+  "updated_at": "2026-12-17T15:00:00Z",
+  "picks": [
+    {
+      "symbol": "NVDA",
+      "first_picked": "2026-12-17",
+      "price_when_picked": 100.0,
+      "latest_price": 100.0,
+      "times_picked": 1
+    }
+  ]
+}
