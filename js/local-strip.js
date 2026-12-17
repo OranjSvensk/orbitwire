@@ -66,13 +66,13 @@ export function renderLocalStrip(container, { local, timeZone, now = new Date() 
 
   container.hidden = false;
   container.replaceChildren(
-    warnings.length && el("ul", { class: "local-alerts", "aria-label": "Weather alerts" },
+    warnings.length > 0 && el("ul", { class: "local-alerts", "aria-label": "Weather alerts" },
       warnings.map((alert) =>
         el("li", { class: `local-alert is-${(alert.severity || "unknown").toLowerCase()}` },
           el("strong", {}, alert.event || "Weather alert"),
           ` · ${alert.towns.join(", ")}`,
           alert.ends && el("span", { class: "local-alert-ends" }, ` · until ${formatTime(alert.ends, timeZone)}`)))),
-    weather.length && el("section", { class: "local-block", "aria-label": "Weather" },
+    weather.length > 0 && el("section", { class: "local-block", "aria-label": "Weather" },
       el("h3", { class: "local-heading" }, "Weather"),
       el("ul", { class: "local-towns" }, weather.map(town)),
       el("p", { class: "local-source" },
@@ -80,14 +80,14 @@ export function renderLocalStrip(container, { local, timeZone, now = new Date() 
         local.updated_at ? `, checked ${formatTime(local.updated_at, timeZone)}` : "",
         stale ? ". This may be out of date." : ""),
     ),
-    roads.length && el("section", { class: "local-block", "aria-label": "Roads" },
+    roads.length > 0 && el("section", { class: "local-block", "aria-label": "Roads" },
       el("h3", { class: "local-heading" }, "Roads"),
       el("ul", { class: "local-links" },
         roads.map((road) => el("li", {},
           link(road.url, road.name),
           road.note && el("span", { class: "local-note" }, road.note)))),
     ),
-    events.length && el("section", { class: "local-block", "aria-label": "Weekend guides" },
+    events.length > 0 && el("section", { class: "local-block", "aria-label": "Weekend guides" },
       el("h3", { class: "local-heading" }, "Weekend guides"),
       el("ul", { class: "local-links" },
         events.map((event) => el("li", {},
