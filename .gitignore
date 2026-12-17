@@ -2,3 +2,6 @@
 agents/
 AGENTS.md
 agents.md
+
+# Python bytecode
+__pycache__/
