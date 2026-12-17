@@ -19,6 +19,7 @@ import { renderArchive } from "./archive.js";
 import { watchForUpdates } from "./refresh.js";
 import { renderConflicts, conflictPins } from "./conflicts.js";
 import { globeFirstOnPhones } from "./phone-layout.js";
+import { createStoryFilter } from "./story-filter.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -42,6 +43,7 @@ async function loadAll() {
 }
 
 let globeReady = null; // the globe that's on screen, once it has loaded
+let storyFilter = null; // the News tab's search box and topic chips
 let conflictsView = null; // the Conflicts tab, once it's built
 let conflictsShown = ""; // the conflict list it was built from
 
@@ -95,6 +97,11 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
     timeZone,
     onLocate: locate,
   });
+  storyFilter ??= createStoryFilter($("story-filter"), $("story-groups"), {
+    topics: settings.news?.topics,
+    categories: settings.news?.categories || [],
+  });
+  storyFilter.apply();
 
   // Conflicts tab. It's only rebuilt when the conflict list itself changes,
   // so a refresh of the news doesn't jump you back to the first conflict.

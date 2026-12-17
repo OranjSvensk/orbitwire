@@ -40,6 +40,48 @@
       "sportsbook",
       "sponsored"
     ],
+    "topics": [
+      {
+        "id": "local",
+        "label": "Local",
+        "categories": [
+          "local",
+          "metro"
+        ]
+      },
+      {
+        "id": "us",
+        "label": "US",
+        "categories": [
+          "us"
+        ]
+      },
+      {
+        "id": "world",
+        "label": "World",
+        "categories": [
+          "europe",
+          "middle-east",
+          "asia-pacific",
+          "africa",
+          "americas"
+        ]
+      },
+      {
+        "id": "sports",
+        "label": "Sports",
+        "categories": [
+          "sports"
+        ]
+      },
+      {
+        "id": "finance",
+        "label": "Finance",
+        "categories": [
+          "world-finance"
+        ]
+      }
+    ],
     "categories": [
       {
         "id": "local",

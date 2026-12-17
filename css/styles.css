@@ -817,6 +817,25 @@ main {
 #archive-weekly .chip-row { margin-bottom: 12px; }
 .week-moves { margin: 8px 0 0; padding: 0; list-style: none; display: grid; gap: 4px; font-variant-numeric: tabular-nums; }
 
+/* ---------- Story search and topics ---------- */
+
+.story-filter { margin: 24px 0 4px; }
+.story-search {
+  width: 100%;
+  min-height: 44px;
+  margin-bottom: 10px;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+.story-search::placeholder { color: var(--text-muted); }
+.filter-chips { margin-bottom: 4px; }
+.filter-count { margin: 4px 2px 0; min-height: 1.2em; }
+.story[hidden], .story-group[hidden] { display: none; }
+
 /* ---------- New data notice ---------- */
 
 .refresh-notice {

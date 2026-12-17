@@ -115,6 +115,7 @@ Each section in `news.categories` has a list of RSS or Atom feeds:
 - `location`: where a story's pin goes when its headline doesn't name a place. Use `null` for no pin.
 - `news.stories_per_category`: how many stories each section keeps.
 - `news.skip_words`: headlines with any of these words are left out, which keeps ads and betting promos off the page.
+- `news.topics`: the topic chips above the stories, each grouping a few sections by their `id`, like `{ "id": "world", "label": "World", "categories": ["europe", "africa"] }`. Leave it out to get one chip per section.
 
 To pin stories from your own area, add your towns to `local_places`, or add places to `scripts/places.json`.
 
@@ -137,6 +138,7 @@ js/app.js           starting point: loads the data and builds both tabs
 js/tabs.js          News / Markets tabs (keyboard friendly, remembers the tab in the URL)
 js/theme.js         dark mode switch, saved between visits
 js/news.js          story cards and map pins
+js/story-filter.js  search box and topic chips on the News tab
 js/globe.js         the globe: picks the 3D one or the flat fallback, pins and place list
 js/globe-3d.js      the 3D globe drawn with three.js (WebGL)
 js/land.js          reads the land dots the globe draws

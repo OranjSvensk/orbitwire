@@ -33,7 +33,7 @@ function storyCard(story, timeZone, onLocate) {
   const sources = story.sources || [];
 
   // <details> gives us an expandable card with no extra JavaScript.
-  return el("details", { class: "card story", id: `story-${story.id}` },
+  return el("details", { class: "card story", id: `story-${story.id}`, "data-category": story.category || "" },
     el("summary", {},
       el("h3", { class: "story-title" }, story.title),
       el("p", { class: "story-meta" }, meta),
@@ -76,6 +76,8 @@ export function renderNews(container, { stories, categories, timeZone, onLocate 
 
 // Opens a story card and scrolls to it. Used when a map pin is tapped.
 export function openStory(id) {
+  // Lets the search filter show the card if it's hidden right now.
+  document.dispatchEvent(new CustomEvent("story:open", { detail: id }));
   const card = document.getElementById(`story-${id}`);
   if (!card) return;
   card.open = true;
