@@ -86,12 +86,13 @@ Each section in `news.categories` has a list of RSS or Atom feeds:
   "max_age_hours": 120,
   "location": { "name": "Loveland", "lat": 40.3978, "lon": -105.075 },
   "feeds": [
-    { "name": "Loveland Reporter-Herald", "url": "https://www.reporterherald.com/feed/" }
+    { "name": "North Forty News", "url": "https://northfortynews.com/feed/" }
   ]
 }
 ```
 
 - `feeds`: the feeds to read. `name` is the source shown on each card. Most news sites have a feed; try adding `/feed/` or `/rss` to the site's address, or search for the site's name with "RSS".
+  Some sites turn away automated readers like this one. If a feed shows `couldn't read (HTTP Error 403: Forbidden)` in the Action's log, that site is saying no, so swap in another source.
 - `max_age_hours`: skip stories older than this. Local news moves slower, so give it more time. Leave it out to use `news.max_age_hours`.
 - `location`: where a story's pin goes when its headline doesn't name a place. Use `null` for no pin.
 - `news.stories_per_category`: how many stories each section keeps.

@@ -24,7 +24,6 @@
         "max_age_hours": 120,
         "location": { "name": "Loveland", "lat": 40.3978, "lon": -105.075 },
         "feeds": [
-          { "name": "Loveland Reporter-Herald", "url": "https://www.reporterherald.com/feed/" },
           { "name": "North Forty News", "url": "https://northfortynews.com/feed/" },
           { "name": "BizWest", "url": "https://bizwest.com/feed/" }
         ]
@@ -35,7 +34,6 @@
         "max_age_hours": 72,
         "location": { "name": "Denver", "lat": 39.7392, "lon": -104.9903 },
         "feeds": [
-          { "name": "The Denver Post", "url": "https://www.denverpost.com/feed/" },
           { "name": "The Colorado Sun", "url": "https://coloradosun.com/feed/" },
           { "name": "Denverite", "url": "https://denverite.com/feed/" }
         ]
@@ -99,9 +97,8 @@
         "label": "Sports",
         "location": null,
         "feeds": [
-          { "name": "The Denver Post", "url": "https://www.denverpost.com/sports/feed/" },
-          { "name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml" },
-          { "name": "ESPN", "url": "https://www.espn.com/espn/rss/news" }
+          { "name": "CBS Sports", "url": "https://www.cbssports.com/rss/headlines/" },
+          { "name": "BBC Sport", "url": "https://feeds.bbci.co.uk/sport/rss.xml" }
         ]
       },
       {
