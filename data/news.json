@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:05:12Z",
+  "updated_at": "2026-12-17T17:12:13Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -1014,6 +1014,36 @@
       ]
     },
     {
+      "id": "rss-24e2662b400b",
+      "category": "world-finance",
+      "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+      "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T17:11:43Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/openai-retail-investor-relations-job-ipo.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-5a920970822d",
+      "category": "world-finance",
+      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+      "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T17:08:07Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
+        }
+      ]
+    },
+    {
       "id": "rss-29bde826c37b",
       "category": "world-finance",
       "title": "Nike is set to report earnings after the bell. Here's what to expect",
@@ -1025,21 +1055,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-5a920970822d",
-      "category": "world-finance",
-      "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-      "summary": "Stellantis said it \"firmly denies the rumors of a capital increase\" and is \"not considering a capital increase.\"",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T16:47:41Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
         }
       ]
     },
@@ -1089,25 +1104,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-f21be80d1aeb",
-      "category": "world-finance",
-      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-      "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
-      "details": null,
-      "location": {
-        "name": "China",
-        "lat": 35.86,
-        "lon": 104.2
-      },
-      "published_at": "2026-12-17T16:18:27Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
         }
       ]
     }
