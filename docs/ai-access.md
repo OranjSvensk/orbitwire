@@ -150,3 +150,105 @@ python3 scripts/process_inbox.py
 ```
 
 It checks and merges whatever is in `data/inbox/`, the same way the Action does, but doesn't commit. Set `ORBITWIRE_SKIP_DNS=1` to skip the "does this site exist" lookup when you're offline. Undo the changes with `git checkout -- data && git clean -fd data` if it was only a test.
+
+## The MCP server
+
+MCP (Model Context Protocol) is the standard way AI apps like Claude plug into outside tools. Orbitwire's MCP server lives in [mcp-server/](../mcp-server/) and runs on [Cloudflare Workers](https://workers.cloudflare.com/) (free plan: 100,000 requests a day), because GitHub Pages can only serve files.
+
+### Its tools
+
+| Tool | Needs the key | What it does |
+| --- | --- | --- |
+| `get_today` | no | Today's briefing and the latest headlines with their sources. Can filter to one section. |
+| `get_markets` | no | Latest prices and recent history, the markets brief, why-it-moved notes and the picks tracker. Can filter to one symbol. |
+| `get_conflicts` | no | The conflicts followed, with their ids. |
+| `get_conflict` | no | One conflict: status, sides, places, figures, dated updates and sources. |
+| `add_story` | yes | Sends a story to the inbox. |
+| `add_conflict_update` | yes | Sends a conflict update to the inbox. |
+| `add_note` | yes | Sends a note to the inbox. |
+| `check_submission` | yes | Says whether a file sent with an `add_` tool is waiting, accepted or rejected (with the reasons). |
+
+The read tools read the live site, so anyone can use them. The write tools only ever create one new file in `data/inbox/` through GitHub's API. They can't edit or delete anything, and every item still goes through the inbox check above.
+
+### How it stays locked
+
+- **The write key** (`WRITE_KEY`): a long random string you make up. AI apps send it to use the write tools, either as a header (`Authorization: Bearer <key>`) or at the end of the address (`/mcp/<key>`) for apps that can't send headers. Without it, the write tools say no and never touch GitHub. A wrong key gets turned away.
+- **The GitHub token** (`GITHUB_TOKEN`): a fine-grained token that can only read and write files in this one repo. It lives in Cloudflare as a secret, so it never leaves the server. Its commits show up as yours, with messages like "Added a story to the inbox from Claude".
+
+Both are Cloudflare secrets: they're not in the code, not in the repo, and not shown in Cloudflare's logs.
+
+### Set it up
+
+You need [Node.js](https://nodejs.org/) 20 or newer on your computer, and a clone of this repo.
+
+1. **Make a free Cloudflare account** at https://dash.cloudflare.com/sign-up and confirm your email.
+2. **Install the server's packages.** In a terminal, in the repo folder:
+   ```bash
+   cd mcp-server
+   npm install
+   ```
+3. **Sign in to Cloudflare from the terminal:**
+   ```bash
+   npx wrangler login
+   ```
+   It opens your browser; choose **Allow**.
+4. **Deploy the server:**
+   ```bash
+   npx wrangler deploy
+   ```
+   The last lines show its address, like `https://orbitwire-mcp.<your-name>.workers.dev`. Open it in your browser: you should see "Orbitwire MCP server". The read tools already work at this point; the write tools say no until the next steps are done.
+5. **Make the GitHub token.** On GitHub, open your picture → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**:
+   - **Token name**: `Orbitwire MCP server`
+   - **Expiration**: up to you. A year is a good balance; GitHub emails you before it runs out.
+   - **Resource owner**: `OranjSvensk`
+   - **Repository access**: **Only select repositories** → `orbitwire`
+   - **Permissions** → **Repository permissions** → **Contents**: **Read and write**. Leave everything else as it is (GitHub adds **Metadata: Read-only** by itself).
+   - **Generate token**, then copy it. GitHub shows it only once.
+6. **Give the token to the server.** Back in the `mcp-server` folder:
+   ```bash
+   npx wrangler secret put GITHUB_TOKEN
+   ```
+   Paste the token when it asks, and press Enter.
+7. **Make the write key and give it to the server:**
+   ```bash
+   node -e "console.log(crypto.randomUUID() + crypto.randomUUID())"
+   npx wrangler secret put WRITE_KEY
+   ```
+   The first line prints a long random key. Copy it, run the second line, and paste it when it asks. Keep the key somewhere safe, like a password manager: AI apps need it to write.
+
+That's it: secrets take effect straight away, with no new deploy.
+
+### Add it to Claude
+
+Use the address from step 4 with `/mcp` on the end.
+
+- **Claude Code:**
+  ```bash
+  claude mcp add --transport http orbitwire https://orbitwire-mcp.<your-name>.workers.dev/mcp --header "Authorization: Bearer <your WRITE_KEY>"
+  ```
+  Leave off `--header ...` for a read-only connection.
+- **Claude's apps (web, desktop and phone):** in Claude's settings, under **Connectors**, add a custom connector. Name it `Orbitwire` and use `https://orbitwire-mcp.<your-name>.workers.dev/mcp/<your WRITE_KEY>` as its address. These apps can't send a key in a header, so it goes at the end of the address, which makes the whole address work like a password: don't share it or paste it in public places. For a read-only connection, use the address with just `/mcp`.
+- **Other AI apps** that take a remote MCP server: the same two choices. Send the key as an `Authorization: Bearer` header if the app allows headers, or use the `/mcp/<key>` address.
+
+To check it, ask Claude something like "Use Orbitwire to list the conflicts it follows."
+
+### Looking after it
+
+- **New key:** run `npx wrangler secret put WRITE_KEY` again with a new one, then update the key in each AI app.
+- **Token running out:** make a new token the same way and run `npx wrangler secret put GITHUB_TOKEN`.
+- **Turn writing off:** `npx wrangler secret delete WRITE_KEY`. The read tools keep working.
+- **Turn it off completely:** `npx wrangler delete`.
+- **Logs:** `npx wrangler tail` shows requests as they come in.
+
+### Change or test the server
+
+The code is plain JavaScript in `mcp-server/src/`: `index.js` sets up the tools and the address, `orbitwire.js` does the reading and writing. To try it on your computer:
+
+```bash
+cd mcp-server
+npm test        # runs the tests with the site and GitHub faked; no accounts needed
+cp .dev.vars.example .dev.vars    # then fill in a token and key to test writes
+npm run dev     # serves it at http://localhost:8787/mcp
+```
+
+A fork changes `SITE_URL`, `GITHUB_REPO` and `CATEGORIES` in `mcp-server/wrangler.toml` to point at itself.

@@ -41,6 +41,7 @@ Every data file below can be fetched from the site (as listed) or from the repo 
 
 - Anything with write access to the repo can add a story, a conflict update or a note by pushing one JSON file to `data/inbox/` on `main`. A GitHub Action checks it (schema, real https sources, at least two outlets that aren't all one side's for conflicts, no investment advice) and merges it, or moves it to `data/inbox/rejected/` with the reasons. How-to and examples: [docs/ai-access.md](https://github.com/OranjSvensk/orbitwire/blob/main/docs/ai-access.md)
 - Schemas for the inbox files: [inbox-story](https://oranjsvensk.github.io/orbitwire/schemas/inbox-story.schema.json), [inbox-conflict-update](https://oranjsvensk.github.io/orbitwire/schemas/inbox-conflict-update.schema.json), [inbox-note](https://oranjsvensk.github.io/orbitwire/schemas/inbox-note.schema.json)
+- An MCP server (Model Context Protocol, streamable HTTP) offers the same data as tools (`get_today`, `get_markets`, `get_conflicts`, `get_conflict`) and, with a key, writes to the inbox (`add_story`, `add_conflict_update`, `add_note`, `check_submission`). Code and setup: [docs/ai-access.md#the-mcp-server](https://github.com/OranjSvensk/orbitwire/blob/main/docs/ai-access.md#the-mcp-server)
 - [data/contributed/stories.json](https://oranjsvensk.github.io/orbitwire/data/contributed/stories.json): stories accepted from the inbox. The page shows them with `data/news.json`'s stories.
 
 ## Docs
