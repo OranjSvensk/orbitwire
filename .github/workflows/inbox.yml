@@ -1,0 +1,61 @@
+# Orbitwire inbox: checks the files dropped in data/inbox/ and merges the
+# ones that pass into the site's data. See docs/ai-access.md.
+#
+# It only runs for pushes to main, and only people (or tokens and apps)
+# with write access to this repo can push to main. Forks and pull requests
+# never reach it, so the inbox isn't open to the public.
+
+name: Inbox
+
+on:
+  push:
+    branches: [main]
+    paths:
+      # Files at the top of data/inbox/ only. Rejected files in
+      # data/inbox/rejected/ don't start a run.
+      - "data/inbox/*.json"
+  # Adds a "Run workflow" button on the Actions tab.
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# One run at a time, so two runs never merge the same file.
+concurrency:
+  group: inbox
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v5
+
+      - name: Install the schema checker
+        run: python3 -m pip install --quiet "jsonschema==4.26.0"
+
+      - name: Check and merge the inbox
+        env:
+          INBOX_SUMMARY_FILE: ${{ runner.temp }}/inbox-summary.txt
+        run: python3 scripts/process_inbox.py
+
+      - name: Commit the results
+        env:
+          INBOX_SUMMARY_FILE: ${{ runner.temp }}/inbox-summary.txt
+        run: |
+          git add -A data
+          if git diff --cached --quiet; then
+            echo "Nothing to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Checked the inbox: $(cat "$INBOX_SUMMARY_FILE")"
+          # The live layer or another push may have landed meanwhile.
+          for attempt in 1 2 3; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((attempt * 5))
+          done
+          exit 1

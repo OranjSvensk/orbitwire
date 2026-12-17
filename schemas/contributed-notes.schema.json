@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Orbitwire contributed notes",
+  "description": "data/contributed/notes.json: notes accepted from the inbox, newest first. Written by the inbox check; the daily AI pass marks them read.",
+  "type": "object",
+  "required": [
+    "notes"
+  ],
+  "properties": {
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "about",
+          "text",
+          "contributed_by",
+          "added_at",
+          "status"
+        ],
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "about": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "name",
+                "url"
+              ],
+              "properties": {
+                "name": {
+                  "type": "string"
+                },
+                "url": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          "contributed_by": {
+            "type": "string"
+          },
+          "added_at": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "status": {
+            "enum": [
+              "open",
+              "read"
+            ]
+          },
+          "read_on": {
+            "type": "string"
+          },
+          "outcome": {
+            "type": "string",
+            "description": "What the AI pass did about it, in a few words."
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Orbitwire inbox: note",
+  "description": "A tip or correction sent to data/inbox/, like \"this map area looks out of date\". Notes don't show on the page. The daily AI pass reads open notes and checks them against sources before changing anything.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "type",
+    "submitted_by",
+    "about",
+    "text"
+  ],
+  "properties": {
+    "type": {
+      "const": "note"
+    },
+    "submitted_by": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 60,
+      "description": "Who is sending this: the agent or person, like \"Claude (Orbitwire MCP)\" or \"Alex\". Shown in the commit and kept with the item."
+    },
+    "about": {
+      "type": "string",
+      "pattern": "^(news|markets|site|conflict:[a-z0-9-]+)$",
+      "description": "\"news\", \"markets\", \"site\", or \"conflict:<id>\" like \"conflict:sudan\"."
+    },
+    "text": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 1000
+    },
+    "sources": {
+      "type": "array",
+      "maxItems": 5,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "name",
+          "url"
+        ],
+        "properties": {
+          "name": {
+            "type": "string",
+            "minLength": 2,
+            "maxLength": 120,
+            "description": "The outlet, like \"Reuters\"."
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://[^\\s]+$",
+            "maxLength": 600,
+            "description": "The https link to the article you read."
+          }
+        }
+      },
+      "description": "Optional, but a note with sources is much easier to act on."
+    }
+  }
+}
