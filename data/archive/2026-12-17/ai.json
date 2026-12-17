@@ -511,7 +511,7 @@
             "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
           }
         ],
-        "price_when_picked": null
+        "price_when_picked": 836.48
       },
       {
         "symbol": "NKE",
@@ -523,7 +523,7 @@
             "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
           }
         ],
-        "price_when_picked": null
+        "price_when_picked": 34.01
       },
       {
         "symbol": "MRNA",
@@ -535,126 +535,144 @@
             "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
           }
         ],
-        "price_when_picked": null
+        "price_when_picked": 268.28
       }
     ],
     "snapshot": [
       {
         "symbol": "SPY",
-        "price": 715.4,
-        "change_pct": 2.77,
-        "quote_at": "2026-12-17T17:29:49Z"
+        "price": 717.21,
+        "change_pct": 3.03,
+        "quote_at": "2026-12-17T18:11:48Z"
       },
       {
         "symbol": "QQQ",
-        "price": 663.02,
-        "change_pct": 3.77,
-        "quote_at": "2026-12-17T17:29:48Z"
+        "price": 664.8,
+        "change_pct": 4.05,
+        "quote_at": "2026-12-17T18:11:48Z"
       },
       {
         "symbol": "DIA",
-        "price": 488.49,
-        "change_pct": 1.89,
-        "quote_at": "2026-12-17T17:29:46Z"
+        "price": 489.43,
+        "change_pct": 2.09,
+        "quote_at": "2026-12-17T18:11:47Z"
       },
       {
         "symbol": "IWM",
-        "price": 264.24,
-        "change_pct": 2.2,
-        "quote_at": "2026-12-17T17:29:43Z"
+        "price": 264.52,
+        "change_pct": 2.31,
+        "quote_at": "2026-12-17T18:11:48Z"
       },
       {
         "symbol": "AAPL",
-        "price": 329.2,
-        "change_pct": 0.81,
-        "quote_at": "2026-12-17T17:29:47Z"
+        "price": 329.83,
+        "change_pct": 1.0,
+        "quote_at": "2026-12-17T18:11:47Z"
       },
       {
         "symbol": "MSFT",
-        "price": 440.35,
-        "change_pct": 4.28,
-        "quote_at": "2026-12-17T17:29:49Z"
+        "price": 441.13,
+        "change_pct": 4.46,
+        "quote_at": "2026-12-17T18:11:47Z"
       },
       {
         "symbol": "NVDA",
-        "price": 135.69,
-        "change_pct": 10.07,
-        "quote_at": "2026-12-17T17:29:49Z"
+        "price": 137.07,
+        "change_pct": 11.19,
+        "quote_at": "2026-12-17T18:11:48Z"
       },
       {
         "symbol": "AMZN",
-        "price": 259.28,
-        "change_pct": 3.59,
-        "quote_at": "2026-12-17T17:29:48Z"
+        "price": 260.06,
+        "change_pct": 3.9,
+        "quote_at": "2026-12-17T18:11:47Z"
       },
       {
         "symbol": "GOOGL",
-        "price": 277.73,
-        "change_pct": 4.41,
-        "quote_at": "2026-12-17T17:29:49Z"
+        "price": 278.34,
+        "change_pct": 4.64,
+        "quote_at": "2026-12-17T18:11:47Z"
       },
       {
         "symbol": "META",
-        "price": 707.87,
-        "change_pct": 4.42,
-        "quote_at": "2026-12-17T17:29:48Z"
+        "price": 708.5,
+        "change_pct": 4.51,
+        "quote_at": "2026-12-17T18:11:47Z"
       },
       {
         "symbol": "TSLA",
-        "price": 375.94,
-        "change_pct": 3.41,
-        "quote_at": "2026-12-17T17:29:48Z"
+        "price": 376.61,
+        "change_pct": 3.59,
+        "quote_at": "2026-12-17T18:11:45Z"
       },
       {
         "symbol": "AVGO",
-        "price": 381.29,
-        "change_pct": 5.71,
-        "quote_at": "2026-12-17T17:29:49Z"
+        "price": 384.88,
+        "change_pct": 6.71,
+        "quote_at": "2026-12-17T18:11:46Z"
       },
       {
         "symbol": "JPM",
-        "price": 300.18,
-        "change_pct": 2.8,
-        "quote_at": "2026-12-17T17:29:48Z"
+        "price": 300.99,
+        "change_pct": 3.08,
+        "quote_at": "2026-12-17T18:11:47Z"
       },
       {
         "symbol": "XLK",
-        "price": 163.96,
-        "change_pct": 4.74,
-        "quote_at": "2026-12-17T17:29:46Z"
+        "price": 164.65,
+        "change_pct": 5.18,
+        "quote_at": "2026-12-17T18:11:45Z"
       },
       {
         "symbol": "XLF",
-        "price": 54.06,
-        "change_pct": 1.67,
-        "quote_at": "2026-12-17T17:29:43Z"
+        "price": 54.16,
+        "change_pct": 1.86,
+        "quote_at": "2026-12-17T18:11:46Z"
       },
       {
         "symbol": "XLE",
-        "price": 58.56,
-        "change_pct": 2.4,
-        "quote_at": "2026-12-17T17:29:47Z"
+        "price": 58.62,
+        "change_pct": 2.5,
+        "quote_at": "2026-12-17T18:11:48Z"
       },
       {
         "symbol": "XLV",
-        "price": 177.4,
-        "change_pct": 0.6,
-        "quote_at": "2026-12-17T17:29:46Z"
+        "price": 177.58,
+        "change_pct": 0.7,
+        "quote_at": "2026-12-17T18:11:42Z"
       },
       {
         "symbol": "GLD",
-        "price": 338.01,
-        "change_pct": 0.87,
-        "quote_at": "2026-12-17T17:29:49Z"
+        "price": 340.08,
+        "change_pct": 1.49,
+        "quote_at": "2026-12-17T18:12:14Z"
       },
       {
         "symbol": "TLT",
-        "price": 80.74,
-        "change_pct": -1.1,
-        "quote_at": "2026-12-17T17:29:48Z"
+        "price": 80.7,
+        "change_pct": -1.15,
+        "quote_at": "2026-12-17T18:12:15Z"
+      },
+      {
+        "symbol": "MU",
+        "price": 836.48,
+        "change_pct": 4.33,
+        "quote_at": "2026-12-17T18:12:15Z"
+      },
+      {
+        "symbol": "NKE",
+        "price": 34.01,
+        "change_pct": 1.25,
+        "quote_at": "2026-12-17T18:12:15Z"
+      },
+      {
+        "symbol": "MRNA",
+        "price": 268.28,
+        "change_pct": 21.49,
+        "quote_at": "2026-12-17T18:12:15Z"
       }
     ],
-    "prices_as_of": "2026-12-17T17:30:22Z"
+    "prices_as_of": "2026-12-17T18:12:29Z"
   },
   "written_at": "2026-12-17T18:08:52Z"
 }

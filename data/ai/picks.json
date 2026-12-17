@@ -5,7 +5,7 @@
       "symbol": "MU",
       "name": "Micron Technology",
       "reason": "Reports earnings after the close today, a test of whether AI demand for memory chips is holding up. It also announced a $25 billion packaging plant in New York and a chip deal with Wolfspeed.",
-      "price_when_picked": null,
+      "price_when_picked": 836.48,
       "sources": [
         {
           "name": "Yahoo Finance",
@@ -22,7 +22,7 @@
       "symbol": "NKE",
       "name": "Nike",
       "reason": "Reports quarterly earnings after the close today, while trying to show investors it is resizing its business.",
-      "price_when_picked": null,
+      "price_when_picked": 34.01,
       "sources": [
         {
           "name": "CNBC",
@@ -35,7 +35,7 @@
       "symbol": "MRNA",
       "name": "Moderna",
       "reason": "Jumped on bladder cancer trial data, a reminder of how much a single trial result can move a drug company.",
-      "price_when_picked": null,
+      "price_when_picked": 268.28,
       "sources": [
         {
           "name": "The Motley Fool",
@@ -44,5 +44,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-17T18:08:52Z"
+  "updated_at": "2026-12-17T18:13:33Z"
 }
