@@ -83,7 +83,8 @@ When DATE is a Saturday, after step 4:
 
 - `python3 -m json.tool data/ai/today.json > /dev/null` passes, and `finish` (and `finish-week` on Saturdays) ran clean.
 - `git log origin/main -3` shows your commits.
-- About two minutes after the push, fetch `https://oranjsvensk.github.io/orbitwire/data/ai/today.json` and confirm its `date` is DATE. Pages can lag; if it's still yesterday's, check once more after another two minutes and mention it in the heads-up if it's still behind.
+- Check that GitHub Pages deployed your commit: `gh api "repos/OranjSvensk/orbitwire/actions/runs?per_page=5" --jq '.workflow_runs[]|.name+" "+.status+" "+(.conclusion//"")+" "+.head_sha[0:7]'` should show "pages build and deployment completed success" for your latest commit (or a later one). It usually takes a minute or two.
+- Then read `https://oranjsvensk.github.io/orbitwire/data/ai/today.json` with your web fetch tool (the shell may not be allowed to reach that host) and confirm its `date` is DATE. If Pages is still behind after a few minutes, say so in the heads-up.
 
 ## 7. Heads-up post
 
