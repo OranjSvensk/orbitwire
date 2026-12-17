@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T19:08:13Z",
+  "updated_at": "2026-12-17T19:20:29Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -346,6 +346,25 @@
       ]
     },
     {
+      "id": "rss-ff9b599f1e3a",
+      "category": "europe",
+      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
+      "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the…",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-17T18:56:10Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates"
+        }
+      ]
+    },
+    {
       "id": "rss-9deaec77fb9a",
       "category": "europe",
       "title": "The Guardian view on the final demise of the Paris Métro ticket: a thin strip of slimline chic that will be missed | Editorial",
@@ -361,25 +380,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-the-final-demise-of-the-paris-metro-ticket-a-thin-strip-of-slimline-chic-that-will-be-missed"
-        }
-      ]
-    },
-    {
-      "id": "rss-ff9b599f1e3a",
-      "category": "europe",
-      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
-      "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Burnham’s plan to replace Lords risks royal showdown Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the…",
-      "details": null,
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
-      },
-      "published_at": "2026-12-17T18:33:36Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates"
         }
       ]
     },
@@ -916,6 +916,36 @@
       ]
     },
     {
+      "id": "rss-e13c99525bfb",
+      "category": "sports",
+      "title": "A'ja Wilson doesn't mind Caitlin Clark being labeled as face of WNBA despite her own MVP dominance",
+      "summary": "Wilson is a five-time WNBA MVP and has won three consecutive scoring titles",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T19:00:43Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/wnba/news/aja-wilson-caitlin-clark-face-of-wnba/"
+        }
+      ]
+    },
+    {
+      "id": "rss-41ad3b0107b7",
+      "category": "sports",
+      "title": "Giants forced to bench their kicker over bizarre issue: One glaring weakness the team couldn't fix",
+      "summary": "All eight of Dominc Zvada's missed kicks this season had one thing in common",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T18:53:56Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/giants-bench-kicker-bizarre-issue-one-glaring-weakness-couldnt-fix/"
+        }
+      ]
+    },
+    {
       "id": "rss-aa823b6afcd4",
       "category": "sports",
       "title": "Pick Six: Full NFL Week 15 picks, plus playoff clinch scenarios and 49ers-Chargers predictions for TNF",
@@ -984,43 +1014,13 @@
       ]
     },
     {
-      "id": "rss-e611bebdb282",
-      "category": "sports",
-      "title": "MLB CBA negotiations timeline: Where everything stands as the lockout drags on",
-      "summary": "With the 10th work stoppage in baseball history now underway, we're keeping tabs on all the major steps in negotiations",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T18:19:25Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/mlb/news/mlb-cba-negotiations-timeline-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-646248772c67",
-      "category": "sports",
-      "title": "MLB, MLBPA meet again for CBA negotiations, but no movement on salary cap",
-      "summary": "This was the second meeting of the lockout and likely final one of the year for the two sides",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T18:17:33Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/mlb/news/mlb-mlbpa-cba-negotiations-salary-cap-transactions-sports-betting/"
-        }
-      ]
-    },
-    {
       "id": "rss-cf8ebc7ab4f8",
       "category": "world-finance",
       "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
       "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T19:03:33Z",
+      "published_at": "2026-12-17T19:15:04Z",
       "sources": [
         {
           "name": "CNBC",
