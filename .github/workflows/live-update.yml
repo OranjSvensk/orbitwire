@@ -1,0 +1,53 @@
+# Orbitwire live layer: refreshes headlines and stock prices about every
+# 30 minutes, with no AI. It runs scripts/update_live.py and commits the
+# data files to main, but only when something actually changed.
+#
+# Stock prices need a free Finnhub key saved as a repository secret named
+# FINNHUB_API_KEY (see the README). Without it, headlines still update.
+
+name: Live update
+
+on:
+  schedule:
+    # Minutes 7 and 37 of every hour, in UTC. GitHub runs scheduled jobs a
+    # little late when it's busy, and the top of the hour is the busiest.
+    - cron: "7,37 * * * *"
+  # Adds a "Run workflow" button on the Actions tab, for an update right now.
+  workflow_dispatch:
+
+# Lets the job push the refreshed data files back to the repo.
+permissions:
+  contents: write
+
+# If a run is still going when the next one starts, wait instead of
+# having two runs push at once.
+concurrency:
+  group: live-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Get the code
+        uses: actions/checkout@v5
+
+      - name: Refresh headlines and prices
+        env:
+          FINNHUB_API_KEY: ${{ secrets.FINNHUB_API_KEY }}
+        run: python3 scripts/update_live.py
+
+      - name: Commit the data if it changed
+        run: |
+          if git diff --quiet -- data; then
+            echo "Nothing new this time."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git commit -m "Live update $(date -u +'%Y-%m-%d %H:%M') UTC"
+          # Someone may have pushed while this ran. Catch up, then push.
+          git pull --rebase origin main
+          git push origin HEAD:main

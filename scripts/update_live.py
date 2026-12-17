@@ -1,0 +1,409 @@
+"""Orbitwire live layer: refreshes headlines and stock prices with no AI.
+
+What it does, in order:
+  1. Reads settings.json for your news feeds and stock watchlist.
+  2. News: downloads each RSS or Atom feed, keeps the newest stories in each
+     category, gives each story a place on the globe when its headline names
+     one (see scripts/places.json), and writes data/news.json.
+  3. Markets: if a Finnhub API key is set (FINNHUB_API_KEY), gets the latest
+     price for each symbol, adds it to that stock's chart history, and writes
+     data/markets.json. With no key, this part is skipped and the
+     headlines still update.
+  4. A file is only rewritten when its contents really changed, so the
+     GitHub Action only makes a commit when there is something new.
+
+It uses only Python's standard library, so there is nothing to install.
+
+Run it yourself from the repo folder:
+    python scripts/update_live.py
+    FINNHUB_API_KEY=your_key python scripts/update_live.py
+
+Orbitwire is for learning. Nothing here is investment advice.
+"""
+
+import hashlib
+import html
+import json
+import os
+import re
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent  # the repo folder
+SETTINGS_FILE = ROOT / "settings.json"
+PLACES_FILE = ROOT / "scripts" / "places.json"
+NEWS_FILE = ROOT / "data" / "news.json"
+MARKETS_FILE = ROOT / "data" / "markets.json"
+PICKS_FILE = ROOT / "data" / "picks.json"
+
+USER_AGENT = "Orbitwire live layer (+https://github.com/OranjSvensk/orbitwire)"
+FINNHUB_URL = "https://finnhub.io/api/v1"
+SUMMARY_LENGTH = 280  # longest card summary, in characters
+
+
+# ---------------------------------------------------------------------------
+# Small helpers
+# ---------------------------------------------------------------------------
+
+def now_utc():
+    return datetime.now(timezone.utc)
+
+
+def iso(moment):
+    """2026-12-17T15:00:00Z, the time format the page expects."""
+    return moment.astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+
+def read_json(path, fallback):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return fallback
+
+
+def write_if_changed(path, data):
+    """Write the file only if something other than the timestamps changed.
+
+    Every run sets a new updated_at, so comparing whole files would make a
+    commit every 30 minutes even when the news hasn't moved.
+    """
+    def without_times(d):
+        return {k: v for k, v in d.items() if k != "updated_at"}
+
+    old = read_json(path, None)
+    if old is not None and without_times(old) == without_times(data):
+        print(f"  {path.relative_to(ROOT)}: no change")
+        return False
+    path.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    print(f"  {path.relative_to(ROOT)}: updated")
+    return True
+
+
+def fetch(url, timeout=20):
+    """Download a URL and return the raw bytes."""
+    request = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
+    with urllib.request.urlopen(request, timeout=timeout) as response:
+        return response.read()
+
+
+# ---------------------------------------------------------------------------
+# News
+# ---------------------------------------------------------------------------
+
+def local_name(tag):
+    """'{http://www.w3.org/2005/Atom}entry' -> 'entry'. Feeds mix namespaces."""
+    return tag.rsplit("}", 1)[-1].lower()
+
+
+def child_text(item, *names):
+    """Text of the first child element whose name is in names."""
+    for child in item:
+        if local_name(child.tag) in names and (child.text or "").strip():
+            return child.text.strip()
+    return ""
+
+
+def item_link(item):
+    """RSS puts the link in <link>text</link>, Atom in <link href="...">."""
+    for child in item:
+        if local_name(child.tag) != "link":
+            continue
+        if child.get("href") and child.get("rel", "alternate") == "alternate":
+            return child.get("href").strip()
+        if (child.text or "").strip():
+            return child.text.strip()
+    return child_text(item, "guid", "id")
+
+
+def parse_date(text):
+    """Feeds use either RFC 822 dates (RSS) or ISO 8601 dates (Atom)."""
+    if not text:
+        return None
+    try:
+        moment = parsedate_to_datetime(text)
+    except (TypeError, ValueError):
+        moment = None
+    if moment is None:
+        try:
+            moment = datetime.fromisoformat(text.replace("Z", "+00:00"))
+        except ValueError:
+            return None
+    if moment.tzinfo is None:
+        moment = moment.replace(tzinfo=timezone.utc)
+    return moment
+
+
+def clean_text(raw):
+    """Strip HTML tags and extra spaces from a feed's description."""
+    text = re.sub(r"<[^>]+>", " ", raw or "")
+    text = html.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def shorten(text, limit=SUMMARY_LENGTH):
+    if len(text) <= limit:
+        return text
+    cut = text[:limit].rsplit(" ", 1)[0].rstrip(",;:.")
+    return cut + "…"
+
+
+def safe_url(url):
+    """Only keep normal web links, so a feed can't sneak in javascript: links."""
+    return url if urllib.parse.urlparse(url).scheme in ("http", "https") else None
+
+
+def read_feed(feed):
+    """Download one feed and return its stories as simple dicts."""
+    root = ET.fromstring(fetch(feed["url"]))
+    items = [el for el in root.iter() if local_name(el.tag) in ("item", "entry")]
+    stories = []
+    for item in items:
+        title = clean_text(child_text(item, "title"))
+        link = safe_url(item_link(item))
+        if not title or not link:
+            continue
+        stories.append({
+            "title": title,
+            "link": link,
+            "summary": shorten(clean_text(child_text(item, "description", "summary", "content"))),
+            "published": parse_date(child_text(item, "pubdate", "published", "updated", "date")),
+            "source": feed["name"],
+        })
+    return stories
+
+
+def load_places(settings):
+    """Places to look for in headlines: your local places first, then places.json."""
+    places = []
+    for p in settings.get("local_places", []) + read_json(PLACES_FILE, {}).get("places", []):
+        for word in [p["name"]] + p.get("also", []):
+            # The (?<!...) and (?!...) parts make sure the word stands on its
+            # own, so "Niger" doesn't match inside "Nigeria".
+            pattern = re.compile(r"(?<![\w-])" + re.escape(word) + r"(?![\w-])")
+            places.append((pattern, {"name": p["name"], "lat": p["lat"], "lon": p["lon"]}))
+    return places
+
+
+def find_place(text, places):
+    """The place the text names first (a longer name wins a tie, so
+    'Mexico City' beats 'Mexico')."""
+    best = None
+    for pattern, place in places:
+        match = pattern.search(text)
+        if match and (best is None or (match.start(), -len(match.group())) < best[0]):
+            best = ((match.start(), -len(match.group())), place)
+    return best[1] if best else None
+
+
+def story_id(link):
+    """A short id that stays the same every run for the same link."""
+    return "rss-" + hashlib.sha1(link.encode("utf-8")).hexdigest()[:12]
+
+
+def same_story_key(title):
+    """Two outlets often run the same wire story. Compare titles loosely."""
+    return re.sub(r"[^a-z0-9]+", " ", title.lower()).strip()
+
+
+def update_news(settings):
+    print("News")
+    news_settings = settings.get("news", {})
+    per_category = news_settings.get("stories_per_category", 6)
+    places = load_places(settings)
+    old = read_json(NEWS_FILE, {})
+    old_stories = [] if old.get("sample") else old.get("stories", [])
+    old_by_id = {s["id"]: s for s in old_stories}
+
+    stories = []
+    seen_links, seen_titles = set(), set()
+    for category in news_settings.get("categories", []):
+        feeds = category.get("feeds", [])
+        max_age = timedelta(hours=category.get("max_age_hours", news_settings.get("max_age_hours", 48)))
+        found, worked = [], 0
+        for feed in feeds:
+            try:
+                items = read_feed(feed)
+                worked += 1
+                print(f"  {category['id']}: {feed['name']}: found {len(items)}")
+                found.extend(items)
+            except (urllib.error.URLError, TimeoutError, ET.ParseError, ValueError) as error:
+                print(f"  {category['id']}: {feed['name']}: couldn't read ({error})")
+
+        if feeds and worked == 0:
+            # Every feed in this category failed this time. Keep what we had
+            # rather than leave the section empty.
+            stories.extend(s for s in old_stories if s.get("category") == category["id"])
+            continue
+
+        # Newest first, drop old stories and repeats, keep the top few.
+        found = [f for f in found if f["published"] is None or now_utc() - f["published"] <= max_age]
+        found.sort(key=lambda f: f["published"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
+        kept = 0
+        for f in found:
+            title_key = same_story_key(f["title"])
+            if f["link"] in seen_links or title_key in seen_titles:
+                continue
+            seen_links.add(f["link"])
+            seen_titles.add(title_key)
+
+            sid = story_id(f["link"])
+            previous = old_by_id.get(sid, {})
+            location = find_place(f["title"], places) or find_place(f["summary"], places) or category.get("location")
+            stories.append({
+                "id": sid,
+                "category": category["id"],
+                "title": f["title"],
+                # The AI pass may have written a better summary and details. Keep them.
+                "summary": previous.get("summary") if previous.get("ai_written") else f["summary"],
+                "details": previous.get("details"),
+                "location": location,
+                "published_at": iso(f["published"]) if f["published"] else previous.get("published_at") or iso(now_utc()),
+                "sources": [{"name": f["source"], "url": f["link"]}],
+                **({"ai_written": True} if previous.get("ai_written") else {}),
+            })
+            kept += 1
+            if kept >= per_category:
+                break
+
+    data = {
+        "updated_at": iso(now_utc()),
+        "ai_updated_at": None if old.get("sample") else old.get("ai_updated_at"),
+        "summary": "" if old.get("sample") else old.get("summary", ""),
+        "stories": stories,
+    }
+    if not stories:
+        print("  No stories at all this run, so data/news.json is left alone.")
+        return False
+    return write_if_changed(NEWS_FILE, data)
+
+
+# ---------------------------------------------------------------------------
+# Markets
+# ---------------------------------------------------------------------------
+
+def finnhub(path, key, **params):
+    params["token"] = key
+    url = f"{FINNHUB_URL}/{path}?{urllib.parse.urlencode(params)}"
+    return json.loads(fetch(url))
+
+
+def update_markets(settings, key):
+    print("Markets")
+    if not key:
+        print("  No FINNHUB_API_KEY set, so prices are skipped this run.")
+        return False
+
+    market_settings = settings.get("markets", {})
+    watchlist = market_settings.get("watchlist", [])
+    names = market_settings.get("names", {})
+    max_points = market_settings.get("history_points", 240)
+
+    old = read_json(MARKETS_FILE, {})
+    was_sample = old.get("sample", False)
+    old_by_symbol = {} if was_sample else {s["symbol"]: s for s in old.get("stocks", [])}
+
+    picks = read_json(PICKS_FILE, {})
+    pick_symbols = [] if picks.get("sample") else [p["symbol"] for p in picks.get("picks", [])]
+    # Picks can be stocks that aren't on the watchlist. Price those too.
+    symbols = list(dict.fromkeys(watchlist + pick_symbols))
+
+    stocks, prices = [], {}
+    for symbol in symbols:
+        previous = old_by_symbol.get(symbol, {})
+        try:
+            quote = finnhub("quote", key, symbol=symbol)
+        except (urllib.error.URLError, TimeoutError, ValueError) as error:
+            print(f"  {symbol}: couldn't get a price ({error})")
+            if previous:
+                stocks.append(previous)
+            continue
+        # Finnhub answers an unknown symbol with all zeros.
+        if not quote.get("c") or not quote.get("t"):
+            print(f"  {symbol}: Finnhub has no price for this symbol")
+            continue
+
+        price = round(quote["c"], 2)
+        prices[symbol] = price
+        quote_at = iso(datetime.fromtimestamp(quote["t"], timezone.utc))
+
+        # Finnhub's free plan gives today's price but no past prices, so each
+        # run adds its price to the stored history. When the market is closed
+        # the quote time doesn't change, so nothing is added and the chart
+        # doesn't fill up with flat lines overnight.
+        history = list(previous.get("history", []))
+        if not history and quote.get("pc"):
+            history = [round(quote["pc"], 2)]  # start from yesterday's close
+        if quote_at != previous.get("quote_at"):
+            history.append(price)
+        history = history[-max_points:]
+
+        name = names.get(symbol) or previous.get("name")
+        if not name:
+            try:
+                name = finnhub("stock/profile2", key, symbol=symbol).get("name") or symbol
+            except (urllib.error.URLError, TimeoutError, ValueError):
+                name = symbol
+
+        stock = {
+            "symbol": symbol,
+            "name": name,
+            "price": price,
+            "change": round(quote.get("d") or 0, 2),
+            "change_pct": round(quote.get("dp") or 0, 2),
+            "quote_at": quote_at,
+            "history": history,
+            # The AI pass writes these. Keep whatever it wrote.
+            "why_it_moved": previous.get("why_it_moved"),
+            "past_mentions": previous.get("past_mentions", []),
+        }
+        stocks.append(stock)
+        print(f"  {symbol}: {price} ({stock['change_pct']:+}%)")
+        time.sleep(1.1)  # the free plan allows 60 calls a minute
+
+    if not stocks:
+        print("  No prices this run, so data/markets.json is left alone.")
+        return False
+
+    data = {
+        "updated_at": iso(now_utc()),
+        "ai_updated_at": None if was_sample else old.get("ai_updated_at"),
+        "summary": "" if was_sample else old.get("summary", ""),
+        "stocks": stocks,
+        "worth_a_closer_look": [] if was_sample else old.get("worth_a_closer_look", []),
+    }
+    changed = write_if_changed(MARKETS_FILE, data)
+
+    # The sample pick would look real next to real prices, so clear it.
+    if picks.get("sample"):
+        changed = write_if_changed(PICKS_FILE, {"updated_at": iso(now_utc()), "picks": []}) or changed
+
+    # Keep the picks tracker's latest prices current. The AI pass adds picks.
+    if pick_symbols:
+        for pick in picks["picks"]:
+            if pick["symbol"] in prices:
+                pick["latest_price"] = prices[pick["symbol"]]
+        picks["updated_at"] = iso(now_utc())
+        changed = write_if_changed(PICKS_FILE, picks) or changed
+    return changed
+
+
+# ---------------------------------------------------------------------------
+
+def main():
+    settings = read_json(SETTINGS_FILE, None)
+    if settings is None:
+        sys.exit("Couldn't read settings.json")
+    update_news(settings)
+    update_markets(settings, os.environ.get("FINNHUB_API_KEY", "").strip())
+    print("Done.")
+
+
+if __name__ == "__main__":
+    main()

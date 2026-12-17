@@ -11,11 +11,10 @@ It's a plain static site: HTML, CSS and JavaScript with no build step and no fra
 
 ## Status
 
-This is the first layer: the page, the settings file and sample data. Coming next:
-
-1. **Live layer**: a GitHub Action that refreshes headlines (RSS) and stock prices (a free market data API) about every 30 minutes. No AI needed.
-2. **AI pass**: a daily run that adds summaries, "why it moved" notes and the "Worth a closer look" picks.
-3. **Real 3D globe** with land and textures, a daily archive and a Saturday weekly report.
+- **Page**: done. Both tabs, the settings file and the data files.
+- **Live layer**: done. A GitHub Action refreshes headlines from RSS feeds and stock prices from Finnhub about every 30 minutes. No AI needed. See [Live updates](#live-updates).
+- **Next, the AI pass**: a daily run that adds summaries, "why it moved" notes and the "Worth a closer look" picks.
+- **Later**: a real 3D globe with land and textures, a daily archive and a Saturday weekly report.
 
 ## Run it on your computer
 
@@ -37,12 +36,11 @@ Then open http://localhost:8000 in your browser.
 2. Edit `settings.json`:
    - `region`: the name of your area and the point the globe starts on.
    - `local_places`: the towns for your local map, with latitude and longitude.
-   - `news.categories`: the sections your stories are grouped into, in order.
+   - `news.categories`: the sections your stories are grouped into, in order, and the news feeds for each one (see below).
    - `markets.watchlist`: the stock symbols you want cards for.
    - `site.timezone`: your time zone, like `America/Denver` or `Europe/London`.
 3. Turn on GitHub Pages (below).
-
-The files in `data/` hold sample data marked `"sample": true` until the live layer replaces them. Their shapes are described in [docs/data-format.md](docs/data-format.md).
+4. Set up live updates (below). Until the first update runs, the files in `data/` hold sample data marked `"sample": true`. Their shapes are described in [docs/data-format.md](docs/data-format.md).
 
 ## Put it online with GitHub Pages
 
@@ -52,6 +50,63 @@ The files in `data/` hold sample data marked `"sample": true` until the live lay
 4. After a minute or two the site is live at `https://<your-username>.github.io/orbitwire/`.
 
 The empty `.nojekyll` file tells GitHub Pages to serve the files as they are, without running them through Jekyll.
+
+## Live updates
+
+The workflow in `.github/workflows/live-update.yml` runs `scripts/update_live.py` at minutes 7 and 37 of every hour. The script:
+
+1. Reads every news feed in `settings.json`, keeps the newest few stories in each section, drops repeats, and gives each story a pin on the globe when its headline names a place it knows (`scripts/places.json`).
+2. Gets the latest price for each stock on your watchlist from [Finnhub](https://finnhub.io). Finnhub's free plan has no past prices, so each run adds its price to the stock's stored history, and the mini chart grows from there. Nothing is added while the market is closed.
+3. Commits the files in `data/` to `main`, but only when something in them changed.
+
+It uses only Python's standard library, so there's nothing to install. GitHub sometimes runs scheduled jobs late when it's busy, so expect "about every 30 minutes", not exactly.
+
+To run an update right now, open the **Actions** tab, pick **Live update**, then **Run workflow**.
+
+### Get a Finnhub key for stock prices
+
+Headlines work without this. Prices need a free key:
+
+1. Sign up for a free account at [finnhub.io](https://finnhub.io/register).
+2. Copy your API key from the Finnhub dashboard.
+3. In your GitHub repo, open **Settings → Secrets and variables → Actions**.
+4. Choose **New repository secret**, name it `FINNHUB_API_KEY`, paste the key as the value, and save.
+5. Run the **Live update** workflow from the Actions tab to fill in prices right away.
+
+A secret stays hidden: it isn't in the code, it doesn't show in the Action's logs, and people who fork your repo don't get it. Each fork uses its own key.
+
+### Pick your news feeds
+
+Each section in `news.categories` has a list of RSS or Atom feeds:
+
+```json
+{
+  "id": "local",
+  "label": "Loveland and Fort Collins",
+  "max_age_hours": 120,
+  "location": { "name": "Loveland", "lat": 40.3978, "lon": -105.075 },
+  "feeds": [
+    { "name": "Loveland Reporter-Herald", "url": "https://www.reporterherald.com/feed/" }
+  ]
+}
+```
+
+- `feeds`: the feeds to read. `name` is the source shown on each card. Most news sites have a feed; try adding `/feed/` or `/rss` to the site's address, or search for the site's name with "RSS".
+- `max_age_hours`: skip stories older than this. Local news moves slower, so give it more time. Leave it out to use `news.max_age_hours`.
+- `location`: where a story's pin goes when its headline doesn't name a place. Use `null` for no pin.
+- `news.stories_per_category`: how many stories each section keeps.
+
+To pin stories from your own area, add your towns to `local_places`, or add places to `scripts/places.json`.
+
+### Run it on your computer
+
+```bash
+python scripts/update_live.py
+# with prices:
+FINNHUB_API_KEY=your_key python scripts/update_live.py
+```
+
+On Windows PowerShell, set the key first with `$env:FINNHUB_API_KEY = "your_key"`.
 
 ## How the code is laid out
 
@@ -69,9 +124,12 @@ js/charts.js        mini charts that draw on scroll
 js/dom.js           small helpers for building HTML and SVG safely
 js/format.js        dates, prices and percentages
 js/data.js          loading the JSON files
-settings.json       your region, places and watchlist
+settings.json       your region, places, news feeds and watchlist
 data/               the data files the page reads
 docs/               notes on the data format
+scripts/update_live.py   the live layer: headlines and prices, no AI
+scripts/places.json      places the live layer can pin on the globe
+.github/workflows/live-update.yml   runs the live layer every 30 minutes
 ```
 
 ## Colors

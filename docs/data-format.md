@@ -27,6 +27,9 @@ Each story:
 | `location` | `{ name, lat, lon }` or `null` | Adds a pin on the globe. `local` and `metro` stories also get a pin on the local map. |
 | `published_at` | time | |
 | `sources` | list of `{ name, url }` | `url` can be `null`. |
+| `ai_written` | `true` or missing | The AI pass sets this when it rewrites a story's `summary`. The live layer then keeps that summary instead of the feed's. `details` is always kept. |
+
+The live layer makes each story's `id` from its link (`rss-` and 12 letters and numbers), so the same story keeps the same `id` from run to run.
 
 ## data/markets.json
 
@@ -45,7 +48,8 @@ Each stock:
 | `symbol` | text | live layer | |
 | `name` | text | live layer | |
 | `price`, `change`, `change_pct` | number | live layer | `change_pct` is a percent, so `1.27` means 1.27%. |
-| `history` | list of numbers | live layer | Oldest first. Drawn as the mini chart. |
+| `history` | list of numbers | live layer | Oldest first. Drawn as the mini chart. Starts at the previous close, then grows by one price each time the quote changes, up to `markets.history_points` in `settings.json`. |
+| `quote_at` | time | live layer | When Finnhub last priced the stock. A new price is only added to `history` when this changes. |
 | `why_it_moved` | text or `null` | AI pass | |
 | `past_mentions` | list of `{ date, note }` | AI pass | |
 
@@ -56,7 +60,7 @@ The tracker for "Worth a closer look" picks.
 | Field | Type | Notes |
 | --- | --- | --- |
 | `updated_at` | time | |
-| `picks` | list | Each: `symbol`, `first_picked` (date), `price_when_picked`, `latest_price`, `times_picked`. |
+| `picks` | list | Each: `symbol`, `first_picked` (date), `price_when_picked`, `latest_price`, `times_picked`. The live layer keeps `latest_price` current; the AI pass adds picks. |
 
 ## data/archive/index.json
 
