@@ -1,0 +1,36 @@
+Orbitwire
+Copyright 2026 Ryan Ven (OranjSvensk https://github.com/OranjSvensk)
+
+Licensed under the Apache License, Version 2.0. See the LICENSE file.
+
+
+Third-party components and data
+===============================
+
+These keep their own licenses. The Apache License above does not replace
+them.
+
+three.js r170
+  File: assets/vendor/three/three.module.min.js
+  Copyright (c) 2010-2024 three.js authors
+  MIT License. See assets/vendor/three/LICENSE.
+  https://threejs.org
+
+Natural Earth land and country outlines
+  Files: assets/land-dots.json and data/conflicts/basemaps/*.json are made
+  from Natural Earth data (public domain), read from the world-atlas npm
+  package (ISC License, Copyright Mike Bostock). The package itself is not
+  bundled. https://www.naturalearthdata.com/
+
+MCP server dependencies
+  Folder: mcp-server/
+  Not bundled in this repository. npm downloads them from the registry,
+  and each keeps its own license: @modelcontextprotocol/sdk (MIT),
+  zod (MIT) and wrangler (MIT OR Apache-2.0).
+
+News, prices, weather and other outside content
+  Headlines, summaries, quotes and links in data/ come from the outlets and
+  services named next to them, and belong to their owners. Weather comes
+  from the US National Weather Service (public domain). Stock prices come
+  from Finnhub, under Finnhub's terms. The Apache License covers
+  Orbitwire's own code and writing, not other people's content.

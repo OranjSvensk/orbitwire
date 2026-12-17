@@ -240,3 +240,9 @@ Orbitwire uses the OranjWorks palette:
 | Signature Orange | `#F58220` |
 | Carbon | `#171717` |
 | Porcelain | `#F5F5F5` |
+
+## License
+
+Orbitwire is licensed under the [Apache License 2.0](LICENSE). Copyright 2026 Ryan Ven (OranjSvensk https://github.com/OranjSvensk).
+
+Bundled third-party pieces keep their own licenses: three.js is MIT (see `assets/vendor/three/LICENSE`), and the globe's land dots and the conflict maps' country outlines come from Natural Earth (public domain). Headlines, prices and other content in `data/` belong to the outlets and services named with them. [NOTICE](NOTICE) lists all of this.

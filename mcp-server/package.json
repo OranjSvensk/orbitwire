@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Orbitwire's MCP server for Cloudflare Workers: read the site's data and send items to its inbox.",
+  "license": "Apache-2.0",
   "type": "module",
   "scripts": {
     "dev": "wrangler dev",
