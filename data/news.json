@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:12:13Z",
+  "updated_at": "2026-12-17T17:29:58Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -356,7 +356,7 @@
         "lat": 54.0,
         "lon": -2.0
       },
-      "published_at": "2026-12-17T16:52:54Z",
+      "published_at": "2026-12-17T17:12:00Z",
       "sources": [
         {
           "name": "The Guardian",
@@ -916,100 +916,107 @@
       ]
     },
     {
-      "id": "rss-89a55a539205",
+      "id": "rss-0df1e02b60c9",
       "category": "sports",
-      "title": "Bunting wins scrappy affair to reach round two",
-      "summary": "Stephen Bunting comes through a scrappy affair against Japan's Motomu Sakai to reach the second round of the PDC World Championship.",
+      "title": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
+      "summary": "SportsLine's model has revealed its college football bowl picks and CFP predictions after 10,000 simulations of every game",
       "details": null,
-      "location": {
-        "name": "Japan",
-        "lat": 36.2,
-        "lon": 138.25
-      },
-      "published_at": "2026-12-17T16:58:12Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-998f6326e534",
-      "category": "sports",
-      "title": "Chargers vs. 49ers prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
-      "summary": "SportsLine's model reveals its San Francisco 49ers vs. Los Angeles Chargers picks for 'Thursday Night Football'",
-      "details": null,
-      "location": {
-        "name": "San Francisco",
-        "lat": 37.7749,
-        "lon": -122.4194
-      },
-      "published_at": "2026-12-17T16:47:23Z",
+      "location": null,
+      "published_at": "2026-12-17T17:25:31Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/chargers-49ers-prediction-odds-time-week-15-nfl-thursday-night-football-picks-tnf-bets/"
+          "url": "https://www.cbssports.com/betting/news/college-football-bowl-odds-game-lines-spreads-playoff-picks-2026-27/"
         }
       ]
     },
     {
-      "id": "rss-98239edd46a2",
+      "id": "rss-cfe5a542f966",
       "category": "sports",
-      "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 15 from proven model",
-      "summary": "SportsLine's model reveals its Week 15 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo",
+      "title": "Full NFL Week 15 picks, plus playoff clinching scenarios and 49ers-Chargers predictions for Thursday night",
+      "summary": "Here's everything you need to know about the NFL for Dec. 17",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T16:43:41Z",
+      "published_at": "2026-12-17T17:21:43Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-playoffs-lineup-picks-advice-week-15-2026/"
+          "url": "https://www.cbssports.com/"
         }
       ]
     },
     {
-      "id": "rss-a6d080ffac44",
+      "id": "rss-059b070b67ea",
       "category": "sports",
-      "title": "Fantasy football rankings Week 15: Dave Richard's tough start/sit calls for the first round of the playoffs",
-      "summary": "Every NFL team is playing as the postseason draws near, making key backfield splits, target distributions, and matchup trends essential for setting lineups",
+      "title": "UFC event schedule 2027: Joshua Van vs. Manel Kape, Sean Strickland vs. Nassourdine Imavov set to begin year",
+      "summary": "Check out a complete list of UFC numbered events and Fight Night events scheduled for 2027",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T16:33:25Z",
+      "published_at": "2026-12-17T17:21:03Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-15-dave-richards-tough-startsit-calls-for-the-first-round-of-the-playoffs/"
+          "url": "https://www.cbssports.com/ufc/news/ufc-event-schedule-2027-joshua-van-vs-manel-kape-sean-strickland-vs-nassourdine-imavov/"
         }
       ]
     },
     {
-      "id": "rss-a5f5e185788b",
+      "id": "rss-15c2b57ef861",
       "category": "sports",
-      "title": "World Darts Championship schedule and results",
-      "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
+      "title": "Alabama vs. Cincinnati odds, prediction, time: 2026 Gasparilla Bowl picks from proven model",
+      "summary": "SportsLine's model has locked in its best bets for Union Home Mortgage Gasparilla Bowl 2026 featuring the Alabama Crimson Tide vs. Cincinnati Bearcats",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T16:29:31Z",
+      "published_at": "2026-12-17T17:17:15Z",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/alabama-cincinnati-odds-prediction-time-2026-gasparilla-bowl-picks/"
         }
       ]
     },
     {
-      "id": "rss-a8d11ac38558",
+      "id": "rss-c9fd3061b7d8",
       "category": "sports",
-      "title": "Fan protests, relegation fears - Lazio are Serie A's surprise leaders",
-      "summary": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+      "title": "WWE schedule 2027: Dates, list of PPV events starting with Royal Rumble, Elimination Chamber and WrestleMania",
+      "summary": "Check out a complete list of WWE pay-per-views and special events scheduled for 2027",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T16:29:22Z",
+      "published_at": "2026-12-17T17:10:25Z",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/wwe/news/wwe-schedule-2027-dates-list-of-ppv-events-royal-rumble-elimination-chamber-and-wrestlemania/"
+        }
+      ]
+    },
+    {
+      "id": "rss-bc2bfc2ab8d1",
+      "category": "sports",
+      "title": "Week 15 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1",
+      "summary": "After 10,000 simulations, SportsLine's model reveals its top Week 15 NFL parlay",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T17:09:45Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/nfl-parlay-picks-spread-predictions-bets-week-15-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-cf8ebc7ab4f8",
+      "category": "world-finance",
+      "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
+      "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T17:16:21Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
         }
       ]
     },
@@ -1020,7 +1027,7 @@
       "summary": "The person hired will report to OpenAI's head of investor relations and \"shape how retail investors understand OpenAI's business and long-term strategy.\"",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T17:11:43Z",
+      "published_at": "2026-12-17T17:15:05Z",
       "sources": [
         {
           "name": "CNBC",
@@ -1070,21 +1077,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-cf8ebc7ab4f8",
-      "category": "world-finance",
-      "title": "House votes to override Trump veto of Epstein files bill",
-      "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T16:32:44Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
         }
       ]
     },
