@@ -1,10 +1,164 @@
 {
-  "updated_at": "2026-12-17T19:08:14Z",
+  "updated_at": "2026-12-17T21:06:03Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-17",
       "stories": [
+        {
+          "id": "rss-338cd28fdf4b",
+          "category": "sports",
+          "title": "'Thursday Night Football' prediction, odds, time: 49ers vs. Chargers picks via expert who's on 23-7 run",
+          "place": "San Francisco",
+          "lat": 37.7749,
+          "lon": -122.4194,
+          "published_at": "2026-12-17T20:58:11Z",
+          "url": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-time-spread-49ers-chargers-expert-picks-bets/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-72345e78bfe3",
+          "category": "us",
+          "title": "AI doomsday fears have existed for years. In 2026, they went mainstream",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-17T20:46:55Z",
+          "url": "https://www.pbs.org/newshour/world/ai-doomsday-fears-have-existed-for-years-in-2026-they-went-mainstream",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-6973e42fae48",
+          "category": "sports",
+          "title": "Trail Blazers vs. Pacers prediction, odds, time: 2026 NBA picks for Thursday, Dec. 17",
+          "place": "Portland",
+          "lat": 45.5152,
+          "lon": -122.6784,
+          "published_at": "2026-12-17T20:41:00Z",
+          "url": "https://www.cbssports.com/betting/news/trail-blazers-pacers-prediction-time-odds-2026-nba-picks-thursday-december-17/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-120e9db80b0a",
+          "category": "us",
+          "title": "WATCH: 'Do you take any accountability?' Blunt Rochester asks Lutnick on China chip exports, AI race",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-17T20:25:18Z",
+          "url": "https://www.pbs.org/newshour/politics/watch-do-you-take-any-accountability-blunt-rochester-asks-lutnick-on-china-chip-exports-ai-race",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-a6d272b712e3",
+          "category": "us",
+          "title": "Rep. Andy Ogles referred for possible prosecution by House ethics panel",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-17T20:12:46Z",
+          "url": "https://www.pbs.org/newshour/politics/rep-andy-ogles-referred-for-possible-prosecution-by-house-ethics-panel",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-77c132705799",
+          "category": "us",
+          "title": "WATCH: Lutnick 'hurting' Trump and the U.S., Sen. Kennedy says",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-17T20:12:18Z",
+          "url": "https://www.pbs.org/newshour/politics/watch-lutnick-hurting-trump-and-the-u-s-sen-kennedy-says",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-95b0eb3920e1",
+          "category": "sports",
+          "title": "MLS commissioner Don Garber, local government aiming to keep Whitecaps in Vancouver",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-17T20:10:11Z",
+          "url": "https://www.cbssports.com/soccer/news/mls-commissioner-don-garber-local-government-aiming-to-keep-whitecaps-in-vancouver/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-2ba23869b8a4",
+          "category": "us",
+          "title": "Supreme Court tosses out lower court finding that Alabama map discriminates against Black voters",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-17T20:06:56Z",
+          "url": "https://www.pbs.org/newshour/politics/supreme-court-tosses-out-lower-court-finding-that-alabama-map-discriminates-against-black-voters",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-a79baa18a3bf",
+          "category": "us",
+          "title": "WATCH: 'Do you just sit at the kiddie table?' Warren slams Lutnick for deflecting blame in hearing",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-17T19:57:43Z",
+          "url": "https://www.pbs.org/newshour/politics/watch-do-you-just-sit-at-the-kiddie-table-warren-slams-lutnick-for-deflecting-blame-in-hearing",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-e8e650598d84",
+          "category": "sports",
+          "title": "2027 SEC football schedule takeaways: LSU has favorable draw; Georgia finally visits Texas A&M",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-17T19:55:30Z",
+          "url": "https://www.cbssports.com/college-football/news/2027-sec-football-schedule-takeaways-lsu-georgia-texas-a-m/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-d934c6e8bee3",
+          "category": "sports",
+          "title": "How debutant Tribe seized the day in the Bullring",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-17T19:32:40Z",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-eef038ceb440",
+          "category": "sports",
+          "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-17T19:25:59Z",
+          "url": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-3c96f6176c6c",
+          "category": "americas",
+          "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
+          "place": "Latin America",
+          "lat": -8.0,
+          "lon": -60.0,
+          "published_at": "2026-12-17T19:21:42Z",
+          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-dc4d4192a8d0",
+          "category": "world-finance",
+          "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-17T19:15:50Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
+          "source": "The Guardian"
+        },
         {
           "id": "rss-63a82dd23ab7",
           "category": "local",
@@ -28,28 +182,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-e1f5825e3ad0",
-          "category": "us",
-          "title": "Report says Learjet turned to avoid bad weather before fatal crash but flew into turbulence",
-          "place": "Florida",
-          "lat": 27.6648,
-          "lon": -81.5158,
-          "published_at": "2026-12-17T18:41:02Z",
-          "url": "https://www.pbs.org/newshour/nation/report-says-learjet-turned-to-avoid-bad-weather-before-fatal-crash-but-flew-into-turbulence",
-          "source": "PBS News"
-        },
-        {
-          "id": "rss-18aff0d93628",
-          "category": "sports",
-          "title": "All-in-one CBS Sports Classic preview: Keys, X-Factors, early grades for Kansas-Ohio State, Kentucky-UNC",
-          "place": "North Carolina",
-          "lat": 35.76,
-          "lon": -79.02,
-          "published_at": "2026-12-17T18:35:54Z",
-          "url": "https://www.cbssports.com/college-basketball/news/cbs-sports-classic-preview-kansas-ohio-state-kentucky-north-carolina-tyran-stokes/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-ff9b599f1e3a",
           "category": "europe",
           "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
@@ -59,50 +191,6 @@
           "published_at": "2026-12-17T18:33:36Z",
           "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-a2036bff4b54",
-          "category": "sports",
-          "title": "Is Polymarket Legal in California? December 2026 Status",
-          "place": "California",
-          "lat": 36.7783,
-          "lon": -119.4179,
-          "published_at": "2026-12-17T18:22:24Z",
-          "url": "https://www.cbssports.com/prediction/news/polymarket-california/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-66cf33dffcf1",
-          "category": "us",
-          "title": "Trump administration is ending Temporary Protected Status for Sudanese nationals",
-          "place": "Sudan",
-          "lat": 12.86,
-          "lon": 30.22,
-          "published_at": "2026-12-17T18:17:44Z",
-          "url": "https://www.pbs.org/newshour/politics/trump-administration-is-ending-temporary-protected-status-for-sudanese-nationals",
-          "source": "PBS News"
-        },
-        {
-          "id": "rss-b4351c79bb1b",
-          "category": "sports",
-          "title": "Five breakout players stepping up early in the 2026-27 NCAA women's basketball season",
-          "place": "Michigan",
-          "lat": 44.31,
-          "lon": -85.6,
-          "published_at": "2026-12-17T18:15:14Z",
-          "url": "https://www.cbssports.com/womens-college-basketball/news/five-breakout-players-2026-27-ncaa-womens-basketball-season/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-73a13742fe03",
-          "category": "sports",
-          "title": "USWNT names roster for January camp, friendly vs. Panama: Trinity Rodman back in fold after injury",
-          "place": "Panama",
-          "lat": 8.54,
-          "lon": -80.78,
-          "published_at": "2026-12-17T18:05:57Z",
-          "url": "https://www.cbssports.com/soccer/news/uswnt-names-roster-for-january-camp-friendly-vs-panama-trinity-rodman-back-in-fold-after-injury/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-f21be80d1aeb",
@@ -138,61 +226,6 @@
           "source": "BBC News"
         },
         {
-          "id": "rss-1060557e0827",
-          "category": "sports",
-          "title": "College Basketball Rankings: Big man Matas Vokietaitis leads Texas to 12-0 mark, top spot in Top 25 & 1",
-          "place": "Texas",
-          "lat": 31.0,
-          "lon": -99.0,
-          "published_at": "2026-12-17T17:40:57Z",
-          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-matas-vokietaitis-texas-12-0-top-25-1/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-3183020ab5b1",
-          "category": "us",
-          "title": "EU fines TikTok $2 billion as regulators target features that keep users scrolling",
-          "place": "EU",
-          "lat": 50.8503,
-          "lon": 4.3517,
-          "published_at": "2026-12-17T17:39:38Z",
-          "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling",
-          "source": "PBS News"
-        },
-        {
-          "id": "rss-9419c2e51cd7",
-          "category": "us",
-          "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
-          "place": "Philippines",
-          "lat": 12.88,
-          "lon": 121.77,
-          "published_at": "2026-12-17T17:32:13Z",
-          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth",
-          "source": "PBS News"
-        },
-        {
-          "id": "rss-4b089ac37998",
-          "category": "sports",
-          "title": "Aaron Gordon's Nuggets tenure should be remembered as one of the all-time great player transformations",
-          "place": "Denver",
-          "lat": 39.7392,
-          "lon": -104.9903,
-          "published_at": "2026-12-17T17:30:42Z",
-          "url": "https://www.cbssports.com/nba/news/aaron-gordon-nuggets-all-time-great-player-transformations-nikola-jokic/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-75dc107713c7",
-          "category": "us",
-          "title": "AP source: Trump fires Tammy Bruce as his deputy UN ambassador following turmoil",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-17T17:19:43Z",
-          "url": "https://www.pbs.org/newshour/politics/ap-source-trump-fires-tammy-bruce-as-his-deputy-un-ambassador-following-turmoil",
-          "source": "PBS News"
-        },
-        {
           "id": "rss-e30e82c02912",
           "category": "local",
           "title": "Northern Colorado Fire Crews More Than Double Prescribed Burn Acreage",
@@ -224,17 +257,6 @@
           "published_at": "2026-12-17T16:38:34Z",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
-        },
-        {
-          "id": "rss-a8ed5e5a3b3a",
-          "category": "us",
-          "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-17T16:34:58Z",
-          "url": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows",
-          "source": "NPR"
         },
         {
           "id": "rss-16dc57122493",
@@ -422,17 +444,6 @@
           "published_at": "2026-12-17T14:39:23Z",
           "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
           "source": "CNBC"
-        },
-        {
-          "id": "rss-175fcf022cbb",
-          "category": "world-finance",
-          "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-          "place": "United Kingdom",
-          "lat": 54.0,
-          "lon": -2.0,
-          "published_at": "2026-12-17T14:04:59Z",
-          "url": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
         },
         {
           "id": "rss-c28741b0ea79",
@@ -1133,6 +1144,17 @@
           "source": "BBC Sport"
         },
         {
+          "id": "rss-f523f3406c51",
+          "category": "americas",
+          "title": "A year after a man died in ICE custody, his family is still fighting for answers",
+          "place": "Latin America",
+          "lat": -8.0,
+          "lon": -60.0,
+          "published_at": "2026-12-16T15:00:41Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/16/haitian-ice-custudy-death-delaney-hall",
+          "source": "The Guardian"
+        },
+        {
           "id": "rss-93b501f21101",
           "category": "africa",
           "title": "‘I really like who I am here’: why are young Black people leaving the west for Africa?",
@@ -1174,17 +1196,6 @@
           "lon": 10.45,
           "published_at": "2026-12-16T11:01:36Z",
           "url": "https://www.theguardian.com/environment/2026/dec/16/us-datacenters-emissions-canada-germany",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-c7d976411c43",
-          "category": "americas",
-          "title": "Eat my F sharp, punk! Welcome to the Cumbia Keyboardist World Cup, the craziest contest in global music",
-          "place": "Argentina",
-          "lat": -38.42,
-          "lon": -63.62,
-          "published_at": "2026-12-16T10:25:50Z",
-          "url": "https://www.theguardian.com/music/2026/dec/16/argentina-keyboardist-world-cup-cumbia-mundial-de-los-tecladistas",
           "source": "The Guardian"
         },
         {
