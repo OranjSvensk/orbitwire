@@ -142,6 +142,8 @@ On Windows PowerShell, set the key first with `$env:FINNHUB_API_KEY = "your_key"
 index.html          the page itself
 css/styles.css      all styles; colors are variables at the top (light and dark)
 js/app.js           starting point: loads the data and builds both tabs
+js/refresh.js       checks for new data while the page is open and shows the "new stories" notice
+js/phone-layout.js  puts the globe above the briefing on phones
 js/tabs.js          News / Markets tabs (keyboard friendly, remembers the tab in the URL)
 js/theme.js         dark mode switch, saved between visits
 js/motion.js        "Calm motion" switch; also follows the device's reduce motion setting
