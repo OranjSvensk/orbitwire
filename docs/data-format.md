@@ -189,6 +189,30 @@ The day's biggest story as outlets in different regions headlined it. The News t
 - `based_in`, `published_at`, `leads_with` (a few words on what the headline puts first) and `via` (the site it was read on, for a wire story) are optional.
 - `differences` describe differences in emphasis, facts and framing. They never say which outlet is right, and each one cites its sources.
 
+### Plain words: simple versions and terms (optional)
+
+The briefing's "Plain words" switch swaps each summary for a simpler version and turns harder words into dotted buttons that explain them. The switch only shows when the points have simple versions.
+
+```json
+"news": {
+  "headline": "...",
+  "headline_simple": "Tech stocks went way back up, the House overruled Trump on the Epstein files, and the Philippines removed its vice president.",
+  "sections": [
+    { "title": "Europe", "points": [
+      { "text": "...", "simple": "UK Prime Minister Andy Burnham says the House of Lords, whose members aren't elected, will be shut down before 2030. ...", "sources": [...] }
+    ] }
+  ],
+  "terms": [
+    { "term": "tariff", "match": ["tariffs", "tariff"], "meaning": "A tax a country puts on goods coming in from another country. It makes those goods cost more to buy." }
+  ]
+},
+"markets": { "summary": "...", "summary_simple": "US stocks went up a lot on Thursday, and tech companies went up the most. ..." }
+```
+
+- `simple` says the same thing as `text` in everyday words: short sentences, no jargon, names explained ("Zelensky, Ukraine's president"). It uses only facts that are in `text`, adds no opinion, and keeps the point's sources. If one point has `simple`, every point needs one (the checker enforces this).
+- `headline_simple` and `markets.summary_simple` do the same for the headline and the markets summary.
+- `terms` lists 8 to 15 words a newcomer might not know, each with a one or two sentence `meaning` that is neutral and true everywhere it's used. The first place each term appears in a simple text becomes a button. `match` lists the exact phrases to look for when the simple text words it differently from `term` (for example "said no to" for veto). Matching ignores case.
+
 ### markets.links: news-to-market links (optional)
 
 Ticker stocks that jumped or dropped, each tied to the story reporters said likely moved it. Under the globe, a chip for each stock draws a line to the story's pin, and the stock's card on the Markets tab says "Likely moved by" with a button to the globe. Leave `links` out and the row stays hidden.

@@ -65,6 +65,128 @@
                       "items": {
                         "type": "string"
                       }
+                    },
+                    "simple": {
+                      "type": "string",
+                      "minLength": 1,
+                      "description": "The same point in plain words, for the Plain words switch. Uses only facts in text."
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "headline_simple": {
+          "type": "string",
+          "description": "The headline again in plain words, for the Plain words switch."
+        },
+        "terms": {
+          "type": "array",
+          "description": "Harder words the plain version explains when tapped.",
+          "items": {
+            "type": "object",
+            "required": [
+              "term",
+              "meaning"
+            ],
+            "properties": {
+              "term": {
+                "type": "string",
+                "minLength": 1
+              },
+              "meaning": {
+                "type": "string",
+                "minLength": 1
+              },
+              "match": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "description": "Phrases in the simple text that should open this term, when they differ from term."
+              }
+            }
+          }
+        },
+        "lens": {
+          "type": "object",
+          "description": "How outlets in different regions headlined one story.",
+          "required": [
+            "story",
+            "headlines"
+          ],
+          "properties": {
+            "story": {
+              "type": "string"
+            },
+            "why": {
+              "type": "string"
+            },
+            "story_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "headlines": {
+              "type": "array",
+              "minItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "region",
+                  "outlet",
+                  "headline",
+                  "url"
+                ],
+                "properties": {
+                  "region": {
+                    "type": "string"
+                  },
+                  "outlet": {
+                    "type": "string"
+                  },
+                  "based_in": {
+                    "type": "string"
+                  },
+                  "headline": {
+                    "type": "string"
+                  },
+                  "url": {
+                    "type": "string",
+                    "pattern": "^https?://"
+                  },
+                  "via": {
+                    "type": "string"
+                  },
+                  "published_at": {
+                    "$ref": "#/$defs/time"
+                  },
+                  "leads_with": {
+                    "type": "string"
+                  }
+                }
+              }
+            },
+            "differences": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "text",
+                  "sources"
+                ],
+                "properties": {
+                  "text": {
+                    "type": "string"
+                  },
+                  "sources": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "$ref": "#/$defs/source"
                     }
                   }
                 }
@@ -186,6 +308,81 @@
               "type": "null"
             }
           ]
+        },
+        "summary_simple": {
+          "type": "string",
+          "description": "The summary again in plain words, for the Plain words switch."
+        },
+        "links": {
+          "type": "array",
+          "description": "Big market moves tied to the globe story that likely caused them.",
+          "items": {
+            "type": "object",
+            "required": [
+              "story",
+              "moves"
+            ],
+            "properties": {
+              "story": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "place",
+                  "lat",
+                  "lon",
+                  "url"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "place": {
+                    "type": "string"
+                  },
+                  "lat": {
+                    "type": "number"
+                  },
+                  "lon": {
+                    "type": "number"
+                  },
+                  "url": {
+                    "type": "string",
+                    "pattern": "^https?://"
+                  },
+                  "source": {
+                    "type": "string"
+                  }
+                }
+              },
+              "moves": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "symbol",
+                    "text"
+                  ],
+                  "properties": {
+                    "symbol": {
+                      "type": "string"
+                    },
+                    "text": {
+                      "type": "string",
+                      "description": "Says \"likely\": a likely cause, never a certain one, and never advice."
+                    }
+                  }
+                }
+              },
+              "sources": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/source"
+                }
+              }
+            }
+          }
         }
       }
     }

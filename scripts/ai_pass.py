@@ -176,6 +176,26 @@ def check_links(links, problems, warnings):
         check_sources(link.get("sources"), where, problems)
 
 
+def check_plain(news, markets, problems, warnings):
+    """The Plain words versions are optional, but if one point has one,
+    every point should, so the switch never shows half a briefing."""
+    points = [p for s in news.get("sections") or [] for p in s.get("points") or []]
+    simple = [p for p in points if p.get("simple")]
+    if simple and len(simple) != len(points):
+        problems.append(f"plain words: {len(simple)} of {len(points)} points have a simple version; write one for every point or none")
+    if simple and not news.get("headline_simple"):
+        warnings.append("plain words: news.headline_simple is missing, so the headline stays in its usual words")
+    for i, p in enumerate(simple):
+        check_text(p.get("simple"), f"plain words, point {i + 1}", warnings)
+    check_text(markets.get("summary_simple"), "markets.summary_simple", warnings)
+    for i, term in enumerate(news.get("terms") or []):
+        if not term.get("term") or not term.get("meaning"):
+            problems.append(f"news.terms[{i}]: needs term and meaning")
+        texts = " ".join([p.get("simple", "") for p in simple] + [markets.get("summary_simple") or ""]).lower()
+        if not any(w.lower() in texts for w in (term.get("match") or []) + [term.get("term") or ""] if w):
+            warnings.append(f"news.terms[{i}] ({term.get('term')}): doesn't appear in any simple text, so nobody can tap it")
+
+
 def check_day(day):
     """Returns (problems, warnings). Problems stop the run; warnings don't."""
     problems, warnings = [], []
@@ -204,6 +224,7 @@ def check_day(day):
     check_lens(news.get("lens"), problems, warnings)
 
     m = day.get("markets") or {}
+    check_plain(news, m, problems, warnings)
     if not m.get("summary"):
         problems.append("markets.summary is missing")
     check_text(m.get("summary"), "markets.summary", warnings)

@@ -25,6 +25,16 @@ export const TERMS = {
   "since-then": ["Since then", "How the price has moved since it was first picked. It's a record of what happened, not a prediction."],
 };
 
+// Words the briefing explains when "Plain words" is on (news.terms in
+// data/ai/today.json). Kept apart from TERMS so the Market words list
+// stays about markets.
+const extraTerms = new Map();
+
+export function setExtraTerms(entries = []) {
+  extraTerms.clear();
+  for (const [key, label, meaning] of entries) extraTerms.set(key, [label, meaning]);
+}
+
 // The one-line description for a ticker symbol, from settings.json.
 // A symbol can set its own with "help"; funds get one from their "about".
 export function describeSymbol(entry = {}, stock = {}) {
@@ -96,7 +106,8 @@ export function initMarketHelp() {
 
   function open(button) {
     const [kind, key] = button.dataset.help.split(":");
-    const text = kind === "symbol" ? symbols.get(key) : TERMS[key] && `${TERMS[key][0]}: ${TERMS[key][1]}`;
+    const term = TERMS[key] || extraTerms.get(key);
+    const text = kind === "symbol" ? symbols.get(key) : term && `${term[0]}: ${term[1]}`;
     if (!text) return;
     if (opener) opener.setAttribute("aria-expanded", "false");
     opener = button;

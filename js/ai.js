@@ -9,6 +9,7 @@
 
 import { el, phoneLayout } from "./dom.js";
 import { formatChange, formatDate, formatPrice } from "./format.js";
+import { hasPlain, newsTerms, onPlainChange, plainOn, plainSwitch, withTerms } from "./plain.js";
 
 // Only normal web links, so a data file can't add javascript: links.
 export function safeUrl(url) {
@@ -51,18 +52,22 @@ function freshness(day, timeZone, what) {
 
 // A list of { title, points: [{ text, sources }] } sections. The daily
 // briefing and the weekly report share this shape. Each section opens
-// with a tap (openFirst opens the first one to start with).
-export function sectionList(sections = [], { openFirst = false } = {}) {
+// with a tap (openFirst opens the first one to start with). With plain
+// set, points show their simpler version, with terms explained.
+export function sectionList(sections = [], { openFirst = false, plain = null, openAll = null } = {}) {
   return el("div", { class: "ai-sections" },
     sections.map((section, i) =>
-      el("details", { class: "ai-section", open: openFirst && i === 0 },
+      el("details", { class: "ai-section", open: openAll?.has(i) ?? (openFirst && i === 0) },
         el("summary", {},
           el("span", { class: "ai-section-title" }, section.title || section.category || "More"),
           el("span", { class: "ai-section-count" }, `${(section.points || []).length}`),
         ),
         el("ul", { class: "ai-points" },
           (section.points || []).map((point) =>
-            el("li", {}, el("p", {}, point.text), sourceLine(point.sources)))),
+            el("li", {},
+              el("p", { class: plain && point.simple ? "is-plain" : null },
+                plain && point.simple ? withTerms(point.simple, plain) : point.text),
+              sourceLine(point.sources)))),
       )),
   );
 }
@@ -80,19 +85,35 @@ export function renderBriefing(container, { day, timeZone }) {
     );
     return;
   }
-  container.replaceChildren(
-    el("article", { class: "card ai-card" },
-      el("p", { class: "ai-kicker" }, "Today's briefing"),
-      news.headline && el("h2", { class: "ai-headline" }, news.headline),
-      freshness(day, timeZone, "briefing"),
-      // On a phone the regions fold away behind one tap, so the briefing
-      // stays a short card under the globe. On wider screens they show.
-      el("details", { class: "briefing-more", open: !phoneLayout.matches },
-        el("summary", {}, `All ${news.sections.length} regions`),
-        sectionList(news.sections),
+  const canPlain = hasPlain(day);
+  const terms = newsTerms(day);
+
+  function draw() {
+    const plain = canPlain && plainOn();
+    // Keep the regions and sections the reader has open across a switch.
+    const more = container.querySelector(".briefing-more");
+    const opened = more && new Set([...container.querySelectorAll(".ai-section")]
+      .flatMap((section, i) => (section.open ? [i] : [])));
+    container.replaceChildren(
+      el("article", { class: `card ai-card${plain ? " is-plain" : ""}` },
+        el("div", { class: "ai-card-top" },
+          el("p", { class: "ai-kicker" }, "Today's briefing"),
+          canPlain && plainSwitch()),
+        news.headline && el("h2", { class: "ai-headline" },
+          plain && news.headline_simple ? news.headline_simple : news.headline),
+        freshness(day, timeZone, "briefing"),
+        plain && el("p", { class: "plain-note" }, "Simpler words. Tap a dotted word to see what it means."),
+        // On a phone the regions fold away behind one tap, so the briefing
+        // stays a short card under the globe. On wider screens they show.
+        el("details", { class: "briefing-more", open: more ? more.open : !phoneLayout.matches },
+          el("summary", {}, `All ${news.sections.length} regions`),
+          sectionList(news.sections, { plain: plain ? terms : null, openAll: opened }),
+        ),
       ),
-    ),
-  );
+    );
+  }
+  draw();
+  onPlainChange(container, draw);
 }
 
 // ----- Markets tab -----
@@ -108,15 +129,23 @@ export function renderMarketsBrief(container, { day, timeZone }) {
     );
     return;
   }
-  container.replaceChildren(
-    el("article", { class: "card ai-card" },
-      el("p", { class: "ai-kicker" }, "Markets brief"),
-      brief.headline && el("h2", { class: "ai-headline" }, brief.headline),
-      freshness(day, timeZone, "brief"),
-      el("p", { class: "ai-summary" }, brief.summary),
-      sourceLine(brief.sources),
-    ),
-  );
+  const terms = newsTerms(day);
+  function draw() {
+    const plain = Boolean(brief.summary_simple) && plainOn();
+    container.replaceChildren(
+      el("article", { class: `card ai-card${plain ? " is-plain" : ""}` },
+        el("div", { class: "ai-card-top" },
+          el("p", { class: "ai-kicker" }, "Markets brief"),
+          brief.summary_simple && plainSwitch()),
+        brief.headline && el("h2", { class: "ai-headline" }, brief.headline),
+        freshness(day, timeZone, "brief"),
+        el("p", { class: "ai-summary" }, plain ? withTerms(brief.summary_simple, terms) : brief.summary),
+        sourceLine(brief.sources),
+      ),
+    );
+  }
+  draw();
+  onPlainChange(container, draw);
 }
 
 // "Why it moved" notes by symbol, from today's AI file.
