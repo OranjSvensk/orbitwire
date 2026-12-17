@@ -9,6 +9,7 @@
 
 import { el, phoneLayout } from "./dom.js";
 import { formatChange, formatDate, formatPrice } from "./format.js";
+import { createListen } from "./listen.js";
 import { hasPlain, newsTerms, onPlainChange, plainOn, plainSwitch, withTerms } from "./plain.js";
 
 // Only normal web links, so a data file can't add javascript: links.
@@ -77,6 +78,7 @@ export function sectionList(sections = [], { openFirst = false, plain = null, op
 export function renderBriefing(container, { day, timeZone }) {
   const news = day?.news;
   if (!news || !(news.sections || []).length) {
+    container._listenStop?.();
     container.replaceChildren(
       el("div", { class: "card ai-card is-empty" },
         el("p", { class: "ai-kicker" }, "Today's briefing"),
@@ -87,6 +89,26 @@ export function renderBriefing(container, { day, timeZone }) {
   }
   const canPlain = hasPlain(day);
   const terms = newsTerms(day);
+
+  // What Listen reads: the headline, then the top point in each region,
+  // or every point when full is true.
+  function listenItems(full) {
+    const plain = canPlain && plainOn();
+    const list = [{
+      text: (plain && news.headline_simple) || news.headline || "",
+      label: "the headline",
+      section: null,
+      point: null,
+    }];
+    news.sections.forEach((section, s) => (section.points || []).forEach((point, p) => {
+      if (!full && p > 0) return;
+      const body = plain && point.simple ? point.simple : point.text;
+      const title = section.title || "More";
+      list.push({ text: p === 0 ? `${title}. ${body}` : body, label: title, section: s, point: p });
+    }));
+    return list.filter((item) => item.text);
+  }
+  const listen = createListen(container, listenItems);
 
   function draw() {
     const plain = canPlain && plainOn();
@@ -102,6 +124,8 @@ export function renderBriefing(container, { day, timeZone }) {
         news.headline && el("h2", { class: "ai-headline" },
           plain && news.headline_simple ? news.headline_simple : news.headline),
         freshness(day, timeZone, "briefing"),
+        listen?.controls,
+        listen?.status,
         plain && el("p", { class: "plain-note" }, "Simpler words. Tap a dotted word to see what it means."),
         // On a phone the regions fold away behind one tap, so the briefing
         // stays a short card under the globe. On wider screens they show.
@@ -111,6 +135,7 @@ export function renderBriefing(container, { day, timeZone }) {
         ),
       ),
     );
+    listen?.refresh();
   }
   draw();
   onPlainChange(container, draw);

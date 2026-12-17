@@ -2,7 +2,7 @@
 
 Orbitwire is a daily news and markets page you can make your own. One page, four tabs:
 
-- **News**: today's briefing (a headline for the day and a few short points for each region, each with its sources), a 3D globe you can spin with a pin for every story and a time slider to look back over the last seven days, a local map for your area, "Same story, different lens" (how outlets in different regions headlined the day's biggest story, side by side), and story cards you can open to read more and see the sources. The **Plain words** switch on the briefing rewrites it in simpler words and lets you tap harder terms like "tariff" to see what they mean.
+- **News**: today's briefing (a headline for the day and a few short points for each region, each with its sources), a 3D globe you can spin with a pin for every story and a time slider to look back over the last seven days, a local map for your area, "Same story, different lens" (how outlets in different regions headlined the day's biggest story, side by side), and story cards you can open to read more and see the sources. The **Plain words** switch on the briefing rewrites it in simpler words and lets you tap harder terms like "tariff" to see what they mean. **Listen** reads the headline and the top story in each region aloud (about two minutes), or every point, using the voice built into your browser or phone, so nothing is sent anywhere.
 - **Markets**: a markets brief, a scrolling ticker of major market symbols, a big chart you can drag across to read prices, today's moves, and cards with mini charts that draw themselves as you scroll. Cards link to headlines that mention the company and say why it moved. A daily "Worth a closer look" list and a tracker follow picks over time. Tap a symbol's "?" or an underlined word like "today" or "Since then" for a one-line explanation, and a word list at the bottom explains the rest.
 - **Conflicts**: the world's major wars, each with a zoomable map, a short overview, key figures and dated updates. Every claim names who made it, and each side's account is shown next to the others and next to independent trackers. Conflict zones also get red pins on the News globe.
 - **Archive**: every past day's briefing, markets brief and picks, and the Saturday weekly report.
@@ -171,6 +171,7 @@ js/market-help.js   plain-English help for market words and symbols, and the wor
 js/ai.js            the AI pass's parts: briefing, markets brief, picks and tracker
 js/lens.js          "Same story, different lens": one story's headlines from several regions
 js/plain.js         the "Plain words" switch: simpler briefing and tappable word meanings
+js/listen.js        Listen mode: reads the briefing aloud with the browser's own voice
 js/archive.js       Archive tab: past days and weekly reports
 js/conflicts.js     Conflicts tab: overview, figures, updates and sources
 js/conflict-map.js  the zoomable map for one conflict
