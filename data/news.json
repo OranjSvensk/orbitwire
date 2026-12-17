@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T17:29:58Z",
+  "updated_at": "2026-12-17T18:07:07Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -232,6 +232,63 @@
       ]
     },
     {
+      "id": "rss-3183020ab5b1",
+      "category": "us",
+      "title": "EU fines TikTok $2 billion as regulators target features that keep users scrolling",
+      "summary": "The EU's executive arm said its investigation found that TikTok neglected to assess the \"serious risks\" that the video-sharing platform's design posed to its 189 million users in the 27-nation bloc, especially teens and vulnerable adults.",
+      "details": null,
+      "location": {
+        "name": "EU",
+        "lat": 50.8503,
+        "lon": 4.3517
+      },
+      "published_at": "2026-12-17T17:39:38Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/world/eu-fines-tiktok-2-billion-as-regulators-target-features-that-keep-users-scrolling"
+        }
+      ]
+    },
+    {
+      "id": "rss-9419c2e51cd7",
+      "category": "us",
+      "title": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+      "summary": "The verdict dealt a crushing blow to Duterte's presidential ambitions. She has been regarded as a front-runner to replace President Ferdinand Marcos Jr., her running mate in the 2022 election before their alliance fell apart.",
+      "details": null,
+      "location": {
+        "name": "Philippines",
+        "lat": 12.88,
+        "lon": 121.77
+      },
+      "published_at": "2026-12-17T17:32:13Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/world/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth"
+        }
+      ]
+    },
+    {
+      "id": "rss-75dc107713c7",
+      "category": "us",
+      "title": "AP source: Trump fires Tammy Bruce as his deputy UN ambassador following turmoil",
+      "summary": "\"Yesterday was my last day serving in the Trump administration,\" Bruce said Thursday on social media. \"And soon, on my own terms, I'll tell my story.\"",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-17T17:19:43Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/ap-source-trump-fires-tammy-bruce-as-his-deputy-un-ambassador-following-turmoil"
+        }
+      ]
+    },
+    {
       "id": "rss-a8ed5e5a3b3a",
       "category": "us",
       "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
@@ -289,63 +346,6 @@
       ]
     },
     {
-      "id": "rss-04469fcb0a74",
-      "category": "us",
-      "title": "Read Trump's full statement on vetoing the 2nd Epstein files release bill",
-      "summary": "President Donald Trump vetoed a bill late Wednesday that would require his administration to release more files related to the late convicted sex offender, Jeffrey Epstein.",
-      "details": null,
-      "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
-      },
-      "published_at": "2026-12-17T15:59:59Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/politics/read-trumps-full-statement-on-vetoing-the-2nd-epstein-files-release-bill"
-        }
-      ]
-    },
-    {
-      "id": "rss-feec91793562",
-      "category": "us",
-      "title": "Andy Burnham says UK will abolish Parliament's unelected House of Lords before 2030",
-      "summary": "The U.K. will sweep away 700 years of tradition by abolishing Parliament's unelected House of Lords as part of a major package of economic and political reforms, Prime Minister Andy Burnham said Thursday.",
-      "details": null,
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
-      },
-      "published_at": "2026-12-17T15:28:56Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/world/andy-burnham-says-uk-will-abolish-parliaments-unelected-house-of-lords-before-2030"
-        }
-      ]
-    },
-    {
-      "id": "rss-b2d76b60ebd4",
-      "category": "us",
-      "title": "WATCH: Lutnick says indictments of Alice Huang and her husband are coming 'very, very soon'",
-      "summary": "Commerce Secretary Howard Lutnick told lawmakers he expects Alice Huang, who had an affair with Nvidia CEO Jensen Huang, and her husband Kang Wei to be indicted \"very, very soon\" during his opening remarks in a Senate Banking hearing Thursday.",
-      "details": null,
-      "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
-      },
-      "published_at": "2026-12-17T14:46:08Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/politics/watch-lutnick-says-indictments-of-alice-huang-and-her-husband-are-coming-very-very-soon"
-        }
-      ]
-    },
-    {
       "id": "rss-ff9b599f1e3a",
       "category": "europe",
       "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – UK politics live",
@@ -356,7 +356,7 @@
         "lat": 54.0,
         "lon": -2.0
       },
-      "published_at": "2026-12-17T17:12:00Z",
+      "published_at": "2026-12-17T18:00:13Z",
       "sources": [
         {
           "name": "The Guardian",
@@ -367,13 +367,13 @@
     {
       "id": "rss-21bed021720d",
       "category": "europe",
-      "title": "Macron condemns Holocaust remarks of Le Pen’s father at ceremony for survivor",
-      "summary": "Ginette Kolinka, who died aged 101, was a ‘voice against oblivion’, French president tells tribute attended by National Rally Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a state tribute to one of…",
+      "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
+      "summary": "President references Jean-Marie Le Pen’s remarks about gas chambers, as far-right politicians attend tribute to Ginette Kolinka against her family’s wishes Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a…",
       "details": null,
       "location": {
-        "name": "France",
-        "lat": 46.23,
-        "lon": 2.21
+        "name": "Europe",
+        "lat": 50.1,
+        "lon": 9.7
       },
       "published_at": "2026-12-17T16:09:50Z",
       "sources": [
@@ -690,15 +690,15 @@
     {
       "id": "rss-520f6c06212c",
       "category": "africa",
-      "title": "Nigeria hit by nationwide blackout after power grid collapse",
-      "summary": "Nigeria grid collapse exposes long-standing challenges in the country's electricity sector.",
+      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
       "details": null,
       "location": {
         "name": "Nigeria",
         "lat": 9.08,
         "lon": 8.68
       },
-      "published_at": "2026-12-17T16:49:08Z",
+      "published_at": "2026-12-17T17:46:04Z",
       "sources": [
         {
           "name": "BBC News",
@@ -709,7 +709,7 @@
     {
       "id": "rss-1c3f7530ff29",
       "category": "africa",
-      "title": "Five countries to receive first ever payouts from UN climate fund",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
       "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
       "details": null,
       "location": {
@@ -802,6 +802,25 @@
       ]
     },
     {
+      "id": "rss-c900f571d1f0",
+      "category": "americas",
+      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
+      "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he…",
+      "details": null,
+      "location": {
+        "name": "New York",
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "published_at": "2026-12-17T17:52:54Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
+        }
+      ]
+    },
+    {
       "id": "rss-2e4e500de1ab",
       "category": "americas",
       "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
@@ -817,25 +836,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship"
-        }
-      ]
-    },
-    {
-      "id": "rss-c900f571d1f0",
-      "category": "americas",
-      "title": "Venezuela’s Nicolás Maduro returns to US court to press immunity claim",
-      "summary": "Deposed president and first lady Cilia Flores face Manhattan hearing on drug-trafficking and torture charges The former Venezuelan president Nicolás Maduro and his wife, Cilia Flores, return to Manhattan federal court on Thursday to press their claims that sovereign immunity…",
-      "details": null,
-      "location": {
-        "name": "Venezuela",
-        "lat": 6.42,
-        "lon": -66.59
-      },
-      "published_at": "2026-12-17T13:24:54Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
         }
       ]
     },
@@ -916,6 +916,21 @@
       ]
     },
     {
+      "id": "rss-092f65059846",
+      "category": "sports",
+      "title": "Sutton's predictions v Mr Blobby & The Wild Things",
+      "summary": "BBC Sport football expert Chris Sutton takes on Mr Blobby and rock band The Wild Things, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T17:35:39Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-0df1e02b60c9",
       "category": "sports",
       "title": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes UNC, Auburn",
@@ -991,17 +1006,51 @@
       ]
     },
     {
-      "id": "rss-bc2bfc2ab8d1",
-      "category": "sports",
-      "title": "Week 15 NFL picks, best bets from proven model: This 5-leg parlay returns nearly 30-1",
-      "summary": "After 10,000 simulations, SportsLine's model reveals its top Week 15 NFL parlay",
+      "id": "rss-fc74c11848b9",
+      "category": "world-finance",
+      "title": "Treasury yields rise for a second day as stocks recover and oil climbs",
+      "summary": "Treasury yields continued to push higher on Thursday as investors weighed a rise in U.S. equity prices and oil prices.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T17:09:45Z",
+      "published_at": "2026-12-17T18:06:30Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/nfl-parlay-picks-spread-predictions-bets-week-15-2026/"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/treasury-yields-bonds-fed.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-f21be80d1aeb",
+      "category": "world-finance",
+      "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+      "summary": "The bipartisan bill, known as the Connected Vehicle Security Act of 2026, marks a significant protectionist step for the country's automotive industry.",
+      "details": null,
+      "location": {
+        "name": "China",
+        "lat": 35.86,
+        "lon": 104.2
+      },
+      "published_at": "2026-12-17T18:03:06Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-3fd80df1bac6",
+      "category": "world-finance",
+      "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+      "summary": "The company unveiled \"quick write,\" which allows users to talk instead of type into \"almost any app or website\" on a computer, and updates to its voice mode.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-17T18:01:52Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html"
         }
       ]
     },
@@ -1012,7 +1061,7 @@
       "summary": "Trump vetoed a bill that would let Epstein survivors sue over withheld records.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T17:16:21Z",
+      "published_at": "2026-12-17T17:40:41Z",
       "sources": [
         {
           "name": "CNBC",
@@ -1047,55 +1096,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/17/stellantis-stla-stock-capital-raise.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-29bde826c37b",
-      "category": "world-finance",
-      "title": "Nike is set to report earnings after the bell. Here's what to expect",
-      "summary": "Nike is expected to report its fiscal second-quarter earnings on Thursday as it tries to prove to investors that it's rightsizing its business.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T17:00:01Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-8df39a17b77d",
-      "category": "world-finance",
-      "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-      "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T16:47:40Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-16dc57122493",
-      "category": "world-finance",
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-      "details": null,
-      "location": {
-        "name": "China",
-        "lat": 35.86,
-        "lon": 104.2
-      },
-      "published_at": "2026-12-17T16:30:26Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
