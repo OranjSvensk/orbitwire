@@ -96,6 +96,7 @@ Each section in `news.categories` has a list of RSS or Atom feeds:
 - `max_age_hours`: skip stories older than this. Local news moves slower, so give it more time. Leave it out to use `news.max_age_hours`.
 - `location`: where a story's pin goes when its headline doesn't name a place. Use `null` for no pin.
 - `news.stories_per_category`: how many stories each section keeps.
+- `news.skip_words`: headlines with any of these words are left out, which keeps ads and betting promos off the page.
 
 To pin stories from your own area, add your towns to `local_places`, or add places to `scripts/places.json`.
 

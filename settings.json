@@ -17,6 +17,7 @@
   "news": {
     "stories_per_category": 6,
     "max_age_hours": 48,
+    "skip_words": ["promo code", "betting promo", "bonus bets", "sportsbook", "sponsored"],
     "categories": [
       {
         "id": "local",

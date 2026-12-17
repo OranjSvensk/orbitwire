@@ -216,6 +216,8 @@ def update_news(settings):
     print("News")
     news_settings = settings.get("news", {})
     per_category = news_settings.get("stories_per_category", 6)
+    # Headlines with any of these words are left out (ads, betting promos...).
+    skip_words = [w.lower() for w in news_settings.get("skip_words", [])]
     places = load_places(settings)
     old = read_json(NEWS_FILE, {})
     old_stories = [] if old.get("sample") else old.get("stories", [])
@@ -244,6 +246,7 @@ def update_news(settings):
 
         # Newest first, drop old stories and repeats, keep the top few.
         found = [f for f in found if f["published"] is None or now_utc() - f["published"] <= max_age]
+        found = [f for f in found if not any(w in f["title"].lower() for w in skip_words)]
         found.sort(key=lambda f: f["published"] or datetime.min.replace(tzinfo=timezone.utc), reverse=True)
         kept = 0
         for f in found:
