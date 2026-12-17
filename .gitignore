@@ -1,0 +1,4 @@
+# Agent folders and instruction files stay on the machine, not in the repo.
+agents/
+AGENTS.md
+agents.md
