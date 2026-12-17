@@ -9,7 +9,7 @@
 // It sits at the top of the site so it covers every page under it,
 // including https://<user>.github.io/orbitwire/.
 
-const CACHE = "orbitwire-v2";
+const CACHE = "orbitwire-v3";
 
 // The basics, saved as soon as the service worker installs.
 const SHELL = ["./", "index.html", "css/styles.css", "js/app.js", "settings.json", "manifest.webmanifest", "assets/favicon.svg"];

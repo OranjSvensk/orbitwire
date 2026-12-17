@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Set up Orbitwire · accounts and keys</title>
+  <meta name="description" content="Step by step: put your own Orbitwire online, link the free keys it uses, and make it show your region.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="theme-color" content="#171717">
+  <!-- Pick the saved theme before the page paints, so it never flashes the wrong colors. -->
+  <script>
+    (function () {
+      var saved = null;
+      try { saved = localStorage.getItem("orbitwire-theme"); } catch (e) {}
+      var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? "dark" : "light");
+      var motion = null;
+      try { motion = localStorage.getItem("orbitwire-motion"); } catch (e) {}
+      if (motion === "calm") document.documentElement.dataset.motion = "calm";
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css?v=5">
+  <link rel="stylesheet" href="css/setup.css?v=1">
+  <script type="module" src="js/setup.js"></script>
+</head>
+<body class="setup-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand brand-link" href="./" aria-label="Back to Orbitwire">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <circle cx="16" cy="16" r="7" fill="currentColor"/>
+        <ellipse cx="16" cy="16" rx="14" ry="6" fill="none" stroke="var(--accent)" stroke-width="2" transform="rotate(-25 16 16)"/>
+        <circle cx="28.6" cy="10.1" r="2.4" fill="var(--accent)"/>
+      </svg>
+      <div>
+        <p class="brand-name">Orbitwire</p>
+        <p class="brand-tagline">Setup guide</p>
+      </div>
+    </a>
+    <div class="header-tools">
+      <a class="back-link" href="./">Back to the news</a>
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
+        <span class="theme-toggle-icon" aria-hidden="true"></span>
+        <span class="theme-toggle-label">Dark mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" class="setup">
+    <section class="setup-intro">
+      <h1>Set up your own Orbitwire</h1>
+      <p class="summary">How to put Orbitwire online, make the free accounts it uses, and link their keys. Every step names the real page to open and where the key goes. You can do them in any order, and the site works without any of them: each key only switches on one extra part.</p>
+    </section>
+
+    <section class="key-safety" aria-labelledby="safety-title">
+      <h2 id="safety-title">Keep keys out of the code</h2>
+      <p>A key is like a password. Paste it only into the secret boxes named below (GitHub's or Cloudflare's), never into a file in the repo, an issue, a commit or this site. Secrets stay hidden: they don't show in the code or in logs, and people who fork your repo don't get them. Each fork makes its own.</p>
+    </section>
+
+    <nav class="setup-nav" aria-label="Setup steps">
+      <h2 class="setup-nav-title">What each part needs</h2>
+      <ol class="setup-overview">
+        <li><a href="#online"><span class="overview-name">Put it online</span><span class="overview-need">GitHub account, no key</span></a></li>
+        <li><a href="#prices"><span class="overview-name">Stock prices</span><span class="overview-need">Finnhub key, free</span></a></li>
+        <li><a href="#roads"><span class="overview-name">Live road conditions</span><span class="overview-need">COtrip key, free (Colorado)</span></a></li>
+        <li><a href="#mcp"><span class="overview-name">AI app connection</span><span class="overview-need">Cloudflare, GitHub token, write key</span></a></li>
+        <li><a href="#region"><span class="overview-name">Your own region</span><span class="overview-need">Edit settings.json, no key</span></a></li>
+      </ol>
+      <p class="muted setup-nav-note">Headlines, weather and the AI parts need no keys. Weather comes from the US National Weather Service, which is free and open.</p>
+    </nav>
+
+    <!-- 1. GitHub and Pages -->
+    <section class="guide" id="online" aria-labelledby="online-title">
+      <header class="guide-head">
+        <span class="guide-number" aria-hidden="true">1</span>
+        <div>
+          <h2 id="online-title">Put it online with GitHub Pages</h2>
+          <p class="guide-lede">Your own copy of the site, at an address like <code>your-name.github.io/orbitwire</code>.</p>
+        </div>
+      </header>
+      <dl class="guide-facts">
+        <div><dt>Cost</dt><dd>Free for a public repo</dd></div>
+        <div><dt>Key</dt><dd>None</dd></div>
+      </dl>
+      <ol class="steps">
+        <li>If you don't have one, make a free GitHub account at <a href="https://github.com/signup">github.com/signup</a>.</li>
+        <li>Open <a href="https://github.com/OranjSvensk/orbitwire">github.com/OranjSvensk/orbitwire</a> and press <strong>Fork</strong> at the top right, then <strong>Create fork</strong>. You now have your own copy. (Running the original? Skip this step.)</li>
+        <li>In your copy, open <strong>Settings</strong> (top of the repo; on a phone it may sit under the <strong>⋯</strong> menu), then <strong>Pages</strong> in the left sidebar.</li>
+        <li>Under <strong>Build and deployment</strong>, set <strong>Source</strong> to <strong>Deploy from a branch</strong>.</li>
+        <li>Pick the <code>main</code> branch and the <code>/ (root)</code> folder, then press <strong>Save</strong>.</li>
+        <li>Wait a minute or two. The page shows your site's address at the top once it's live.</li>
+        <li>Open the <strong>Actions</strong> tab. If GitHub asks, press <strong>I understand my workflows, go ahead and enable them</strong>, so the live updates can run on your fork.</li>
+      </ol>
+      <p class="guide-more">GitHub's own guide: <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">Configuring a publishing source for your GitHub Pages site</a>.</p>
+    </section>
+
+    <!-- 2. Finnhub -->
+    <section class="guide" id="prices" aria-labelledby="prices-title">
+      <header class="guide-head">
+        <span class="guide-number" aria-hidden="true">2</span>
+        <div>
+          <h2 id="prices-title">Stock prices: a Finnhub key</h2>
+          <p class="guide-lede">Fills in the ticker, the big chart and the stock cards. Headlines update without it.</p>
+        </div>
+      </header>
+      <dl class="guide-facts">
+        <div><dt>Cost</dt><dd>Free plan (about 60 calls a minute)</dd></div>
+        <div><dt>Goes in</dt><dd>GitHub secret <code>FINNHUB_API_KEY</code></dd></div>
+      </dl>
+      <ol class="steps">
+        <li>Sign up at <a href="https://finnhub.io/register">finnhub.io/register</a> with a name, email and password, and confirm your email.</li>
+        <li>Sign in. Your API key is shown on your Finnhub dashboard. Copy it.</li>
+        <li>In your GitHub repo, open <strong>Settings</strong>, then <strong>Secrets and variables</strong> → <strong>Actions</strong> in the left sidebar (under <strong>Security</strong>).</li>
+        <li>On the <strong>Secrets</strong> tab, press <strong>New repository secret</strong>.</li>
+        <li>Name it <code>FINNHUB_API_KEY</code>, paste the key into <strong>Secret</strong>, and press <strong>Add secret</strong>.</li>
+        <li>To see prices right away, open <strong>Actions</strong> → <strong>Live update</strong> → <strong>Run workflow</strong>. Otherwise they arrive with the next run, about every 30 minutes while the market is open.</li>
+      </ol>
+      <p class="guide-note">Finnhub's sign-up page says its free plan is for personal, non-professional use. Read its terms if your site is for a business.</p>
+      <p class="guide-more">GitHub's own guide: <a href="https://docs.github.com/en/actions/security-for-github-actions/security-guides/using-secrets-in-github-actions">Using secrets in GitHub Actions</a>.</p>
+    </section>
+
+    <!-- 3. COtrip -->
+    <section class="guide" id="roads" aria-labelledby="roads-title">
+      <header class="guide-head">
+        <span class="guide-number" aria-hidden="true">3</span>
+        <div>
+          <h2 id="roads-title">Live road conditions: a COtrip key</h2>
+          <p class="guide-lede">CDOT, Colorado's transportation department, shares I-25 and other road data through COtrip's data feeds.</p>
+        </div>
+      </header>
+      <dl class="guide-facts">
+        <div><dt>Cost</dt><dd>Free, after you accept CDOT's terms</dd></div>
+        <div><dt>Goes in</dt><dd>GitHub secret <code>COTRIP_API_KEY</code></dd></div>
+      </dl>
+      <p class="guide-status">Orbitwire doesn't read this feed yet, so the Roads line under the local map links to <a href="https://www.cotrip.org/">COtrip</a> instead. Live road data can only be added and tested once a key exists, so making one now is the first step.</p>
+      <ol class="steps">
+        <li>Read CDOT's own instructions on COtrip's <a href="https://www.cotrip.org/help/117">Traveler Information Data Feed Access</a> page. It lists the feeds: road conditions, planned events, work zones, incidents and weather stations.</li>
+        <li>Open CDOT's <a href="https://manage-api.cotrip.org/login">API Management portal</a> and press <strong>Create an account</strong> (or sign in with Google). If you use an email address, confirm it when CDOT emails you.</li>
+        <li>Once you're signed in, press <strong>Request Access</strong> next to the feeds you want, then read and accept CDOT's Terms of Service.</li>
+        <li>The portal makes a key for you and shows it on your <strong>Current Subscription</strong> screen. If you see an error instead, sign out and back in. Copy the key.</li>
+        <li>Save it in your GitHub repo the same way as the Finnhub key: <strong>Settings</strong> → <strong>Secrets and variables</strong> → <strong>Actions</strong> → <strong>New repository secret</strong>, named <code>COTRIP_API_KEY</code>.</li>
+      </ol>
+      <p class="guide-note">Outside Colorado? Skip this one, and put your own state's or country's road site in the <code>local.roads</code> list in <code>settings.json</code> (see step 5).</p>
+    </section>
+
+    <!-- 4. MCP server -->
+    <section class="guide" id="mcp" aria-labelledby="mcp-title">
+      <header class="guide-head">
+        <span class="guide-number" aria-hidden="true">4</span>
+        <div>
+          <h2 id="mcp-title">AI app connection: the MCP server</h2>
+          <p class="guide-lede">Lets AI apps like Claude read the site's data with ready-made tools, and send stories or updates to its inbox when they have the write key.</p>
+        </div>
+      </header>
+      <dl class="guide-facts">
+        <div><dt>Cost</dt><dd>Cloudflare Workers free plan</dd></div>
+        <div><dt>Goes in</dt><dd>Cloudflare secrets <code>GITHUB_TOKEN</code> and <code>WRITE_KEY</code></dd></div>
+      </dl>
+      <p>This one runs a few commands on your computer, so the full walk-through lives with the server's code: <a href="https://github.com/OranjSvensk/orbitwire/blob/main/docs/ai-access.md#set-it-up">Set up the MCP server</a>. In short:</p>
+      <ol class="steps">
+        <li>Install <a href="https://nodejs.org/">Node.js</a> 20 or newer, and clone your repo.</li>
+        <li>Make a free Cloudflare account at <a href="https://dash.cloudflare.com/sign-up">dash.cloudflare.com/sign-up</a> and confirm your email.</li>
+        <li>In the repo's <code>mcp-server</code> folder, run <code>npm install</code>, then <code>npx wrangler login</code>, then <code>npx wrangler deploy</code>. The last line shows your server's address.</li>
+        <li>On GitHub, make a fine-grained token at <a href="https://github.com/settings/personal-access-tokens/new">Settings → Developer settings → Fine-grained tokens</a>: only your <code>orbitwire</code> repo, with <strong>Contents: Read and write</strong> and nothing else. Copy it; GitHub shows it once.</li>
+        <li>Run <code>npx wrangler secret put GITHUB_TOKEN</code> and paste the token.</li>
+        <li>Make a long random write key with <code>node -e "console.log(crypto.randomUUID() + crypto.randomUUID())"</code>, run <code>npx wrangler secret put WRITE_KEY</code>, and paste it. Keep it in a password manager: AI apps need it to write.</li>
+      </ol>
+      <p class="guide-note">The read tools work as soon as the server is deployed. Without the token and write key, the write tools just say no.</p>
+    </section>
+
+    <!-- 5. Region -->
+    <section class="guide" id="region" aria-labelledby="region-title">
+      <header class="guide-head">
+        <span class="guide-number" aria-hidden="true">5</span>
+        <div>
+          <h2 id="region-title">Make it show your region</h2>
+          <p class="guide-lede">Everything local lives in one file, <code>settings.json</code>. Edit it on GitHub (open the file, press the pencil, then <strong>Commit changes</strong>) or on your computer.</p>
+        </div>
+      </header>
+      <dl class="guide-facts">
+        <div><dt>Cost</dt><dd>Free</dd></div>
+        <div><dt>Key</dt><dd>None</dd></div>
+      </dl>
+      <ul class="settings-list">
+        <li><code>region</code> <span>Your area's name, and the town the globe turns to first, with its latitude and longitude.</span></li>
+        <li><code>local_places</code> <span>The towns on your local map, each with latitude and longitude. The weather strip shows each one.</span></li>
+        <li><code>local</code> <span>Your road links (<code>roads</code>) and the news feeds that publish weekend event guides (<code>events</code>).</span></li>
+        <li><code>news.categories</code> <span>The news sections in order, each with its RSS feeds. Swap the Loveland and Denver feeds for your own local outlets.</span></li>
+        <li><code>markets.ticker</code> <span>The symbols in the ticker, the big chart and the cards. Keep it under about 50 for Finnhub's free plan.</span></li>
+        <li><code>site.timezone</code> <span>Your time zone, like <code>America/Denver</code> or <code>Europe/London</code>.</span></li>
+      </ul>
+      <p>A small example for another area:</p>
+      <pre class="code-sample"><code>"region": {
+  "name": "Greater Portland",
+  "country": "US",
+  "center": { "name": "Portland", "lat": 45.5152, "lon": -122.6784 }
+},
+"local_places": [
+  { "name": "Portland", "lat": 45.5152, "lon": -122.6784 },
+  { "name": "Vancouver WA", "lat": 45.6387, "lon": -122.6615 }
+]</code></pre>
+      <p class="guide-note">The weather strip uses the US National Weather Service, so it only covers places in the US. Outside the US the rest of the site still works and the weather strip stays hidden.</p>
+      <p class="guide-more">Every setting, with examples: <a href="https://github.com/OranjSvensk/orbitwire#make-it-your-own-fork-it">Make it your own</a> in the README.</p>
+    </section>
+
+    <section class="setup-done" aria-labelledby="done-title">
+      <h2 id="done-title">Check that it works</h2>
+      <ul>
+        <li><strong>Prices:</strong> after the next live update, the scrolling ticker appears under the site's header and the Markets tab fills with prices.</li>
+        <li><strong>Updates:</strong> the update time at the top of the site changes about every 30 minutes. If it doesn't, open the <strong>Actions</strong> tab on GitHub and look at the latest <strong>Live update</strong> run.</li>
+        <li><strong>AI connection:</strong> ask your AI app something like "Use Orbitwire to list the conflicts it follows."</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Orbitwire is for learning and staying informed. Nothing here is investment advice, and it never tells you to buy or sell anything.</p>
+    <p><a href="./">Back to the news</a> · <a href="https://github.com/OranjSvensk/orbitwire">Source on GitHub</a> · <a href="https://github.com/OranjSvensk/orbitwire/blob/main/LICENSE">Apache 2.0 license</a></p>
+  </footer>
+</body>
+</html>

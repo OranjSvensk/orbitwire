@@ -34,6 +34,8 @@ Then open http://localhost:8000 in your browser.
 
 ## Make it your own (fork it)
 
+The [setup guide](https://oranjsvensk.github.io/orbitwire/setup.html) (`setup.html`) walks through every account and key step by step: GitHub Pages, the Finnhub key for prices, a COtrip key for Colorado road data, the MCP server, and your own region.
+
 1. Fork this repo.
 2. Edit `settings.json`:
    - `region`: the name of your area and the point the globe starts on.
