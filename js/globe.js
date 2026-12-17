@@ -1,34 +1,173 @@
-// A light, dependency-free globe drawn in SVG.
+// The News tab's globe.
 //
-// This is a stand-in for the real 3D globe (with land and a texture) that
-// comes in a later step. It already does the parts the page needs:
-// it spins slowly, you can drag it, and every story gets a pin you can tap.
+// Phones and computers with WebGL get the real 3D globe (js/globe-3d.js,
+// built with three.js). Anything else gets a lighter flat-drawn globe made
+// with SVG, so the page always has a globe that works. Both show the same
+// land, the same pins and the same panel, and both answer to the same
+// controls: drag to spin, tap a pin to open its story.
+//
+// Add ?globe=flat to the page address to see the SVG globe on any device.
+
+import { el, svg, reducedMotion } from "./dom.js";
+import { loadLand } from "./land.js";
+
+const RAD = Math.PI / 180;
+
+// Stories that happen in the same place share one pin.
+export function groupPins(pins) {
+  const groups = new Map();
+  for (const pin of pins) {
+    const key = `${pin.place}|${pin.lat.toFixed(2)}|${pin.lon.toFixed(2)}`;
+    if (!groups.has(key)) groups.set(key, { key, place: pin.place, lat: pin.lat, lon: pin.lon, stories: [] });
+    groups.get(key).stories.push({ id: pin.id, label: pin.label });
+  }
+  return [...groups.values()].sort((a, b) => b.stories.length - a.stories.length);
+}
+
+function supportsWebGL() {
+  if (new URLSearchParams(location.search).get("globe") === "flat") return false;
+  try {
+    const canvas = document.createElement("canvas");
+    return Boolean(canvas.getContext("webgl2") || canvas.getContext("webgl"));
+  } catch {
+    return false;
+  }
+}
+
+// Builds the globe inside `container`, the place chips inside `placesList`,
+// and returns { locate(storyId) } so a story card can point at its pin.
+export async function createGlobe(container, { pins = [], center = { lat: 20, lon: 0 }, onSelect, placesList } = {}) {
+  const groups = groupPins(pins);
+  const panel = createPanel(container, onSelect);
+  const land = await loadLand();
+
+  let view = null;
+  const onPin = (group) => {
+    view.focus(group.lat, group.lon);
+    // One story: open it. More than one: list them so you can pick.
+    if (group.stories.length === 1) {
+      panel.hide();
+      onSelect(group.stories[0].id);
+    } else {
+      panel.show(group);
+    }
+  };
+
+  // Draw the light SVG globe straight away, then swap in the 3D one once
+  // three.js has downloaded. If 3D fails for any reason, the SVG one stays.
+  view = createSvgGlobe(container, { groups, land, center, onPin, isPaused: panel.isOpen });
+  if (supportsWebGL()) {
+    try {
+      const { createGlobe3D } = await import("./globe-3d.js");
+      const view3d = createGlobe3D(container, { groups, land, center: view.center(), onPin, isPaused: panel.isOpen });
+      view.destroy();
+      view = view3d;
+    } catch (error) {
+      console.warn("3D globe unavailable, using the flat one.", error);
+    }
+  }
+  container.dataset.mode = view.mode;
+
+  if (placesList) renderPlaces(placesList, groups, (group) => {
+    view.focus(group.lat, group.lon);
+    panel.show(group);
+  });
+
+  return {
+    locate(storyId) {
+      const group = groups.find((g) => g.stories.some((s) => s.id === storyId));
+      if (!group) return;
+      container.scrollIntoView({ behavior: reducedMotion.matches ? "auto" : "smooth", block: "center" });
+      view.focus(group.lat, group.lon);
+      panel.show(group, storyId);
+    },
+  };
+}
+
+// ----- The panel that lists a place's stories -----
+
+function createPanel(container, onSelect) {
+  const panel = el("div", { class: "globe-panel", hidden: true, "aria-live": "polite" });
+  container.after(panel);
+  let open = false;
+
+  function hide() {
+    panel.hidden = true;
+    open = false;
+  }
+
+  function show(group, highlightId) {
+    const count = group.stories.length;
+    panel.replaceChildren(
+      el("div", { class: "globe-panel-head" },
+        el("p", { class: "globe-panel-place" },
+          group.place,
+          el("span", { class: "muted" }, ` · ${count} ${count === 1 ? "story" : "stories"}`),
+        ),
+        el("button", { class: "globe-panel-close", type: "button", "aria-label": "Close", onclick: hide }, "×"),
+      ),
+      el("ul", {},
+        group.stories.map((story) =>
+          el("li", {},
+            el("button", {
+              type: "button",
+              class: story.id === highlightId ? "is-current" : null,
+              onclick: () => { hide(); onSelect(story.id); },
+            }, story.label),
+          ),
+        ),
+      ),
+    );
+    panel.hidden = false;
+    open = true;
+  }
+
+  document.addEventListener("keydown", (event) => { if (event.key === "Escape" && open) hide(); });
+  return { show, hide, isOpen: () => open };
+}
+
+// ----- Place chips under the globe (also the keyboard way to reach pins) -----
+
+function renderPlaces(list, groups, onPick) {
+  list.replaceChildren(
+    ...groups.map((group) =>
+      el("li", {},
+        el("button", { type: "button", class: "chip", onclick: () => onPick(group) },
+          group.place,
+          el("span", { class: "chip-count" }, String(group.stories.length)),
+        ),
+      ),
+    ),
+  );
+}
+
+// ----- The flat SVG globe (the fallback) -----
 //
 // The math is an "orthographic projection": the view of a sphere from far
 // away. For each latitude/longitude we work out an x/y on the screen and
 // whether that point faces us (front) or is hidden behind the globe.
 
-import { svg, reducedMotion } from "./dom.js";
-
-const R = 100;                       // globe radius in SVG units
-const toRad = (deg) => (deg * Math.PI) / 180;
-
-export function createGlobe(container, { pins = [], center = { lat: 20, lon: 0 }, onSelect } = {}) {
-  // The point of the globe that faces the viewer. Starts on the home region.
+function createSvgGlobe(container, { groups, land, center, onPin, isPaused }) {
+  const R = 100;
   let viewLon = center.lon;
   let viewLat = Math.max(-60, Math.min(60, center.lat));
+  let anim = null;
 
-  const root = svg("svg", { viewBox: "-110 -110 220 220", role: "img", "aria-label": container.getAttribute("aria-label") });
+  const root = svg("svg", { viewBox: "-110 -110 220 220", role: "img", "aria-label": "Globe with a pin for each story." });
   const sea = svg("circle", { class: "globe-sea", r: R });
   const grid = svg("path", { class: "globe-grid" });
+  const landPath = svg("path", { class: "globe-land" });
   const pinLayer = svg("g");
-  root.append(sea, grid, pinLayer);
+  root.append(sea, grid, landPath, pinLayer);
   container.replaceChildren(root);
 
+  // Every other land dot is plenty at this size and keeps it quick.
+  const landDots = land.filter((_, i) => i % 2 === 0);
+
   function project(lat, lon) {
-    const phi = toRad(lat);
-    const lambda = toRad(lon - viewLon);
-    const phi0 = toRad(viewLat);
+    const phi = lat * RAD;
+    const lambda = (lon - viewLon) * RAD;
+    const phi0 = viewLat * RAD;
     const facing = Math.sin(phi0) * Math.sin(phi) + Math.cos(phi0) * Math.cos(phi) * Math.cos(lambda);
     return {
       x: R * Math.cos(phi) * Math.sin(lambda),
@@ -37,8 +176,7 @@ export function createGlobe(container, { pins = [], center = { lat: 20, lon: 0 }
     };
   }
 
-  // Builds an SVG path through a list of [lat, lon] points,
-  // lifting the pen wherever the line goes behind the globe.
+  // A path through [lat, lon] points that lifts the pen behind the globe.
   function linePath(points) {
     let d = "";
     let penDown = false;
@@ -54,7 +192,6 @@ export function createGlobe(container, { pins = [], center = { lat: 20, lon: 0 }
     return d;
   }
 
-  // Lines of longitude (meridians) and latitude (parallels) every 30 degrees.
   const gridLines = [];
   for (let lon = -180; lon < 180; lon += 30) {
     const line = [];
@@ -67,47 +204,53 @@ export function createGlobe(container, { pins = [], center = { lat: 20, lon: 0 }
     gridLines.push(line);
   }
 
-  // One pin per story. Each pin is a button for keyboards and screen readers.
-  const pinNodes = pins.map((pin) => {
-    const group = svg("g", { class: "pin", tabindex: "0", role: "button", "aria-label": `${pin.label} (${pin.place})` },
-      svg("title", {}, `${pin.label} · ${pin.place}`),
-      svg("circle", { class: "pin-pulse", r: 9 }),
+  const pinNodes = groups.map((group) => {
+    const node = svg("g", { class: "pin", tabindex: "0", role: "button", "aria-label": `${group.place}, ${group.stories.length} stories` },
+      svg("title", {}, group.place),
+      svg("circle", { class: "pin-pulse", r: 7 + Math.min(group.stories.length, 6) }),
       svg("circle", { class: "pin-dot", r: 4.5 }),
     );
-    const open = () => onSelect && onSelect(pin.id);
-    group.addEventListener("click", () => { if (!dragMoved) open(); });
-    group.addEventListener("keydown", (event) => {
-      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); open(); }
+    node.addEventListener("click", () => { if (!dragMoved) onPin(group); });
+    node.addEventListener("keydown", (event) => {
+      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); onPin(group); }
     });
-    pinLayer.append(group);
-    return { pin, group };
+    pinLayer.append(node);
+    return { group, node };
   });
 
   function render() {
     grid.setAttribute("d", gridLines.map(linePath).join(""));
-    for (const { pin, group } of pinNodes) {
-      const p = project(pin.lat, pin.lon);
-      group.style.display = p.visible ? "" : "none";
-      if (p.visible) group.setAttribute("transform", `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})`);
+    // Each land dot is a zero-length line with round ends, which draws a dot.
+    let d = "";
+    for (const [lat, lon] of landDots) {
+      const p = project(lat, lon);
+      if (p.visible) d += `M${p.x.toFixed(1)} ${p.y.toFixed(1)}h0`;
+    }
+    landPath.setAttribute("d", d);
+    for (const { group, node } of pinNodes) {
+      const p = project(group.lat, group.lon);
+      node.style.display = p.visible ? "" : "none";
+      if (p.visible) node.setAttribute("transform", `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})`);
     }
   }
 
-  // ----- Dragging (mouse, finger or pen) -----
+  // ----- Dragging -----
   let dragging = false;
   let dragMoved = false;
   let lastX = 0;
   let lastY = 0;
-  let resumeAt = 0;                  // when auto-spin starts again after a drag
+  let resumeAt = 0;
 
-  container.addEventListener("pointerdown", (event) => {
+  const onDown = (event) => {
     dragging = true;
     dragMoved = false;
+    anim = null;
     lastX = event.clientX;
     lastY = event.clientY;
-  });
-  window.addEventListener("pointermove", (event) => {
+  };
+  const onMove = (event) => {
     if (!dragging) return;
-    const scale = 220 / container.clientWidth;   // screen pixels -> SVG units
+    const scale = 220 / container.clientWidth;
     const dx = (event.clientX - lastX) * scale;
     const dy = (event.clientY - lastY) * scale;
     if (Math.abs(dx) + Math.abs(dy) > 1) dragMoved = true;
@@ -116,18 +259,31 @@ export function createGlobe(container, { pins = [], center = { lat: 20, lon: 0 }
     viewLon -= dx * 0.6;
     viewLat = Math.max(-60, Math.min(60, viewLat + dy * 0.6));
     render();
-  });
-  window.addEventListener("pointerup", () => {
+  };
+  const onUp = () => {
     if (!dragging) return;
     dragging = false;
     resumeAt = performance.now() + 3000;
-  });
+  };
+  container.addEventListener("pointerdown", onDown);
+  window.addEventListener("pointermove", onMove);
+  window.addEventListener("pointerup", onUp);
+  window.addEventListener("pointercancel", onUp);
 
-  // ----- Slow auto-spin, only while the globe is on screen -----
+  // ----- Slow spin, only while the globe is on screen -----
   let frame = null;
+  let last = 0;
   function tick(now) {
-    if (!dragging && now > resumeAt && !reducedMotion.matches) {
-      viewLon += 0.05;
+    if (anim) {
+      const t = Math.min(1, (now - anim.start) / anim.duration);
+      const ease = t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+      viewLon = anim.fromLon + (anim.toLon - anim.fromLon) * ease;
+      viewLat = anim.fromLat + (anim.toLat - anim.fromLat) * ease;
+      if (t === 1) { anim = null; resumeAt = now + 4000; }
+      render();
+    } else if (!dragging && now > resumeAt && !isPaused() && !reducedMotion.matches && now - last > 33) {
+      viewLon += 0.15;   // drawn about 30 times a second
+      last = now;
       render();
     }
     frame = requestAnimationFrame(tick);
@@ -137,6 +293,31 @@ export function createGlobe(container, { pins = [], center = { lat: 20, lon: 0 }
     if (!entry.isIntersecting && frame !== null) { cancelAnimationFrame(frame); frame = null; }
   });
   observer.observe(container);
-
   render();
+
+  return {
+    mode: "flat",
+    center: () => ({ lat: viewLat, lon: viewLon }),
+    focus(lat, lon) {
+      // Turn the short way round.
+      const toLon = viewLon + ((((lon - viewLon) % 360) + 540) % 360) - 180;
+      const toLat = Math.max(-60, Math.min(60, lat));
+      if (reducedMotion.matches) {
+        viewLon = toLon;
+        viewLat = toLat;
+        resumeAt = performance.now() + 4000;
+        render();
+        return;
+      }
+      anim = { fromLon: viewLon, fromLat: viewLat, toLon, toLat, start: performance.now(), duration: 900 };
+    },
+    destroy() {
+      observer.disconnect();
+      if (frame !== null) cancelAnimationFrame(frame);
+      container.removeEventListener("pointerdown", onDown);
+      window.removeEventListener("pointermove", onMove);
+      window.removeEventListener("pointerup", onUp);
+      window.removeEventListener("pointercancel", onUp);
+    },
+  };
 }

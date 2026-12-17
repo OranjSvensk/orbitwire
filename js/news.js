@@ -26,7 +26,7 @@ function sourceItem(source) {
   return el("li", {}, source.url ? el("a", { href: source.url, target: "_blank", rel: "noopener" }, name) : name);
 }
 
-function storyCard(story, timeZone) {
+function storyCard(story, timeZone, onLocate) {
   const meta = [story.location && story.location.name, formatTime(story.published_at, timeZone)]
     .filter(Boolean)
     .join(" · ");
@@ -41,13 +41,15 @@ function storyCard(story, timeZone) {
     ),
     el("div", { class: "story-more" },
       story.details && el("p", {}, story.details),
+      story.location && onLocate && el("button", { type: "button", class: "link-button", onclick: () => onLocate(story.id) },
+        `See ${story.location.name} on the globe`),
       sources.length > 0 && el("p", { class: "muted" }, sources.length === 1 ? "Source" : "Sources"),
       sources.length > 0 && el("ul", { class: "sources" }, sources.map(sourceItem)),
     ),
   );
 }
 
-export function renderNews(container, { stories, categories, timeZone }) {
+export function renderNews(container, { stories, categories, timeZone, onLocate }) {
   const known = new Set(categories.map((c) => c.id));
   const groups = [
     ...categories,
@@ -62,7 +64,7 @@ export function renderNews(container, { stories, categories, timeZone }) {
       if (inGroup.length === 0) return null;
       return el("section", { class: "story-group", "aria-labelledby": `group-${group.id}` },
         el("h2", { id: `group-${group.id}` }, group.label),
-        el("div", { class: "cards" }, inGroup.map((s) => storyCard(s, timeZone))),
+        el("div", { class: "cards" }, inGroup.map((s) => storyCard(s, timeZone, onLocate))),
       );
     })
     .filter(Boolean);
