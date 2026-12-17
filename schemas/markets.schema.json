@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Orbitwire markets",
+  "description": "data/markets.json: the live layer's prices from Finnhub, refreshed about every 30 minutes while the market is open.",
+  "type": "object",
+  "required": [
+    "stocks"
+  ],
+  "properties": {
+    "updated_at": {
+      "$ref": "#/$defs/time"
+    },
+    "sample": {
+      "type": "boolean"
+    },
+    "stocks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "symbol",
+          "price"
+        ],
+        "properties": {
+          "symbol": {
+            "type": "string"
+          },
+          "name": {
+            "type": "string"
+          },
+          "price": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "change": {
+            "type": [
+              "number",
+              "null"
+            ]
+          },
+          "change_pct": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "description": "A percent: 1.27 means 1.27%."
+          },
+          "history": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            },
+            "description": "Oldest first."
+          },
+          "history_at": {
+            "type": "array",
+            "items": {
+              "anyOf": [
+                {
+                  "$ref": "#/$defs/time"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            }
+          },
+          "quote_at": {
+            "anyOf": [
+              {
+                "$ref": "#/$defs/time"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "time": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 time in UTC, like 2026-12-17T15:00:00Z."
+    }
+  }
+}

@@ -136,6 +136,13 @@ FINNHUB_API_KEY=your_key python scripts/update_live.py
 
 On Windows PowerShell, set the key first with `$env:FINNHUB_API_KEY = "your_key"`.
 
+## For AI agents and scripts
+
+Everything the page shows can be read straight from the site, with no key or account:
+
+- [llms.txt](llms.txt) is a short guide for AI agents: what Orbitwire is, every data file with its live address, how often each one changes, and the rules for using it (keep sources and who-said-what, no investment advice).
+- [schemas/](schemas/) holds a JSON Schema for each data file. `python3 scripts/check_schemas.py` checks the files against them (it needs `pip install jsonschema`).
+
 ## How the code is laid out
 
 ```
@@ -180,6 +187,9 @@ scripts/ai_pass.py       bookkeeping for the AI pass: context, checks, archive, 
 scripts/make-land-dots.mjs   rebuilds assets/land-dots.json from map data
 scripts/make-conflict-basemaps.mjs   makes the country outlines for each conflict map
 scripts/check_conflicts.py   checks the conflict files before a commit
+scripts/check_schemas.py     checks the data files against schemas/
+schemas/            a JSON Schema for each data file
+llms.txt            a guide to the data for AI agents
 .github/workflows/live-update.yml   runs the live layer every 30 minutes
 ```
 

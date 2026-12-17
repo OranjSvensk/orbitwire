@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Orbitwire settings",
+  "description": "settings.json: the region, local places, news feeds and ticker symbols. Forks edit this file to make Orbitwire their own.",
+  "type": "object",
+  "required": [
+    "news",
+    "markets"
+  ],
+  "properties": {
+    "site": {
+      "type": "object",
+      "properties": {
+        "timezone": {
+          "type": "string"
+        }
+      }
+    },
+    "region": {
+      "type": "object"
+    },
+    "local_places": {
+      "type": "array"
+    },
+    "news": {
+      "type": "object",
+      "required": [
+        "categories"
+      ],
+      "properties": {
+        "max_age_hours": {
+          "type": "number"
+        },
+        "stories_per_category": {
+          "type": "integer"
+        },
+        "categories": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "label"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "label": {
+                "type": "string"
+              },
+              "feeds": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "name",
+                    "url"
+                  ],
+                  "properties": {
+                    "name": {
+                      "type": "string"
+                    },
+                    "url": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "markets": {
+      "type": "object",
+      "properties": {
+        "ticker": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "symbol"
+            ],
+            "properties": {
+              "symbol": {
+                "type": "string"
+              },
+              "name": {
+                "type": "string"
+              },
+              "group": {
+                "type": "string"
+              },
+              "about": {
+                "type": "string"
+              },
+              "help": {
+                "type": "string"
+              },
+              "news_words": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
