@@ -857,6 +857,23 @@ main {
 .filter-count { margin: 4px 2px 0; min-height: 1.2em; }
 .story[hidden], .story-group[hidden] { display: none; }
 
+/* "New since your last visit" (js/seen.js) */
+.new-badge {
+  display: inline-block;
+  margin-right: 4px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--carbon);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  vertical-align: 2px;
+}
+.story.is-new { border-left: 3px solid var(--accent); }
+.filter-chips li[hidden] { display: none; }
+
 /* ---------- New data notice ---------- */
 
 .refresh-notice {

@@ -10,6 +10,9 @@
 
 import { el } from "./dom.js";
 
+// The extra chip for stories marked "New" since your last visit (js/seen.js).
+const NEW = "__new";
+
 function topicList(topics, categories) {
   if (topics && topics.length) return topics;
   return categories.map((c) => ({ id: c.id, label: c.label, categories: [c.id] }));
@@ -41,6 +44,7 @@ export function createStoryFilter(bar, groups, { topics, categories }) {
     input,
     el("ul", { class: "chip-row filter-chips", "aria-label": "Topics" },
       chip(null, "All"),
+      chip(NEW, "New"),
       list.map((t) => chip(t.id, t.label)),
     ),
     count,
@@ -59,21 +63,30 @@ export function createStoryFilter(bar, groups, { topics, categories }) {
 
   // Shows the cards that match, hides the rest, and hides empty sections.
   function apply() {
-    const wanted = topic === null ? null : new Set(list.find((t) => t.id === topic)?.categories || []);
+    // The "New" chip only shows while there are new stories.
+    const anyNew = Boolean(groups.querySelector(".story.is-new"));
+    chips.get(NEW).parentElement.hidden = !anyNew;
+    if (topic === NEW && !anyNew) {
+      topic = null;
+      for (const [key, button] of chips) button.setAttribute("aria-pressed", String(key === topic));
+    }
+    const wanted = topic === null || topic === NEW ? null : new Set(list.find((t) => t.id === topic)?.categories || []);
     const words = query.split(/\s+/).filter(Boolean);
     let shown = 0;
     let total = 0;
     for (const card of groups.querySelectorAll(".story")) {
       total += 1;
       const text = card.textContent.toLowerCase();
-      const match = (!wanted || wanted.has(card.dataset.category)) && words.every((w) => text.includes(w));
+      const match = (!wanted || wanted.has(card.dataset.category))
+        && (topic !== NEW || card.classList.contains("is-new"))
+        && words.every((w) => text.includes(w));
       card.hidden = !match;
       if (match) shown += 1;
     }
     for (const section of groups.querySelectorAll(".story-group")) {
       section.hidden = !section.querySelector(".story:not([hidden])");
     }
-    const filtering = wanted || words.length;
+    const filtering = topic !== null || words.length;
     count.textContent = !filtering
       ? ""
       : shown === 0

@@ -22,6 +22,7 @@ import { globeFirstOnPhones } from "./phone-layout.js";
 import { createStoryFilter } from "./story-filter.js";
 import { initInstall } from "./install.js";
 import { initMotion } from "./motion.js";
+import { markNewStories } from "./seen.js";
 
 const $ = (id) => document.getElementById(id);
 
@@ -101,6 +102,7 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
     timeZone,
     onLocate: locate,
   });
+  markNewStories(stories);
   storyFilter ??= createStoryFilter($("story-filter"), $("story-groups"), {
     topics: settings.news?.topics,
     categories: settings.news?.categories || [],

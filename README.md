@@ -146,6 +146,7 @@ js/theme.js         dark mode switch, saved between visits
 js/motion.js        "Calm motion" switch; also follows the device's reduce motion setting
 js/news.js          story cards and map pins
 js/story-filter.js  search box and topic chips on the News tab
+js/seen.js          "New" marks on stories you haven't seen, saved on your device only
 js/globe.js         the globe: picks the 3D one or the flat fallback, pins and place list
 js/globe-3d.js      the 3D globe drawn with three.js (WebGL)
 js/land.js          reads the land dots the globe draws
