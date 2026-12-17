@@ -42,9 +42,10 @@ function supportsWebGL() {
 }
 
 // Builds the globe inside `container`, the place chips inside `placesList`,
-// and returns { locate(storyId), setPins(pins), destroy() }: locate lets a
-// story card point at its pin, setPins swaps the pins (the time slider), and
-// destroy clears it away when fresh data brings new pins.
+// and returns { locate(storyId), pointOf(storyId), setPins(pins), destroy() }:
+// locate lets a story card point at its pin, pointOf says where that pin is
+// on screen, setPins swaps the pins (the time slider), and destroy clears it
+// away when fresh data brings new pins.
 export async function createGlobe(container, { pins = [], center = { lat: 20, lon: 0 }, onSelect, placesList } = {}) {
   let groups = groupPins(pins);
   const panel = createPanel(container, onSelect);
@@ -92,6 +93,11 @@ export async function createGlobe(container, { pins = [], center = { lat: 20, lo
       container.scrollIntoView({ behavior: scrollBehavior(), block: "center" });
       view.focus(group.lat, group.lon);
       panel.show(group, storyId);
+    },
+    // Where a story's pin is on screen, in page pixels, or null.
+    pointOf(storyId) {
+      const group = groups.find((g) => g.stories.some((s) => s.id === storyId));
+      return group ? view.screenPoint(group.lat, group.lon) : null;
     },
     setPins(next) {
       groups = groupPins(next);
@@ -344,6 +350,12 @@ function createSvgGlobe(container, { groups, land, center, onPin, isPaused }) {
   return {
     mode: "flat",
     center: () => ({ lat: viewLat, lon: viewLon }),
+    // Where a place is on screen, in page pixels (for the market lines).
+    screenPoint(lat, lon) {
+      const p = project(lat, lon);
+      const rect = root.getBoundingClientRect();
+      return { x: rect.left + ((p.x + 110) / 220) * rect.width, y: rect.top + ((p.y + 110) / 220) * rect.height, visible: p.visible };
+    },
     setGroups(next) {
       pinLayer.replaceChildren();
       pinNodes = makeNodes(next);

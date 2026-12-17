@@ -37,6 +37,7 @@ You're writing today's AI pass for Orbitwire, Alex's public news and markets sit
 - Open the articles you plan to cite and check what they say; don't write from headlines alone.
 - Fill gaps with web search: the big world stories the feeds missed, and a markets wrap from reputable outlets (for example Reuters, AP, CNBC, Yahoo Finance, The Motley Fool, MarketWatch). Note when prices in a wrap were taken (pre-market, midday or close).
 - For "same story, different lens", pick the day's most widely covered world story and read how outlets based in at least four regions headlined it (for example the US, Europe, the Middle East, Asia, and the country where it happened). Use outlets from each place, not only Western wire services. Open each article; quote only headlines you saw on the page or in the outlet's own feed.
+- For news-to-market links, look at the ticker stocks with the biggest moves today and check whether a market report you read ties a move to one news story. Only link a move when a report says so.
 - For the picks, look for stocks in today's news with a clear, sourced story behind them (earnings, a guidance change, a big product or legal event). Pick 2 to 4.
 
 ## 3. Write `data/ai/today.json`
@@ -49,6 +50,7 @@ Replace the whole file with today's pass. Keep the shape in `docs/data-format.md
 - `news.lens`: the day's most widely covered world story, with one headline per outlet (quoted exactly, with its link, region and outlet) and two to four `differences` notes on what each group of outlets stresses or reports differently. Describe the differences; never say who is right. See "news.lens" in `docs/data-format.md`.
 - `markets.headline` and `markets.summary` (two to four sentences on how markets are moving and why), with `markets.sources`.
 - `markets.why_it_moved`: for ticker stocks with a notable move, `symbol`, `text` and `sources`.
+- `markets.links`: for moves a report tied to one story, the story (title, place, lat, lon, url, source), the symbols it likely moved with one or two sentences each that say "likely moved by", and `sources`. No buy, sell or hold language. Leave it out on a day when no report ties a move to a story. See "markets.links" in `docs/data-format.md`.
 - `markets.worth_a_closer_look`: 2 to 4 picks. Each has `symbol`, `name`, `reason` (why it's worth reading about today, not whether to buy it) and `sources`. Leave `price_when_picked` out; the helper fills it.
 - Leave `markets.snapshot` and `markets.prices_as_of` out too; the helper fills them.
 

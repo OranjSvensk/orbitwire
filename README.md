@@ -161,6 +161,7 @@ js/seen.js          "New" marks on stories you haven't seen, saved on your devic
 js/globe.js         the globe: picks the 3D one or the flat fallback, pins and place list
 js/globe-3d.js      the 3D globe drawn with three.js (WebGL)
 js/timeline.js      the time slider under the globe: the last seven days
+js/market-links.js  market moves under the globe, with a line to the story that likely moved each
 js/land.js          reads the land dots the globe draws
 js/ticker.js        the scrolling market ticker
 js/local-map.js     the local map beside the globe
@@ -214,6 +215,8 @@ Picks are things worth reading about, with their reasons and sources. They're ne
 The News tab draws a 3D globe with [three.js](https://threejs.org) when the browser supports WebGL. Drag sideways to spin it (a flick keeps it turning), and scroll up and down past it as usual. Tap a pin to open its story, or a place with several stories to pick one. Without WebGL, the page draws a flat SVG globe instead. Add `?globe=flat` to the address to see that version.
 
 Under the globe, the time slider steps back through the last seven days. On a past day the globe shows that day's stories (tap one to open the outlet's page) and lights up the conflicts that had an update that day. **Play the week** steps through the days on its own, and hides when Calm motion is on.
+
+When the daily AI pass finds a report that ties a ticker stock's move to a story, **Market moves on the globe** shows a chip for that stock. Tap it and the globe turns to the story and draws a line from the stock to its pin. It always says "likely": markets move for many reasons at once, and this is for learning, not advice.
 
 three.js (MIT license) is copied into `assets/vendor/three/` so the site works without a build step or an outside CDN. The globe only loads it when WebGL is there.
 

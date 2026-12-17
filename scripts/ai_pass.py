@@ -149,6 +149,33 @@ def check_lens(lens, problems, warnings):
         check_sources(d.get("sources"), where, problems)
 
 
+def check_links(links, problems, warnings):
+    """markets.links (optional): stocks and the story that likely moved them."""
+    for i, link in enumerate(links or []):
+        where = f"markets.links[{i}]"
+        story = link.get("story") or {}
+        for key in ("title", "place"):
+            if not story.get(key):
+                problems.append(f"{where}.story: needs {key}")
+        lat, lon = story.get("lat"), story.get("lon")
+        if not isinstance(lat, (int, float)) or not isinstance(lon, (int, float)) or not (-90 <= lat <= 90 and -180 <= lon <= 180):
+            problems.append(f"{where}.story: needs lat and lon as numbers")
+        url = story.get("url")
+        if not url or urlparse(url).scheme not in ("http", "https"):
+            problems.append(f"{where}.story: needs a link to the story (http or https)")
+        moves = link.get("moves") or []
+        if not moves:
+            problems.append(f"{where}: needs at least one move")
+        for j, move in enumerate(moves):
+            spot = f"{where}.moves[{j}]"
+            if not move.get("symbol") or not move.get("text"):
+                problems.append(f"{spot}: needs symbol and text")
+            elif "likely" not in move["text"].lower():
+                problems.append(f"{spot}: say \"likely moved by\". A link is a likely cause, never a certain one")
+            check_text(move.get("text"), spot, warnings)
+        check_sources(link.get("sources"), where, problems)
+
+
 def check_day(day):
     """Returns (problems, warnings). Problems stop the run; warnings don't."""
     problems, warnings = [], []
@@ -181,6 +208,7 @@ def check_day(day):
         problems.append("markets.summary is missing")
     check_text(m.get("summary"), "markets.summary", warnings)
     check_sources(m.get("sources"), "markets.summary", problems)
+    check_links(m.get("links"), problems, warnings)
     for i, note in enumerate(m.get("why_it_moved") or []):
         where = f"markets.why_it_moved[{i}] ({note.get('symbol')})"
         if not note.get("symbol") or not note.get("text"):

@@ -18,6 +18,7 @@ import { renderBriefing, renderMarketsBrief, renderPicksToday, renderTracker, wh
 import { renderArchive } from "./archive.js";
 import { renderLens } from "./lens.js";
 import { renderTimeline, pinsForDay } from "./timeline.js";
+import { marketLinks, linkPins, linksBySymbol, renderMarketLinks } from "./market-links.js";
 import { watchForUpdates } from "./refresh.js";
 import { renderConflicts, conflictPins } from "./conflicts.js";
 import { globeFirstOnPhones } from "./phone-layout.js";
@@ -60,6 +61,8 @@ async function loadAll() {
 
 let globeReady = null; // the globe that's on screen, once it has loaded
 let timeline = null; // the time slider under the globe
+let linkChips = null; // the market moves row under the globe
+let globeNow = null; // the same globe as globeReady, once it's there
 let storyFilter = null; // the News tab's search box and topic chips
 let conflictsView = null; // the Conflicts tab, once it's built
 let conflictsShown = ""; // the conflict list it was built from
@@ -94,7 +97,8 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
 
   // The globe loads three.js in the background, so don't wait for it.
   // On a refresh, the old globe is cleared away first.
-  const livePins = [...pins, ...conflictPins(conflictIndex)];
+  const links = marketLinks(aiDay);
+  const livePins = [...pins, ...linkPins(links), ...conflictPins(conflictIndex)];
   const oldGlobe = globeReady;
   globeReady = (oldGlobe ? oldGlobe.then((globe) => globe.destroy()).catch(() => {}) : Promise.resolve())
     .then(() => createGlobe($("globe"), {
@@ -102,7 +106,8 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
       center,
       onSelect: openPin,
       placesList: $("globe-places"),
-    }));
+    }))
+    .then((globe) => (globeNow = globe));
 
   // The time slider swaps the globe's pins for a past day's, and back.
   timeline?.destroy();
@@ -171,6 +176,11 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
       stories,
       timeZone,
       why: whyItMoved(aiDay),
+      links: linksBySymbol(links),
+      onShowLink: (symbol) => {
+        tabs.select("news");
+        linkChips?.show(symbol);
+      },
       mentionsFor: (symbol) => pastMentions(picksLog, symbol),
       onOpenStory: (id) => {
         tabs.select("news");
@@ -180,6 +190,17 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
   );
 
   setSymbolHelp(tickerEntries(settings.markets || {}), marketsView.bySymbol);
+
+  // Market moves under the globe: a line from each stock to the story that
+  // likely moved it. Built after the Markets tab so it can show live changes.
+  linkChips?.destroy();
+  linkChips = renderMarketLinks($("market-links"), {
+    links,
+    bySymbol: marketsView.bySymbol,
+    globeCard: document.querySelector(".globe-card"),
+    locate,
+    pointOf: (id) => globeNow?.pointOf(id) ?? null,
+  });
   renderPicksToday($("picks-today"), { day: aiDay });
   renderTracker($("picks-table"), { log: picksLog, bySymbol: marketsView.bySymbol });
 

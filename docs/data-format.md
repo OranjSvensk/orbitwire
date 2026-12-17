@@ -189,6 +189,34 @@ The day's biggest story as outlets in different regions headlined it. The News t
 - `based_in`, `published_at`, `leads_with` (a few words on what the headline puts first) and `via` (the site it was read on, for a wire story) are optional.
 - `differences` describe differences in emphasis, facts and framing. They never say which outlet is right, and each one cites its sources.
 
+### markets.links: news-to-market links (optional)
+
+Ticker stocks that jumped or dropped, each tied to the story reporters said likely moved it. Under the globe, a chip for each stock draws a line to the story's pin, and the stock's card on the Markets tab says "Likely moved by" with a button to the globe. Leave `links` out and the row stays hidden.
+
+```json
+"links": [
+  {
+    "story": {
+      "title": "Commerce Secretary Lutnick defends China chip controls before the Senate Banking Committee",
+      "place": "Washington, DC",
+      "lat": 38.9072,
+      "lon": -77.0369,
+      "url": "https://...",
+      "source": "Reuters via Investing.com"
+    },
+    "moves": [
+      { "symbol": "NVDA", "text": "Likely moved by Lutnick's Senate testimony. Reuters reports ..." }
+    ],
+    "sources": [{ "name": "Reuters via Investing.com", "url": "https://..." }]
+  }
+]
+```
+
+- One entry per story. `moves` lists the ticker symbols it likely moved, each with one or two sentences.
+- Each `text` says "likely moved by" (the checker requires "likely"). A stock moves for many reasons at once; a link is the cause reporters named, never a certain one, and never a reason to buy, sell or hold.
+- Link a move only when a market report you read ties that stock's move to that story. No source, no link.
+- `story.place`, `lat` and `lon` put the pin on the globe: where the story happened (for a hearing, the city it was held in).
+
 ## data/ai/picks.json
 
 Every "Worth a closer look" pick ever made, oldest first. `scripts/ai_pass.py finish` adds each day's picks. The Markets tab's tracker groups them by symbol and compares the first pick's price with the latest price in `data/markets.json`. The live layer reads this file to know which extra symbols to price.

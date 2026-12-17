@@ -443,6 +443,16 @@ export function createGlobe3D(container, { groups, land, center, onPin, isPaused
     center: () => ({ lat: tilt / RAD, lon: -turn / RAD }),
     focus,
     setGroups,
+    // Where a place is on screen, in page pixels, for where the globe will
+    // be once a turn to it finishes (for the market lines).
+    screenPoint(lat, lon) {
+      const end = anim ? { turn: anim.toTurn, tilt: anim.toTilt } : { turn, tilt };
+      const point = toVector(lat, lon, 1.08).applyEuler(new THREE.Euler(end.tilt, end.turn, 0));
+      const visible = point.clone().normalize().dot(camera.position.clone().sub(point).normalize()) > 0.12;
+      const screen = point.project(camera);
+      const rect = canvas.getBoundingClientRect();
+      return { x: rect.left + ((screen.x + 1) / 2) * rect.width, y: rect.top + ((1 - screen.y) / 2) * rect.height, visible };
+    },
     destroy() {
       visibility.disconnect();
       sizeWatcher.disconnect();

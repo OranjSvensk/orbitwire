@@ -36,7 +36,7 @@ function newsFor(entry, stories, categories) {
     .slice(0, 2);
 }
 
-function stockCard(entry, stock, headlines, { why, mentions, onChart, onOpenStory }) {
+function stockCard(entry, stock, headlines, { why, link, mentions, onChart, onOpenStory, onShowLink }) {
   const symbol = entry.symbol;
   if (!stock) {
     return el("article", { class: "card stock" },
@@ -71,6 +71,12 @@ function stockCard(entry, stock, headlines, { why, mentions, onChart, onOpenStor
       el("p", {}, why.text),
       sourceLine(why.sources),
     ),
+    link && el("div", { class: "stock-why stock-link" },
+      el("span", { class: "badge badge-quiet" }, "Likely moved by"),
+      el("p", {}, link.link.story.title),
+      onShowLink && el("button", { type: "button", class: "link-button", onclick: () => onShowLink(symbol) },
+        `See ${link.link.story.place} on the globe`),
+    ),
     mentions.length > 0 && el("details", {},
       el("summary", {}, `Past picks (${mentions.length})`),
       el("ul", { class: "sources" }, mentions.map((m) => el("li", {}, `${formatDate(m.date)}: ${m.note}`))),
@@ -81,7 +87,8 @@ function stockCard(entry, stock, headlines, { why, mentions, onChart, onOpenStor
 // Returns { select(symbol) } so the ticker can open a symbol's chart.
 // why: Map of symbol -> { text, sources } from the AI pass.
 // mentionsFor(symbol): earlier picks of that symbol, newest first.
-export function renderMarkets(refs, { marketSettings, markets, stories, timeZone, why = new Map(), mentionsFor = () => [], onOpenStory }) {
+// links: Map of symbol -> the story that likely moved it (js/market-links.js).
+export function renderMarkets(refs, { marketSettings, markets, stories, timeZone, why = new Map(), links = new Map(), mentionsFor = () => [], onOpenStory, onShowLink }) {
   const entries = tickerEntries(marketSettings);
   const bySymbol = new Map((markets.stocks || []).map((s) => [s.symbol, s]));
   const priced = entries.filter((e) => bySymbol.has(e.symbol));
@@ -134,9 +141,11 @@ export function renderMarkets(refs, { marketSettings, markets, stories, timeZone
             stockCard(entry, bySymbol.get(entry.symbol), newsFor(entry, stories, categories), {
               // An older file may still hold a plain-text note from before the AI pass had its own files.
               why: why.get(entry.symbol) || (bySymbol.get(entry.symbol)?.why_it_moved ? { text: bySymbol.get(entry.symbol).why_it_moved } : null),
+              link: links.get(entry.symbol),
               mentions: mentionsFor(entry.symbol),
               onChart,
               onOpenStory,
+              onShowLink,
             }))),
       ),
     ),

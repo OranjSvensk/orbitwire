@@ -800,7 +800,43 @@
         "quote_at": "2026-12-17T18:12:15Z"
       }
     ],
-    "prices_as_of": "2026-12-17T18:12:29Z"
+    "prices_as_of": "2026-12-17T18:12:29Z",
+    "links": [
+      {
+        "story": {
+          "title": "Commerce Secretary Lutnick defends China chip controls before the Senate Banking Committee",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197",
+          "source": "Reuters via Investing.com"
+        },
+        "moves": [
+          {
+            "symbol": "NVDA",
+            "text": "Likely moved by Lutnick's Senate testimony. Reuters reports investors read it as easing regulatory risk and reopening hopes for Nvidia's China business."
+          },
+          {
+            "symbol": "XLK",
+            "text": "Likely moved by the same chip rally. The Motley Fool tied the tech rebound to chip optimism after the testimony and talk of US-China chip cooperation."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-jump-aslutnick-defends-china-chip-controls-5093197"
+          },
+          {
+            "name": "The Motley Fool",
+            "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
+          },
+          {
+            "name": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+          }
+        ]
+      }
+    ]
   },
   "written_at": "2026-12-17T18:08:52Z"
 }
