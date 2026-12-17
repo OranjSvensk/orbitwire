@@ -22,6 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 FILES = {
     "settings": ["settings.json"],
     "news": ["data/news.json"],
+    "news-week": ["data/news-week.json"],
     "markets": ["data/markets.json"],
     "ai-today": ["data/ai/today.json", "data/archive/*/ai.json"],
     "ai-picks": ["data/ai/picks.json"],

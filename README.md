@@ -2,7 +2,7 @@
 
 Orbitwire is a daily news and markets page you can make your own. One page, four tabs:
 
-- **News**: today's briefing (a headline for the day and a few short points for each region, each with its sources), a 3D globe you can spin with a pin for every story, a local map for your area, "Same story, different lens" (how outlets in different regions headlined the day's biggest story, side by side), and story cards you can open to read more and see the sources.
+- **News**: today's briefing (a headline for the day and a few short points for each region, each with its sources), a 3D globe you can spin with a pin for every story and a time slider to look back over the last seven days, a local map for your area, "Same story, different lens" (how outlets in different regions headlined the day's biggest story, side by side), and story cards you can open to read more and see the sources.
 - **Markets**: a markets brief, a scrolling ticker of major market symbols, a big chart you can drag across to read prices, today's moves, and cards with mini charts that draw themselves as you scroll. Cards link to headlines that mention the company and say why it moved. A daily "Worth a closer look" list and a tracker follow picks over time. Tap a symbol's "?" or an underlined word like "today" or "Since then" for a one-line explanation, and a word list at the bottom explains the rest.
 - **Conflicts**: the world's major wars, each with a zoomable map, a short overview, key figures and dated updates. Every claim names who made it, and each side's account is shown next to the others and next to independent trackers. Conflict zones also get red pins on the News globe.
 - **Archive**: every past day's briefing, markets brief and picks, and the Saturday weekly report.
@@ -80,7 +80,7 @@ Once you've opened it, it also works with no connection: you see the last news a
 
 The workflow in `.github/workflows/live-update.yml` runs `scripts/update_live.py` at minutes 7 and 37 of every hour. The script:
 
-1. Reads every news feed in `settings.json`, keeps the newest few stories in each section, drops repeats, and gives each story a pin on the globe when its headline names a place it knows (`scripts/places.json`).
+1. Reads every news feed in `settings.json`, keeps the newest few stories in each section, drops repeats, and gives each story a pin on the globe when its headline names a place it knows (`scripts/places.json`). It also keeps `data/news-week.json`, the last seven days of located stories and conflict updates, for the globe's time slider.
 2. Gets the latest price for each symbol in `markets.ticker` from [Finnhub](https://finnhub.io). Finnhub's free plan has no past prices, so each run adds its price to the stock's stored history, and the mini chart grows from there. Nothing is added while the market is closed.
 3. Commits the files in `data/` to `main`, but only when something in them changed.
 
@@ -160,6 +160,7 @@ js/story-filter.js  search box and topic chips on the News tab
 js/seen.js          "New" marks on stories you haven't seen, saved on your device only
 js/globe.js         the globe: picks the 3D one or the flat fallback, pins and place list
 js/globe-3d.js      the 3D globe drawn with three.js (WebGL)
+js/timeline.js      the time slider under the globe: the last seven days
 js/land.js          reads the land dots the globe draws
 js/ticker.js        the scrolling market ticker
 js/local-map.js     the local map beside the globe
@@ -211,6 +212,8 @@ Picks are things worth reading about, with their reasons and sources. They're ne
 ## The globe
 
 The News tab draws a 3D globe with [three.js](https://threejs.org) when the browser supports WebGL. Drag sideways to spin it (a flick keeps it turning), and scroll up and down past it as usual. Tap a pin to open its story, or a place with several stories to pick one. Without WebGL, the page draws a flat SVG globe instead. Add `?globe=flat` to the address to see that version.
+
+Under the globe, the time slider steps back through the last seven days. On a past day the globe shows that day's stories (tap one to open the outlet's page) and lights up the conflicts that had an update that day. **Play the week** steps through the days on its own, and hides when Calm motion is on.
 
 three.js (MIT license) is copied into `assets/vendor/three/` so the site works without a build step or an outside CDN. The globe only loads it when WebGL is there.
 

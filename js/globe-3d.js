@@ -146,25 +146,50 @@ export function createGlobe3D(container, { groups, land, center, onPin, isPaused
   const ringGeometry = new THREE.RingGeometry(0.022, 0.032, 40).rotateX(-Math.PI / 2);
   const UP = new THREE.Vector3(0, 1, 0);
 
-  const pins = groups.map((group) => {
-    const normal = toVector(group.lat, group.lon).normalize();
-    const height = 0.06 + 0.03 * Math.min(group.stories.length, 6);
-    const material = group.kind === "conflict" ? conflictMaterial : pinMaterial;
-    const holder = new THREE.Group();
-    holder.position.copy(normal);
-    holder.quaternion.setFromUnitVectors(UP, normal); // the pin's "up" points out of the globe
+  // A "quiet" conflict pin (the time slider, on a day with no logged
+  // update for that conflict) is drawn faded and doesn't pulse.
+  const quietMaterial = new THREE.MeshBasicMaterial({ transparent: true, opacity: 0.35 });
 
-    const stem = new THREE.Mesh(stemGeometry, material);
-    stem.scale.y = height;
-    const head = new THREE.Mesh(headGeometry, material);
-    head.position.y = height;
-    const ringMaterial = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide });
-    const ring = new THREE.Mesh(ringGeometry, ringMaterial);
-    ring.position.y = 0.002;
-    holder.add(stem, head, ring);
-    globe.add(holder);
-    return { group, head, ring, phase: Math.random() };
-  });
+  function makePins(list) {
+    return list.map((group) => {
+      const normal = toVector(group.lat, group.lon).normalize();
+      const height = 0.06 + 0.03 * Math.min(group.stories.length, 6);
+      const material = group.quiet ? quietMaterial : group.kind === "conflict" ? conflictMaterial : pinMaterial;
+      const holder = new THREE.Group();
+      holder.position.copy(normal);
+      holder.quaternion.setFromUnitVectors(UP, normal); // the pin's "up" points out of the globe
+
+      const stem = new THREE.Mesh(stemGeometry, material);
+      stem.scale.y = height;
+      const head = new THREE.Mesh(headGeometry, material);
+      head.position.y = height;
+      const ringMaterial = new THREE.MeshBasicMaterial({ transparent: true, depthWrite: false, side: THREE.DoubleSide });
+      const ring = new THREE.Mesh(ringGeometry, ringMaterial);
+      ring.position.y = 0.002;
+      ring.visible = !group.quiet;
+      holder.add(stem, head, ring);
+      globe.add(holder);
+      return { group, holder, head, ring, phase: Math.random() };
+    });
+  }
+  let pins = makePins(groups);
+
+  function ringColors() {
+    const accent = pinMaterial.color;
+    for (const pin of pins) pin.ring.material.color = pin.group.kind === "conflict" ? conflictMaterial.color : accent;
+  }
+
+  // Swaps in a new set of pins (the time slider moving to another day).
+  function setGroups(next) {
+    for (const pin of pins) {
+      globe.remove(pin.holder);
+      pin.ring.material.dispose();
+    }
+    hovered = null;
+    pins = makePins(next);
+    ringColors();
+    requestDraw();
+  }
 
   // ----- Colors from the page's CSS -----
   function applyTheme() {
@@ -177,7 +202,8 @@ export function createGlobe3D(container, { groups, land, center, onPin, isPaused
     const conflictColor = cssColor(container, "--conflict", "#d32f2f");
     pinMaterial.color = accent;
     conflictMaterial.color = conflictColor;
-    for (const pin of pins) pin.ring.material.color = pin.group.kind === "conflict" ? conflictColor : accent;
+    quietMaterial.color = conflictColor;
+    ringColors();
     requestDraw();
   }
   const themeWatcher = new MutationObserver(applyTheme);
@@ -416,6 +442,7 @@ export function createGlobe3D(container, { groups, land, center, onPin, isPaused
     mode: "3d",
     center: () => ({ lat: tilt / RAD, lon: -turn / RAD }),
     focus,
+    setGroups,
     destroy() {
       visibility.disconnect();
       sizeWatcher.disconnect();

@@ -1089,3 +1089,48 @@ main {
 .lens-meta { margin: 0; font-size: 0.78rem; }
 .lens-differences .ai-subtitle { margin-top: 14px; }
 .lens-note { margin: 10px 0 0; }
+
+/* ----- Time slider under the globe (js/timeline.js) ----- */
+.globe-timeline {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.timeline-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.timeline-day { margin: 0; font-weight: 700; }
+.timeline-day .muted { font-weight: 400; }
+.timeline-play { margin: 0; min-height: 44px; }
+.timeline-range {
+  width: 100%;
+  min-height: 44px;
+  margin: 2px 0 0;
+  accent-color: var(--accent);
+  cursor: pointer;
+}
+.timeline-ticks {
+  display: flex;
+  justify-content: space-between;
+  margin: -6px 0 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text-muted);
+  font-size: 0.75rem;
+}
+.timeline-ticks li { flex: 1 1 0; text-align: center; }
+.timeline-ticks li:first-child { text-align: left; }
+.timeline-ticks li:last-child { text-align: right; }
+/* A past day: the day's name turns orange, so it's clear it isn't today. */
+.globe-timeline.is-past .timeline-day { color: var(--accent-text); }
+.pin-quiet { opacity: 0.35; }
+.pin-quiet .pin-pulse { display: none; }
+.globe-panel li a {
+  display: block;
+  min-height: 44px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--surface-2);
+  color: var(--text);
+  text-decoration: none;
+}
+.globe-panel li a:hover { box-shadow: inset 3px 0 0 var(--accent); }
+.globe-panel-note { display: block; color: var(--text-muted); font-size: 0.8rem; }

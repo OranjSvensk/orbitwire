@@ -17,6 +17,7 @@ import { renderTicker } from "./ticker.js";
 import { renderBriefing, renderMarketsBrief, renderPicksToday, renderTracker, whyItMoved, pastMentions } from "./ai.js";
 import { renderArchive } from "./archive.js";
 import { renderLens } from "./lens.js";
+import { renderTimeline, pinsForDay } from "./timeline.js";
 import { watchForUpdates } from "./refresh.js";
 import { renderConflicts, conflictPins } from "./conflicts.js";
 import { globeFirstOnPhones } from "./phone-layout.js";
@@ -39,7 +40,7 @@ globeFirstOnPhones($("news-briefing"), document.querySelector("#panel-news .maps
 
 // Loads everything at the same time instead of one after another.
 async function loadAll() {
-  const [settings, liveNews, contributed, markets, aiDay, picksLog, archiveIndex, conflictIndex] = await Promise.all([
+  const [settings, liveNews, contributed, markets, aiDay, picksLog, archiveIndex, conflictIndex, week] = await Promise.all([
     loadJSON("settings.json"),
     loadOptional("data/news.json", { stories: [] }),
     // Stories added through the inbox (see js/contributed.js).
@@ -50,12 +51,15 @@ async function loadAll() {
     loadOptional("data/ai/picks.json", { picks: [] }),
     loadOptional("data/archive/index.json", { days: [], weekly_reports: [] }),
     loadOptional("data/conflicts/index.json", { conflicts: [] }),
+    // The last seven days, for the time slider under the globe.
+    loadOptional("data/news-week.json", { days: [] }),
   ]);
   const news = withContributed(liveNews, contributed, settings);
-  return { settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex };
+  return { settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex, week };
 }
 
 let globeReady = null; // the globe that's on screen, once it has loaded
+let timeline = null; // the time slider under the globe
 let storyFilter = null; // the News tab's search box and topic chips
 let conflictsView = null; // the Conflicts tab, once it's built
 let conflictsShown = ""; // the conflict list it was built from
@@ -72,7 +76,7 @@ function openPin(id) {
 }
 
 // Builds (or rebuilds) every part of the page from one set of data.
-function render({ settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex }) {
+function render({ settings, news, markets, aiDay, picksLog, archiveIndex, conflictIndex, week }) {
   const timeZone = settings.site?.timezone;
 
   // Header
@@ -90,15 +94,28 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
 
   // The globe loads three.js in the background, so don't wait for it.
   // On a refresh, the old globe is cleared away first.
+  const livePins = [...pins, ...conflictPins(conflictIndex)];
   const oldGlobe = globeReady;
   globeReady = (oldGlobe ? oldGlobe.then((globe) => globe.destroy()).catch(() => {}) : Promise.resolve())
     .then(() => createGlobe($("globe"), {
-      pins: [...pins, ...conflictPins(conflictIndex)],
+      pins: livePins,
       center,
       onSelect: openPin,
       placesList: $("globe-places"),
     }));
-  const locate = (id) => globeReady.then((globe) => globe.locate(id));
+
+  // The time slider swaps the globe's pins for a past day's, and back.
+  timeline?.destroy();
+  timeline = renderTimeline($("globe-timeline"), {
+    week,
+    onDay: (date) => globeReady.then((globe) =>
+      globe.setPins(date ? pinsForDay(week, date, conflictPins(conflictIndex)).pins : livePins)),
+  });
+  // Pointing at a story's pin always means today's globe.
+  const locate = (id) => {
+    timeline.reset();
+    return globeReady.then((globe) => globe.locate(id));
+  };
   createLocalMap($("local-map"), {
     places: settings.local_places || [],
     pins: pins.filter((p) => p.local),

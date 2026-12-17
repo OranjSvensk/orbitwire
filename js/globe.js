@@ -15,13 +15,18 @@ const RAD = Math.PI / 180;
 
 // Stories that happen in the same place share one pin. Conflict pins
 // (kind "conflict", from the Conflicts tab) get pins of their own.
+// A pin can also carry a link (url, note) for stories that have no card
+// on the page, like last week's on the time slider, and can be "quiet"
+// (drawn faded) when nothing was logged for it that day.
 export function groupPins(pins) {
   const groups = new Map();
   for (const pin of pins) {
     const kind = pin.kind || "story";
     const key = `${kind}|${pin.place}|${pin.lat.toFixed(2)}|${pin.lon.toFixed(2)}`;
-    if (!groups.has(key)) groups.set(key, { key, kind, place: pin.place, lat: pin.lat, lon: pin.lon, stories: [] });
-    groups.get(key).stories.push({ id: pin.id, label: pin.label });
+    if (!groups.has(key)) groups.set(key, { key, kind, place: pin.place, lat: pin.lat, lon: pin.lon, quiet: true, stories: [] });
+    const group = groups.get(key);
+    group.quiet &&= Boolean(pin.quiet);
+    group.stories.push({ id: pin.id, label: pin.label, url: pin.url, note: pin.note });
   }
   return [...groups.values()].sort((a, b) => b.stories.length - a.stories.length);
 }
@@ -37,18 +42,19 @@ function supportsWebGL() {
 }
 
 // Builds the globe inside `container`, the place chips inside `placesList`,
-// and returns { locate(storyId), destroy() }: locate lets a story card point
-// at its pin, and destroy clears it away when fresh data brings new pins.
+// and returns { locate(storyId), setPins(pins), destroy() }: locate lets a
+// story card point at its pin, setPins swaps the pins (the time slider), and
+// destroy clears it away when fresh data brings new pins.
 export async function createGlobe(container, { pins = [], center = { lat: 20, lon: 0 }, onSelect, placesList } = {}) {
-  const groups = groupPins(pins);
+  let groups = groupPins(pins);
   const panel = createPanel(container, onSelect);
   const land = await loadLand();
 
   let view = null;
   const onPin = (group) => {
     view.focus(group.lat, group.lon);
-    // One story: open it. More than one: list them so you can pick.
-    if (group.stories.length === 1) {
+    // One story with a card: open it. Otherwise list them so you can pick.
+    if (group.stories.length === 1 && !group.stories[0].url) {
       panel.hide();
       onSelect(group.stories[0].id);
     } else {
@@ -71,10 +77,13 @@ export async function createGlobe(container, { pins = [], center = { lat: 20, lo
   }
   container.dataset.mode = view.mode;
 
-  if (placesList) renderPlaces(placesList, groups, (group) => {
-    view.focus(group.lat, group.lon);
-    panel.show(group);
-  });
+  const showPlaces = () => {
+    if (placesList) renderPlaces(placesList, groups, (group) => {
+      view.focus(group.lat, group.lon);
+      panel.show(group);
+    });
+  };
+  showPlaces();
 
   return {
     locate(storyId) {
@@ -83,6 +92,12 @@ export async function createGlobe(container, { pins = [], center = { lat: 20, lo
       container.scrollIntoView({ behavior: scrollBehavior(), block: "center" });
       view.focus(group.lat, group.lon);
       panel.show(group, storyId);
+    },
+    setPins(next) {
+      groups = groupPins(next);
+      panel.hide();
+      view.setGroups(groups);
+      showPlaces();
     },
     destroy() {
       view.destroy();
@@ -106,7 +121,9 @@ function createPanel(container, onSelect) {
 
   function show(group, highlightId) {
     const count = group.stories.length;
-    const what = group.kind === "conflict" ? "Conflict" : `${count} ${count === 1 ? "story" : "stories"}`;
+    const what = group.kind === "conflict"
+      ? (group.quiet ? "Conflict · nothing logged that day" : "Conflict")
+      : `${count} ${count === 1 ? "story" : "stories"}`;
     panel.replaceChildren(
       el("div", { class: "globe-panel-head" },
         el("p", { class: "globe-panel-place" },
@@ -118,11 +135,15 @@ function createPanel(container, onSelect) {
       el("ul", {},
         group.stories.map((story) =>
           el("li", {},
-            el("button", {
-              type: "button",
-              class: story.id === highlightId ? "is-current" : null,
-              onclick: () => { hide(); onSelect(story.id); },
-            }, story.label),
+            story.url
+              ? el("a", { href: story.url, target: "_blank", rel: "noopener" },
+                  story.label,
+                  story.note && el("span", { class: "globe-panel-note" }, story.note))
+              : el("button", {
+                  type: "button",
+                  class: story.id === highlightId ? "is-current" : null,
+                  onclick: () => { hide(); onSelect(story.id); },
+                }, story.label),
           ),
         ),
       ),
@@ -220,25 +241,28 @@ function createSvgGlobe(container, { groups, land, center, onPin, isPaused }) {
     gridLines.push(line);
   }
 
-  const pinNodes = groups.map((group) => {
-    const conflict = group.kind === "conflict";
-    const node = svg("g", {
-      class: conflict ? "pin pin-conflict" : "pin",
-      tabindex: "0",
-      role: "button",
-      "aria-label": conflict ? `${group.place}, conflict: ${group.stories[0].label}` : `${group.place}, ${group.stories.length} stories`,
-    },
-      svg("title", {}, group.place),
-      svg("circle", { class: "pin-pulse", r: 7 + Math.min(group.stories.length, 6) }),
-      svg("circle", { class: "pin-dot", r: 4.5 }),
-    );
-    node.addEventListener("click", () => { if (!dragMoved) onPin(group); });
-    node.addEventListener("keydown", (event) => {
-      if (event.key === "Enter" || event.key === " ") { event.preventDefault(); onPin(group); }
+  function makeNodes(list) {
+    return list.map((group) => {
+      const conflict = group.kind === "conflict";
+      const node = svg("g", {
+        class: ["pin", conflict && "pin-conflict", group.quiet && "pin-quiet"].filter(Boolean).join(" "),
+        tabindex: "0",
+        role: "button",
+        "aria-label": conflict ? `${group.place}, conflict: ${group.stories[0].label}` : `${group.place}, ${group.stories.length} stories`,
+      },
+        svg("title", {}, group.place),
+        svg("circle", { class: "pin-pulse", r: 7 + Math.min(group.stories.length, 6) }),
+        svg("circle", { class: "pin-dot", r: 4.5 }),
+      );
+      node.addEventListener("click", () => { if (!dragMoved) onPin(group); });
+      node.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") { event.preventDefault(); onPin(group); }
+      });
+      pinLayer.append(node);
+      return { group, node };
     });
-    pinLayer.append(node);
-    return { group, node };
-  });
+  }
+  let pinNodes = makeNodes(groups);
 
   function render() {
     grid.setAttribute("d", gridLines.map(linePath).join(""));
@@ -320,6 +344,11 @@ function createSvgGlobe(container, { groups, land, center, onPin, isPaused }) {
   return {
     mode: "flat",
     center: () => ({ lat: viewLat, lon: viewLon }),
+    setGroups(next) {
+      pinLayer.replaceChildren();
+      pinNodes = makeNodes(next);
+      render();
+    },
     focus(lat, lon) {
       // Turn the short way round.
       const toLon = viewLon + ((((lon - viewLon) % 360) + 540) % 360) - 180;

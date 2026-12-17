@@ -17,6 +17,7 @@ Every data file below can be fetched from the site (as listed) or from the repo 
 ## News
 
 - [data/news.json](https://oranjsvensk.github.io/orbitwire/data/news.json): headlines from RSS feeds, grouped by section, each with sources and a map location when the headline names a place. Refreshed about every 30 minutes (minutes 7 and 37 of each hour, UTC) by a GitHub Action, no AI. Schema: [schemas/news.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/news.schema.json)
+- [data/news-week.json](https://oranjsvensk.github.io/orbitwire/data/news-week.json): the located stories of the last seven days, one list per day, plus the dated conflict updates in the same days. Kept by the same Action, no AI. Schema: [schemas/news-week.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/news-week.schema.json)
 - [data/ai/today.json](https://oranjsvensk.github.io/orbitwire/data/ai/today.json): the day's briefing (a headline and a few sourced points per region), the markets brief, "why it moved" notes and the day's picks. Written once a day around 8:45 AM America/Denver by an AI pass that reads the sources it cites. Schema: [schemas/ai-today.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/ai-today.schema.json)
 - [settings.json](https://oranjsvensk.github.io/orbitwire/settings.json): the home region, local places, news sections and their feeds, and the ticker symbols. Schema: [schemas/settings.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/settings.schema.json)
 

@@ -6,6 +6,9 @@ What it does, in order:
   2. News: downloads each RSS or Atom feed, keeps the newest stories in each
      category, gives each story a place on the globe when its headline names
      one (see scripts/places.json), and writes data/news.json.
+     It also keeps data/news-week.json: the located stories of the last
+     seven days, one list per day, plus the dated conflict updates from
+     data/conflicts/, for the time slider under the globe.
   3. Markets: if a Finnhub API key is set (FINNHUB_API_KEY), gets the latest
      price for each ticker symbol, adds it (and its time) to that symbol's
      chart history, and writes
@@ -37,11 +40,16 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent  # the repo folder
 SETTINGS_FILE = ROOT / "settings.json"
 PLACES_FILE = ROOT / "scripts" / "places.json"
 NEWS_FILE = ROOT / "data" / "news.json"
+WEEK_FILE = ROOT / "data" / "news-week.json"
+CONFLICTS_DIR = ROOT / "data" / "conflicts"
+WEEK_DAYS = 7              # how many days the time slider covers, today included
+WEEK_PER_CATEGORY = 6      # stories kept per category per day
 MARKETS_FILE = ROOT / "data" / "markets.json"
 # The AI pass's log of "Worth a closer look" picks. The live layer only
 # reads it, to price picked stocks that aren't in the ticker.
@@ -228,6 +236,7 @@ def update_news(settings):
     old_by_id = {s["id"]: s for s in old_stories}
 
     stories = []
+    week_items = []  # every story read this run, for data/news-week.json
     seen_links, seen_titles = set(), set()
     for category in news_settings.get("categories", []):
         feeds = category.get("feeds", [])
@@ -247,6 +256,8 @@ def update_news(settings):
             # rather than leave the section empty.
             stories.extend(s for s in old_stories if s.get("category") == category["id"])
             continue
+
+        week_items.extend((category, f) for f in found)
 
         # Newest first, drop old stories and repeats, keep the top few.
         found = [f for f in found if f["published"] is None or now_utc() - f["published"] <= max_age]
@@ -285,10 +296,84 @@ def update_news(settings):
         "summary": "" if old.get("sample") else old.get("summary", ""),
         "stories": stories,
     }
+    update_week(settings, week_items, places, skip_words)
     if not stories:
         print("  No stories at all this run, so data/news.json is left alone.")
         return False
     return write_if_changed(NEWS_FILE, data)
+
+
+def conflict_updates(start_day):
+    """The dated updates in data/conflicts/ from start_day on. The AI pass
+    writes those files; the live layer only reads them."""
+    index = read_json(CONFLICTS_DIR / "index.json", {})
+    found = []
+    for conflict in index.get("conflicts", []):
+        data = read_json(CONFLICTS_DIR / conflict.get("file", ""), {})
+        for update in data.get("updates", []):
+            day = update.get("date", "")
+            if day >= start_day and update.get("title"):
+                found.append({"conflict": conflict["id"], "date": day, "title": update["title"]})
+    found.sort(key=lambda u: (u["date"], u["conflict"]), reverse=True)
+    return found
+
+
+def update_week(settings, items, places, skip_words):
+    """Keeps data/news-week.json: the last seven days of located stories.
+
+    Each run adds what the feeds carry now and keeps what earlier runs saw,
+    so the week fills in as it goes. Days are counted in the site's time
+    zone (settings.json, site.timezone).
+    """
+    zone = ZoneInfo(settings.get("site", {}).get("timezone") or "UTC")
+    today = now_utc().astimezone(zone).date()
+    days = [(today - timedelta(days=n)).isoformat() for n in range(WEEK_DAYS)]
+    old = read_json(WEEK_FILE, {})
+    by_day = {d["date"]: d.get("stories", []) for d in old.get("days", []) if d.get("date") in days}
+
+    for category, f in items:
+        if f["published"] is None:
+            continue
+        day = f["published"].astimezone(zone).date().isoformat()
+        if day not in days or any(w in f["title"].lower() for w in skip_words):
+            continue
+        location = find_place(f["title"], places) or find_place(f["summary"], places) or category.get("location")
+        if not location or "lat" not in location:
+            continue
+        sid = story_id(f["link"])
+        listed = by_day.setdefault(day, [])
+        if any(s["id"] == sid or same_story_key(s["title"]) == same_story_key(f["title"]) for s in listed):
+            continue
+        listed.append({
+            "id": sid,
+            "category": category["id"],
+            "title": f["title"],
+            "place": location["name"],
+            "lat": location["lat"],
+            "lon": location["lon"],
+            "published_at": iso(f["published"]),
+            "url": f["link"],
+            "source": f["source"],
+        })
+
+    week = []
+    for day in days:
+        listed = sorted(by_day.get(day, []), key=lambda s: s["published_at"], reverse=True)
+        kept, per_category = [], {}
+        for story in listed:
+            count = per_category.get(story["category"], 0)
+            if count < WEEK_PER_CATEGORY:
+                kept.append(story)
+                per_category[story["category"]] = count + 1
+        week.append({"date": day, "stories": kept})
+
+    data = {
+        "updated_at": iso(now_utc()),
+        "timezone": str(zone),
+        "days": week,
+        "conflicts": conflict_updates(days[-1]),
+    }
+    return write_if_changed(WEEK_FILE, data)
 
 
 # ---------------------------------------------------------------------------

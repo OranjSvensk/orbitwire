@@ -38,6 +38,43 @@ Each story:
 
 The live layer makes each story's `id` from its link (`rss-` and 12 letters and numbers), so the same story keeps the same `id` from run to run.
 
+## data/news-week.json
+
+Written by the live layer. The time slider under the globe reads it to show one of the last seven days. Each run adds the located stories its feeds carry now and keeps what earlier runs saw, so the week fills in as it goes. Days are counted in `site.timezone`.
+
+```json
+{
+  "updated_at": "2026-12-17T19:37:00Z",
+  "timezone": "America/Denver",
+  "days": [
+    {
+      "date": "2026-12-17",
+      "stories": [
+        {
+          "id": "rss-3f2a9c1b7d00",
+          "category": "europe",
+          "title": "Talks resume in Kyiv",
+          "place": "Kyiv",
+          "lat": 50.45,
+          "lon": 30.52,
+          "published_at": "2026-12-17T14:05:00Z",
+          "url": "https://example.com/story",
+          "source": "BBC World"
+        }
+      ]
+    }
+  ],
+  "conflicts": [
+    { "conflict": "ukraine", "date": "2026-12-16", "title": "Missiles hit Kyiv as a prisoner exchange goes ahead" }
+  ]
+}
+```
+
+| Field | What it holds | Notes |
+| --- | --- | --- |
+| `days` | seven days, newest first | A day can have an empty `stories` list. Up to 6 stories per section per day. Only stories with a place are kept. |
+| `conflicts` | the dated updates from `data/conflicts/` in the same seven days | Copied by the live layer, which only reads the conflict files. On the slider, a conflict's pin lights up on days it has an update and stays faded on the others. |
+
 ## data/markets.json
 
 | Field | Type | Written by | Notes |
