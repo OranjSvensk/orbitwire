@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T17:50:22Z",
+  "updated_at": "2026-12-18T21:45:41Z",
   "weather": [
     {
       "name": "Loveland",
@@ -7,23 +7,23 @@
       "lon": -105.075,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/62,92/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.3978&lon=-105.0750",
-      "forecast_updated_at": "2026-12-18T16:15:03+00:00",
+      "forecast_updated_at": "2026-12-18T21:45:41+00:00",
       "periods": [
         {
-          "name": "Today",
+          "name": "This Afternoon",
           "is_day": true,
           "temp": 45,
           "unit": "F",
-          "short": "Sunny",
+          "short": "Partly Sunny",
           "wind": "6 mph SSE",
           "rain_chance": 0
         },
         {
           "name": "Tonight",
           "is_day": false,
-          "temp": 32,
+          "temp": 30,
           "unit": "F",
-          "short": "Partly Cloudy",
+          "short": "Mostly Cloudy",
           "wind": "5 mph W",
           "rain_chance": 0
         },
@@ -33,16 +33,16 @@
           "temp": 58,
           "unit": "F",
           "short": "Partly Sunny",
-          "wind": "3 to 8 mph WSW",
+          "wind": "7 mph WSW",
           "rain_chance": 0
         },
         {
           "name": "Saturday Night",
           "is_day": false,
-          "temp": 32,
+          "temp": 33,
           "unit": "F",
-          "short": "Partly Cloudy",
-          "wind": "5 mph W",
+          "short": "Mostly Cloudy",
+          "wind": "5 mph WSW",
           "rain_chance": 0
         }
       ],
@@ -54,15 +54,15 @@
       "lon": -105.0844,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,100/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.5853&lon=-105.0844",
-      "forecast_updated_at": "2026-12-18T13:42:43+00:00",
+      "forecast_updated_at": "2026-12-18T19:10:50+00:00",
       "periods": [
         {
-          "name": "Today",
+          "name": "This Afternoon",
           "is_day": true,
           "temp": 45,
           "unit": "F",
-          "short": "Sunny",
-          "wind": "2 to 7 mph SSW",
+          "short": "Mostly Sunny",
+          "wind": "3 to 8 mph SSE",
           "rain_chance": 0
         },
         {
@@ -70,8 +70,8 @@
           "is_day": false,
           "temp": 28,
           "unit": "F",
-          "short": "Partly Cloudy",
-          "wind": "2 mph W",
+          "short": "Mostly Cloudy",
+          "wind": "5 mph W",
           "rain_chance": 0
         },
         {
@@ -80,16 +80,16 @@
           "temp": 57,
           "unit": "F",
           "short": "Partly Sunny",
-          "wind": "3 to 8 mph WSW",
+          "wind": "5 to 8 mph WSW",
           "rain_chance": 0
         },
         {
           "name": "Saturday Night",
           "is_day": false,
-          "temp": 31,
+          "temp": 32,
           "unit": "F",
           "short": "Partly Cloudy",
-          "wind": "3 mph W",
+          "wind": "5 mph WSW",
           "rain_chance": 0
         }
       ],
@@ -101,15 +101,15 @@
       "lon": -104.9903,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,62/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=39.7392&lon=-104.9903",
-      "forecast_updated_at": "2026-12-18T13:15:06+00:00",
+      "forecast_updated_at": "2026-12-18T20:31:59+00:00",
       "periods": [
         {
-          "name": "Today",
+          "name": "This Afternoon",
           "is_day": true,
           "temp": 51,
           "unit": "F",
-          "short": "Sunny",
-          "wind": "5 to 8 mph SSW",
+          "short": "Mostly Sunny",
+          "wind": "6 mph SSW",
           "rain_chance": 0
         },
         {
@@ -118,7 +118,7 @@
           "temp": 33,
           "unit": "F",
           "short": "Mostly Cloudy",
-          "wind": "6 to 10 mph SW",
+          "wind": "6 to 9 mph SW",
           "rain_chance": 0
         },
         {
@@ -126,17 +126,17 @@
           "is_day": true,
           "temp": 61,
           "unit": "F",
-          "short": "Partly Sunny",
-          "wind": "6 to 12 mph SW",
+          "short": "Mostly Cloudy",
+          "wind": "7 to 12 mph SW",
           "rain_chance": 0
         },
         {
           "name": "Saturday Night",
           "is_day": false,
-          "temp": 33,
+          "temp": 34,
           "unit": "F",
           "short": "Mostly Cloudy",
-          "wind": "8 mph SW",
+          "wind": "9 mph SSW",
           "rain_chance": 0
         }
       ],

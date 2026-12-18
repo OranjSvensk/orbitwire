@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-18T17:50:22Z",
+  "updated_at": "2026-12-18T21:45:40Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
+    {
+      "id": "rss-bcc4bd64b0b0",
+      "category": "local",
+      "title": "Armed Robbery at Fort Collins Gas Station Prompts Search",
+      "summary": "Authorities have released surveillance images of a suspect wanted in connection with an armed robbery at a Fort Collins-area gas station. → Read the full story: Armed Robbery at Fort Collins Gas Station Prompts Search",
+      "details": null,
+      "location": {
+        "name": "Fort Collins",
+        "lat": 40.5853,
+        "lon": -105.0844
+      },
+      "published_at": "2026-12-18T18:46:38Z",
+      "sources": [
+        {
+          "name": "North Forty News",
+          "url": "https://northfortynews.com/category/news/armed-robbery-at-fort-collins-gas-station-prompts-search/"
+        }
+      ]
+    },
     {
       "id": "rss-0dfbe0c24a06",
       "category": "local",
@@ -99,21 +118,59 @@
       ]
     },
     {
-      "id": "rss-fc3e655cbea5",
-      "category": "local",
-      "title": "The Road Ahead",
-      "summary": "An annual New Year's RV adventure takes on special meaning as my son prepares to graduate from high school. Meanwhile, North Forty News celebrates another readership milestone and the supporters who make free local journalism possible. → Read the full story: The Road Ahead",
+      "id": "rss-a54d0feb3095",
+      "category": "metro",
+      "title": "As Denver tackles sidewalks, what’s the plan for flagstone?",
+      "summary": "It’s expensive, hard to repair — and often beloved.",
       "details": null,
       "location": {
-        "name": "Loveland",
-        "lat": 40.3978,
-        "lon": -105.075
+        "name": "Denver",
+        "lat": 39.7392,
+        "lon": -104.9903
       },
-      "published_at": "2026-12-18T05:00:00Z",
+      "published_at": "2026-12-18T19:55:13Z",
       "sources": [
         {
-          "name": "North Forty News",
-          "url": "https://northfortynews.com/category/columns/the-road-ahead/"
+          "name": "Denverite",
+          "url": "https://denverite.com/2026/12/18/denver-sidewalk-flagstone/"
+        }
+      ]
+    },
+    {
+      "id": "rss-af65a90fa401",
+      "category": "metro",
+      "title": "Denver’s bikeway program needs better direction, auditor says",
+      "summary": "The city is neither funding nor staffing the programming adequately.",
+      "details": null,
+      "location": {
+        "name": "Denver",
+        "lat": 39.7392,
+        "lon": -104.9903
+      },
+      "published_at": "2026-12-18T19:00:29Z",
+      "sources": [
+        {
+          "name": "Denverite",
+          "url": "https://denverite.com/2026/12/18/denver-bikeways-audit/"
+        }
+      ]
+    },
+    {
+      "id": "rss-6f8d80744074",
+      "category": "metro",
+      "title": "Revenue from Colorado’s new graduated income tax system is highly unpredictable, state analysts warn",
+      "summary": "Lawmakers drafting the state budget must balance uncertain Amendment 87 income against Colorado’s ballooning Medicaid costs and funding other priorities, namely education",
+      "details": null,
+      "location": {
+        "name": "Colorado",
+        "lat": 39.0,
+        "lon": -105.5
+      },
+      "published_at": "2026-12-18T18:21:50Z",
+      "sources": [
+        {
+          "name": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/18/graduated-income-tax-revenue-warning/"
         }
       ]
     },
@@ -137,7 +194,7 @@
       ]
     },
     {
-      "id": "rss-ed48ef92e5a4",
+      "id": "rss-08721be963e2",
       "category": "metro",
       "title": "Colorado utility commission OKs tariff on data centers to prevent raising Xcel customers’ bills",
       "summary": "The state Public Utilities Commission approved a set of rates and requirements to be paid by data centers and other new high-demand consumers.",
@@ -151,7 +208,7 @@
       "sources": [
         {
           "name": "The Colorado Sun",
-          "url": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-excel-energy-tariff-on-data-centers/"
+          "url": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-xcel-energy-tariff-on-data-centers/"
         }
       ]
     },
@@ -175,173 +232,154 @@
       ]
     },
     {
-      "id": "rss-03d01a8ff2ef",
-      "category": "metro",
-      "title": "Things to do in Denver this weekend, Dec. 18-20",
-      "summary": "Have you done all your present shopping?",
-      "details": null,
-      "location": {
-        "name": "Denver",
-        "lat": 39.7392,
-        "lon": -104.9903
-      },
-      "published_at": "2026-12-18T11:00:00Z",
-      "sources": [
-        {
-          "name": "Denverite",
-          "url": "https://denverite.com/2026/12/18/things-to-do-in-denver-this-weekend-dec-18-20-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-b9e206969f4f",
-      "category": "metro",
-      "title": "Colorado lawmakers want new rules for Waymo and other driverless cars",
-      "summary": "Democratic legislators eye rules for ticketing, accessibility and safety as Waymo expands in Denver",
-      "details": null,
-      "location": {
-        "name": "Colorado",
-        "lat": 39.0,
-        "lon": -105.5
-      },
-      "published_at": "2026-12-18T10:00:00Z",
-      "sources": [
-        {
-          "name": "The Colorado Sun",
-          "url": "https://coloradosun.com/2026/12/18/colorado-lawmakers-want-new-rules-for-waymo-and-other-driverless-cars/"
-        }
-      ]
-    },
-    {
-      "id": "rss-52624930238c",
-      "category": "metro",
-      "title": "Drew Litton: A Nuggets deal even Santa can’t undo",
-      "summary": "Cartoonist Drew Litton observes that Aaron Gordon, one of the most beloved Denver Nuggets, has been traded away — and not even Santa can bring him back.",
-      "details": null,
-      "location": {
-        "name": "Denver",
-        "lat": 39.7392,
-        "lon": -104.9903
-      },
-      "published_at": "2026-12-18T09:15:00Z",
-      "sources": [
-        {
-          "name": "The Colorado Sun",
-          "url": "https://coloradosun.com/2026/12/18/drew-litton-aaron-gordon-denver-nuggets-trade/"
-        }
-      ]
-    },
-    {
-      "id": "rss-cb2791cca3e6",
+      "id": "rss-576030d25832",
       "category": "us",
-      "title": "Trump's defeat over the Epstein files may signal a weakening grip on his own party",
-      "summary": "The overwhelming congressional override of President Donald Trump's attempt to block the release of additional Jeffrey Epstein files offered him an early taste of the unpleasantness likely to come more frequently in his term's final two years.",
+      "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+      "summary": "Luigi Mangione was sentenced to more than 35 years in prison on Friday for fatally stalking UnitedHealthcare CEO Brian Thompson, whose family tearfully told the court he wasn't a symbol of corporate greed and didn't deserve to be gunned down on a Manhattan sidewalk.",
       "details": null,
       "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
+        "name": "New York",
+        "lat": 40.7128,
+        "lon": -74.006
       },
-      "published_at": "2026-12-18T17:31:30Z",
+      "published_at": "2026-12-18T21:34:54Z",
       "sources": [
         {
           "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/politics/trumps-defeat-over-the-epstein-files-may-signal-a-weakening-grip-on-his-own-party"
+          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo"
         }
       ]
     },
     {
-      "id": "rss-a47355d9e62d",
+      "id": "rss-b8a6f9b6841e",
       "category": "us",
-      "title": "Luigi Mangione arrives for sentencing in the killing of UnitedHealthcare's CEO",
-      "summary": "Luigi Mangione arrived in court for his sentencing Friday on federal stalking charges in the killing of UnitedHealthcare CEO Brian Thompson, a point-blank attack that rattled corporate America while galvanizing anger at the insurance industry.",
+      "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
+      "summary": "It's an ambitious undertaking for the Democrats, who swept to power after the blowout midterm elections and won a 260-seat House majority, one of the biggest for either party in more than 30 years.",
       "details": null,
       "location": {
         "name": "Washington, DC",
         "lat": 38.9072,
         "lon": -77.0369
       },
-      "published_at": "2026-12-18T17:14:34Z",
+      "published_at": "2026-12-18T21:17:51Z",
       "sources": [
         {
           "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-arrives-for-sentencing-in-the-killing-of-unitedhealthcares-ceo"
+          "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress"
         }
       ]
     },
     {
-      "id": "rss-037f95836a37",
+      "id": "rss-ad8b94bbc788",
       "category": "us",
-      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
-      "summary": "Nate Thames knows a lot about fluctuating heating oil prices, and he has the spreadsheets to prove it. Yet even he was shocked this fall after the oil truck rumbled down his long, steep driveway in rural Vermont.",
+      "title": "11 favorite movies to watch from 2026, according to our experts",
+      "summary": "As life slows down during the holidays, there is no better time to catch up on the year's best films.",
       "details": null,
       "location": {
         "name": "Washington, DC",
         "lat": 38.9072,
         "lon": -77.0369
       },
-      "published_at": "2026-12-18T16:31:05Z",
+      "published_at": "2026-12-18T21:05:29Z",
       "sources": [
         {
           "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/nation/good-news-for-most-natural-gas-users-in-the-winter-fuels-outlook-less-so-for-oil-and-electricity"
+          "url": "https://www.pbs.org/newshour/arts/11-favorite-movies-to-watch-from-2026-according-to-our-experts"
         }
       ]
     },
     {
-      "id": "rss-5257c707c7bd",
+      "id": "rss-358427764e8c",
       "category": "us",
-      "title": "WATCH LIVE: Senate approves 5-year farm bill, sending to Trump to sign",
-      "summary": "The Senate on Friday overwhelmingly passed a five-year farm bill that aims to shore up the federal safety net for farmers while delaying for two years looming changes to the nation's nutrition assistance program that were part of the big Republican tax bill last year.",
+      "title": "UN approves conditions for drawdown of the nearly 50-year peacekeeping force in Lebanon",
+      "summary": "The resolution enables the peacekeeping force, known as the U.N. Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the yearlong drawdown that is set to begin Dec. 31.",
       "details": null,
       "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
+        "name": "Lebanon",
+        "lat": 33.85,
+        "lon": 35.86
       },
-      "published_at": "2026-12-18T16:09:26Z",
+      "published_at": "2026-12-18T19:51:09Z",
       "sources": [
         {
           "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump"
+          "url": "https://www.pbs.org/newshour/world/un-approves-conditions-for-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon"
         }
       ]
     },
     {
-      "id": "rss-8478c0e8ab4b",
+      "id": "rss-c4f8afef6851",
       "category": "us",
-      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-      "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
+      "title": "Ex-Philippine vice president accepts her removal from office, asks followers not to protest",
+      "summary": "Duterte, however, said the vice presidency was stolen from her as part of what she regarded as continuing political attacks. She said she would wait until the New Year for her lawyers' recommendations on what she should do next.",
       "details": null,
       "location": {
         "name": "Washington, DC",
         "lat": 38.9072,
         "lon": -77.0369
       },
-      "published_at": "2026-12-18T15:53:15Z",
+      "published_at": "2026-12-18T19:35:37Z",
       "sources": [
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest"
         }
       ]
     },
     {
-      "id": "rss-dee134d263c2",
+      "id": "rss-4c587e5f5bd6",
       "category": "us",
-      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-      "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+      "title": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
+      "summary": "After a dinner on Tuesday between Chinese leader Xi Jinping and Trump on the sidelines of the Group of 20 summit, the Chinese Foreign Ministry said Trump told Xi that the United States \"did not support the views and actions of Taiwan's leader.\"",
       "details": null,
       "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
+        "name": "China",
+        "lat": 35.86,
+        "lon": 104.2
       },
-      "published_at": "2026-12-18T15:52:14Z",
+      "published_at": "2026-12-18T19:23:08Z",
       "sources": [
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi"
+        }
+      ]
+    },
+    {
+      "id": "rss-ef4817c1bbcd",
+      "category": "europe",
+      "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
+      "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks…",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-18T19:16:22Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found"
+        }
+      ]
+    },
+    {
+      "id": "rss-a23ede57b57a",
+      "category": "europe",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "details": null,
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17
+      },
+      "published_at": "2026-12-18T18:22:59Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -403,25 +441,6 @@
       ]
     },
     {
-      "id": "rss-a23ede57b57a",
-      "category": "europe",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "details": null,
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.38,
-        "lon": 31.17
-      },
-      "published_at": "2026-12-18T15:16:26Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "id": "rss-b970ff5e7c86",
       "category": "europe",
       "title": "German states appoint working group to examine possible AfD ban",
@@ -441,21 +460,40 @@
       ]
     },
     {
-      "id": "rss-d83eb5efb341",
-      "category": "europe",
-      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-      "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the…",
+      "id": "rss-52bd824d3c89",
+      "category": "middle-east",
+      "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+      "summary": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
       "details": null,
       "location": {
-        "name": "Ukraine",
-        "lat": 48.38,
-        "lon": 31.17
+        "name": "Lebanon",
+        "lat": 33.85,
+        "lon": 35.86
       },
-      "published_at": "2026-12-18T13:22:23Z",
+      "published_at": "2026-12-18T19:57:35Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-4cbfe7b063bc",
+      "category": "middle-east",
+      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza…",
+      "details": null,
+      "location": {
+        "name": "West Bank",
+        "lat": 31.95,
+        "lon": 35.3
+      },
+      "published_at": "2026-12-18T17:51:44Z",
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+          "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones"
         }
       ]
     },
@@ -498,29 +536,10 @@
       ]
     },
     {
-      "id": "rss-4cbfe7b063bc",
-      "category": "middle-east",
-      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
-      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza…",
-      "details": null,
-      "location": {
-        "name": "West Bank",
-        "lat": 31.95,
-        "lon": 35.3
-      },
-      "published_at": "2026-12-18T13:06:17Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones"
-        }
-      ]
-    },
-    {
       "id": "rss-e28e0b5905e2",
       "category": "middle-east",
       "title": "From a QR code to a counter-film: the backlash against NAZA",
-      "summary": "The Israeli government and grassroots activists have used several tactics to distract from the documentary’s revelations about the mass killing of civilians in Gaza Watch NAZA for free on the Guardian’s website The woman who approached cinemagoers outside North Hollywood’s…",
+      "summary": "The Israeli government and grassroots activists have used several tactics to distract from the documentary’s revelations about the mass killing of civilians in Gaza Watch NAZA for free on the Guardian’s website Support the Guardian The woman who approached cinemagoers outside…",
       "details": null,
       "location": {
         "name": "Israel",
@@ -555,21 +574,40 @@
       ]
     },
     {
-      "id": "rss-19e889c77454",
-      "category": "middle-east",
-      "title": "Two Iranian men jailed for spying on UK-based journalists",
-      "summary": "Mostafa Sepahvand and Farhad Javadi Manesh were sentenced to nine years and four years, respectively Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards. Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were…",
+      "id": "rss-156d7bca4ddf",
+      "category": "asia-pacific",
+      "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+      "summary": "Film’s costume designer had said an outfit worn by Timothée Chalamet had been inspired by one belonging to the exiled Tibetan spiritual leader Early screenings in China of Dune: Part Three have reportedly been cancelled after the film’s costume designer cited the Dalai Lama as…",
       "details": null,
       "location": {
-        "name": "Iran",
-        "lat": 32.43,
-        "lon": 53.69
+        "name": "China",
+        "lat": 35.86,
+        "lon": 104.2
       },
-      "published_at": "2026-12-18T01:34:24Z",
+      "published_at": "2026-12-18T19:13:43Z",
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"
+        }
+      ]
+    },
+    {
+      "id": "rss-aa2ff73205ec",
+      "category": "asia-pacific",
+      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was…",
+      "details": null,
+      "location": {
+        "name": "Asia-Pacific",
+        "lat": 22.0,
+        "lon": 110.0
+      },
+      "published_at": "2026-12-18T17:58:54Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
         }
       ]
     },
@@ -596,7 +634,7 @@
       "id": "rss-e6980b327cac",
       "category": "asia-pacific",
       "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
-      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research…",
+      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Guardian publishes US government records on RFK Jr’s trip to Samoa Robert F Kennedy Jr flew to Samoa in 2019…",
       "details": null,
       "location": {
         "name": "Asia-Pacific",
@@ -650,40 +688,40 @@
       ]
     },
     {
-      "id": "rss-60f2044f7157",
-      "category": "asia-pacific",
-      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "id": "rss-5e68c4bcf657",
+      "category": "africa",
+      "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+      "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to Equatorial Guinea has been told he is being sent back to his home country, United Nations experts…",
       "details": null,
       "location": {
-        "name": "Asia-Pacific",
-        "lat": 22.0,
-        "lon": 110.0
+        "name": "Eritrea",
+        "lat": 15.18,
+        "lon": 39.78
       },
-      "published_at": "2026-12-18T07:05:36Z",
+      "published_at": "2026-12-18T20:06:26Z",
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation"
         }
       ]
     },
     {
-      "id": "rss-cac5e5db82dc",
-      "category": "asia-pacific",
-      "title": "Best of 2026: ‘The devil’s child’: the rise and fall of the only female yakuza – podcast",
-      "summary": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the…",
+      "id": "rss-6751a63dfcf2",
+      "category": "africa",
+      "title": "Fresh talks on future of Chagos Islands set for new year",
+      "summary": "Officials from the UK and Mauritius met this week as they seek to find a \"diplomatic solution\".",
       "details": null,
       "location": {
-        "name": "Asia-Pacific",
-        "lat": 22.0,
-        "lon": 110.0
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
       },
-      "published_at": "2026-12-18T05:00:01Z",
+      "published_at": "2026-12-18T19:50:41Z",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/news/audio/2026/dec/18/best-of-2026-the-devils-child-the-rise-and-fall-of-the-only-female-yakuza-podcast"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -764,40 +802,78 @@
       ]
     },
     {
-      "id": "rss-d8dcf0a7e0e2",
-      "category": "africa",
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board…",
+      "id": "rss-029ccae4c659",
+      "category": "americas",
+      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
       "details": null,
       "location": {
-        "name": "Egypt",
-        "lat": 26.82,
-        "lon": 30.8
+        "name": "Chile",
+        "lat": -35.68,
+        "lon": -71.54
       },
-      "published_at": "2026-12-17T21:58:47Z",
+      "published_at": "2026-12-18T21:18:24Z",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "rss-520f6c06212c",
-      "category": "africa",
-      "title": "Nigeria hit by two nationwide blackouts in as many days after power grid collapses",
-      "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
+      "id": "rss-0dfeb19fb597",
+      "category": "americas",
+      "title": "Arizona becomes fastest growing supplier of guns trafficked to Mexico",
+      "summary": "The annual number of crime guns recovered in Mexico and traced to Arizona dealers has more than tripled since 2021 as Trump backs away from anti-trafficking enforcement This story is published in partnership with the Trace , a non-profit newsroom covering gun violence in the US…",
       "details": null,
       "location": {
-        "name": "Nigeria",
-        "lat": 9.08,
-        "lon": 8.68
+        "name": "Arizona",
+        "lat": 34.0489,
+        "lon": -111.0937
       },
-      "published_at": "2026-12-17T17:46:04Z",
+      "published_at": "2026-12-18T20:58:21Z",
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/arizona-guns-trafficking-mexico"
+        }
+      ]
+    },
+    {
+      "id": "rss-0a2ed5945fe8",
+      "category": "americas",
+      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+      "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday…",
+      "details": null,
+      "location": {
+        "name": "Latin America",
+        "lat": -8.0,
+        "lon": -60.0
+      },
+      "published_at": "2026-12-18T20:48:02Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead"
+        }
+      ]
+    },
+    {
+      "id": "rss-17cdd019e530",
+      "category": "americas",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come…",
+      "details": null,
+      "location": {
+        "name": "Peru",
+        "lat": -9.19,
+        "lon": -75.02
+      },
+      "published_at": "2026-12-18T19:23:13Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
         }
       ]
     },
@@ -840,146 +916,74 @@
       ]
     },
     {
-      "id": "rss-bf72cc428332",
-      "category": "americas",
-      "title": "‘Worst dengue season in history’: El Niño fuels health emergency in Peru",
-      "summary": "Hospitals near breaking point as extreme heat and floods create perfect conditions for mosquito-borne disease Recovering from a serious bout of dengue fever in one of Peru’s major hospitals, Kelly Lopez knows she is one of the lucky ones in a country now gripped by one of the…",
-      "details": null,
-      "location": {
-        "name": "Peru",
-        "lat": -9.19,
-        "lon": -75.02
-      },
-      "published_at": "2026-12-18T13:00:09Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito"
-        }
-      ]
-    },
-    {
-      "id": "rss-0dfeb19fb597",
-      "category": "americas",
-      "title": "Arizona becomes fastest growing supplier of guns trafficked to Mexico",
-      "summary": "The annual number of crime guns recovered in Mexico and traced to Arizona dealers has more than tripled since 2021 as Trump backs away from anti-trafficking enforcement This story is published in partnership with the Trace , a non-profit newsroom covering gun violence in the US…",
-      "details": null,
-      "location": {
-        "name": "Arizona",
-        "lat": 34.0489,
-        "lon": -111.0937
-      },
-      "published_at": "2026-12-18T11:00:08Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/arizona-guns-trafficking-mexico"
-        }
-      ]
-    },
-    {
-      "id": "rss-09c6176222c5",
-      "category": "americas",
-      "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
-      "summary": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for them Words and photographs by Ana María Arevalo Gosen At six in the morning, well before any child arrives, Esperanza gets out of bed…",
-      "details": null,
-      "location": {
-        "name": "Honduras",
-        "lat": 15.2,
-        "lon": -86.24
-      },
-      "published_at": "2026-12-18T11:00:08Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent"
-        }
-      ]
-    },
-    {
-      "id": "rss-3c96f6176c6c",
-      "category": "americas",
-      "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
-      "summary": "International criminal court unseals warrants issued last year, before US military operation deposed Nicolás Maduro The international criminal court (ICC) unsealed arrest warrants on Thursday for two senior Venezuelan security officials for crimes against humanity allegedly…",
-      "details": null,
-      "location": {
-        "name": "Latin America",
-        "lat": -8.0,
-        "lon": -60.0
-      },
-      "published_at": "2026-12-17T19:21:42Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela"
-        }
-      ]
-    },
-    {
-      "id": "rss-b43dcda41f04",
+      "id": "rss-a6d080ffac44",
       "category": "sports",
-      "title": "College basketball rankings: Saturday's CBS Sports Classic features a clash of blue bloods inside The Mecca",
-      "summary": "Kansas and Bill Self make their CBS Sports Classic debut on Saturday in Madison Square Garden. The Jayhawks are No. 11 in Friday's Top 25 & 1 rankings",
-      "details": null,
-      "location": {
-        "name": "Kansas",
-        "lat": 39.01,
-        "lon": -98.48
-      },
-      "published_at": "2026-12-18T17:43:23Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-cbs-sports-classic-kansas-kentucky-north-carolina/"
-        }
-      ]
-    },
-    {
-      "id": "rss-cfe5a542f966",
-      "category": "sports",
-      "title": "Golazo 12/18/26",
-      "summary": "Elsewhere on the Golazo Starting XI newsletter",
+      "title": "Fantasy football rankings Week 15: Dave Richard's tough start/sit calls for the first round of the playoffs",
+      "summary": "Every NFL team is playing as the postseason draws near, making key backfield splits, target distributions, and matchup trends essential for setting lineups",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T17:41:19Z",
+      "published_at": "2026-12-18T21:27:14Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/"
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-15-dave-richards-tough-startsit-calls-for-the-first-round-of-the-playoffs/"
         }
       ]
     },
     {
-      "id": "rss-231fa404e28f",
+      "id": "rss-5446bafdb7f9",
       "category": "sports",
-      "title": "Why Alabama is playing in Gasparilla Bowl vs. Cincinnati with sizable expectations, changes ahead of 2027",
-      "summary": "The Crimson Tide essentially recused themsevles from a better postseason destination to end the season before Christmas",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T17:40:37Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/why-alabama-is-playing-in-gasparilla-bowl-cincinnati-2027/"
-        }
-      ]
-    },
-    {
-      "id": "rss-96e705459295",
-      "category": "sports",
-      "title": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
-      "summary": "The seven-time Super Bowl champion explained why Miami's warm weather can be a nightmare for visiting teams late in the season",
+      "title": "Fantasy football Week 15 PPR Cheat Sheet: Saquon Barkley faces a playoff reckoning against Seattle",
+      "summary": "Saquon Barkley and DeVonta Smith draw unfavorable matchups, while Anthony Richardson and Blake Corum earn higher confidence scores",
       "details": null,
       "location": {
-        "name": "Miami",
-        "lat": 25.7617,
-        "lon": -80.1918
+        "name": "Seattle",
+        "lat": 47.6062,
+        "lon": -122.3321
       },
-      "published_at": "2026-12-18T17:30:11Z",
+      "published_at": "2026-12-18T21:27:00Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/"
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-ppr-cheat-sheet/"
+        }
+      ]
+    },
+    {
+      "id": "rss-19fee4e0cc11",
+      "category": "sports",
+      "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "details": null,
+      "location": {
+        "name": "Denver",
+        "lat": 39.7392,
+        "lon": -104.9903
+      },
+      "published_at": "2026-12-18T21:24:08Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-for-week-15-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a4c2e98d0cab",
+      "category": "sports",
+      "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+      "summary": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
+      "details": null,
+      "location": {
+        "name": "Norway",
+        "lat": 60.47,
+        "lon": 8.47
+      },
+      "published_at": "2026-12-18T21:17:26Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -990,7 +994,7 @@
       "summary": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T17:26:57Z",
+      "published_at": "2026-12-18T21:14:45Z",
       "sources": [
         {
           "name": "BBC Sport",
@@ -999,51 +1003,36 @@
       ]
     },
     {
-      "id": "rss-034f09796668",
+      "id": "rss-7a1f444423bb",
       "category": "sports",
-      "title": "Luciano Spalletti's last chance: Why Juventus may need to beat AS Roma to save manager's job",
-      "summary": "Spalletti has faced criticism due to Juventus' difficult start to the season",
+      "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
+      "summary": "Indiana hoped to return to contention in the East with Haliburton back on the court, but things have not gone according to plan",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T17:24:37Z",
+      "published_at": "2026-12-18T21:13:00Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/soccer/news/luciano-spallettis-last-chance-why-juventus-may-need-to-beat-as-roma/"
+          "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/"
         }
       ]
     },
     {
-      "id": "rss-739554a912b1",
+      "id": "rss-ef99be9b5147",
       "category": "world-finance",
-      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
-      "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T17:50:09Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-c8d402093352",
-      "category": "world-finance",
-      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
+      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+      "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
       "details": null,
       "location": {
-        "name": "Canada",
-        "lat": 56.13,
-        "lon": -106.35
+        "name": "Indonesia",
+        "lat": -0.79,
+        "lon": 113.92
       },
-      "published_at": "2026-12-18T17:37:18Z",
+      "published_at": "2026-12-18T21:38:05Z",
       "sources": [
         {
           "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
+          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
         }
       ]
     },
@@ -1054,7 +1043,7 @@
       "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T17:02:45Z",
+      "published_at": "2026-12-18T21:27:34Z",
       "sources": [
         {
           "name": "CNBC",
@@ -1063,17 +1052,32 @@
       ]
     },
     {
+      "id": "rss-9300250b8464",
+      "category": "world-finance",
+      "title": "Gas bills to rise by £237 a year from January",
+      "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T21:26:25Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-8de84418be7a",
       "category": "world-finance",
-      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "summary": "Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions.",
+      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "summary": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
       "details": null,
       "location": {
         "name": "Iran",
         "lat": 32.43,
         "lon": 53.69
       },
-      "published_at": "2026-12-18T16:57:46Z",
+      "published_at": "2026-12-18T20:06:55Z",
       "sources": [
         {
           "name": "CNBC",
@@ -1082,32 +1086,32 @@
       ]
     },
     {
-      "id": "rss-03c63dd3fbdc",
+      "id": "rss-2414218535d5",
       "category": "world-finance",
-      "title": "We have never seen this many cyber-attacks. This is why they're happening",
-      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+      "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T16:25:48Z",
+      "published_at": "2026-12-18T19:58:58Z",
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
         }
       ]
     },
     {
-      "id": "rss-bfd1f8c4c39e",
+      "id": "rss-ea35ae01875e",
       "category": "world-finance",
-      "title": "Bee Network fares frozen for whole of 2027",
-      "summary": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
+      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+      "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T15:54:49Z",
+      "published_at": "2026-12-18T19:25:48Z",
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
         }
       ]
     }

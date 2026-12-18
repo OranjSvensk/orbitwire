@@ -1,20 +1,306 @@
 {
-  "updated_at": "2026-12-18T17:50:22Z",
+  "updated_at": "2026-12-18T21:45:41Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-18",
       "stories": [
         {
-          "id": "rss-b43dcda41f04",
+          "id": "rss-ef99be9b5147",
+          "category": "world-finance",
+          "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "place": "Indonesia",
+          "lat": -0.79,
+          "lon": 113.92,
+          "published_at": "2026-12-18T21:38:05Z",
+          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+          "source": "CNBC"
+        },
+        {
+          "id": "rss-576030d25832",
+          "category": "us",
+          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+          "place": "New York",
+          "lat": 40.7128,
+          "lon": -74.006,
+          "published_at": "2026-12-18T21:34:54Z",
+          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-5446bafdb7f9",
           "category": "sports",
-          "title": "College basketball rankings: Saturday's CBS Sports Classic features a clash of blue bloods inside The Mecca",
-          "place": "Kansas",
-          "lat": 39.01,
-          "lon": -98.48,
-          "published_at": "2026-12-18T17:43:23Z",
-          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-cbs-sports-classic-kansas-kentucky-north-carolina/",
+          "title": "Fantasy football Week 15 PPR Cheat Sheet: Saquon Barkley faces a playoff reckoning against Seattle",
+          "place": "Seattle",
+          "lat": 47.6062,
+          "lon": -122.3321,
+          "published_at": "2026-12-18T21:27:00Z",
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-ppr-cheat-sheet/",
           "source": "CBS Sports"
+        },
+        {
+          "id": "rss-19fee4e0cc11",
+          "category": "sports",
+          "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-18T21:24:08Z",
+          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-for-week-15-2026/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-029ccae4c659",
+          "category": "americas",
+          "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+          "place": "Chile",
+          "lat": -35.68,
+          "lon": -71.54,
+          "published_at": "2026-12-18T21:18:24Z",
+          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-b8a6f9b6841e",
+          "category": "us",
+          "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-18T21:17:51Z",
+          "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-a4c2e98d0cab",
+          "category": "sports",
+          "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
+          "place": "Norway",
+          "lat": 60.47,
+          "lon": 8.47,
+          "published_at": "2026-12-18T21:17:26Z",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-ad8b94bbc788",
+          "category": "us",
+          "title": "11 favorite movies to watch from 2026, according to our experts",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-18T21:05:29Z",
+          "url": "https://www.pbs.org/newshour/arts/11-favorite-movies-to-watch-from-2026-according-to-our-experts",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-b176962dc9a1",
+          "category": "sports",
+          "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
+          "place": "Spain",
+          "lat": 40.46,
+          "lon": -3.75,
+          "published_at": "2026-12-18T20:53:24Z",
+          "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-0a2ed5945fe8",
+          "category": "americas",
+          "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
+          "place": "Latin America",
+          "lat": -8.0,
+          "lon": -60.0,
+          "published_at": "2026-12-18T20:48:02Z",
+          "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-73b5c5f82c15",
+          "category": "sports",
+          "title": "Ranking every Players Era Showcase game: JuJu Watkins vs. Hannah Hidalgo leads the way",
+          "place": "Las Vegas",
+          "lat": 36.1699,
+          "lon": -115.1398,
+          "published_at": "2026-12-18T20:36:49Z",
+          "url": "https://www.cbssports.com/womens-college-basketball/news/players-era-showcase-rankings-juju-watkins-hannah-hidalgo-usc-notre-dame/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-aa732130ec08",
+          "category": "sports",
+          "title": "Heat vs. Clippers prediction, line, odds: Proven model reveals NBA picks for Friday, Dec. 18",
+          "place": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918,
+          "published_at": "2026-12-18T20:28:41Z",
+          "url": "https://www.cbssports.com/betting/news/heat-clippers-prediction-line-odds-proven-model-reveals-nba-picks-friday-december-18/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-5e68c4bcf657",
+          "category": "africa",
+          "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+          "place": "Eritrea",
+          "lat": 15.18,
+          "lon": 39.78,
+          "published_at": "2026-12-18T20:06:26Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-52bd824d3c89",
+          "category": "middle-east",
+          "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
+          "place": "Lebanon",
+          "lat": 33.85,
+          "lon": 35.86,
+          "published_at": "2026-12-18T19:57:35Z",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-a54d0feb3095",
+          "category": "metro",
+          "title": "As Denver tackles sidewalks, what’s the plan for flagstone?",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-18T19:55:13Z",
+          "url": "https://denverite.com/2026/12/18/denver-sidewalk-flagstone/",
+          "source": "Denverite"
+        },
+        {
+          "id": "rss-358427764e8c",
+          "category": "us",
+          "title": "UN approves conditions for drawdown of the nearly 50-year peacekeeping force in Lebanon",
+          "place": "Lebanon",
+          "lat": 33.85,
+          "lon": 35.86,
+          "published_at": "2026-12-18T19:51:09Z",
+          "url": "https://www.pbs.org/newshour/world/un-approves-conditions-for-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-6751a63dfcf2",
+          "category": "africa",
+          "title": "Fresh talks on future of Chagos Islands set for new year",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-18T19:50:41Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-c4f8afef6851",
+          "category": "us",
+          "title": "Ex-Philippine vice president accepts her removal from office, asks followers not to protest",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-18T19:35:37Z",
+          "url": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-17cdd019e530",
+          "category": "americas",
+          "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+          "place": "Peru",
+          "lat": -9.19,
+          "lon": -75.02,
+          "published_at": "2026-12-18T19:23:13Z",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-4c587e5f5bd6",
+          "category": "us",
+          "title": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-18T19:23:08Z",
+          "url": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-ef4817c1bbcd",
+          "category": "europe",
+          "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-18T19:16:22Z",
+          "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-156d7bca4ddf",
+          "category": "asia-pacific",
+          "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-18T19:13:43Z",
+          "url": "https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-af65a90fa401",
+          "category": "metro",
+          "title": "Denver’s bikeway program needs better direction, auditor says",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-18T19:00:29Z",
+          "url": "https://denverite.com/2026/12/18/denver-bikeways-audit/",
+          "source": "Denverite"
+        },
+        {
+          "id": "rss-bcc4bd64b0b0",
+          "category": "local",
+          "title": "Armed Robbery at Fort Collins Gas Station Prompts Search",
+          "place": "Fort Collins",
+          "lat": 40.5853,
+          "lon": -105.0844,
+          "published_at": "2026-12-18T18:46:38Z",
+          "url": "https://northfortynews.com/category/news/armed-robbery-at-fort-collins-gas-station-prompts-search/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-a23ede57b57a",
+          "category": "europe",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "place": "Ukraine",
+          "lat": 48.38,
+          "lon": 31.17,
+          "published_at": "2026-12-18T18:22:59Z",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-6f8d80744074",
+          "category": "metro",
+          "title": "Revenue from Colorado’s new graduated income tax system is highly unpredictable, state analysts warn",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-18T18:21:50Z",
+          "url": "https://coloradosun.com/2026/12/18/graduated-income-tax-revenue-warning/",
+          "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-aa2ff73205ec",
+          "category": "asia-pacific",
+          "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
+          "place": "Asia-Pacific",
+          "lat": 22.0,
+          "lon": 110.0,
+          "published_at": "2026-12-18T17:58:54Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
+          "source": "The Guardian"
         },
         {
           "id": "rss-c8d402093352",
@@ -26,28 +312,6 @@
           "published_at": "2026-12-18T17:37:18Z",
           "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
           "source": "CNBC"
-        },
-        {
-          "id": "rss-cb2791cca3e6",
-          "category": "us",
-          "title": "Trump's defeat over the Epstein files may signal a weakening grip on his own party",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T17:31:30Z",
-          "url": "https://www.pbs.org/newshour/politics/trumps-defeat-over-the-epstein-files-may-signal-a-weakening-grip-on-his-own-party",
-          "source": "PBS News"
-        },
-        {
-          "id": "rss-96e705459295",
-          "category": "sports",
-          "title": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
-          "place": "Miami",
-          "lat": 25.7617,
-          "lon": -80.1918,
-          "published_at": "2026-12-18T17:30:11Z",
-          "url": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-bb76c48a6797",
@@ -72,28 +336,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-c1a705845a1f",
-          "category": "sports",
-          "title": "USMNT to hire Roberto Martinez as head coach to replace Mauricio Pochettino, per reports",
-          "place": "Belgium",
-          "lat": 50.5,
-          "lon": 4.47,
-          "published_at": "2026-12-18T17:16:39Z",
-          "url": "https://www.cbssports.com/soccer/news/usmnt-roberto-martinez-head-coach-replace-mauricio-pochettino/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-a47355d9e62d",
-          "category": "us",
-          "title": "Luigi Mangione arrives for sentencing in the killing of UnitedHealthcare's CEO",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T17:14:34Z",
-          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-arrives-for-sentencing-in-the-killing-of-unitedhealthcares-ceo",
-          "source": "PBS News"
-        },
-        {
           "id": "rss-8da0d7688135",
           "category": "americas",
           "title": "At least 21 killed by mudslide in Peruvian Andes",
@@ -116,28 +358,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-84073c972bb0",
-          "category": "sports",
-          "title": "Vikings vs. Lions: How Jared Goff can overcome Brian Flores' blitz-heavy defense in pivotal NFC North clash",
-          "place": "Detroit",
-          "lat": 42.3314,
-          "lon": -83.0458,
-          "published_at": "2026-12-18T17:00:28Z",
-          "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-jared-goff-brian-flores-blitz-nfc-north/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-e10ad8a8735b",
-          "category": "sports",
-          "title": "Why Arsenal spent £850k to make Cushing head coach",
-          "place": "Denver",
-          "lat": 39.7392,
-          "lon": -104.9903,
-          "published_at": "2026-12-18T17:00:07Z",
-          "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
           "id": "rss-0dfbe0c24a06",
           "category": "local",
           "title": "North Forty Gardener: Creating Winter Beauty with Evergreens",
@@ -149,28 +369,6 @@
           "source": "North Forty News"
         },
         {
-          "id": "rss-db9cbb419d00",
-          "category": "sports",
-          "title": "Parlay special: Epic Saturday on Skydance networks includes UNC-Kentucky, Texas Tech-Miami and Bears-Bills",
-          "place": "Texas",
-          "lat": 31.0,
-          "lon": -99.0,
-          "published_at": "2026-12-18T16:37:42Z",
-          "url": "https://www.cbssports.com/betting/news/parlay-special-epic-saturday-on-skydance-networks-includes-unc-kentucky-texas-tech-miami-and-bears-bills/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-037f95836a37",
-          "category": "us",
-          "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T16:31:05Z",
-          "url": "https://www.pbs.org/newshour/nation/good-news-for-most-natural-gas-users-in-the-winter-fuels-outlook-less-so-for-oil-and-electricity",
-          "source": "PBS News"
-        },
-        {
           "id": "rss-54358e75fde0",
           "category": "europe",
           "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
@@ -180,39 +378,6 @@
           "published_at": "2026-12-18T16:24:32Z",
           "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
-        },
-        {
-          "id": "rss-5257c707c7bd",
-          "category": "us",
-          "title": "WATCH LIVE: Senate approves 5-year farm bill, sending to Trump to sign",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T16:09:26Z",
-          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
-          "source": "PBS News"
-        },
-        {
-          "id": "rss-8478c0e8ab4b",
-          "category": "us",
-          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T15:53:15Z",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
-          "source": "NPR"
-        },
-        {
-          "id": "rss-dee134d263c2",
-          "category": "us",
-          "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T15:52:14Z",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
-          "source": "NPR"
         },
         {
           "id": "rss-ed1af532a82c",
@@ -325,17 +490,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-6565ac6d0ee0",
-          "category": "europe",
-          "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
-          "place": "Spain",
-          "lat": 40.46,
-          "lon": -3.75,
-          "published_at": "2026-12-18T12:57:51Z",
-          "url": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
-          "source": "The Guardian"
-        },
-        {
           "id": "rss-6bc01660efa1",
           "category": "africa",
           "title": "Arrests after nearly six million Kenyan coins stolen in UK",
@@ -378,17 +532,6 @@
           "published_at": "2026-12-18T11:36:18Z",
           "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
           "source": "CNBC"
-        },
-        {
-          "id": "rss-d83eb5efb341",
-          "category": "europe",
-          "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
-          "place": "Ukraine",
-          "lat": 48.38,
-          "lon": 31.17,
-          "published_at": "2026-12-18T11:22:10Z",
-          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
-          "source": "The Guardian"
         },
         {
           "id": "rss-705e8d6ab60b",
@@ -435,28 +578,6 @@
           "source": "The Colorado Sun"
         },
         {
-          "id": "rss-0dfeb19fb597",
-          "category": "americas",
-          "title": "Arizona becomes fastest growing supplier of guns trafficked to Mexico",
-          "place": "Arizona",
-          "lat": 34.0489,
-          "lon": -111.0937,
-          "published_at": "2026-12-18T11:00:08Z",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/arizona-guns-trafficking-mexico",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-09c6176222c5",
-          "category": "americas",
-          "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
-          "place": "Honduras",
-          "lat": 15.2,
-          "lon": -86.24,
-          "published_at": "2026-12-18T11:00:08Z",
-          "url": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent",
-          "source": "The Guardian"
-        },
-        {
           "id": "rss-e6980b327cac",
           "category": "asia-pacific",
           "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
@@ -466,17 +587,6 @@
           "published_at": "2026-12-18T11:00:06Z",
           "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-03d01a8ff2ef",
-          "category": "metro",
-          "title": "Things to do in Denver this weekend, Dec. 18-20",
-          "place": "Denver",
-          "lat": 39.7392,
-          "lon": -104.9903,
-          "published_at": "2026-12-18T11:00:00Z",
-          "url": "https://denverite.com/2026/12/18/things-to-do-in-denver-this-weekend-dec-18-20-2026/",
-          "source": "Denverite"
         },
         {
           "id": "rss-da7edd1271b4",
@@ -501,28 +611,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-b9e206969f4f",
-          "category": "metro",
-          "title": "Colorado lawmakers want new rules for Waymo and other driverless cars",
-          "place": "Colorado",
-          "lat": 39.0,
-          "lon": -105.5,
-          "published_at": "2026-12-18T10:00:00Z",
-          "url": "https://coloradosun.com/2026/12/18/colorado-lawmakers-want-new-rules-for-waymo-and-other-driverless-cars/",
-          "source": "The Colorado Sun"
-        },
-        {
-          "id": "rss-52624930238c",
-          "category": "metro",
-          "title": "Drew Litton: A Nuggets deal even Santa can’t undo",
-          "place": "Denver",
-          "lat": 39.7392,
-          "lon": -104.9903,
-          "published_at": "2026-12-18T09:15:00Z",
-          "url": "https://coloradosun.com/2026/12/18/drew-litton-aaron-gordon-denver-nuggets-trade/",
-          "source": "The Colorado Sun"
-        },
-        {
           "id": "rss-01cd84fd7f07",
           "category": "asia-pacific",
           "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -531,17 +619,6 @@
           "lon": 138.25,
           "published_at": "2026-12-18T08:12:12Z",
           "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
-          "id": "rss-60f2044f7157",
-          "category": "asia-pacific",
-          "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
-          "place": "Asia-Pacific",
-          "lat": 22.0,
-          "lon": 110.0,
-          "published_at": "2026-12-18T07:05:36Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
         }
       ]
@@ -580,6 +657,17 @@
           "lon": 105.32,
           "published_at": "2026-12-18T06:00:02Z",
           "url": "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-lebedeva-russian-ukraine",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-9e98e21252de",
+          "category": "world-finance",
+          "title": "Revealed: UK workers in Chinese-owned warehouses deprived of pay and asked to work for free",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-18T06:00:02Z",
+          "url": "https://www.theguardian.com/business/2026/dec/18/uk-workers-chinese-owned-warehouses-deprived-pay-work",
           "source": "The Guardian"
         },
         {
@@ -899,17 +987,6 @@
           "lon": 174.89,
           "published_at": "2026-12-17T23:09:08Z",
           "url": "https://www.theguardian.com/world/2026/dec/18/black-market-illegal-peptides-retatrutide-health-nz-au",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-2330afbf26d6",
-          "category": "world-finance",
-          "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
-          "place": "New York",
-          "lat": 40.7128,
-          "lon": -74.006,
-          "published_at": "2026-12-17T23:08:01Z",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
           "source": "The Guardian"
         },
         {
