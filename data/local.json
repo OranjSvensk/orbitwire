@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:48:36Z",
+  "updated_at": "2026-12-18T12:20:39Z",
   "weather": [
     {
       "name": "Loveland",
@@ -7,16 +7,16 @@
       "lon": -105.075,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/62,92/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.3978&lon=-105.0750",
-      "forecast_updated_at": "2026-12-18T01:31:18+00:00",
+      "forecast_updated_at": "2026-12-18T12:20:40+00:00",
       "periods": [
         {
-          "name": "Tonight",
+          "name": "Overnight",
           "is_day": false,
-          "temp": 19,
+          "temp": 18,
           "unit": "F",
           "short": "Mostly Clear",
-          "wind": "5 to 13 mph WNW",
-          "rain_chance": 1
+          "wind": "5 mph SW",
+          "rain_chance": 0
         },
         {
           "name": "Friday",
@@ -24,16 +24,16 @@
           "temp": 45,
           "unit": "F",
           "short": "Sunny",
-          "wind": "5 mph S",
+          "wind": "6 mph S",
           "rain_chance": 0
         },
         {
           "name": "Friday Night",
           "is_day": false,
-          "temp": 31,
+          "temp": 32,
           "unit": "F",
           "short": "Partly Cloudy",
-          "wind": "3 mph W",
+          "wind": "5 mph W",
           "rain_chance": 0
         },
         {
@@ -41,8 +41,8 @@
           "is_day": true,
           "temp": 58,
           "unit": "F",
-          "short": "Mostly Sunny",
-          "wind": "5 mph WSW",
+          "short": "Partly Sunny",
+          "wind": "3 to 8 mph WSW",
           "rain_chance": 0
         }
       ],
@@ -54,16 +54,16 @@
       "lon": -105.0844,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,100/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.5853&lon=-105.0844",
-      "forecast_updated_at": "2026-12-18T01:40:03+00:00",
+      "forecast_updated_at": "2026-12-18T08:18:03+00:00",
       "periods": [
         {
-          "name": "Tonight",
+          "name": "Overnight",
           "is_day": false,
           "temp": 17,
           "unit": "F",
           "short": "Mostly Clear",
-          "wind": "3 to 17 mph W",
-          "rain_chance": 1
+          "wind": "5 mph WSW",
+          "rain_chance": 0
         },
         {
           "name": "Friday",
@@ -71,7 +71,7 @@
           "temp": 45,
           "unit": "F",
           "short": "Sunny",
-          "wind": "2 to 6 mph SSW",
+          "wind": "2 to 7 mph SSW",
           "rain_chance": 0
         },
         {
@@ -80,7 +80,7 @@
           "temp": 28,
           "unit": "F",
           "short": "Partly Cloudy",
-          "wind": "3 mph W",
+          "wind": "2 mph W",
           "rain_chance": 0
         },
         {
@@ -88,8 +88,8 @@
           "is_day": true,
           "temp": 57,
           "unit": "F",
-          "short": "Mostly Sunny",
-          "wind": "6 mph WSW",
+          "short": "Partly Sunny",
+          "wind": "3 to 8 mph WSW",
           "rain_chance": 0
         }
       ],
@@ -101,16 +101,16 @@
       "lon": -104.9903,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,62/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=39.7392&lon=-104.9903",
-      "forecast_updated_at": "2026-12-18T01:41:09+00:00",
+      "forecast_updated_at": "2026-12-18T07:41:54+00:00",
       "periods": [
         {
-          "name": "Tonight",
+          "name": "Overnight",
           "is_day": false,
           "temp": 23,
           "unit": "F",
-          "short": "Mostly Clear",
-          "wind": "3 to 15 mph W",
-          "rain_chance": 2
+          "short": "Clear",
+          "wind": "7 mph SW",
+          "rain_chance": 0
         },
         {
           "name": "Friday",
@@ -118,7 +118,7 @@
           "temp": 51,
           "unit": "F",
           "short": "Sunny",
-          "wind": "3 to 8 mph SSW",
+          "wind": "5 to 8 mph SSW",
           "rain_chance": 0
         },
         {
@@ -127,16 +127,16 @@
           "temp": 33,
           "unit": "F",
           "short": "Mostly Cloudy",
-          "wind": "3 to 9 mph SW",
+          "wind": "6 to 10 mph SW",
           "rain_chance": 0
         },
         {
           "name": "Saturday",
           "is_day": true,
-          "temp": 60,
+          "temp": 61,
           "unit": "F",
-          "short": "Mostly Sunny",
-          "wind": "6 to 10 mph SW",
+          "short": "Partly Sunny",
+          "wind": "6 to 12 mph SW",
           "rain_chance": 0
         }
       ],
@@ -150,5 +150,13 @@
       "url": "https://www.cotrip.org/"
     }
   ],
-  "events": []
+  "events": [
+    {
+      "title": "Things to do in Denver this weekend, Dec. 18-20",
+      "url": "https://denverite.com/2026/12/18/things-to-do-in-denver-this-weekend-dec-18-20-2026/",
+      "source": "Denverite",
+      "area": "Denver",
+      "published_at": "2026-12-18T11:00:00Z"
+    }
+  ]
 }

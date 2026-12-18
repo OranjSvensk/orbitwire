@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T05:48:36Z",
+  "updated_at": "2026-12-18T12:20:39Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -118,230 +118,325 @@
       ]
     },
     {
-      "id": "rss-81dd0a9fb9c4",
+      "id": "rss-84a93e2769bf",
       "category": "metro",
-      "title": "RTD goes internal with new CEO selection",
-      "summary": "Angel Peña, a Denver resident, is RTD’s current deputy CEO.",
-      "details": null,
-      "location": {
-        "name": "Denver",
-        "lat": 39.7392,
-        "lon": -104.9903
-      },
-      "published_at": "2026-12-17T23:52:41Z",
-      "sources": [
-        {
-          "name": "Denverite",
-          "url": "https://denverite.com/2026/12/17/rtd-new-ceo-angel-pena/"
-        }
-      ]
-    },
-    {
-      "id": "rss-2375fb857c6d",
-      "category": "metro",
-      "title": "Proposal for Broncos tax benefits moves forward",
-      "summary": "The (foot)ball will soon be in Denver City Council’s court.",
-      "details": null,
-      "location": {
-        "name": "Denver",
-        "lat": 39.7392,
-        "lon": -104.9903
-      },
-      "published_at": "2026-12-17T21:41:47Z",
-      "sources": [
-        {
-          "name": "Denverite",
-          "url": "https://denverite.com/2026/12/17/broncos-tax-funding-moves-forward/"
-        }
-      ]
-    },
-    {
-      "id": "rss-c049193f9f9f",
-      "category": "metro",
-      "title": "What to do in Colorado this week: RL Grime and Ullr Fest in Breckenridge",
-      "summary": "Plus: Holiday card printmaking in Fort Collins, cookies and crafts in Carbondale and a sensory-friendly “Nutcracker” performance in Denver",
+      "title": "Colorado’s largest reservoirs hit record lows heading into the new year",
+      "summary": "As a desperately dry 2026 comes to a close, the state’s Blue Mesa and Lake Granby are well below half full",
       "details": null,
       "location": {
         "name": "Colorado",
         "lat": 39.0,
         "lon": -105.5
       },
-      "published_at": "2026-12-17T15:00:00Z",
+      "published_at": "2026-12-18T11:16:00Z",
       "sources": [
         {
           "name": "The Colorado Sun",
-          "url": "https://coloradosun.com/2026/12/17/whats-happening-in-colorado-rockstar-energy-open-ullr-fest/"
+          "url": "https://coloradosun.com/2026/12/18/colorado-reservoir-water-levels-drought-blue-mesa-lake-granby-dillon/"
         }
       ]
     },
     {
-      "id": "rss-58e85d864b4a",
+      "id": "rss-ed48ef92e5a4",
       "category": "metro",
-      "title": "Colorado regulators reluctantly extend life of coal-fired power plant in Pueblo",
-      "summary": "Comanche 2 will keep burning coal to make electricity through 2027. Xcel Energy wanted another year to ensure generating capacity as demands rise.",
+      "title": "Colorado utility commission OKs tariff on data centers to prevent raising Xcel customers’ bills",
+      "summary": "The state Public Utilities Commission approved a set of rates and requirements to be paid by data centers and other new high-demand consumers.",
       "details": null,
       "location": {
         "name": "Colorado",
         "lat": 39.0,
         "lon": -105.5
       },
-      "published_at": "2026-12-17T11:19:00Z",
+      "published_at": "2026-12-18T11:10:00Z",
       "sources": [
         {
           "name": "The Colorado Sun",
-          "url": "https://coloradosun.com/2026/12/17/comanche-2-pueblo-data-center-demands-xcel-energy/"
+          "url": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-excel-energy-tariff-on-data-centers/"
         }
       ]
     },
     {
-      "id": "rss-f647106ed2d2",
+      "id": "rss-e44f3c8ede57",
       "category": "metro",
-      "title": "This Denver landlord is betting that dirt cheap rent is the answer to filling empty downtown office buildings",
-      "summary": "Real estate broker has closed on four Denver office building in past 60 days. Now he's looking for tenants.",
+      "title": "Vail Resorts faces setback amid key season for world’s largest resort operator, Colorado mountain towns",
+      "summary": "Declining pass sales, slow-to-snow December and fewer bookings have resort town economies on edge.",
+      "details": null,
+      "location": {
+        "name": "Vail",
+        "lat": 39.6403,
+        "lon": -106.3742
+      },
+      "published_at": "2026-12-18T11:05:00Z",
+      "sources": [
+        {
+          "name": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/18/vail-resorts-loses-proxy-battle-amid-key-season/"
+        }
+      ]
+    },
+    {
+      "id": "rss-03d01a8ff2ef",
+      "category": "metro",
+      "title": "Things to do in Denver this weekend, Dec. 18-20",
+      "summary": "Have you done all your present shopping?",
       "details": null,
       "location": {
         "name": "Denver",
         "lat": 39.7392,
         "lon": -104.9903
       },
-      "published_at": "2026-12-17T11:05:00Z",
+      "published_at": "2026-12-18T11:00:00Z",
       "sources": [
         {
           "name": "Denverite",
-          "url": "https://denverite.com/2026/12/17/downtown-office-buildings-malman-real-estate/"
+          "url": "https://denverite.com/2026/12/18/things-to-do-in-denver-this-weekend-dec-18-20-2026/"
         }
       ]
     },
     {
-      "id": "rss-fce12e846e6b",
+      "id": "rss-b9e206969f4f",
       "category": "metro",
-      "title": "Colorado’s water conservation efforts aren’t doing enough, report shows",
-      "summary": "The Romer Institute’s new report outlines small impacts of conservation programs and shares policy ideas and fixes",
+      "title": "Colorado lawmakers want new rules for Waymo and other driverless cars",
+      "summary": "Democratic legislators eye rules for ticketing, accessibility and safety as Waymo expands in Denver",
       "details": null,
       "location": {
         "name": "Colorado",
         "lat": 39.0,
         "lon": -105.5
       },
-      "published_at": "2026-12-17T11:00:00Z",
+      "published_at": "2026-12-18T10:00:00Z",
       "sources": [
         {
           "name": "The Colorado Sun",
-          "url": "https://coloradosun.com/2026/12/17/colorado-water-conservation-policy-romer-institute-report/"
+          "url": "https://coloradosun.com/2026/12/18/colorado-lawmakers-want-new-rules-for-waymo-and-other-driverless-cars/"
         }
       ]
     },
     {
-      "id": "rss-65c88cbf8559",
-      "category": "us",
-      "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi Beach shooting",
-      "summary": "A major independent inquiry into antisemitism in Australia has said in its final report that there was no intelligence failure among the country's security and law enforcement agencies that could have prevented the deadly 2025 shooting at a Hanukkah celebration at Sydney's Bondi…",
+      "id": "rss-52624930238c",
+      "category": "metro",
+      "title": "Drew Litton: A Nuggets deal even Santa can’t undo",
+      "summary": "Cartoonist Drew Litton observes that Aaron Gordon, one of the most beloved Denver Nuggets, has been traded away — and not even Santa can bring him back.",
       "details": null,
       "location": {
-        "name": "Australia",
-        "lat": -25.27,
-        "lon": 133.78
+        "name": "Denver",
+        "lat": 39.7392,
+        "lon": -104.9903
       },
-      "published_at": "2026-12-18T00:20:15Z",
+      "published_at": "2026-12-18T09:15:00Z",
       "sources": [
         {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting"
+          "name": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/18/drew-litton-aaron-gordon-denver-nuggets-trade/"
         }
       ]
     },
     {
-      "id": "rss-607f8781fb33",
+      "id": "rss-4b9655ce9ced",
       "category": "us",
-      "title": "Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party",
-      "summary": "A decade after Charlie Kirk cofounded Turning Point USA, the influential conservative group is at a potentially perilous crossroads, fighting to retain its sway within a demoralized Republican Party as it gingerly prepares for a future after President Donald Trump.",
-      "details": null,
-      "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
-      },
-      "published_at": "2026-12-18T00:10:34Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/politics/turning-point-usa-convenes-americafest-as-it-confronts-a-post-trump-republican-party"
-        }
-      ]
-    },
-    {
-      "id": "rss-78965637fa3b",
-      "category": "us",
-      "title": "Congress pushes back against Trump, overriding his Epstein files veto",
-      "summary": "A bill that aims to force the release of more Epstein files has now become law. In a rare act of defiance, Congress voted swiftly and overwhelmingly to override President Trump's veto for the first time since he returned to the White House. The Senate approved the override with…",
+      "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
+      "summary": "Plus: How well do you know the Ten Commandments?",
       "details": null,
       "location": {
         "name": "Washington, DC",
         "lat": 38.9072,
         "lon": -77.0369
       },
-      "published_at": "2026-12-17T23:55:41Z",
+      "published_at": "2026-12-18T10:00:00Z",
       "sources": [
         {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/show/congress-pushes-back-against-trump-overriding-his-epstein-files-veto"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket"
         }
       ]
     },
     {
-      "id": "rss-f840e858e3d4",
+      "id": "rss-ca11901fd2c7",
       "category": "us",
-      "title": "Epstein survivor on Trump's veto and the fight to make files public",
-      "summary": "Dani Bensky is an Epstein survivor who has testified before Congress about her abuse. Lauren Hersh is the CEO of World Without Exploitation, a national coalition of groups working to end human trafficking and exploitation. Liz Landers spoke with Bensky and Hersh about President…",
+      "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
+      "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
       "details": null,
       "location": {
         "name": "Washington, DC",
         "lat": 38.9072,
         "lon": -77.0369
       },
-      "published_at": "2026-12-17T23:50:38Z",
+      "published_at": "2026-12-18T10:00:00Z",
       "sources": [
         {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/show/epstein-survivor-on-trumps-veto-and-the-fight-to-make-files-public"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce"
         }
       ]
     },
     {
-      "id": "rss-b246db8911d2",
+      "id": "rss-e2b5cddc522d",
       "category": "us",
-      "title": "Lutnick defiant as bipartisan scrutiny grows over Nvidia chips reaching China",
-      "summary": "On Capitol Hill, Commerce Secretary Howard Lutnick sat before a Senate committee looking into how China obtained cutting-edge computer chips from Nvidia. That technology has massive military and economic potential. Lisa Desjardins reports.",
+      "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
+      "summary": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness.",
       "details": null,
       "location": {
-        "name": "China",
-        "lat": 35.86,
-        "lon": 104.2
+        "name": "New York",
+        "lat": 40.7128,
+        "lon": -74.006
       },
-      "published_at": "2026-12-17T23:45:39Z",
+      "published_at": "2026-12-18T10:00:00Z",
       "sources": [
         {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/show/lutnick-defiant-as-bipartisan-scrutiny-grows-over-nvidia-chips-reaching-china"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral"
         }
       ]
     },
     {
-      "id": "rss-7920faf93099",
+      "id": "rss-90210bc14e97",
       "category": "us",
-      "title": "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says",
-      "summary": "Republican Sen. Jim Banks has been a vocal critic of both Nvidia and the Trump administration over the flow of advanced American chips to China. Thursday, he pressed Commerce Secretary Lutnick on why the administration didn't act sooner to stop suspected chip smuggling and…",
+      "title": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines",
+      "summary": "A proposed merger of Union Pacific and Norfolk Southern rail lines could make shipping more efficient. However, a coalition of smaller railroads, farmers and others oppose the move.",
       "details": null,
       "location": {
-        "name": "China",
-        "lat": 35.86,
-        "lon": 104.2
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
       },
-      "published_at": "2026-12-17T23:40:52Z",
+      "published_at": "2026-12-18T09:16:40Z",
       "sources": [
         {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6075986/farmers-unions-oppose-merger-of-union-pacific-and-norfolk-southern-rail-lines"
+        }
+      ]
+    },
+    {
+      "id": "rss-7295a0320e8d",
+      "category": "us",
+      "title": "California state regulators vote to ban engineered stone",
+      "summary": "Over 700 California workers have been diagnosed with silicosis, a disease brought on by breathing the dust from cutting engineered stone. State regulators voted to ban the fabrication of the material.",
+      "details": null,
+      "location": {
+        "name": "California",
+        "lat": 36.7783,
+        "lon": -119.4179
+      },
+      "published_at": "2026-12-18T09:10:07Z",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6078493/california-state-regulators-vote-to-ban-engineered-stone"
+        }
+      ]
+    },
+    {
+      "id": "rss-b456e6233af4",
+      "category": "us",
+      "title": "High fuel costs are eating into city budgets, which has a domino effect",
+      "summary": "Diesel prices have skyrocketed during the Iran war. Cities are adjusting their budgets, delaying projects and looking to alternative fuel sources.",
+      "details": null,
+      "location": {
+        "name": "Iran",
+        "lat": 32.43,
+        "lon": 53.69
+      },
+      "published_at": "2026-12-18T09:07:30Z",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6047805/high-fuel-costs-are-eating-into-city-budgets-which-has-a-domino-effect"
+        }
+      ]
+    },
+    {
+      "id": "rss-d83eb5efb341",
+      "category": "europe",
+      "title": "Ukraine attacks Kerch rail bridge linking annexed Crimea to Russia",
+      "summary": "Train traffic temporarily halted on remaining span of bridge after parallel roadway was brought down last month Ukrainian drones have attacked the Kerch rail bridge linking the annexed Crimean peninsula to Russia, Moscow said, after similar strikes last month brought down the…",
+      "details": null,
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17
+      },
+      "published_at": "2026-12-18T11:22:10Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+        }
+      ]
+    },
+    {
+      "id": "rss-a23ede57b57a",
+      "category": "europe",
+      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
+      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "details": null,
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17
+      },
+      "published_at": "2026-12-18T10:55:10Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-d9158463aced",
+      "category": "europe",
+      "title": "Insults hurled by Boris Johnson at Andy Burham do nothing to help Ukraine. What might is a bit of realism | Simon Jenkins",
+      "summary": "The former prime minister has launched a broadside after Burnham’s G20 comments about Russia. But grandstanding gets us nowhere Back-seat driving is rarely a good idea, least of all when done by a former prime minister. It reminds us of their own crash. Boris Johnson is outraged…",
+      "details": null,
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17
+      },
+      "published_at": "2026-12-18T10:00:05Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/boris-johnson-andy-burnham-ukraine-g20-russia"
+        }
+      ]
+    },
+    {
+      "id": "rss-7e8ed7c98577",
+      "category": "europe",
+      "title": "How Russia is trying to destroy Ukraine from within – video",
+      "summary": "2026 is the year Russia got stuck. With its offensive stalled on the frontlines, Russia has instead escalated its bombing campaign across the whole of Ukraine. The Guardian’s senior international correspondent Luke Harding examines Putin’s brutal new strategy, with ever more…",
+      "details": null,
+      "location": {
+        "name": "Russia",
+        "lat": 61.52,
+        "lon": 105.32
+      },
+      "published_at": "2026-12-18T09:47:16Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/video/2026/dec/18/how-russia-is-trying-to-destroy-ukraine-from-within-video"
+        }
+      ]
+    },
+    {
+      "id": "rss-2ca492c9a513",
+      "category": "europe",
+      "title": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
+      "summary": "The Russian actor and breakout star of the Guardian’s No 1 film of 2026 on her role in Andrey Zvyagintsev’s remake of An Unfaithful Woman, moving to Dubai and the war in Ukraine The 50 best films of 2026 More on the best culture of 2026 Share your top five films of the year​ on…",
+      "details": null,
+      "location": {
+        "name": "Russia",
+        "lat": 61.52,
+        "lon": 105.32
+      },
+      "published_at": "2026-12-18T06:00:02Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-lebedeva-russian-ukraine"
         }
       ]
     },
@@ -365,97 +460,21 @@
       ]
     },
     {
-      "id": "rss-b05031dbfdf2",
-      "category": "europe",
-      "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
-      "summary": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and…",
+      "id": "rss-f860cf4db07c",
+      "category": "middle-east",
+      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
+      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
       "details": null,
       "location": {
-        "name": "Russia",
-        "lat": 61.52,
-        "lon": 105.32
+        "name": "Egypt",
+        "lat": 26.82,
+        "lon": 30.8
       },
-      "published_at": "2026-12-18T05:00:03Z",
+      "published_at": "2026-12-18T02:02:10Z",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine"
-        }
-      ]
-    },
-    {
-      "id": "rss-a7aa41582626",
-      "category": "europe",
-      "title": "De Gaulle gave French presidents godlike powers. They have never seemed more dangerous | Alexander Hurst",
-      "summary": "Emmanuel Macron cast himself as Jupiter, but fell to earth. France needs a more democratic system – starting with proportional representation When Emmanuel Macron characterised his then future presidency as “ Jupiterian ” in 2016, I imagine he thought it would lend him…",
-      "details": null,
-      "location": {
-        "name": "France",
-        "lat": 46.23,
-        "lon": 2.21
-      },
-      "published_at": "2026-12-18T05:00:00Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/charles-de-gaulle-french-presidents-emmanuel-macron-france-proportional-representation"
-        }
-      ]
-    },
-    {
-      "id": "rss-ff9b599f1e3a",
-      "category": "europe",
-      "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
-      "summary": "Buckingham Palace spokesperson issues statement after PM announces plan to replace upper chamber with indirectly elected senate Another care worker follows Sam. Gracie says she is from Angola and proud to be part of the “diverse social care workforce”. She has been a care worker…",
-      "details": null,
-      "location": {
-        "name": "Angola",
-        "lat": -11.2,
-        "lon": 17.87
-      },
-      "published_at": "2026-12-17T20:13:32Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/politics/live/2026/dec/17/andy-burnham-10-year-plan-for-britain-trains-bus-house-building-water-ownership-latest-news-updates"
-        }
-      ]
-    },
-    {
-      "id": "rss-9deaec77fb9a",
-      "category": "europe",
-      "title": "The Guardian view on the final demise of the Paris Métro ticket: a thin strip of slimline chic that will be missed | Editorial",
-      "summary": "The phasing out of a functional object that evoked a city is a melancholy moment. Paperless ticketing may be convenient, but it lacks romance “I’m the ticket-puncher at Lilas [station],” explains an imagined Paris Métro employee in a 1950s Serge Gainsbourg song . “I make holes…",
-      "details": null,
-      "location": {
-        "name": "France",
-        "lat": 46.23,
-        "lon": 2.21
-      },
-      "published_at": "2026-12-17T18:42:39Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/the-guardian-view-on-the-final-demise-of-the-paris-metro-ticket-a-thin-strip-of-slimline-chic-that-will-be-missed"
-        }
-      ]
-    },
-    {
-      "id": "rss-21bed021720d",
-      "category": "europe",
-      "title": "Macron condemns Le Pen’s father at ceremony for Holocaust survivor",
-      "summary": "President references Jean-Marie Le Pen’s remarks about gas chambers, as far-right politicians attend tribute to Ginette Kolinka against her family’s wishes Emmanuel Macron has condemned as “murderers of memory” those who seek to minimise the role of Nazi gas chambers, during a…",
-      "details": null,
-      "location": {
-        "name": "Europe",
-        "lat": 50.1,
-        "lon": 9.7
-      },
-      "published_at": "2026-12-17T16:09:50Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -555,21 +574,97 @@
       ]
     },
     {
-      "id": "rss-286bd3afa925",
-      "category": "middle-east",
-      "title": "Blair and Bush ‘caught short’ by their forces’ strikes on Iraq in 2001, files reveal",
-      "summary": "UK and US leaders learned of military action only after bombing began, newly declassified papers show The leaders of the UK and the US only learned their forces were involved in strikes against targets in Iraq in 2001 after the bombs had already begun to fall, it has emerged…",
+      "id": "rss-705e8d6ab60b",
+      "category": "asia-pacific",
+      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
+      "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The…",
       "details": null,
       "location": {
-        "name": "Iraq",
-        "lat": 33.22,
-        "lon": 43.68
+        "name": "Florida",
+        "lat": 27.6648,
+        "lon": -81.5158
       },
-      "published_at": "2026-12-17T10:00:10Z",
+      "published_at": "2026-12-18T11:17:06Z",
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives"
+          "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake"
+        }
+      ]
+    },
+    {
+      "id": "rss-e6980b327cac",
+      "category": "asia-pacific",
+      "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
+      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Robert F Kennedy Jr flew to Samoa in 2019 as part of an apparent effort to conduct questionable research…",
+      "details": null,
+      "location": {
+        "name": "Asia-Pacific",
+        "lat": 22.0,
+        "lon": 110.0
+      },
+      "published_at": "2026-12-18T11:00:06Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles"
+        }
+      ]
+    },
+    {
+      "id": "rss-50dc5e0fc38b",
+      "category": "asia-pacific",
+      "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
+      "summary": "New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan Strait Japan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and…",
+      "details": null,
+      "location": {
+        "name": "Japan",
+        "lat": 36.2,
+        "lon": 138.25
+      },
+      "published_at": "2026-12-18T10:14:12Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
+        }
+      ]
+    },
+    {
+      "id": "rss-01cd84fd7f07",
+      "category": "asia-pacific",
+      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
+      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "details": null,
+      "location": {
+        "name": "Japan",
+        "lat": 36.2,
+        "lon": 138.25
+      },
+      "published_at": "2026-12-18T08:12:12Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-60f2044f7157",
+      "category": "asia-pacific",
+      "title": "Sara Duterte: Ex-Philippines vice-president says she accepts impeachment conviction",
+      "summary": "Duterte's conviction also disqualifies her from running for president in 2028, where she is the frontrunner.",
+      "details": null,
+      "location": {
+        "name": "Asia-Pacific",
+        "lat": 22.0,
+        "lon": 110.0
+      },
+      "published_at": "2026-12-18T07:05:36Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -589,101 +684,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/news/audio/2026/dec/18/best-of-2026-the-devils-child-the-rise-and-fall-of-the-only-female-yakuza-podcast"
-        }
-      ]
-    },
-    {
-      "id": "rss-34c87f735f90",
-      "category": "asia-pacific",
-      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
-      "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After…",
-      "details": null,
-      "location": {
-        "name": "China",
-        "lat": 35.86,
-        "lon": 104.2
-      },
-      "published_at": "2026-12-18T03:33:59Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
-        }
-      ]
-    },
-    {
-      "id": "rss-45c3f8e79009",
-      "category": "asia-pacific",
-      "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips",
-      "summary": "Senators took commerce secretary to task over China’s access to Nvidia chips and Trump’s investment in company The US commerce secretary faced three hours of tense bipartisan Senate grilling on Thursday over how his department handled Nvidia ’s vaunted AI chips. Howard Lutnick…",
-      "details": null,
-      "location": {
-        "name": "China",
-        "lat": 35.86,
-        "lon": 104.2
-      },
-      "published_at": "2026-12-18T00:03:30Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia"
-        }
-      ]
-    },
-    {
-      "id": "rss-f91eb85b044b",
-      "category": "asia-pacific",
-      "title": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides",
-      "summary": "Body image issues and healthcare inequalities are driving a growing number of people towards ‘dangerous’, unregulated peptides Twenty-nine-year-old New Zealander Alex* describes herself as a “pin-cushion”. At one stage, she was injecting herself with illegal peptides five times…",
-      "details": null,
-      "location": {
-        "name": "New Zealand",
-        "lat": -40.9,
-        "lon": 174.89
-      },
-      "published_at": "2026-12-17T23:09:08Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/black-market-illegal-peptides-retatrutide-health-nz-au"
-        }
-      ]
-    },
-    {
-      "id": "rss-eabc1dcdc9c4",
-      "category": "asia-pacific",
-      "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
-      "summary": "Duggan, accused by the US of illegally training Chinese military pilots, faces up to 65 years in prison Get our breaking news email , free app or daily news podcast Daniel Duggan faces up to 65 years in prison and will appear before a US court as soon as Friday, the United…",
-      "details": null,
-      "location": {
-        "name": "Australia",
-        "lat": -25.27,
-        "lon": 133.78
-      },
-      "published_at": "2026-12-17T22:51:33Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/australia-news/2026/dec/17/daniel-duggan-extradited-australia-us-former-marines-pilot-ntwnfb"
-        }
-      ]
-    },
-    {
-      "id": "rss-16dc57122493",
-      "category": "asia-pacific",
-      "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-      "summary": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-      "details": null,
-      "location": {
-        "name": "China",
-        "lat": 35.86,
-        "lon": 104.2
-      },
-      "published_at": "2026-12-17T16:30:26Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -709,7 +709,7 @@
     {
       "id": "rss-520f6c06212c",
       "category": "africa",
-      "title": "Nigeria hit by nationwide blackouts after power grid collapse",
+      "title": "Nigeria hit by two nationwide blackouts in as many days after power grid collapses",
       "summary": "Two collapses in as many days expose long-standing challenges in the country's electricity sector.",
       "details": null,
       "location": {
@@ -741,25 +741,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-22640d9f4877",
-      "category": "africa",
-      "title": "South Africa's Nortje derails England's solid start",
-      "summary": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
-      "details": null,
-      "location": {
-        "name": "South Africa",
-        "lat": -30.56,
-        "lon": 22.94
-      },
-      "published_at": "2026-12-17T15:43:03Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -798,6 +779,63 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws"
+        }
+      ]
+    },
+    {
+      "id": "rss-830f88c8ad29",
+      "category": "africa",
+      "title": "Young Africans hired to play video games for Chinese players",
+      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "details": null,
+      "location": {
+        "name": "China",
+        "lat": 35.86,
+        "lon": 104.2
+      },
+      "published_at": "2026-12-17T01:28:36Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-0dfeb19fb597",
+      "category": "americas",
+      "title": "Arizona becomes fastest growing supplier of guns trafficked to Mexico",
+      "summary": "The annual number of crime guns recovered in Mexico and traced to Arizona dealers has more than tripled since 2021 as Trump backs away from anti-trafficking enforcement This story is published in partnership with the Trace , a non-profit newsroom covering gun violence in the US…",
+      "details": null,
+      "location": {
+        "name": "Arizona",
+        "lat": 34.0489,
+        "lon": -111.0937
+      },
+      "published_at": "2026-12-18T11:00:08Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/arizona-guns-trafficking-mexico"
+        }
+      ]
+    },
+    {
+      "id": "rss-09c6176222c5",
+      "category": "americas",
+      "title": "The lost children: how love, patience – and horses – are helping those excluded from education in Honduras",
+      "summary": "A project in a unique setting has helped hundreds of neurodivergent children prepare to make their way in the world at a pace that works for them Words and photographs by Ana María Arevalo Gosen At six in the morning, well before any child arrives, Esperanza gets out of bed…",
+      "details": null,
+      "location": {
+        "name": "Honduras",
+        "lat": 15.2,
+        "lon": -86.24
+      },
+      "published_at": "2026-12-18T11:00:08Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/global-development/2026/dec/18/honduras-education-children-learning-difficulties-neurodivergent"
         }
       ]
     },
@@ -878,236 +916,198 @@
       ]
     },
     {
-      "id": "rss-a1155fbb9fd5",
-      "category": "americas",
-      "title": "She had already decided to die. Then she fell in love",
-      "summary": "April Hubbard had been planning her assisted death for months when she met Jeff. They discussed their final moments together … but what would happen if she lived? Seven weeks before April Hubbard planned to die, she fell in love. She had already received permission from Canadian…",
-      "details": null,
-      "location": {
-        "name": "Canada",
-        "lat": 56.13,
-        "lon": -106.35
-      },
-      "published_at": "2026-12-17T11:00:40Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/society/2026/dec/17/medical-assistance-dying-love-story"
-        }
-      ]
-    },
-    {
-      "id": "rss-c7baabd21432",
-      "category": "americas",
-      "title": "‘Demonic activity is alive and well’: the exorcists of the Caribbean",
-      "summary": "Traditional beliefs sit alongside Christianity and other faiths, with widespread idea of deliverance from spiritual oppression and possession Perched above Castries, St Lucia’s capital, and wrapped in lush green foliage, Fr Lambert St Rose’s rectory could easily be mistaken for…",
-      "details": null,
-      "location": {
-        "name": "Latin America",
-        "lat": -8.0,
-        "lon": -60.0
-      },
-      "published_at": "2026-12-17T11:00:40Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/exorcists-caribbean-christianity-demonic-activity-possession"
-        }
-      ]
-    },
-    {
-      "id": "rss-e2c3250f5c9f",
+      "id": "rss-fb66bbcbf19c",
       "category": "sports",
-      "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
-      "summary": "Evans dealt with Achilles tendinitis in his other leg earlier in the season",
+      "title": "Dragons aim to end Cardiff's decade of dominance",
+      "summary": "The most one-sided rivalry currently in Welsh professional rugby continues this weekend when Cardiff host Dragons.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T04:53:33Z",
+      "published_at": "2026-12-18T12:02:25Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/"
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3n8n790o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "rss-266bf46eca59",
+      "id": "rss-051dd5328260",
       "category": "sports",
-      "title": "Texas Tech QB Thomas Castellanos cleared to play through College Football Playoff after judge grants TRO",
-      "summary": "After multiple court rulings and a potential CFP forfeiture looming, the Red Raiders' quarterback regained eligibility ahead of Saturday night's first-round game",
+      "title": "Pochettino happy with Rashford talks over nightclub appearance",
+      "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T11:52:33Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-6f6dc7984333",
+      "category": "sports",
+      "title": "Purdy powers 49ers past Chargers for seventh straight win",
+      "summary": "Brock Purdy threw three touchdowns to lead the San Francisco 49ers to a 31-21 victory over the Los Angeles Chargers, securing a seventh straight win for the Niners.",
       "details": null,
       "location": {
-        "name": "Texas",
-        "lat": 31.0,
-        "lon": -99.0
+        "name": "San Francisco",
+        "lat": 37.7749,
+        "lon": -122.4194
       },
-      "published_at": "2026-12-18T03:43:23Z",
+      "published_at": "2026-12-18T11:21:04Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/thomas-castellanos-eligible-cfp-texas-tech-miami-tro/"
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "rss-5832d206271c",
+      "id": "rss-5e466b892ca4",
       "category": "sports",
-      "title": "Motor Sports Betting Guide 2026: Best F1 Racing Sites & Apps",
-      "summary": "Your 2026 guide to motorsports betting, covering F1 and NASCAR, the best betting apps and expert tips on how to bet on every race.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T01:36:15Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/motor-sports/"
-        }
-      ]
-    },
-    {
-      "id": "rss-068dfb6c3299",
-      "category": "sports",
-      "title": "Best horse racing betting sites: Where to bet on horse racing",
-      "summary": "Discover the best horse racing betting sites, plus how to bet on horse racing online, bet types, and expert tips.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T01:31:56Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/horse-racing/"
-        }
-      ]
-    },
-    {
-      "id": "rss-f91a429c825a",
-      "category": "sports",
-      "title": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
-      "summary": "Viewers have a tremendous weekend of college football ahead of them",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T01:28:26Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-schedule-where-to-watch-live-tv-channels-first-round/"
-        }
-      ]
-    },
-    {
-      "id": "rss-5446bafdb7f9",
-      "category": "sports",
-      "title": "Fantasy football Week 15 PPR cheat sheet: Saquon Barkley faces a playoff reckoning against Seattle",
-      "summary": "Saquon Barkley and DeVonta Smith draw unfavorable matchups, while Anthony Richardson and Blake Corum earn higher confidence scores",
+      "title": "UConn vs. FAU odds, prediction, time: 2026 Boca Raton Bowl picks from proven model",
+      "summary": "SportsLine's model has locked in best bets for the CURE Auto Insurance Boca Raton Bowl 2026 on Friday between the Connecticut Huskies and Florida Atlantic Owls",
       "details": null,
       "location": {
-        "name": "Seattle",
-        "lat": 47.6062,
-        "lon": -122.3321
+        "name": "Florida",
+        "lat": 27.6648,
+        "lon": -81.5158
       },
-      "published_at": "2026-12-18T00:59:20Z",
+      "published_at": "2026-12-18T11:10:14Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-ppr-cheat-sheet/"
+          "url": "https://www.cbssports.com/betting/news/uconn-fau-odds-prediction-game-time-2026-boca-raton-bowl-picks/"
         }
       ]
     },
     {
-      "id": "rss-b5d4e5a140e0",
+      "id": "rss-179436c82056",
+      "category": "sports",
+      "title": "Rapper's locker room visit regrettable - Sharks",
+      "summary": "The San Jose Sharks say it is \"regrettable\" that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T10:53:31Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-7e712e25e2e8",
+      "category": "sports",
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "summary": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T10:23:24Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-6a3d77d44711",
       "category": "world-finance",
-      "title": "How managers can coach their teams as AI changes the job",
-      "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
+      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+      "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T05:01:01Z",
+      "published_at": "2026-12-18T12:00:01Z",
       "sources": [
         {
           "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html"
+          "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
         }
       ]
     },
     {
-      "id": "rss-d0b80d2dc06e",
+      "id": "rss-03c63dd3fbdc",
       "category": "world-finance",
-      "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T05:00:52Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-dcd6a6f306e6",
-      "category": "world-finance",
-      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-      "details": null,
-      "location": {
-        "name": "Japan",
-        "lat": 36.2,
-        "lon": 138.25
-      },
-      "published_at": "2026-12-18T03:58:03Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-28d937ba02b4",
-      "category": "world-finance",
-      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
-      "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
-      "details": null,
-      "location": {
-        "name": "Papua New Guinea",
-        "lat": -6.31,
-        "lon": 143.96
-      },
-      "published_at": "2026-12-18T02:24:58Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-da3da97c3605",
-      "category": "world-finance",
-      "title": "Crypto thefts soar past $9bn to new high, researchers say",
-      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T02:13:28Z",
+      "published_at": "2026-12-18T11:56:13Z",
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "rss-414fb1ab3e43",
+      "id": "rss-693105ae3154",
       "category": "world-finance",
-      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T01:48:52Z",
+      "published_at": "2026-12-18T11:51:24Z",
       "sources": [
         {
           "name": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
+          "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-8de84418be7a",
+      "category": "world-finance",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
+      "details": null,
+      "location": {
+        "name": "Iran",
+        "lat": 32.43,
+        "lon": 53.69
+      },
+      "published_at": "2026-12-18T11:36:18Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-82f06f55a743",
+      "category": "world-finance",
+      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+      "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T10:34:01Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-da7edd1271b4",
+      "category": "world-finance",
+      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
+      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-18T10:28:56Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
