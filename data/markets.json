@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-17T21:06:32Z",
+  "updated_at": "2026-12-18T00:26:05Z",
   "ai_updated_at": null,
   "summary": "",
   "stocks": [
     {
       "symbol": "SPY",
       "name": "SPDR S&P 500 ETF",
-      "price": 719.05,
-      "change": 22.9,
-      "change_pct": 3.29,
+      "price": 719.14,
+      "change": 22.99,
+      "change_pct": 3.3,
       "quote_at": "2026-12-17T21:00:00Z",
       "history": [
         696.15,
@@ -100,9 +100,9 @@
     {
       "symbol": "IWM",
       "name": "iShares Russell 2000 ETF",
-      "price": 264.86,
-      "change": 6.32,
-      "change_pct": 2.44,
+      "price": 264.92,
+      "change": 6.38,
+      "change_pct": 2.47,
       "quote_at": "2026-12-17T21:00:00Z",
       "history": [
         258.54,
@@ -198,9 +198,9 @@
     {
       "symbol": "NVDA",
       "name": "Nvidia",
-      "price": 137.94,
-      "change": 14.66,
-      "change_pct": 11.9,
+      "price": 137.77,
+      "change": 14.49,
+      "change_pct": 11.75,
       "quote_at": "2026-12-17T21:00:00Z",
       "history": [
         123.28,
