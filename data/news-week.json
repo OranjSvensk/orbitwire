@@ -1,10 +1,76 @@
 {
-  "updated_at": "2026-12-18T00:25:36Z",
+  "updated_at": "2026-12-18T03:26:14Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-17",
       "stories": [
+        {
+          "id": "rss-28d937ba02b4",
+          "category": "world-finance",
+          "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+          "place": "Papua New Guinea",
+          "lat": -6.31,
+          "lon": 143.96,
+          "published_at": "2026-12-18T02:24:58Z",
+          "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html",
+          "source": "CNBC"
+        },
+        {
+          "id": "rss-19e889c77454",
+          "category": "middle-east",
+          "title": "Two Iranian men jailed for spying on UK-based journalists",
+          "place": "Iran",
+          "lat": 32.43,
+          "lon": 53.69,
+          "published_at": "2026-12-18T01:34:24Z",
+          "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-5446bafdb7f9",
+          "category": "sports",
+          "title": "Fantasy football Week 15 PPR cheat sheet: Saquon Barkley faces a playoff reckoning against Seattle",
+          "place": "Seattle",
+          "lat": 47.6062,
+          "lon": -122.3321,
+          "published_at": "2026-12-18T00:59:20Z",
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-ppr-cheat-sheet/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-f4c09b1ffe23",
+          "category": "sports",
+          "title": "Endrick says he wants to leave Real Madrid, but will Jose Mourinho let him? What's next in the transfer saga",
+          "place": "Spain",
+          "lat": 40.46,
+          "lon": -3.75,
+          "published_at": "2026-12-18T00:56:22Z",
+          "url": "https://www.cbssports.com/soccer/news/endrick-says-he-wants-to-leave-real-madrid-but-will-jose-mourinho-let-him-whats-next-in-the-transfer-saga/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-65c88cbf8559",
+          "category": "us",
+          "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi Beach shooting",
+          "place": "Australia",
+          "lat": -25.27,
+          "lon": 133.78,
+          "published_at": "2026-12-18T00:20:15Z",
+          "url": "https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-96bff36a4352",
+          "category": "africa",
+          "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+          "place": "Nigeria",
+          "lat": 9.08,
+          "lon": 8.68,
+          "published_at": "2026-12-18T00:17:57Z",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
         {
           "id": "rss-607f8781fb33",
           "category": "us",
@@ -127,15 +193,15 @@
           "source": "PBS News"
         },
         {
-          "id": "rss-a2e15070815f",
-          "category": "us",
-          "title": "Richard Glossip sentenced in Oklahoma to time served and probation in 1997 motel killing",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-17T23:39:53Z",
-          "url": "https://www.pbs.org/newshour/nation/richard-glossip-sentenced-in-oklahoma-to-time-served-and-probation-in-1997-motel-killing",
-          "source": "PBS News"
+          "id": "rss-301b4683c1ac",
+          "category": "sports",
+          "title": "'Thursday Night Football' prediction, odds, time: 49ers vs. Chargers picks via expert who's on 23-7 run",
+          "place": "San Francisco",
+          "lat": 37.7749,
+          "lon": -122.4194,
+          "published_at": "2026-12-17T23:19:26Z",
+          "url": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-time-spread-49ers-chargers-expert-picks-best-bets/",
+          "source": "CBS Sports"
         },
         {
           "id": "rss-9a944d566349",
@@ -149,17 +215,6 @@
           "source": "CBS Sports"
         },
         {
-          "id": "rss-89a55a539205",
-          "category": "sports",
-          "title": "Third seed Price knocked out of World Championship",
-          "place": "Australia",
-          "lat": -25.27,
-          "lon": 133.78,
-          "published_at": "2026-12-17T23:16:12Z",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
           "id": "rss-f91eb85b044b",
           "category": "asia-pacific",
           "title": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides",
@@ -169,28 +224,6 @@
           "published_at": "2026-12-17T23:09:08Z",
           "url": "https://www.theguardian.com/world/2026/dec/18/black-market-illegal-peptides-retatrutide-health-nz-au",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-4547153a5364",
-          "category": "sports",
-          "title": "Chargers vs. 49ers odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
-          "place": "Los Angeles",
-          "lat": 34.0522,
-          "lon": -118.2437,
-          "published_at": "2026-12-17T23:08:58Z",
-          "url": "https://www.cbssports.com/betting/news/chargers-49ers-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-eaa6c867de0c",
-          "category": "sports",
-          "title": "NBA expansion: Explaining new draft, roster-building proposals as votes on Las Vegas, Seattle franchises near",
-          "place": "Las Vegas",
-          "lat": 36.1699,
-          "lon": -115.1398,
-          "published_at": "2026-12-17T23:04:27Z",
-          "url": "https://www.cbssports.com/nba/news/nba-expansion-draft-roster-building-proposals-las-vegas-seattle/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-eabc1dcdc9c4",
@@ -270,6 +303,17 @@
           "source": "CNBC"
         },
         {
+          "id": "rss-d98c24c54f1e",
+          "category": "world-finance",
+          "title": "NYC Council passes delivery bill that targets Amazon’s package network",
+          "place": "New York",
+          "lat": 40.7128,
+          "lon": -74.006,
+          "published_at": "2026-12-17T21:33:21Z",
+          "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+          "source": "CNBC"
+        },
+        {
           "id": "rss-8da0d7688135",
           "category": "americas",
           "title": "At least 13 killed by mudslide in Peruvian Andes",
@@ -279,6 +323,17 @@
           "published_at": "2026-12-17T20:51:07Z",
           "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
+        },
+        {
+          "id": "rss-fc4f47b112e1",
+          "category": "world-finance",
+          "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+          "place": "Iran",
+          "lat": 32.43,
+          "lon": 53.69,
+          "published_at": "2026-12-17T19:47:04Z",
+          "url": "https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html",
+          "source": "CNBC"
         },
         {
           "id": "rss-3c96f6176c6c",
@@ -336,17 +391,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-f21be80d1aeb",
-          "category": "world-finance",
-          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-          "place": "China",
-          "lat": 35.86,
-          "lon": 104.2,
-          "published_at": "2026-12-17T18:03:06Z",
-          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
-          "source": "CNBC"
-        },
-        {
           "id": "rss-c900f571d1f0",
           "category": "americas",
           "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
@@ -366,17 +410,6 @@
           "lon": 8.68,
           "published_at": "2026-12-17T17:46:04Z",
           "url": "https://www.bbc.co.uk/news/articles/cqx2eegnde7zo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
-          "id": "rss-9d506a4ef20f",
-          "category": "world-finance",
-          "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-          "place": "United Kingdom",
-          "lat": 54.0,
-          "lon": -2.0,
-          "published_at": "2026-12-17T17:26:57Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
         },
         {
@@ -410,17 +443,6 @@
           "lon": 45.04,
           "published_at": "2026-12-17T16:38:34Z",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
-          "id": "rss-16dc57122493",
-          "category": "world-finance",
-          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-          "place": "China",
-          "lat": 35.86,
-          "lon": 104.2,
-          "published_at": "2026-12-17T16:30:26Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
         },
         {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:25:36Z",
+  "updated_at": "2026-12-18T03:26:14Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -232,6 +232,25 @@
       ]
     },
     {
+      "id": "rss-65c88cbf8559",
+      "category": "us",
+      "title": "Australian antisemitism inquiry finds no intelligence failures before Bondi Beach shooting",
+      "summary": "A major independent inquiry into antisemitism in Australia has said in its final report that there was no intelligence failure among the country's security and law enforcement agencies that could have prevented the deadly 2025 shooting at a Hanukkah celebration at Sydney's Bondi…",
+      "details": null,
+      "location": {
+        "name": "Australia",
+        "lat": -25.27,
+        "lon": 133.78
+      },
+      "published_at": "2026-12-18T00:20:15Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/world/australian-antisemitism-inquiry-finds-no-intelligence-failures-before-bondi-beach-shooting"
+        }
+      ]
+    },
+    {
       "id": "rss-607f8781fb33",
       "category": "us",
       "title": "Turning Point USA convenes AmericaFest as it confronts a post-Trump Republican Party",
@@ -311,7 +330,7 @@
       "id": "rss-7920faf93099",
       "category": "us",
       "title": "U.S. can no longer trust corporations to keep AI chips out of China, GOP Sen. Banks says",
-      "summary": "Republican Sen. Jim Banks has been a vocal critic of both Nvidia and the Trump administration over the flow of advanced American chips to China. Thursday, he pressed Commerce Secretary Lutnick on why the administration didn't act sooner to stop suspected chip smuggling and about…",
+      "summary": "Republican Sen. Jim Banks has been a vocal critic of both Nvidia and the Trump administration over the flow of advanced American chips to China. Thursday, he pressed Commerce Secretary Lutnick on why the administration didn't act sooner to stop suspected chip smuggling and…",
       "details": null,
       "location": {
         "name": "China",
@@ -323,25 +342,6 @@
         {
           "name": "PBS News",
           "url": "https://www.pbs.org/newshour/show/u-s-can-no-longer-trust-corporations-to-keep-ai-chips-out-of-china-gop-sen-banks-says"
-        }
-      ]
-    },
-    {
-      "id": "rss-a2e15070815f",
-      "category": "us",
-      "title": "Richard Glossip sentenced in Oklahoma to time served and probation in 1997 motel killing",
-      "summary": "A judge on Thursday sentenced former Oklahoma death row prisoner Richard Glossip to time served and probation over a 1997 motel killing that put him on the brink of execution three times.",
-      "details": null,
-      "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
-      },
-      "published_at": "2026-12-17T23:39:53Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/nation/richard-glossip-sentenced-in-oklahoma-to-time-served-and-probation-in-1997-motel-killing"
         }
       ]
     },
@@ -460,6 +460,25 @@
       ]
     },
     {
+      "id": "rss-19e889c77454",
+      "category": "middle-east",
+      "title": "Two Iranian men jailed for spying on UK-based journalists",
+      "summary": "Mostafa Sepahvand and Farhad Javadi Manesh were sentenced to nine years and four years, respectively Two Iranian men were jailed on Thursday for spying on journalists in Britain on behalf of Iran’s ⁠Revolutionary Guards. Mostafa Sepahvand, 41, ⁠and Farhad Manesh, ​46, were…",
+      "details": null,
+      "location": {
+        "name": "Iran",
+        "lat": 32.43,
+        "lon": 53.69
+      },
+      "published_at": "2026-12-18T01:34:24Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
+        }
+      ]
+    },
+    {
       "id": "rss-d8dcf0a7e0e2",
       "category": "middle-east",
       "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
@@ -551,25 +570,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/politics/2026/dec/17/blair-bushstrikes-iraq-2001-national-archives"
-        }
-      ]
-    },
-    {
-      "id": "rss-85d62c0eb5e4",
-      "category": "middle-east",
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "details": null,
-      "location": {
-        "name": "Israel",
-        "lat": 31.05,
-        "lon": 34.85
-      },
-      "published_at": "2026-12-17T04:43:02Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -688,6 +688,25 @@
       ]
     },
     {
+      "id": "rss-96bff36a4352",
+      "category": "africa",
+      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+      "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "details": null,
+      "location": {
+        "name": "Nigeria",
+        "lat": 9.08,
+        "lon": 8.68
+      },
+      "published_at": "2026-12-18T00:17:57Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-520f6c06212c",
       "category": "africa",
       "title": "Nigeria hit by nationwide blackouts after power grid collapse",
@@ -779,25 +798,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws"
-        }
-      ]
-    },
-    {
-      "id": "rss-18e63cbe888c",
-      "category": "africa",
-      "title": "US plans to end deportation protections for Sudanese nationals",
-      "summary": "The decision, which takes effect in February, comes despite an ongoing civil war and humanitarian crisis in Sudan.",
-      "details": null,
-      "location": {
-        "name": "Sudan",
-        "lat": 12.86,
-        "lon": 30.22
-      },
-      "published_at": "2026-12-17T02:00:21Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cwe899ypnm4qo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -916,112 +916,168 @@
       ]
     },
     {
-      "id": "rss-4d2b2eecf5a9",
+      "id": "rss-5832d206271c",
       "category": "sports",
-      "title": "Chargers vs. 49ers prediction, odds, time: NFL 'Thursday Night Football' picks from advanced model",
-      "summary": "SportsLine's model reveals its San Francisco 49ers vs. Los Angeles Chargers picks for 'Thursday Night Football'",
-      "details": null,
-      "location": {
-        "name": "San Francisco",
-        "lat": 37.7749,
-        "lon": -122.4194
-      },
-      "published_at": "2026-12-18T00:05:24Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/chargers-49ers-prediction-odds-time-spread-week-15-nfl-thursday-night-football-picks-tnf-best-bets/"
-        }
-      ]
-    },
-    {
-      "id": "rss-5ba152121bc9",
-      "category": "sports",
-      "title": "NFL DFS, 49ers vs. Chargers: Top daily Fantasy picks, lineups, advice for 'Thursday Night Football'",
-      "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for San Francisco vs. Los Angeles on 'Thursday Night Football'",
-      "details": null,
-      "location": {
-        "name": "San Francisco",
-        "lat": 37.7749,
-        "lon": -122.4194
-      },
-      "published_at": "2026-12-17T23:57:31Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/nfl-dfs-49ers-chargers-daily-fantasy-picks-fanduel-draftkings-tnf-lineup-advice-thursday-night-football-contests/"
-        }
-      ]
-    },
-    {
-      "id": "rss-fb2addb545de",
-      "category": "sports",
-      "title": "Week 15 Fantasy Football Injury Update: Trevor Lawrence in concussion protocol while Jahmyr Gibbs eyes return",
-      "summary": "Jahmyr Gibbs is on track to return for the fantasy playoffs, while Trevor Lawrence, Quinshon Judkins and Bucky Irving remain in jeopardy for crucial Week 15 matchups",
+      "title": "Motor Sports Betting Guide 2026: Best F1 Racing Sites & Apps",
+      "summary": "Your 2026 guide to motorsports betting, covering F1 and NASCAR, the best betting apps and expert tips on how to bet on every race.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-17T23:23:13Z",
+      "published_at": "2026-12-18T01:36:15Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/week-15-fantasy-football-injury-update-trevor-lawrence-in-concussion-protocol-while-jahmyr-gibbs-eyes-return/"
+          "url": "https://www.cbssports.com/betting/news/motor-sports/"
         }
       ]
     },
     {
-      "id": "rss-301b4683c1ac",
+      "id": "rss-068dfb6c3299",
       "category": "sports",
-      "title": "'Thursday Night Football' prediction, odds, time: 49ers vs. Chargers picks via expert who's on 23-7 run",
-      "summary": "Micah Roberts reveals his picks for San Francisco 49ers vs. Los Angeles Chargers in the 2026 Week 15 'Thursday Night Football' matchup",
+      "title": "Best horse racing betting sites: Where to bet on horse racing",
+      "summary": "Discover the best horse racing betting sites, plus how to bet on horse racing online, bet types, and expert tips.",
       "details": null,
-      "location": {
-        "name": "San Francisco",
-        "lat": 37.7749,
-        "lon": -122.4194
-      },
-      "published_at": "2026-12-17T23:19:26Z",
+      "location": null,
+      "published_at": "2026-12-18T01:31:56Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-time-spread-49ers-chargers-expert-picks-best-bets/"
+          "url": "https://www.cbssports.com/betting/news/horse-racing/"
         }
       ]
     },
     {
-      "id": "rss-9a944d566349",
+      "id": "rss-f91a429c825a",
       "category": "sports",
-      "title": "Mavericks vs. 76ers prediction, odds, time: 2026 NBA picks for Thursday, Dec. 17 from proven model",
-      "summary": "SportsLine's model reveals its Dallas Mavericks vs. Philadelphia 76ers NBA best bets on Thursday",
+      "title": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
+      "summary": "Viewers have a tremendous weekend of college football ahead of them",
       "details": null,
-      "location": {
-        "name": "Dallas",
-        "lat": 32.7767,
-        "lon": -96.797
-      },
-      "published_at": "2026-12-17T23:16:57Z",
+      "location": null,
+      "published_at": "2026-12-18T01:28:26Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/mavericks-76ers-prediction-odds-time-2026-nba-picks-thursday-december-17-2026/"
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-schedule-where-to-watch-live-tv-channels-first-round/"
         }
       ]
     },
     {
-      "id": "rss-89a55a539205",
+      "id": "rss-5446bafdb7f9",
       "category": "sports",
-      "title": "Third seed Price knocked out of World Championship",
-      "summary": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+      "title": "Fantasy football Week 15 PPR cheat sheet: Saquon Barkley faces a playoff reckoning against Seattle",
+      "summary": "Saquon Barkley and DeVonta Smith draw unfavorable matchups, while Anthony Richardson and Blake Corum earn higher confidence scores",
       "details": null,
       "location": {
-        "name": "Australia",
-        "lat": -25.27,
-        "lon": 133.78
+        "name": "Seattle",
+        "lat": 47.6062,
+        "lon": -122.3321
       },
-      "published_at": "2026-12-17T23:16:12Z",
+      "published_at": "2026-12-18T00:59:20Z",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss"
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-ppr-cheat-sheet/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a6d080ffac44",
+      "category": "sports",
+      "title": "Fantasy football rankings Week 15: Dave Richard's tough start/sit calls for the first round of the playoffs",
+      "summary": "Every NFL team is playing as the postseason draws near, making key backfield splits, target distributions, and matchup trends essential for setting lineups",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T00:57:42Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-15-dave-richards-tough-startsit-calls-for-the-first-round-of-the-playoffs/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f4c09b1ffe23",
+      "category": "sports",
+      "title": "Endrick says he wants to leave Real Madrid, but will Jose Mourinho let him? What's next in the transfer saga",
+      "summary": "After struggling for playing time, the Brazilian striker has made his desire for a January move public as AC Milan could emerge as a potential destination",
+      "details": null,
+      "location": {
+        "name": "Spain",
+        "lat": 40.46,
+        "lon": -3.75
+      },
+      "published_at": "2026-12-18T00:56:22Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/soccer/news/endrick-says-he-wants-to-leave-real-madrid-but-will-jose-mourinho-let-him-whats-next-in-the-transfer-saga/"
+        }
+      ]
+    },
+    {
+      "id": "rss-dcd6a6f306e6",
+      "category": "world-finance",
+      "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
+      "details": null,
+      "location": {
+        "name": "Japan",
+        "lat": 36.2,
+        "lon": 138.25
+      },
+      "published_at": "2026-12-18T03:10:30Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-28d937ba02b4",
+      "category": "world-finance",
+      "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+      "summary": "Papua New Guinea aims to nearly double LNG output as ExxonMobil and its partners move ahead with a project geared toward Asian markets.",
+      "details": null,
+      "location": {
+        "name": "Papua New Guinea",
+        "lat": -6.31,
+        "lon": 143.96
+      },
+      "published_at": "2026-12-18T02:24:58Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/exxonmobil-papua-new-guinea-lng-asia.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-da3da97c3605",
+      "category": "world-finance",
+      "title": "Crypto thefts soar past $9bn to new high, researchers say",
+      "summary": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T02:13:28Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-414fb1ab3e43",
+      "category": "world-finance",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T01:48:52Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
         }
       ]
     },
@@ -1052,70 +1108,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-dcd6a6f306e6",
-      "category": "world-finance",
-      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-      "summary": "Headline inflation climbed to 2.5% from 2.3%, while the so called \"core-core\" inflation metric — which excludes fresh food and energy — held steady at 2.2%.",
-      "details": null,
-      "location": {
-        "name": "Japan",
-        "lat": 36.2,
-        "lon": 138.25
-      },
-      "published_at": "2026-12-18T00:00:10Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-0aba58991658",
-      "category": "world-finance",
-      "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
-      "summary": "Elon Musk and xAI co-founder Jimmy Ba are each named as parties in the lawsuit along with SpaceX.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T23:33:36Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-40c3cf6b0ec3",
-      "category": "world-finance",
-      "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T23:22:33Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-3060722bed56",
-      "category": "world-finance",
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-17T23:21:06Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html"
         }
       ]
     }

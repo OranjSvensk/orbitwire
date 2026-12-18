@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T00:25:36Z",
+  "updated_at": "2026-12-18T03:26:14Z",
   "weather": [
     {
       "name": "Loveland",
@@ -7,24 +7,15 @@
       "lon": -105.075,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/62,92/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.3978&lon=-105.0750",
-      "forecast_updated_at": "2026-12-17T19:31:41+00:00",
+      "forecast_updated_at": "2026-12-18T03:26:15+00:00",
       "periods": [
-        {
-          "name": "This Afternoon",
-          "is_day": true,
-          "temp": 49,
-          "unit": "F",
-          "short": "Mostly Sunny",
-          "wind": "3 to 13 mph N",
-          "rain_chance": 1
-        },
         {
           "name": "Tonight",
           "is_day": false,
           "temp": 19,
           "unit": "F",
           "short": "Mostly Clear",
-          "wind": "5 to 13 mph WNW",
+          "wind": "5 to 10 mph W",
           "rain_chance": 1
         },
         {
@@ -44,6 +35,15 @@
           "short": "Partly Cloudy",
           "wind": "3 mph W",
           "rain_chance": 0
+        },
+        {
+          "name": "Saturday",
+          "is_day": true,
+          "temp": 58,
+          "unit": "F",
+          "short": "Mostly Sunny",
+          "wind": "5 mph WSW",
+          "rain_chance": 0
         }
       ],
       "alerts": []
@@ -54,17 +54,8 @@
       "lon": -105.0844,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,100/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.5853&lon=-105.0844",
-      "forecast_updated_at": "2026-12-17T19:00:05+00:00",
+      "forecast_updated_at": "2026-12-18T02:46:11+00:00",
       "periods": [
-        {
-          "name": "This Afternoon",
-          "is_day": true,
-          "temp": 50,
-          "unit": "F",
-          "short": "Mostly Sunny",
-          "wind": "6 to 17 mph NW",
-          "rain_chance": 1
-        },
         {
           "name": "Tonight",
           "is_day": false,
@@ -91,6 +82,15 @@
           "short": "Partly Cloudy",
           "wind": "3 mph W",
           "rain_chance": 0
+        },
+        {
+          "name": "Saturday",
+          "is_day": true,
+          "temp": 57,
+          "unit": "F",
+          "short": "Mostly Sunny",
+          "wind": "6 mph WSW",
+          "rain_chance": 0
         }
       ],
       "alerts": []
@@ -101,24 +101,15 @@
       "lon": -104.9903,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,62/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=39.7392&lon=-104.9903",
-      "forecast_updated_at": "2026-12-17T19:19:16+00:00",
+      "forecast_updated_at": "2026-12-18T02:49:05+00:00",
       "periods": [
-        {
-          "name": "This Afternoon",
-          "is_day": true,
-          "temp": 53,
-          "unit": "F",
-          "short": "Mostly Sunny",
-          "wind": "7 to 15 mph NNW",
-          "rain_chance": 2
-        },
         {
           "name": "Tonight",
           "is_day": false,
           "temp": 23,
           "unit": "F",
           "short": "Mostly Clear",
-          "wind": "3 to 15 mph W",
+          "wind": "3 to 14 mph WSW",
           "rain_chance": 2
         },
         {
@@ -137,6 +128,15 @@
           "unit": "F",
           "short": "Mostly Cloudy",
           "wind": "3 to 9 mph SW",
+          "rain_chance": 0
+        },
+        {
+          "name": "Saturday",
+          "is_day": true,
+          "temp": 60,
+          "unit": "F",
+          "short": "Mostly Sunny",
+          "wind": "6 to 10 mph SW",
           "rain_chance": 0
         }
       ],
