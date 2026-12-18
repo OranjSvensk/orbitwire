@@ -1,8 +1,103 @@
 {
-  "updated_at": "2026-12-18T12:20:39Z",
+  "updated_at": "2026-12-18T17:50:22Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
+    {
+      "id": "rss-0dfbe0c24a06",
+      "category": "local",
+      "title": "North Forty Gardener: Creating Winter Beauty with Evergreens",
+      "summary": "Empty summer flowerpots can find new purpose this winter. Learn how to use evergreen branches, colorful twigs and dried garden plants to create outdoor arrangements that last beyond the holidays, even in Northern Colorado's dry and windy climate. → Read the full story: North…",
+      "details": null,
+      "location": {
+        "name": "Colorado",
+        "lat": 39.0,
+        "lon": -105.5
+      },
+      "published_at": "2026-12-18T17:00:00Z",
+      "sources": [
+        {
+          "name": "North Forty News",
+          "url": "https://northfortynews.com/category/gardens-landscapes/north-forty-gardener-creating-winter-beauty-with-evergreens/"
+        }
+      ]
+    },
+    {
+      "id": "rss-4e406532f089",
+      "category": "local",
+      "title": "EDC’s new CHIPS Zone in Weld to aid BAE, future firms",
+      "summary": "A CHIPS Zone including several noncontiguous parcels in Weld County was approved Thursday by the...",
+      "details": null,
+      "location": {
+        "name": "Loveland",
+        "lat": 40.3978,
+        "lon": -105.075
+      },
+      "published_at": "2026-12-18T15:25:29Z",
+      "sources": [
+        {
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/18/edcs-new-chips-zone-in-weld-county-to-aid-bae-future-firms/"
+        }
+      ]
+    },
+    {
+      "id": "rss-75b66e636992",
+      "category": "local",
+      "title": "Dumler named Berthoud’s water utilities director",
+      "summary": "Savana Dumler has been named director of water utilities for the Town of...",
+      "details": null,
+      "location": {
+        "name": "Berthoud",
+        "lat": 40.3083,
+        "lon": -105.0811
+      },
+      "published_at": "2026-12-18T15:18:25Z",
+      "sources": [
+        {
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/18/dumler-named-berthouds-water-utilities-director/"
+        }
+      ]
+    },
+    {
+      "id": "rss-04d5ae902e90",
+      "category": "local",
+      "title": "Smucker’s to increase production of Uncrustables",
+      "summary": "Despite efforts to increase production at plants including a seven-year-old facility in Longmont,...",
+      "details": null,
+      "location": {
+        "name": "Longmont",
+        "lat": 40.1672,
+        "lon": -105.1019
+      },
+      "published_at": "2026-12-18T14:54:16Z",
+      "sources": [
+        {
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/18/smuckers-to-increase-production-of-uncrustables/"
+        }
+      ]
+    },
+    {
+      "id": "rss-7e0bfdc0a5eb",
+      "category": "local",
+      "title": "What’s Wrong With Our Value System (Chapter 6)",
+      "summary": "In his sixth annual examination of college football’s costly coaching decisions, Timnath columnist Phil Goldstein questions what hundreds of millions of dollars in contract buyouts reveal about our society’s values—and what that money could accomplish elsewhere. → Read the full…",
+      "details": null,
+      "location": {
+        "name": "Timnath",
+        "lat": 40.5294,
+        "lon": -104.9858
+      },
+      "published_at": "2026-12-18T14:00:00Z",
+      "sources": [
+        {
+          "name": "North Forty News",
+          "url": "https://northfortynews.com/category/columns/whats-wrong-with-our-value-system-chapter-6/"
+        }
+      ]
+    },
     {
       "id": "rss-fc3e655cbea5",
       "category": "local",
@@ -19,101 +114,6 @@
         {
           "name": "North Forty News",
           "url": "https://northfortynews.com/category/columns/the-road-ahead/"
-        }
-      ]
-    },
-    {
-      "id": "rss-495b527c5ee6",
-      "category": "local",
-      "title": "Powering Tomorrow: Could Northern Colorado Lead the World in Fusion?",
-      "summary": "Colorado State University’s advanced laser research and a new partnership exploring commercial fusion at Rawhide Energy Station could position Northern Colorado at the center of an emerging global energy industry. → Read the full story: Powering Tomorrow: Could Northern Colorado…",
-      "details": null,
-      "location": {
-        "name": "Colorado",
-        "lat": 39.0,
-        "lon": -105.5
-      },
-      "published_at": "2026-12-18T00:00:00Z",
-      "sources": [
-        {
-          "name": "North Forty News",
-          "url": "https://northfortynews.com/category/news/powering-tomorrow-northern-colorados-fusion-future/"
-        }
-      ]
-    },
-    {
-      "id": "rss-c05771125311",
-      "category": "local",
-      "title": "State OKs incentives for company eyeing expansion in Larimer",
-      "summary": "The Colorado Economic Development Commission unanimously approved millions in tax incentives...",
-      "details": null,
-      "location": {
-        "name": "Colorado",
-        "lat": 39.0,
-        "lon": -105.5
-      },
-      "published_at": "2026-12-17T22:00:40Z",
-      "sources": [
-        {
-          "name": "BizWest",
-          "url": "https://bizwest.com/2026/12/17/state-oks-incentives-for-company-eyeing-expansion-in-larimer/"
-        }
-      ]
-    },
-    {
-      "id": "rss-96ae80bf395a",
-      "category": "local",
-      "title": "Young Entrepreneurs Take Center Stage at Greeley Holiday Market",
-      "summary": "Discover young entrepreneurs and support emerging local businesses Saturday at Greeley's YouthBiz Northern Holiday Marketplace. → Read the full story: Young Entrepreneurs Take Center Stage at Greeley Holiday Market",
-      "details": null,
-      "location": {
-        "name": "Greeley",
-        "lat": 40.4233,
-        "lon": -104.7091
-      },
-      "published_at": "2026-12-17T21:59:46Z",
-      "sources": [
-        {
-          "name": "North Forty News",
-          "url": "https://northfortynews.com/category/art-lifestyle/young-entrepreneurs-take-center-stage-at-greeley-holiday-market/"
-        }
-      ]
-    },
-    {
-      "id": "rss-bbc079727b84",
-      "category": "local",
-      "title": "EDC grants $1.8 million to boost state’s quantum industry",
-      "summary": "A total of $1.8 million was approved Thursday by the Colorado Economic Development Commission to...",
-      "details": null,
-      "location": {
-        "name": "Colorado",
-        "lat": 39.0,
-        "lon": -105.5
-      },
-      "published_at": "2026-12-17T21:52:56Z",
-      "sources": [
-        {
-          "name": "BizWest",
-          "url": "https://bizwest.com/2026/12/17/edc-grants-1-8-million-to-boost-states-quantum-industry/"
-        }
-      ]
-    },
-    {
-      "id": "rss-63a82dd23ab7",
-      "category": "local",
-      "title": "T-Mobile Donates $5,000 to Fort Collins Youth",
-      "summary": "T-Mobile delivered $5,000 in furniture, arcade games and supplies to Boys & Girls Clubs of Larimer County during a Fort Collins holiday donation event. → Read the full story: T-Mobile Donates $5,000 to Fort Collins Youth",
-      "details": null,
-      "location": {
-        "name": "Fort Collins",
-        "lat": 40.5853,
-        "lon": -105.0844
-      },
-      "published_at": "2026-12-17T19:00:00Z",
-      "sources": [
-        {
-          "name": "North Forty News",
-          "url": "https://northfortynews.com/category/life-in-noco/t-mobile-donates-5000-to-fort-collins-youth/"
         }
       ]
     },
@@ -232,116 +232,211 @@
       ]
     },
     {
-      "id": "rss-4b9655ce9ced",
+      "id": "rss-cb2791cca3e6",
       "category": "us",
-      "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
-      "summary": "Plus: How well do you know the Ten Commandments?",
+      "title": "Trump's defeat over the Epstein files may signal a weakening grip on his own party",
+      "summary": "The overwhelming congressional override of President Donald Trump's attempt to block the release of additional Jeffrey Epstein files offered him an early taste of the unpleasantness likely to come more frequently in his term's final two years.",
       "details": null,
       "location": {
         "name": "Washington, DC",
         "lat": 38.9072,
         "lon": -77.0369
       },
-      "published_at": "2026-12-18T10:00:00Z",
+      "published_at": "2026-12-18T17:31:30Z",
       "sources": [
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket"
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/trumps-defeat-over-the-epstein-files-may-signal-a-weakening-grip-on-his-own-party"
         }
       ]
     },
     {
-      "id": "rss-ca11901fd2c7",
+      "id": "rss-a47355d9e62d",
       "category": "us",
-      "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
-      "summary": "The states' actions clear the way for businesses to produce and sell products containing more than 0.4 milligrams of THC, the psychoactive chemical in cannabis. But interstate commerce is a no-no.",
+      "title": "Luigi Mangione arrives for sentencing in the killing of UnitedHealthcare's CEO",
+      "summary": "Luigi Mangione arrived in court for his sentencing Friday on federal stalking charges in the killing of UnitedHealthcare CEO Brian Thompson, a point-blank attack that rattled corporate America while galvanizing anger at the insurance industry.",
       "details": null,
       "location": {
         "name": "Washington, DC",
         "lat": 38.9072,
         "lon": -77.0369
       },
-      "published_at": "2026-12-18T10:00:00Z",
+      "published_at": "2026-12-18T17:14:34Z",
       "sources": [
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce"
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-arrives-for-sentencing-in-the-killing-of-unitedhealthcares-ceo"
         }
       ]
     },
     {
-      "id": "rss-e2b5cddc522d",
+      "id": "rss-037f95836a37",
       "category": "us",
-      "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
-      "summary": "Chinese immigrant Liang Jie Cai, known as Jacky, is remembered as being polite and hardworking. His death, after a brutal beating on a New York subway platform, has sparked outrage and sadness.",
-      "details": null,
-      "location": {
-        "name": "New York",
-        "lat": 40.7128,
-        "lon": -74.006
-      },
-      "published_at": "2026-12-18T10:00:00Z",
-      "sources": [
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral"
-        }
-      ]
-    },
-    {
-      "id": "rss-90210bc14e97",
-      "category": "us",
-      "title": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines",
-      "summary": "A proposed merger of Union Pacific and Norfolk Southern rail lines could make shipping more efficient. However, a coalition of smaller railroads, farmers and others oppose the move.",
+      "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
+      "summary": "Nate Thames knows a lot about fluctuating heating oil prices, and he has the spreadsheets to prove it. Yet even he was shocked this fall after the oil truck rumbled down his long, steep driveway in rural Vermont.",
       "details": null,
       "location": {
         "name": "Washington, DC",
         "lat": 38.9072,
         "lon": -77.0369
       },
-      "published_at": "2026-12-18T09:16:40Z",
+      "published_at": "2026-12-18T16:31:05Z",
       "sources": [
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6075986/farmers-unions-oppose-merger-of-union-pacific-and-norfolk-southern-rail-lines"
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/nation/good-news-for-most-natural-gas-users-in-the-winter-fuels-outlook-less-so-for-oil-and-electricity"
         }
       ]
     },
     {
-      "id": "rss-7295a0320e8d",
+      "id": "rss-5257c707c7bd",
       "category": "us",
-      "title": "California state regulators vote to ban engineered stone",
-      "summary": "Over 700 California workers have been diagnosed with silicosis, a disease brought on by breathing the dust from cutting engineered stone. State regulators voted to ban the fabrication of the material.",
+      "title": "WATCH LIVE: Senate approves 5-year farm bill, sending to Trump to sign",
+      "summary": "The Senate on Friday overwhelmingly passed a five-year farm bill that aims to shore up the federal safety net for farmers while delaying for two years looming changes to the nation's nutrition assistance program that were part of the big Republican tax bill last year.",
       "details": null,
       "location": {
-        "name": "California",
-        "lat": 36.7783,
-        "lon": -119.4179
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
       },
-      "published_at": "2026-12-18T09:10:07Z",
+      "published_at": "2026-12-18T16:09:26Z",
       "sources": [
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6078493/california-state-regulators-vote-to-ban-engineered-stone"
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump"
         }
       ]
     },
     {
-      "id": "rss-b456e6233af4",
+      "id": "rss-8478c0e8ab4b",
       "category": "us",
-      "title": "High fuel costs are eating into city budgets, which has a domino effect",
-      "summary": "Diesel prices have skyrocketed during the Iran war. Cities are adjusting their budgets, delaying projects and looking to alternative fuel sources.",
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "summary": "The legislation includes several other SNAP-related provisions, such as allowing recipients to purchase hot rotisserie chickens using their food benefits.",
       "details": null,
       "location": {
-        "name": "Iran",
-        "lat": 32.43,
-        "lon": 53.69
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
       },
-      "published_at": "2026-12-18T09:07:30Z",
+      "published_at": "2026-12-18T15:53:15Z",
       "sources": [
         {
           "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6047805/high-fuel-costs-are-eating-into-city-budgets-which-has-a-domino-effect"
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+        }
+      ]
+    },
+    {
+      "id": "rss-dee134d263c2",
+      "category": "us",
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "summary": "The provision that makes up part of the 2026 farm bill could slightly lower gasoline costs; it's also a boost for the agricultural sector.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-18T15:52:14Z",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
+        }
+      ]
+    },
+    {
+      "id": "rss-54358e75fde0",
+      "category": "europe",
+      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
+      "details": null,
+      "location": {
+        "name": "Italy",
+        "lat": 41.87,
+        "lon": 12.57
+      },
+      "published_at": "2026-12-18T16:24:32Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-ed1af532a82c",
+      "category": "europe",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "details": null,
+      "location": {
+        "name": "Germany",
+        "lat": 51.17,
+        "lon": 10.45
+      },
+      "published_at": "2026-12-18T15:51:58Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-08c7eda79307",
+      "category": "europe",
+      "title": "Thousands of artworks seized as experts say pieces in Picasso show were fake",
+      "summary": "Prosecutors say raids are part of investigation into vast forgery network, also thought to have struck Dalí, Monet and Matisse exhibitions Thousands of artworks have been seized as part of an investigation into a vast international forgery network that duped leading exhibitors…",
+      "details": null,
+      "location": {
+        "name": "Europe",
+        "lat": 50.1,
+        "lon": 9.7
+      },
+      "published_at": "2026-12-18T15:28:37Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/thousands-of-artworks-seized-as-experts-say-pieces-in-picasso-show-were-fake"
+        }
+      ]
+    },
+    {
+      "id": "rss-a23ede57b57a",
+      "category": "europe",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "details": null,
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17
+      },
+      "published_at": "2026-12-18T15:16:26Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-b970ff5e7c86",
+      "category": "europe",
+      "title": "German states appoint working group to examine possible AfD ban",
+      "summary": "Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move…",
+      "details": null,
+      "location": {
+        "name": "Germany",
+        "lat": 51.17,
+        "lon": 10.45
+      },
+      "published_at": "2026-12-18T14:39:08Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
         }
       ]
     },
@@ -356,7 +451,7 @@
         "lat": 48.38,
         "lon": 31.17
       },
-      "published_at": "2026-12-18T11:22:10Z",
+      "published_at": "2026-12-18T13:22:23Z",
       "sources": [
         {
           "name": "The Guardian",
@@ -365,97 +460,78 @@
       ]
     },
     {
-      "id": "rss-a23ede57b57a",
-      "category": "europe",
-      "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-      "summary": "Train services were temporarily suspended following the strikes but the extent of the damage is unclear.",
+      "id": "rss-7ff74f888ea2",
+      "category": "middle-east",
+      "title": "Miliband warns US against renewing hostilities against Iran",
+      "summary": "UK foreign secretary underlines impact of conflict on cost of living during summit of European and Middle Eastern ministers in Berlin The start of 2027 must bring an end to the Iran conflict through diplomacy and not escalation, Ed Miliband, the UK foreign secretary, said in an…",
       "details": null,
       "location": {
-        "name": "Ukraine",
-        "lat": 48.38,
-        "lon": 31.17
+        "name": "Iran",
+        "lat": 32.43,
+        "lon": 53.69
       },
-      "published_at": "2026-12-18T10:55:10Z",
+      "published_at": "2026-12-18T17:17:44Z",
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran"
         }
       ]
     },
     {
-      "id": "rss-d9158463aced",
-      "category": "europe",
-      "title": "Insults hurled by Boris Johnson at Andy Burham do nothing to help Ukraine. What might is a bit of realism | Simon Jenkins",
-      "summary": "The former prime minister has launched a broadside after Burnham’s G20 comments about Russia. But grandstanding gets us nowhere Back-seat driving is rarely a good idea, least of all when done by a former prime minister. It reminds us of their own crash. Boris Johnson is outraged…",
+      "id": "rss-0952a6af727e",
+      "category": "middle-east",
+      "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+      "summary": "Prime minister points finger at predecessor and promises his government will crack down on the violence Israel’s prime minister, Gadi Eisenkot, has said that the country’s far-right opposition is inciting racist violence for political gain, after days of attacks on Palestinian…",
       "details": null,
       "location": {
-        "name": "Ukraine",
-        "lat": 48.38,
-        "lon": 31.17
+        "name": "Israel",
+        "lat": 31.05,
+        "lon": 34.85
       },
-      "published_at": "2026-12-18T10:00:05Z",
+      "published_at": "2026-12-18T17:00:44Z",
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/boris-johnson-andy-burnham-ukraine-g20-russia"
+          "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians"
         }
       ]
     },
     {
-      "id": "rss-7e8ed7c98577",
-      "category": "europe",
-      "title": "How Russia is trying to destroy Ukraine from within – video",
-      "summary": "2026 is the year Russia got stuck. With its offensive stalled on the frontlines, Russia has instead escalated its bombing campaign across the whole of Ukraine. The Guardian’s senior international correspondent Luke Harding examines Putin’s brutal new strategy, with ever more…",
+      "id": "rss-4cbfe7b063bc",
+      "category": "middle-east",
+      "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+      "summary": "Amal Rifi, a 60-year-old mother of 12, was detained crossing into Gaza from Egypt to spend her last days with family A 60-year-old Palestinian woman with terminal cancer has been held by Israel for two months without treatment after being detained while crossing back into Gaza…",
       "details": null,
       "location": {
-        "name": "Russia",
-        "lat": 61.52,
-        "lon": 105.32
+        "name": "West Bank",
+        "lat": 31.95,
+        "lon": 35.3
       },
-      "published_at": "2026-12-18T09:47:16Z",
+      "published_at": "2026-12-18T13:06:17Z",
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/video/2026/dec/18/how-russia-is-trying-to-destroy-ukraine-from-within-video"
+          "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones"
         }
       ]
     },
     {
-      "id": "rss-2ca492c9a513",
-      "category": "europe",
-      "title": "Minotaur star Iris Lebedeva: ‘I was thirsty for my life to change’",
-      "summary": "The Russian actor and breakout star of the Guardian’s No 1 film of 2026 on her role in Andrey Zvyagintsev’s remake of An Unfaithful Woman, moving to Dubai and the war in Ukraine The 50 best films of 2026 More on the best culture of 2026 Share your top five films of the year​ on…",
+      "id": "rss-e28e0b5905e2",
+      "category": "middle-east",
+      "title": "From a QR code to a counter-film: the backlash against NAZA",
+      "summary": "The Israeli government and grassroots activists have used several tactics to distract from the documentary’s revelations about the mass killing of civilians in Gaza Watch NAZA for free on the Guardian’s website The woman who approached cinemagoers outside North Hollywood’s…",
       "details": null,
       "location": {
-        "name": "Russia",
-        "lat": 61.52,
-        "lon": 105.32
+        "name": "Israel",
+        "lat": 31.05,
+        "lon": 34.85
       },
-      "published_at": "2026-12-18T06:00:02Z",
+      "published_at": "2026-12-18T12:38:14Z",
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/film/2026/dec/18/minotaur-star-iris-lebedeva-russian-ukraine"
-        }
-      ]
-    },
-    {
-      "id": "rss-71e8a9bd5067",
-      "category": "europe",
-      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
-      "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier…",
-      "details": null,
-      "location": {
-        "name": "Germany",
-        "lat": 51.17,
-        "lon": 10.45
-      },
-      "published_at": "2026-12-18T05:00:03Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding"
+          "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza"
         }
       ]
     },
@@ -494,82 +570,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists"
-        }
-      ]
-    },
-    {
-      "id": "rss-d8dcf0a7e0e2",
-      "category": "middle-east",
-      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
-      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board…",
-      "details": null,
-      "location": {
-        "name": "Egypt",
-        "lat": 26.82,
-        "lon": 30.8
-      },
-      "published_at": "2026-12-17T21:58:47Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
-        }
-      ]
-    },
-    {
-      "id": "rss-e4daf7d33d47",
-      "category": "middle-east",
-      "title": "Israel's new government condemned for advancing plans for 3,000 settler homes",
-      "summary": "Palestinians and Israeli peace groups criticise Israel's new defence minister, who says the government is \"committed to strengthening settlements”.",
-      "details": null,
-      "location": {
-        "name": "Israel",
-        "lat": 31.05,
-        "lon": 34.85
-      },
-      "published_at": "2026-12-17T15:55:52Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-fab2d4342ea6",
-      "category": "middle-east",
-      "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
-      "summary": "Djibouti says the cause of the fire on the tanker is unknown, but India says it was attacked and two Indian seafarers are among those missing.",
-      "details": null,
-      "location": {
-        "name": "Djibouti",
-        "lat": 11.83,
-        "lon": 42.59
-      },
-      "published_at": "2026-12-17T14:42:20Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-6927c212c4cf",
-      "category": "middle-east",
-      "title": "The west wants to believe Israel’s new prime minister is a moderate. Tell that to the Palestinians | Owen Jones",
-      "summary": "To think Gadi Eisenkot will effect radical change is delusional. We need to end western complicity in enabling Israel’s atrocities “Judge us by our actions,” said Gadi Eisenkot, on the day he took office. So yes, let’s. On Eisenkot’s first full day as prime minister, an Israeli…",
-      "details": null,
-      "location": {
-        "name": "Israel",
-        "lat": 31.05,
-        "lon": 34.85
-      },
-      "published_at": "2026-12-17T11:13:54Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/17/gadi-eisenkot-israel-moderate-western-complicity"
         }
       ]
     },
@@ -688,6 +688,63 @@
       ]
     },
     {
+      "id": "rss-772c49f9167d",
+      "category": "africa",
+      "title": "Superb England take charge of first Test in SA",
+      "summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-18T15:48:04Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-6bc01660efa1",
+      "category": "africa",
+      "title": "Arrests after nearly six million Kenyan coins stolen in UK",
+      "summary": "Police say the coins, destined for Kenya, are believed to be hidden in the West Midlands.",
+      "details": null,
+      "location": {
+        "name": "Kenya",
+        "lat": -0.02,
+        "lon": 37.91
+      },
+      "published_at": "2026-12-18T12:46:04Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-bb8d46d14fcb",
+      "category": "africa",
+      "title": "Eight people die as floods hit Tanzania's main city",
+      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
+      "details": null,
+      "location": {
+        "name": "Tanzania",
+        "lat": -6.37,
+        "lon": 34.89
+      },
+      "published_at": "2026-12-18T12:34:50Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-96bff36a4352",
       "category": "africa",
       "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
@@ -703,6 +760,25 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-d8dcf0a7e0e2",
+      "category": "africa",
+      "title": "Egypt to train new police force in Gaza after deal with Trump’s Board of Peace",
+      "summary": "The new civilian police force is a step towards security arrangements to replace Hamas rule in the territory Donald Trump’s Board of Peace and a US-backed Palestinian administration have signed an agreement with ⁠Egypt to train a new ⁠civilian police force ​for Gaza, the board…",
+      "details": null,
+      "location": {
+        "name": "Egypt",
+        "lat": 26.82,
+        "lon": 30.8
+      },
+      "published_at": "2026-12-17T21:58:47Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/17/gaza-police-egypt-trump"
         }
       ]
     },
@@ -726,78 +802,59 @@
       ]
     },
     {
-      "id": "rss-1c3f7530ff29",
-      "category": "africa",
-      "title": "Five countries first to receive cash from UN loss and damage climate fund",
-      "summary": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
+      "id": "rss-bb76c48a6797",
+      "category": "americas",
+      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+      "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial…",
       "details": null,
       "location": {
-        "name": "Armenia",
-        "lat": 40.07,
-        "lon": 45.04
+        "name": "Canada",
+        "lat": 56.13,
+        "lon": -106.35
       },
-      "published_at": "2026-12-17T16:38:34Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-a13608dfee87",
-      "category": "africa",
-      "title": "South Africa criticises Nigeria and Kenya over silence at G20 exclusion",
-      "summary": "Donald Trump did not invite South Africa to the recent G20 summit after criticising the government over a number of issues.",
-      "details": null,
-      "location": {
-        "name": "South Africa",
-        "lat": -30.56,
-        "lon": 22.94
-      },
-      "published_at": "2026-12-17T10:55:00Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmy5xxr3kl59o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-a0e6770ea85f",
-      "category": "africa",
-      "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
-      "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised critics and supporters alike by calling for the repeal of the country’s controversial…",
-      "details": null,
-      "location": {
-        "name": "Uganda",
-        "lat": 1.37,
-        "lon": 32.29
-      },
-      "published_at": "2026-12-17T09:45:09Z",
+      "published_at": "2026-12-18T17:18:16Z",
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws"
+          "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police"
         }
       ]
     },
     {
-      "id": "rss-830f88c8ad29",
-      "category": "africa",
-      "title": "Young Africans hired to play video games for Chinese players",
-      "summary": "Delta Force players in China pay young African gamers to play the boring bits of the game.",
+      "id": "rss-8da0d7688135",
+      "category": "americas",
+      "title": "At least 21 killed by mudslide in Peruvian Andes",
+      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
       "details": null,
       "location": {
-        "name": "China",
-        "lat": 35.86,
-        "lon": 104.2
+        "name": "Peru",
+        "lat": -9.19,
+        "lon": -75.02
       },
-      "published_at": "2026-12-17T01:28:36Z",
+      "published_at": "2026-12-18T17:01:26Z",
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6eq4d5x02y2o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-bf72cc428332",
+      "category": "americas",
+      "title": "‘Worst dengue season in history’: El Niño fuels health emergency in Peru",
+      "summary": "Hospitals near breaking point as extreme heat and floods create perfect conditions for mosquito-borne disease Recovering from a serious bout of dengue fever in one of Peru’s major hospitals, Kelly Lopez knows she is one of the lucky ones in a country now gripped by one of the…",
+      "details": null,
+      "location": {
+        "name": "Peru",
+        "lat": -9.19,
+        "lon": -75.02
+      },
+      "published_at": "2026-12-18T13:00:09Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito"
         }
       ]
     },
@@ -840,25 +897,6 @@
       ]
     },
     {
-      "id": "rss-8da0d7688135",
-      "category": "americas",
-      "title": "At least 13 killed by mudslide in Peruvian Andes",
-      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
-      "details": null,
-      "location": {
-        "name": "Peru",
-        "lat": -9.19,
-        "lon": -75.02
-      },
-      "published_at": "2026-12-17T20:51:07Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
       "id": "rss-3c96f6176c6c",
       "category": "americas",
       "title": "ICC seeks arrest of two Venezuelan officials for crimes against humanity",
@@ -878,153 +916,168 @@
       ]
     },
     {
-      "id": "rss-c900f571d1f0",
-      "category": "americas",
-      "title": "Maduro’s lawyer urges US judge to grant ousted Venezuelan president immunity",
-      "summary": "Nicolás Maduro and wife Cilia Flores face Manhattan hearing on drug-trafficking and torture charges A lawyer for ousted Venezuelan president Nicolás Maduro urged a federal judge on Thursday to dismiss the criminal drug trafficking and torture charges against him, arguing he…",
+      "id": "rss-b43dcda41f04",
+      "category": "sports",
+      "title": "College basketball rankings: Saturday's CBS Sports Classic features a clash of blue bloods inside The Mecca",
+      "summary": "Kansas and Bill Self make their CBS Sports Classic debut on Saturday in Madison Square Garden. The Jayhawks are No. 11 in Friday's Top 25 & 1 rankings",
       "details": null,
       "location": {
-        "name": "New York",
-        "lat": 40.7128,
-        "lon": -74.006
+        "name": "Kansas",
+        "lat": 39.01,
+        "lon": -98.48
       },
-      "published_at": "2026-12-17T17:52:54Z",
+      "published_at": "2026-12-18T17:43:23Z",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/nicolas-maduro-venezuela-immunity-court"
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-cbs-sports-classic-kansas-kentucky-north-carolina/"
         }
       ]
     },
     {
-      "id": "rss-2e4e500de1ab",
-      "category": "americas",
-      "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
-      "summary": "Satellite firm signed major Arctic contract with Canadian government but PM said he had no role in decision Mark Carney has been fined C$100 by Canada’s ethics commissioner after he failed to disclose his friendship with the head of an Ottawa-based satellite company. The…",
+      "id": "rss-cfe5a542f966",
+      "category": "sports",
+      "title": "Golazo 12/18/26",
+      "summary": "Elsewhere on the Golazo Starting XI newsletter",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T17:41:19Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/"
+        }
+      ]
+    },
+    {
+      "id": "rss-231fa404e28f",
+      "category": "sports",
+      "title": "Why Alabama is playing in Gasparilla Bowl vs. Cincinnati with sizable expectations, changes ahead of 2027",
+      "summary": "The Crimson Tide essentially recused themsevles from a better postseason destination to end the season before Christmas",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T17:40:37Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/why-alabama-is-playing-in-gasparilla-bowl-cincinnati-2027/"
+        }
+      ]
+    },
+    {
+      "id": "rss-96e705459295",
+      "category": "sports",
+      "title": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
+      "summary": "The seven-time Super Bowl champion explained why Miami's warm weather can be a nightmare for visiting teams late in the season",
+      "details": null,
+      "location": {
+        "name": "Miami",
+        "lat": 25.7617,
+        "lon": -80.1918
+      },
+      "published_at": "2026-12-18T17:30:11Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/"
+        }
+      ]
+    },
+    {
+      "id": "rss-5479a1f23177",
+      "category": "sports",
+      "title": "Debutant Coates, 20, beats two-time winner Wright",
+      "summary": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T17:26:57Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-034f09796668",
+      "category": "sports",
+      "title": "Luciano Spalletti's last chance: Why Juventus may need to beat AS Roma to save manager's job",
+      "summary": "Spalletti has faced criticism due to Juventus' difficult start to the season",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T17:24:37Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/soccer/news/luciano-spallettis-last-chance-why-juventus-may-need-to-beat-as-roma/"
+        }
+      ]
+    },
+    {
+      "id": "rss-739554a912b1",
+      "category": "world-finance",
+      "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+      "summary": "Disney's and Marvel's \"Avengers: Doomsday\" has been panned by critics, but that won't impact a record-breaking opening weekend, box office analysts say.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T17:50:09Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/avengers-doomsday-reviews-opening-weekend-box-office.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-c8d402093352",
+      "category": "world-finance",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
       "details": null,
       "location": {
         "name": "Canada",
         "lat": 56.13,
         "lon": -106.35
       },
-      "published_at": "2026-12-17T16:38:44Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/mark-carney-100-dollars-fine-telesat-friendship"
-        }
-      ]
-    },
-    {
-      "id": "rss-fb66bbcbf19c",
-      "category": "sports",
-      "title": "Dragons aim to end Cardiff's decade of dominance",
-      "summary": "The most one-sided rivalry currently in Welsh professional rugby continues this weekend when Cardiff host Dragons.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T12:02:25Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/ckedq3n8n790o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-051dd5328260",
-      "category": "sports",
-      "title": "Pochettino happy with Rashford talks over nightclub appearance",
-      "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T11:52:33Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-6f6dc7984333",
-      "category": "sports",
-      "title": "Purdy powers 49ers past Chargers for seventh straight win",
-      "summary": "Brock Purdy threw three touchdowns to lead the San Francisco 49ers to a 31-21 victory over the Los Angeles Chargers, securing a seventh straight win for the Niners.",
-      "details": null,
-      "location": {
-        "name": "San Francisco",
-        "lat": 37.7749,
-        "lon": -122.4194
-      },
-      "published_at": "2026-12-18T11:21:04Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-5e466b892ca4",
-      "category": "sports",
-      "title": "UConn vs. FAU odds, prediction, time: 2026 Boca Raton Bowl picks from proven model",
-      "summary": "SportsLine's model has locked in best bets for the CURE Auto Insurance Boca Raton Bowl 2026 on Friday between the Connecticut Huskies and Florida Atlantic Owls",
-      "details": null,
-      "location": {
-        "name": "Florida",
-        "lat": 27.6648,
-        "lon": -81.5158
-      },
-      "published_at": "2026-12-18T11:10:14Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/uconn-fau-odds-prediction-game-time-2026-boca-raton-bowl-picks/"
-        }
-      ]
-    },
-    {
-      "id": "rss-179436c82056",
-      "category": "sports",
-      "title": "Rapper's locker room visit regrettable - Sharks",
-      "summary": "The San Jose Sharks say it is \"regrettable\" that rapper Tekashi 6ix9ine, who has a criminal record, visited their locker room after a game.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T10:53:31Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/ice-hockey/articles/c9j3kk43z1m3o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-7e712e25e2e8",
-      "category": "sports",
-      "title": "Ferrari fire head of track engineering Togninalli",
-      "summary": "Ferrari fire Matteo Togninalli from his position as head of track engineering.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T10:23:24Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-6a3d77d44711",
-      "category": "world-finance",
-      "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-      "summary": "Nvidia shares rose nearly 12% on Thursday, their biggest daily gain since Jensen Huang’s return as chief executive was announced in November.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T12:00:01Z",
+      "published_at": "2026-12-18T17:37:18Z",
       "sources": [
         {
           "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html"
+          "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-0351a447dec7",
+      "category": "world-finance",
+      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+      "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T17:02:45Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-8de84418be7a",
+      "category": "world-finance",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "summary": "Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions.",
+      "details": null,
+      "location": {
+        "name": "Iran",
+        "lat": 32.43,
+        "lon": 53.69
+      },
+      "published_at": "2026-12-18T16:57:46Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
         }
       ]
     },
@@ -1035,7 +1088,7 @@
       "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T11:56:13Z",
+      "published_at": "2026-12-18T16:25:48Z",
       "sources": [
         {
           "name": "BBC News",
@@ -1044,70 +1097,17 @@
       ]
     },
     {
-      "id": "rss-693105ae3154",
+      "id": "rss-bfd1f8c4c39e",
       "category": "world-finance",
-      "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-      "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
+      "title": "Bee Network fares frozen for whole of 2027",
+      "summary": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T11:51:24Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-8de84418be7a",
-      "category": "world-finance",
-      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "summary": "Oil prices dipped on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about oil supply disruptions.",
-      "details": null,
-      "location": {
-        "name": "Iran",
-        "lat": 32.43,
-        "lon": 53.69
-      },
-      "published_at": "2026-12-18T11:36:18Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-82f06f55a743",
-      "category": "world-finance",
-      "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-      "summary": "Elizabeth Holmes is asking a federal judge to overturn her Theranos fraud conviction. She is serving a prison sentence of more than 10 years.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T10:34:01Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/elizabeth-holmes-theranos-fraud-conviction.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-da7edd1271b4",
-      "category": "world-finance",
-      "title": "Flood of console sales for GTA 6 drives up UK retail activity",
-      "summary": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-      "details": null,
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
-      },
-      "published_at": "2026-12-18T10:28:56Z",
+      "published_at": "2026-12-18T15:54:49Z",
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss"
         }
       ]
     }

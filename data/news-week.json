@@ -1,10 +1,373 @@
 {
-  "updated_at": "2026-12-18T12:20:39Z",
+  "updated_at": "2026-12-18T17:50:22Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-18",
       "stories": [
+        {
+          "id": "rss-b43dcda41f04",
+          "category": "sports",
+          "title": "College basketball rankings: Saturday's CBS Sports Classic features a clash of blue bloods inside The Mecca",
+          "place": "Kansas",
+          "lat": 39.01,
+          "lon": -98.48,
+          "published_at": "2026-12-18T17:43:23Z",
+          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-cbs-sports-classic-kansas-kentucky-north-carolina/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-c8d402093352",
+          "category": "world-finance",
+          "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+          "place": "Canada",
+          "lat": 56.13,
+          "lon": -106.35,
+          "published_at": "2026-12-18T17:37:18Z",
+          "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
+          "source": "CNBC"
+        },
+        {
+          "id": "rss-cb2791cca3e6",
+          "category": "us",
+          "title": "Trump's defeat over the Epstein files may signal a weakening grip on his own party",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-18T17:31:30Z",
+          "url": "https://www.pbs.org/newshour/politics/trumps-defeat-over-the-epstein-files-may-signal-a-weakening-grip-on-his-own-party",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-96e705459295",
+          "category": "sports",
+          "title": "Tom Brady says one NFL team has a sneaky good home-field advantage late in the season and he might be right",
+          "place": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918,
+          "published_at": "2026-12-18T17:30:11Z",
+          "url": "https://www.cbssports.com/nfl/news/tom-brady-miami-dolphins-home-field-advantage/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-bb76c48a6797",
+          "category": "americas",
+          "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
+          "place": "Canada",
+          "lat": 56.13,
+          "lon": -106.35,
+          "published_at": "2026-12-18T17:18:16Z",
+          "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-7ff74f888ea2",
+          "category": "middle-east",
+          "title": "Miliband warns US against renewing hostilities against Iran",
+          "place": "Iran",
+          "lat": 32.43,
+          "lon": 53.69,
+          "published_at": "2026-12-18T17:17:44Z",
+          "url": "https://www.theguardian.com/world/2026/dec/18/miliband-warns-us-against-renewing-hostilities-against-iran",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-c1a705845a1f",
+          "category": "sports",
+          "title": "USMNT to hire Roberto Martinez as head coach to replace Mauricio Pochettino, per reports",
+          "place": "Belgium",
+          "lat": 50.5,
+          "lon": 4.47,
+          "published_at": "2026-12-18T17:16:39Z",
+          "url": "https://www.cbssports.com/soccer/news/usmnt-roberto-martinez-head-coach-replace-mauricio-pochettino/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-a47355d9e62d",
+          "category": "us",
+          "title": "Luigi Mangione arrives for sentencing in the killing of UnitedHealthcare's CEO",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-18T17:14:34Z",
+          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-arrives-for-sentencing-in-the-killing-of-unitedhealthcares-ceo",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-8da0d7688135",
+          "category": "americas",
+          "title": "At least 21 killed by mudslide in Peruvian Andes",
+          "place": "Peru",
+          "lat": -9.19,
+          "lon": -75.02,
+          "published_at": "2026-12-18T17:01:26Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-0952a6af727e",
+          "category": "middle-east",
+          "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-18T17:00:44Z",
+          "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-84073c972bb0",
+          "category": "sports",
+          "title": "Vikings vs. Lions: How Jared Goff can overcome Brian Flores' blitz-heavy defense in pivotal NFC North clash",
+          "place": "Detroit",
+          "lat": 42.3314,
+          "lon": -83.0458,
+          "published_at": "2026-12-18T17:00:28Z",
+          "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-jared-goff-brian-flores-blitz-nfc-north/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-e10ad8a8735b",
+          "category": "sports",
+          "title": "Why Arsenal spent £850k to make Cushing head coach",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-18T17:00:07Z",
+          "url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-0dfbe0c24a06",
+          "category": "local",
+          "title": "North Forty Gardener: Creating Winter Beauty with Evergreens",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-18T17:00:00Z",
+          "url": "https://northfortynews.com/category/gardens-landscapes/north-forty-gardener-creating-winter-beauty-with-evergreens/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-db9cbb419d00",
+          "category": "sports",
+          "title": "Parlay special: Epic Saturday on Skydance networks includes UNC-Kentucky, Texas Tech-Miami and Bears-Bills",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-18T16:37:42Z",
+          "url": "https://www.cbssports.com/betting/news/parlay-special-epic-saturday-on-skydance-networks-includes-unc-kentucky-texas-tech-miami-and-bears-bills/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-037f95836a37",
+          "category": "us",
+          "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-18T16:31:05Z",
+          "url": "https://www.pbs.org/newshour/nation/good-news-for-most-natural-gas-users-in-the-winter-fuels-outlook-less-so-for-oil-and-electricity",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-54358e75fde0",
+          "category": "europe",
+          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+          "place": "Italy",
+          "lat": 41.87,
+          "lon": 12.57,
+          "published_at": "2026-12-18T16:24:32Z",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-5257c707c7bd",
+          "category": "us",
+          "title": "WATCH LIVE: Senate approves 5-year farm bill, sending to Trump to sign",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-18T16:09:26Z",
+          "url": "https://www.pbs.org/newshour/politics/senate-passes-5-year-farm-bill-to-shore-up-food-and-agriculture-support-sending-it-to-trump",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-8478c0e8ab4b",
+          "category": "us",
+          "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-18T15:53:15Z",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+          "source": "NPR"
+        },
+        {
+          "id": "rss-dee134d263c2",
+          "category": "us",
+          "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-18T15:52:14Z",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill",
+          "source": "NPR"
+        },
+        {
+          "id": "rss-ed1af532a82c",
+          "category": "europe",
+          "title": "German states back commission to assess possible ban on far-right AfD",
+          "place": "Germany",
+          "lat": 51.17,
+          "lon": 10.45,
+          "published_at": "2026-12-18T15:51:58Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-772c49f9167d",
+          "category": "africa",
+          "title": "Superb England take charge of first Test in SA",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-18T15:48:04Z",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-08c7eda79307",
+          "category": "europe",
+          "title": "Thousands of artworks seized as experts say pieces in Picasso show were fake",
+          "place": "Europe",
+          "lat": 50.1,
+          "lon": 9.7,
+          "published_at": "2026-12-18T15:28:37Z",
+          "url": "https://www.theguardian.com/world/2026/dec/18/thousands-of-artworks-seized-as-experts-say-pieces-in-picasso-show-were-fake",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-4e406532f089",
+          "category": "local",
+          "title": "EDC’s new CHIPS Zone in Weld to aid BAE, future firms",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-18T15:25:29Z",
+          "url": "https://bizwest.com/2026/12/18/edcs-new-chips-zone-in-weld-county-to-aid-bae-future-firms/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-75b66e636992",
+          "category": "local",
+          "title": "Dumler named Berthoud’s water utilities director",
+          "place": "Berthoud",
+          "lat": 40.3083,
+          "lon": -105.0811,
+          "published_at": "2026-12-18T15:18:25Z",
+          "url": "https://bizwest.com/2026/12/18/dumler-named-berthouds-water-utilities-director/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-04d5ae902e90",
+          "category": "local",
+          "title": "Smucker’s to increase production of Uncrustables",
+          "place": "Longmont",
+          "lat": 40.1672,
+          "lon": -105.1019,
+          "published_at": "2026-12-18T14:54:16Z",
+          "url": "https://bizwest.com/2026/12/18/smuckers-to-increase-production-of-uncrustables/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-b970ff5e7c86",
+          "category": "europe",
+          "title": "German states appoint working group to examine possible AfD ban",
+          "place": "Germany",
+          "lat": 51.17,
+          "lon": 10.45,
+          "published_at": "2026-12-18T14:39:08Z",
+          "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-7e0bfdc0a5eb",
+          "category": "local",
+          "title": "What’s Wrong With Our Value System (Chapter 6)",
+          "place": "Timnath",
+          "lat": 40.5294,
+          "lon": -104.9858,
+          "published_at": "2026-12-18T14:00:00Z",
+          "url": "https://northfortynews.com/category/columns/whats-wrong-with-our-value-system-chapter-6/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-4cbfe7b063bc",
+          "category": "middle-east",
+          "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
+          "place": "West Bank",
+          "lat": 31.95,
+          "lon": 35.3,
+          "published_at": "2026-12-18T13:06:17Z",
+          "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-bf72cc428332",
+          "category": "americas",
+          "title": "‘Worst dengue season in history’: El Niño fuels health emergency in Peru",
+          "place": "Peru",
+          "lat": -9.19,
+          "lon": -75.02,
+          "published_at": "2026-12-18T13:00:09Z",
+          "url": "https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-6565ac6d0ee0",
+          "category": "europe",
+          "title": "Letter to Giorgia Meloni about poor state of Roman road in Spain goes viral",
+          "place": "Spain",
+          "lat": 40.46,
+          "lon": -3.75,
+          "published_at": "2026-12-18T12:57:51Z",
+          "url": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-6bc01660efa1",
+          "category": "africa",
+          "title": "Arrests after nearly six million Kenyan coins stolen in UK",
+          "place": "Kenya",
+          "lat": -0.02,
+          "lon": 37.91,
+          "published_at": "2026-12-18T12:46:04Z",
+          "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-e28e0b5905e2",
+          "category": "middle-east",
+          "title": "From a QR code to a counter-film: the backlash against NAZA",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-18T12:38:14Z",
+          "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-bb8d46d14fcb",
+          "category": "africa",
+          "title": "Eight people die as floods hit Tanzania's main city",
+          "place": "Tanzania",
+          "lat": -6.37,
+          "lon": 34.89,
+          "published_at": "2026-12-18T12:34:50Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
         {
           "id": "rss-8de84418be7a",
           "category": "world-finance",
@@ -28,17 +391,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-6f6dc7984333",
-          "category": "sports",
-          "title": "Purdy powers 49ers past Chargers for seventh straight win",
-          "place": "San Francisco",
-          "lat": 37.7749,
-          "lon": -122.4194,
-          "published_at": "2026-12-18T11:21:04Z",
-          "url": "https://www.bbc.co.uk/sport/american-football/videos/cjp3vvvvwg69o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
           "id": "rss-705e8d6ab60b",
           "category": "asia-pacific",
           "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
@@ -59,17 +411,6 @@
           "published_at": "2026-12-18T11:16:00Z",
           "url": "https://coloradosun.com/2026/12/18/colorado-reservoir-water-levels-drought-blue-mesa-lake-granby-dillon/",
           "source": "The Colorado Sun"
-        },
-        {
-          "id": "rss-5e466b892ca4",
-          "category": "sports",
-          "title": "UConn vs. FAU odds, prediction, time: 2026 Boca Raton Bowl picks from proven model",
-          "place": "Florida",
-          "lat": 27.6648,
-          "lon": -81.5158,
-          "published_at": "2026-12-18T11:10:14Z",
-          "url": "https://www.cbssports.com/betting/news/uconn-fau-odds-prediction-game-time-2026-boca-raton-bowl-picks/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-ed48ef92e5a4",
@@ -138,17 +479,6 @@
           "source": "Denverite"
         },
         {
-          "id": "rss-a23ede57b57a",
-          "category": "europe",
-          "title": "Ukraine strikes Russian bridge to Crimea, Moscow-installed official says",
-          "place": "Ukraine",
-          "lat": 48.38,
-          "lon": 31.17,
-          "published_at": "2026-12-18T10:55:10Z",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
           "id": "rss-da7edd1271b4",
           "category": "world-finance",
           "title": "Flood of console sales for GTA 6 drives up UK retail activity",
@@ -171,28 +501,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-c94fb04fe7dd",
-          "category": "sports",
-          "title": "Why the Scottish Premiership is Europe's most entertaining league",
-          "place": "United Kingdom",
-          "lat": 54.0,
-          "lon": -2.0,
-          "published_at": "2026-12-18T10:04:51Z",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "id": "rss-d9158463aced",
-          "category": "europe",
-          "title": "Insults hurled by Boris Johnson at Andy Burham do nothing to help Ukraine. What might is a bit of realism | Simon Jenkins",
-          "place": "Ukraine",
-          "lat": 48.38,
-          "lon": 31.17,
-          "published_at": "2026-12-18T10:00:05Z",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/boris-johnson-andy-burnham-ukraine-g20-russia",
-          "source": "The Guardian"
-        },
-        {
           "id": "rss-b9e206969f4f",
           "category": "metro",
           "title": "Colorado lawmakers want new rules for Waymo and other driverless cars",
@@ -202,61 +510,6 @@
           "published_at": "2026-12-18T10:00:00Z",
           "url": "https://coloradosun.com/2026/12/18/colorado-lawmakers-want-new-rules-for-waymo-and-other-driverless-cars/",
           "source": "The Colorado Sun"
-        },
-        {
-          "id": "rss-4b9655ce9ced",
-          "category": "us",
-          "title": "Lobster salads, famous Justins and a bucket — it's 2026's last news quiz!",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T10:00:00Z",
-          "url": "https://www.npr.org/2026/12/18/g-s1-159716/news-quiz-hilton-talarico-timberlake-uncrustables-bucket",
-          "source": "NPR"
-        },
-        {
-          "id": "rss-ca11901fd2c7",
-          "category": "us",
-          "title": "Large states say they won't enforce the federal hemp THC ban. How will that work?",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T10:00:00Z",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6079811/hemp-ban-states-enforce",
-          "source": "NPR"
-        },
-        {
-          "id": "rss-e2b5cddc522d",
-          "category": "us",
-          "title": "Jacky Liang's family and community gather to mourn his death in Brooklyn",
-          "place": "New York",
-          "lat": 40.7128,
-          "lon": -74.006,
-          "published_at": "2026-12-18T10:00:00Z",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6081656/jacky-liang-funeral",
-          "source": "NPR"
-        },
-        {
-          "id": "rss-7e8ed7c98577",
-          "category": "europe",
-          "title": "How Russia is trying to destroy Ukraine from within – video",
-          "place": "Russia",
-          "lat": 61.52,
-          "lon": 105.32,
-          "published_at": "2026-12-18T09:47:16Z",
-          "url": "https://www.theguardian.com/world/video/2026/dec/18/how-russia-is-trying-to-destroy-ukraine-from-within-video",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-90210bc14e97",
-          "category": "us",
-          "title": "Farmers, unions oppose merger of Union Pacific and Norfolk Southern rail lines",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T09:16:40Z",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6075986/farmers-unions-oppose-merger-of-union-pacific-and-norfolk-southern-rail-lines",
-          "source": "NPR"
         },
         {
           "id": "rss-52624930238c",
@@ -270,28 +523,6 @@
           "source": "The Colorado Sun"
         },
         {
-          "id": "rss-7295a0320e8d",
-          "category": "us",
-          "title": "California state regulators vote to ban engineered stone",
-          "place": "California",
-          "lat": 36.7783,
-          "lon": -119.4179,
-          "published_at": "2026-12-18T09:10:07Z",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6078493/california-state-regulators-vote-to-ban-engineered-stone",
-          "source": "NPR"
-        },
-        {
-          "id": "rss-b456e6233af4",
-          "category": "us",
-          "title": "High fuel costs are eating into city budgets, which has a domino effect",
-          "place": "Iran",
-          "lat": 32.43,
-          "lon": 53.69,
-          "published_at": "2026-12-18T09:07:30Z",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6047805/high-fuel-costs-are-eating-into-city-budgets-which-has-a-domino-effect",
-          "source": "NPR"
-        },
-        {
           "id": "rss-01cd84fd7f07",
           "category": "asia-pacific",
           "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
@@ -301,17 +532,6 @@
           "published_at": "2026-12-18T08:12:12Z",
           "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
-        },
-        {
-          "id": "rss-d7fd4073869e",
-          "category": "sports",
-          "title": "Brazil striker Endrick wants to leave Real Madrid",
-          "place": "Brazil",
-          "lat": -14.24,
-          "lon": -51.93,
-          "published_at": "2026-12-18T08:02:40Z",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c64gnn74r9y3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
         },
         {
           "id": "rss-60f2044f7157",
@@ -470,6 +690,17 @@
           "lon": 53.69,
           "published_at": "2026-12-18T01:34:24Z",
           "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-31721e6b3099",
+          "category": "world-finance",
+          "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
+          "place": "California",
+          "lat": 36.7783,
+          "lon": -119.4179,
+          "published_at": "2026-12-18T01:28:32Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
           "source": "The Guardian"
         },
         {
@@ -671,6 +902,17 @@
           "source": "The Guardian"
         },
         {
+          "id": "rss-2330afbf26d6",
+          "category": "world-finance",
+          "title": "New York City passes law to regulate Amazon deliveries in win for Mamdani",
+          "place": "New York",
+          "lat": 40.7128,
+          "lon": -74.006,
+          "published_at": "2026-12-17T23:08:01Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/17/nyc-amazon-delivery-bill-fees",
+          "source": "The Guardian"
+        },
+        {
           "id": "rss-eabc1dcdc9c4",
           "category": "asia-pacific",
           "title": "Former US marines pilot Daniel Duggan accused of ‘profound betrayal’ as he is extradited from Australia",
@@ -746,28 +988,6 @@
           "published_at": "2026-12-17T21:41:47Z",
           "url": "https://denverite.com/2026/12/17/broncos-tax-funding-moves-forward/",
           "source": "Denverite"
-        },
-        {
-          "id": "rss-d682d53a7b75",
-          "category": "world-finance",
-          "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-17T21:40:31Z",
-          "url": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
-          "source": "CNBC"
-        },
-        {
-          "id": "rss-d98c24c54f1e",
-          "category": "world-finance",
-          "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-          "place": "New York",
-          "lat": 40.7128,
-          "lon": -74.006,
-          "published_at": "2026-12-17T21:33:21Z",
-          "url": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-          "source": "CNBC"
         },
         {
           "id": "rss-8da0d7688135",
@@ -2581,9 +2801,24 @@
   ],
   "conflicts": [
     {
+      "conflict": "ukraine",
+      "date": "2026-12-18",
+      "title": "The bridge from Russia to Crimea is attacked again and closed"
+    },
+    {
       "conflict": "yemen",
       "date": "2026-12-17",
       "title": "Protests in Taiz as the UN rights chief warns of catastrophe"
+    },
+    {
+      "conflict": "iran-gulf",
+      "date": "2026-12-17",
+      "title": "At least eight tankers hit in a day around Hormuz"
+    },
+    {
+      "conflict": "gaza",
+      "date": "2026-12-17",
+      "title": "Egypt to train a new Gaza police force; Israel's approval disputed"
     },
     {
       "conflict": "ukraine",
@@ -2599,6 +2834,11 @@
       "conflict": "sudan",
       "date": "2026-12-15",
       "title": "Army bombs an RSF headquarters in Nyala"
+    },
+    {
+      "conflict": "myanmar",
+      "date": "2026-12-15",
+      "title": "Military says it retook Kanpetlet in Chin State; resistance says it withdrew"
     },
     {
       "conflict": "ukraine",
