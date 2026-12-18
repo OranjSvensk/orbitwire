@@ -1,10 +1,87 @@
 {
-  "updated_at": "2026-12-18T03:26:14Z",
+  "updated_at": "2026-12-18T05:48:36Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-17",
       "stories": [
+        {
+          "id": "rss-71e8a9bd5067",
+          "category": "europe",
+          "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+          "place": "Germany",
+          "lat": 51.17,
+          "lon": 10.45,
+          "published_at": "2026-12-18T05:00:03Z",
+          "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-b05031dbfdf2",
+          "category": "europe",
+          "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-18T05:00:03Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-cac5e5db82dc",
+          "category": "asia-pacific",
+          "title": "Best of 2026: ‘The devil’s child’: the rise and fall of the only female yakuza – podcast",
+          "place": "Asia-Pacific",
+          "lat": 22.0,
+          "lon": 110.0,
+          "published_at": "2026-12-18T05:00:01Z",
+          "url": "https://www.theguardian.com/news/audio/2026/dec/18/best-of-2026-the-devils-child-the-rise-and-fall-of-the-only-female-yakuza-podcast",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-fc3e655cbea5",
+          "category": "local",
+          "title": "The Road Ahead",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-18T05:00:00Z",
+          "url": "https://northfortynews.com/category/columns/the-road-ahead/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-a7aa41582626",
+          "category": "europe",
+          "title": "De Gaulle gave French presidents godlike powers. They have never seemed more dangerous | Alexander Hurst",
+          "place": "France",
+          "lat": 46.23,
+          "lon": 2.21,
+          "published_at": "2026-12-18T05:00:00Z",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/charles-de-gaulle-french-presidents-emmanuel-macron-france-proportional-representation",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-266bf46eca59",
+          "category": "sports",
+          "title": "Texas Tech QB Thomas Castellanos cleared to play through College Football Playoff after judge grants TRO",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-18T03:43:23Z",
+          "url": "https://www.cbssports.com/college-football/news/thomas-castellanos-eligible-cfp-texas-tech-miami-tro/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-34c87f735f90",
+          "category": "asia-pacific",
+          "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-18T03:33:59Z",
+          "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate",
+          "source": "The Guardian"
+        },
         {
           "id": "rss-28d937ba02b4",
           "category": "world-finance",
@@ -204,17 +281,6 @@
           "source": "CBS Sports"
         },
         {
-          "id": "rss-9a944d566349",
-          "category": "sports",
-          "title": "Mavericks vs. 76ers prediction, odds, time: 2026 NBA picks for Thursday, Dec. 17 from proven model",
-          "place": "Dallas",
-          "lat": 32.7767,
-          "lon": -96.797,
-          "published_at": "2026-12-17T23:16:57Z",
-          "url": "https://www.cbssports.com/betting/news/mavericks-76ers-prediction-odds-time-2026-nba-picks-thursday-december-17-2026/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-f91eb85b044b",
           "category": "asia-pacific",
           "title": "‘If anything happens, it’s my own fault’: inside New Zealand’s blackmarket boom in injectable peptides",
@@ -325,6 +391,17 @@
           "source": "BBC News"
         },
         {
+          "id": "rss-f21be80d1aeb",
+          "category": "world-finance",
+          "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-17T19:58:18Z",
+          "url": "https://www.cnbc.com/2026/12/17/connected-vehicle-security-act-china-us-car-restrictions.html",
+          "source": "CNBC"
+        },
+        {
           "id": "rss-fc4f47b112e1",
           "category": "world-finance",
           "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
@@ -344,17 +421,6 @@
           "lon": -60.0,
           "published_at": "2026-12-17T19:21:42Z",
           "url": "https://www.theguardian.com/world/2026/dec/17/icc-warrants-venezuela",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-dc4d4192a8d0",
-          "category": "world-finance",
-          "title": "US commerce secretary faces furious bipartisan grilling over Nvidia chips in China",
-          "place": "China",
-          "lat": 35.86,
-          "lon": 104.2,
-          "published_at": "2026-12-17T19:15:50Z",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-questioning-family-ties-nvidia",
           "source": "The Guardian"
         },
         {
@@ -413,17 +479,6 @@
           "source": "BBC News"
         },
         {
-          "id": "rss-e30e82c02912",
-          "category": "local",
-          "title": "Northern Colorado Fire Crews More Than Double Prescribed Burn Acreage",
-          "place": "Colorado",
-          "lat": 39.0,
-          "lon": -105.5,
-          "published_at": "2026-12-17T17:00:00Z",
-          "url": "https://northfortynews.com/category/news/northern-colorado-fire-crews-more-than-double-prescribed-burn-acreage/",
-          "source": "North Forty News"
-        },
-        {
           "id": "rss-2e4e500de1ab",
           "category": "americas",
           "title": "Mark Carney fined C$100 for failing to disclose friendship with Telesat CEO",
@@ -443,6 +498,17 @@
           "lon": 45.04,
           "published_at": "2026-12-17T16:38:34Z",
           "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-16dc57122493",
+          "category": "asia-pacific",
+          "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
+          "place": "China",
+          "lat": 35.86,
+          "lon": 104.2,
+          "published_at": "2026-12-17T16:30:26Z",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
         },
         {
@@ -468,28 +534,6 @@
           "source": "BBC News"
         },
         {
-          "id": "rss-5e5f07106023",
-          "category": "europe",
-          "title": "Sicily to offer €500 a month to stop young people leaving",
-          "place": "Italy",
-          "lat": 41.87,
-          "lon": 12.57,
-          "published_at": "2026-12-17T15:54:00Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
-          "id": "rss-4811e94dd90c",
-          "category": "europe",
-          "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
-          "place": "France",
-          "lat": 46.23,
-          "lon": 2.21,
-          "published_at": "2026-12-17T15:49:29Z",
-          "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france",
-          "source": "The Guardian"
-        },
-        {
           "id": "rss-22640d9f4877",
           "category": "africa",
           "title": "South Africa's Nortje derails England's solid start",
@@ -499,28 +543,6 @@
           "published_at": "2026-12-17T15:43:03Z",
           "url": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
-        },
-        {
-          "id": "rss-2c22103ac2bc",
-          "category": "europe",
-          "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
-          "place": "Spain",
-          "lat": 40.46,
-          "lon": -3.75,
-          "published_at": "2026-12-17T15:12:49Z",
-          "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-3205ee512036",
-          "category": "asia-pacific",
-          "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-          "place": "Philippines",
-          "lat": 12.88,
-          "lon": 121.77,
-          "published_at": "2026-12-17T15:09:39Z",
-          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid",
-          "source": "The Guardian"
         },
         {
           "id": "rss-c049193f9f9f",
@@ -542,28 +564,6 @@
           "lon": 42.59,
           "published_at": "2026-12-17T14:42:20Z",
           "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
-          "id": "rss-c28741b0ea79",
-          "category": "asia-pacific",
-          "title": "Philippines' Sara Duterte has been impeached - what happens next?",
-          "place": "Philippines",
-          "lat": 12.88,
-          "lon": 121.77,
-          "published_at": "2026-12-17T12:42:13Z",
-          "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
-          "id": "rss-8265865313ca",
-          "category": "asia-pacific",
-          "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
-          "place": "Philippines",
-          "lat": 12.88,
-          "lon": 121.77,
-          "published_at": "2026-12-17T11:20:14Z",
-          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
         },
         {

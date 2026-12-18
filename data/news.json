@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-18T03:26:14Z",
+  "updated_at": "2026-12-18T05:48:36Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
+    {
+      "id": "rss-fc3e655cbea5",
+      "category": "local",
+      "title": "The Road Ahead",
+      "summary": "An annual New Year's RV adventure takes on special meaning as my son prepares to graduate from high school. Meanwhile, North Forty News celebrates another readership milestone and the supporters who make free local journalism possible. → Read the full story: The Road Ahead",
+      "details": null,
+      "location": {
+        "name": "Loveland",
+        "lat": 40.3978,
+        "lon": -105.075
+      },
+      "published_at": "2026-12-18T05:00:00Z",
+      "sources": [
+        {
+          "name": "North Forty News",
+          "url": "https://northfortynews.com/category/columns/the-road-ahead/"
+        }
+      ]
+    },
     {
       "id": "rss-495b527c5ee6",
       "category": "local",
@@ -95,25 +114,6 @@
         {
           "name": "North Forty News",
           "url": "https://northfortynews.com/category/life-in-noco/t-mobile-donates-5000-to-fort-collins-youth/"
-        }
-      ]
-    },
-    {
-      "id": "rss-e30e82c02912",
-      "category": "local",
-      "title": "Northern Colorado Fire Crews More Than Double Prescribed Burn Acreage",
-      "summary": "Northern Colorado fire crews treated 746 acres through five prescribed burns this fall, more than doubling last year's acreage and reducing regional wildfire risk. → Read the full story: Northern Colorado Fire Crews More Than Double Prescribed Burn Acreage",
-      "details": null,
-      "location": {
-        "name": "Colorado",
-        "lat": 39.0,
-        "lon": -105.5
-      },
-      "published_at": "2026-12-17T17:00:00Z",
-      "sources": [
-        {
-          "name": "North Forty News",
-          "url": "https://northfortynews.com/category/news/northern-colorado-fire-crews-more-than-double-prescribed-burn-acreage/"
         }
       ]
     },
@@ -346,6 +346,63 @@
       ]
     },
     {
+      "id": "rss-71e8a9bd5067",
+      "category": "europe",
+      "title": "Women’s shelters in AfD-run German state fear for future despite funding U-turn",
+      "summary": "Some centres in Saxony-Anhalt say they may have to turn away women fleeing violence before Christmas despite assurance from premier Ulrich Siegmund Women’s shelters in the east German state of Saxony-Anhalt have said their futures remain in doubt despite its far-right premier…",
+      "details": null,
+      "location": {
+        "name": "Germany",
+        "lat": 51.17,
+        "lon": 10.45
+      },
+      "published_at": "2026-12-18T05:00:03Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/womens-shelters-afd-state-fear-funding"
+        }
+      ]
+    },
+    {
+      "id": "rss-b05031dbfdf2",
+      "category": "europe",
+      "title": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+      "summary": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and…",
+      "details": null,
+      "location": {
+        "name": "Russia",
+        "lat": 61.52,
+        "lon": 105.32
+      },
+      "published_at": "2026-12-18T05:00:03Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine"
+        }
+      ]
+    },
+    {
+      "id": "rss-a7aa41582626",
+      "category": "europe",
+      "title": "De Gaulle gave French presidents godlike powers. They have never seemed more dangerous | Alexander Hurst",
+      "summary": "Emmanuel Macron cast himself as Jupiter, but fell to earth. France needs a more democratic system – starting with proportional representation When Emmanuel Macron characterised his then future presidency as “ Jupiterian ” in 2016, I imagine he thought it would lend him…",
+      "details": null,
+      "location": {
+        "name": "France",
+        "lat": 46.23,
+        "lon": 2.21
+      },
+      "published_at": "2026-12-18T05:00:00Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/18/charles-de-gaulle-french-presidents-emmanuel-macron-france-proportional-representation"
+        }
+      ]
+    },
+    {
       "id": "rss-ff9b599f1e3a",
       "category": "europe",
       "title": "Charles warned by campaigners to ‘keep out’ of Lords debate, after Burnham says it will be scrapped – as it happened",
@@ -399,63 +456,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally"
-        }
-      ]
-    },
-    {
-      "id": "rss-5e5f07106023",
-      "category": "europe",
-      "title": "Sicily to offer €500 a month to stop young people leaving",
-      "summary": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-      "details": null,
-      "location": {
-        "name": "Italy",
-        "lat": 41.87,
-        "lon": 12.57
-      },
-      "published_at": "2026-12-17T15:54:00Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-4811e94dd90c",
-      "category": "europe",
-      "title": "The store that lost its way: historic Paris emporium BHV facing collapse",
-      "summary": "Decision to let fast-fashion retailer Shein open outlet in store was ‘beginning of the end’ for many shoppers For the last 170 years, the Bazar de l’Hôtel de Ville department store in central Paris has been a trusted purveyor of the capital’s shopping needs: first DIY, hardware…",
-      "details": null,
-      "location": {
-        "name": "France",
-        "lat": 46.23,
-        "lon": 2.21
-      },
-      "published_at": "2026-12-17T15:49:29Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/bhv-facing-collapse-paris-france"
-        }
-      ]
-    },
-    {
-      "id": "rss-2c22103ac2bc",
-      "category": "europe",
-      "title": "Not so merrily on high: Spanish city’s ding-dong over Christmas music edict",
-      "summary": "Bars and restaurants relieved as Murcia council says order to play festive-themed tunes only a ‘preference’ – though some anti-noise campaigners fear street party ‘hellscape’ The aim, as one city councillor put it, was to “aspire to that traditional Christmas, that Christian…",
-      "details": null,
-      "location": {
-        "name": "Spain",
-        "lat": 40.46,
-        "lon": -3.75
-      },
-      "published_at": "2026-12-17T15:12:49Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/spanish-city-murcia-christmas-music-edict"
         }
       ]
     },
@@ -574,6 +574,44 @@
       ]
     },
     {
+      "id": "rss-cac5e5db82dc",
+      "category": "asia-pacific",
+      "title": "Best of 2026: ‘The devil’s child’: the rise and fall of the only female yakuza – podcast",
+      "summary": "To celebrate the winter edition of the Long Read magazine, every Monday and Friday for the rest of December we’re publishing some of our favourite crime themed audio long reads of 2026, or an archive story from the magazine. Each episode features an introduction from one of the…",
+      "details": null,
+      "location": {
+        "name": "Asia-Pacific",
+        "lat": 22.0,
+        "lon": 110.0
+      },
+      "published_at": "2026-12-18T05:00:01Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/news/audio/2026/dec/18/best-of-2026-the-devils-child-the-rise-and-fall-of-the-only-female-yakuza-podcast"
+        }
+      ]
+    },
+    {
+      "id": "rss-34c87f735f90",
+      "category": "asia-pacific",
+      "title": "US says China quoted Trump inaccurately after remarks trigger outrage in Taiwan",
+      "summary": "Chinese foreign ministry claimed Trump told Xi the US ‘does not support the views and actions’ of Taiwan’s leader The US has described China’s description of a conversation between Xi Jinping and Donald Trump as “inaccurate” in comments that are likely to irritate Beijing. After…",
+      "details": null,
+      "location": {
+        "name": "China",
+        "lat": 35.86,
+        "lon": 104.2
+      },
+      "published_at": "2026-12-18T03:33:59Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/18/us-says-china-trump-xi-taiwan-comments-inaccurate"
+        }
+      ]
+    },
+    {
       "id": "rss-45c3f8e79009",
       "category": "asia-pacific",
       "title": "Six takeaways from Howard Lutnick’s Senate hearing on Nvidia AI chips",
@@ -646,44 +684,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-3205ee512036",
-      "category": "asia-pacific",
-      "title": "Philippine senate convicts Sara Duterte in move that ends her 2028 presidential bid",
-      "summary": "Thousands of riot police deployed as opposing groups gather for verdict against vice-president and daughter of Rodrigo Duterte Philippine senators have found the country’s vice-president, Sara Duterte, guilty of accumulating unexplained wealth, in a move that will remove her…",
-      "details": null,
-      "location": {
-        "name": "Philippines",
-        "lat": 12.88,
-        "lon": 121.77
-      },
-      "published_at": "2026-12-17T15:09:39Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
-        }
-      ]
-    },
-    {
-      "id": "rss-c28741b0ea79",
-      "category": "asia-pacific",
-      "title": "Philippines' Sara Duterte has been impeached - what happens next?",
-      "summary": "South East Asia correspondent Jonathan Head explains what could be next for Duterte as she is ousted as vice-president and banned from politics.",
-      "details": null,
-      "location": {
-        "name": "Philippines",
-        "lat": 12.88,
-        "lon": 121.77
-      },
-      "published_at": "2026-12-17T12:42:13Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cr20vvnp85nzo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -916,6 +916,40 @@
       ]
     },
     {
+      "id": "rss-e2c3250f5c9f",
+      "category": "sports",
+      "title": "Mike Evans injury update: WR injures Achilles, 49ers to 'wait and see' on severity",
+      "summary": "Evans dealt with Achilles tendinitis in his other leg earlier in the season",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T04:53:33Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/49ers-mike-evans-suffers-injury-update-achilles-chargers/"
+        }
+      ]
+    },
+    {
+      "id": "rss-266bf46eca59",
+      "category": "sports",
+      "title": "Texas Tech QB Thomas Castellanos cleared to play through College Football Playoff after judge grants TRO",
+      "summary": "After multiple court rulings and a potential CFP forfeiture looming, the Red Raiders' quarterback regained eligibility ahead of Saturday night's first-round game",
+      "details": null,
+      "location": {
+        "name": "Texas",
+        "lat": 31.0,
+        "lon": -99.0
+      },
+      "published_at": "2026-12-18T03:43:23Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/thomas-castellanos-eligible-cfp-texas-tech-miami-tro/"
+        }
+      ]
+    },
+    {
       "id": "rss-5832d206271c",
       "category": "sports",
       "title": "Motor Sports Betting Guide 2026: Best F1 Racing Sites & Apps",
@@ -980,36 +1014,32 @@
       ]
     },
     {
-      "id": "rss-a6d080ffac44",
-      "category": "sports",
-      "title": "Fantasy football rankings Week 15: Dave Richard's tough start/sit calls for the first round of the playoffs",
-      "summary": "Every NFL team is playing as the postseason draws near, making key backfield splits, target distributions, and matchup trends essential for setting lineups",
+      "id": "rss-b5d4e5a140e0",
+      "category": "world-finance",
+      "title": "How managers can coach their teams as AI changes the job",
+      "summary": "Managers need to coach employees through AI adoption, make time for training, and rethink how they measure productivity, according to experts.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T00:57:42Z",
+      "published_at": "2026-12-18T05:01:01Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-15-dave-richards-tough-startsit-calls-for-the-first-round-of-the-playoffs/"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/manager-coaching-teams-ai-adoption.html"
         }
       ]
     },
     {
-      "id": "rss-f4c09b1ffe23",
-      "category": "sports",
-      "title": "Endrick says he wants to leave Real Madrid, but will Jose Mourinho let him? What's next in the transfer saga",
-      "summary": "After struggling for playing time, the Brazilian striker has made his desire for a January move public as AC Milan could emerge as a potential destination",
+      "id": "rss-d0b80d2dc06e",
+      "category": "world-finance",
+      "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+      "summary": "Schwab said it found \"activity\" warranting further review when it took the desktop app offline Wednesday but has yet to give details of the underlying issue.",
       "details": null,
-      "location": {
-        "name": "Spain",
-        "lat": 40.46,
-        "lon": -3.75
-      },
-      "published_at": "2026-12-18T00:56:22Z",
+      "location": null,
+      "published_at": "2026-12-18T05:00:52Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/soccer/news/endrick-says-he-wants-to-leave-real-madrid-but-will-jose-mourinho-let-him-whats-next-in-the-transfer-saga/"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/17/schwab-says-thinkorswim-outage-is-due-to-suspicious-activity-found-during-cybersecurity-review.html"
         }
       ]
     },
@@ -1024,7 +1054,7 @@
         "lat": 36.2,
         "lon": 138.25
       },
-      "published_at": "2026-12-18T03:10:30Z",
+      "published_at": "2026-12-18T03:58:03Z",
       "sources": [
         {
           "name": "CNBC",
@@ -1078,36 +1108,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-808f45b522c0",
-      "category": "world-finance",
-      "title": "Amazon versus Walmart – the race for faster delivery",
-      "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T00:02:50Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-dec8446142e4",
-      "category": "world-finance",
-      "title": "Why some cyclists run red lights - and what could stop them",
-      "summary": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T00:01:55Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
