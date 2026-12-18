@@ -5,6 +5,9 @@ name = "orbitwire-mcp"
 main = "src/index.js"
 compatibility_date = "2026-12-01"
 compatibility_flags = ["nodejs_compat"]
+# Serve at the workers.dev address, without extra preview links for each version.
+workers_dev = true
+preview_urls = false
 
 # Settings that aren't secret. A fork changes these to point at itself.
 [vars]
