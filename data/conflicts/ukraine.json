@@ -2,7 +2,7 @@
   "id": "ukraine",
   "name": "Russia–Ukraine war",
   "region": "Europe",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "status": "Heavy fighting in the east and south while three short holiday ceasefires are planned for late December and early January.",
   "summary": "Russia's full-scale invasion of Ukraine began in February 2022. Fighting is now concentrated in Donetsk and Zaporizhzhia regions, and both sides strike each other's cities, power grids and fuel sites with missiles and drones. Russian and Ukrainian officials give very different pictures of how far Russian forces have advanced, so this page shows both alongside independent trackers.",
   "view": {
@@ -259,6 +259,17 @@
       "source_ids": [
         "reuters-1216"
       ]
+    },
+    {
+      "name": "Kerch Bridge",
+      "lat": 45.3,
+      "lon": 36.51,
+      "kind": "strike",
+      "note": "Attacked overnight on 17-18 Dec; road and rail traffic halted. Moscow-installed officials blamed Ukraine, which made no official claim.",
+      "source_ids": [
+        "aljazeera-1218",
+        "tass-1218"
+      ]
     }
   ],
   "figures": [
@@ -283,6 +294,48 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-18",
+      "title": "The bridge from Russia to Crimea is attacked again and closed",
+      "summary": "The Kerch (Crimean) Bridge was attacked overnight on 17-18 Dec, and road and rail traffic across it was halted. Moscow-installed officials blamed Ukraine; Kyiv made no official claim. The extent of the damage and the weapons used are disputed. Russia and Ukraine have agreed three 48-hour holiday ceasefires between 24 Dec and 8 Jan.",
+      "places": [
+        "Kerch Bridge"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "russia",
+          "who": "Sergei Aksyonov, Moscow-installed head of Crimea",
+          "claim": "The enemy once again attacked the Crimean bridge.",
+          "source_id": "aljazeera-1218"
+        },
+        {
+          "side": "russia",
+          "who": "Russian defence ministry",
+          "claim": "341 Ukrainian drones were shot down overnight.",
+          "source_id": "aljazeera-1218"
+        },
+        {
+          "side": "russia",
+          "who": "Russian transport ministry",
+          "claim": "No one was injured; traffic on the bridge was stopped.",
+          "source_id": "abc-1218"
+        },
+        {
+          "side": "ukraine",
+          "who": "Ukrainian media, citing open-source reports",
+          "claim": "The railway section was hit five to six times and is out of service. Kyiv's government has not commented.",
+          "source_id": "rbcua-1218"
+        }
+      ],
+      "source_ids": [
+        "aljazeera-1218",
+        "tass-1218",
+        "rbcua-1218",
+        "meduza-1218",
+        "abc-1218"
+      ]
+    },
     {
       "date": "2026-12-16",
       "title": "Missiles hit Kyiv as the largest prisoner exchange of the war goes ahead",
@@ -384,6 +437,48 @@
     }
   ],
   "sources": [
+    {
+      "id": "aljazeera-1218",
+      "name": "Al Jazeera",
+      "origin": "Qatar-based broadcaster",
+      "date": "2026-12-18",
+      "title": "Ukraine strikes key bridge that connects Russia with Crimea",
+      "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+    },
+    {
+      "id": "tass-1218",
+      "name": "TASS",
+      "origin": "Russian state news agency",
+      "side": "russia",
+      "date": "2026-12-18",
+      "title": "What is known about Ukrainian armed forces' attack on Crimean Bridge, with traffic halted",
+      "url": "https://tass.com/emergencies/2237543"
+    },
+    {
+      "id": "rbcua-1218",
+      "name": "RBC-Ukraine",
+      "origin": "Ukrainian news site",
+      "side": "ukraine",
+      "date": "2026-12-18",
+      "title": "Crimean Bridge attacked again: Railway section of crossing out of service",
+      "url": "https://newsukraine.rbc.ua/news/crimean-bridge-attacked-again-railway-section-1797574850.html"
+    },
+    {
+      "id": "meduza-1218",
+      "name": "Meduza",
+      "origin": "Independent Russian-language outlet based in Latvia",
+      "date": "2026-12-18",
+      "title": "Ukrainian forces attack Crimean Bridge again. Train service across it suspended.",
+      "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended"
+    },
+    {
+      "id": "abc-1218",
+      "name": "ABC News",
+      "origin": "US broadcaster",
+      "date": "2026-12-18",
+      "title": "Crimean Bridge shut down following reported overnight attack",
+      "url": "https://abcnews.com/International/crimean-bridge-shut-reported-overnight-attack/story?id=139031078"
+    },
     {
       "id": "reuters-1216",
       "name": "Reuters, via The Star",

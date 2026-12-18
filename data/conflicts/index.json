@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "note": "One entry per conflict. Each file holds that conflict's map, timeline and sources. See docs/conflicts.md.",
   "conflicts": [
     { "id": "ukraine", "file": "ukraine.json", "name": "Russia–Ukraine war", "region": "Europe", "place": "Eastern Ukraine", "lat": 48.3, "lon": 37.0 },

@@ -42,7 +42,54 @@
           "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
         }
       ]
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "DRI",
+      "name": "Darden Restaurants",
+      "reason": "Up about 3% before the open after sales rose 6% to $3.29 billion. It set next year's profit outlook and announced an exclusive Uber Eats delivery deal starting with Olive Garden in early 2027. A test of whether diners keep spending on sit-down chains.",
+      "price_when_picked": null,
+      "sources": [
+        {
+          "name": "Unusual Whales",
+          "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "CCL",
+      "name": "Carnival",
+      "reason": "Rose before the open even though profit missed by a penny: it reported record revenue, record deposits, a 33% higher dividend and nearly two-thirds of 2027 already booked. Worth watching alongside oil prices, since fuel is a big cost for cruise lines.",
+      "price_when_picked": null,
+      "sources": [
+        {
+          "name": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-corp-fourth-quarter-earnings-145135859.html"
+        },
+        {
+          "name": "The National",
+          "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "symbol": "MU",
+      "name": "Micron Technology",
+      "reason": "A lesson in expectations: revenue grew 366% from a year ago and beat estimates, yet the stock fell because its forecast didn't match the highest hopes after a 172% gain this year.",
+      "price_when_picked": 859.81,
+      "sources": [
+        {
+          "name": "Investing.com via Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+        },
+        {
+          "name": "Unusual Whales",
+          "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-17T18:13:33Z"
+  "updated_at": "2026-12-18T15:59:44Z"
 }

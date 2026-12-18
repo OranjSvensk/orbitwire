@@ -2,7 +2,7 @@
   "id": "iran-gulf",
   "name": "Iran war and the Strait of Hormuz",
   "region": "Middle East",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "status": "US and Iranian forces still exchange fire around the Strait of Hormuz under a US naval blockade, while talks stay stalled.",
   "summary": "The war began on 28 February 2026 with US and Israeli strikes on Iran. A ceasefire and a June memorandum of understanding broke down in July, and the US reimposed a naval blockade of Iran on 14 July. Iran says the Strait of Hormuz stays closed until its conditions are met, and ships in and near the strait keep being hit. The conflict also reaches Saudi Arabia through Houthi missile fire, and Lebanon and Iraq through Iran-aligned groups.",
   "view": {
@@ -105,6 +105,34 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-17",
+      "title": "At least eight tankers hit in a day around Hormuz",
+      "summary": "Reuters counted at least eight oil tankers struck within 24 hours around the Strait of Hormuz, and oil prices headed for a weekly gain of about 5%. Iran's Revolutionary Guards reported explosions on four vessels they called violators, but did not directly claim the attacks.",
+      "places": [
+        "Strait of Hormuz"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "us-israel",
+          "who": "Reuters, citing maritime and security sources",
+          "claim": "Iran struck at least eight oil tankers in 24 hours.",
+          "source_id": "iranintl-1217"
+        },
+        {
+          "side": "iran",
+          "who": "IRGC, via Tasnim",
+          "claim": "Four vessels it called violating ships had explosions; it linked the incidents further west to mines and did not say it carried out the attacks.",
+          "source_id": "tasnim-1217"
+        }
+      ],
+      "source_ids": [
+        "iranintl-1217",
+        "tasnim-1217",
+        "national-1218"
+      ]
+    },
     {
       "date": "2026-12-16",
       "title": "Commentary: the blockade holds and strikes continue",
@@ -223,6 +251,31 @@
     }
   ],
   "sources": [
+    {
+      "id": "iranintl-1217",
+      "name": "Reuters, via Iran International",
+      "origin": "UK-based news agency, carried by a London-based Persian opposition-leaning broadcaster",
+      "date": "2026-12-17",
+      "title": "Iran struck at least eight oil tankers in 24 hours - Reuters",
+      "url": "https://www.iranintl.com/en/202612177177"
+    },
+    {
+      "id": "tasnim-1217",
+      "name": "Tasnim News Agency",
+      "origin": "Iranian news agency close to the IRGC",
+      "side": "iran",
+      "date": "2026-12-17",
+      "title": "IRGC Reports Four Tanker Explosions in Strait of Hormuz",
+      "url": "https://www.tasnimnews.ir/en/news/2026/12/17/3774815/irgc-reports-four-tanker-explosions-in-strait-of-hormuz"
+    },
+    {
+      "id": "national-1218",
+      "name": "The National",
+      "origin": "UAE-based newspaper",
+      "date": "2026-12-18",
+      "title": "Oil prices on pace for 5 per cent weekly gain as Iran escalates Hormuz attacks",
+      "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+    },
     {
       "id": "btn-1216",
       "name": "BreakThrough News (commentary by Vijay Prashad)",

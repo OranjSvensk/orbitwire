@@ -2,7 +2,7 @@
   "id": "myanmar",
   "name": "Myanmar civil war",
   "region": "Asia",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "status": "The military-backed government is drafting a peace plan while it keeps fighting to win back lost ground.",
   "summary": "Myanmar's military seized power in 2021, and armed resistance groups and ethnic armies now fight it across much of the country. The war has killed more than 100,000 people and displaced about 3.8 million, Reuters reports. The Arakan Army holds most of coastal Rakhine state, and the Kachin Independence Army operates along the border with China. Min Aung Hlaing, who led the coup, became president in April 2026.",
   "view": {
@@ -119,6 +119,40 @@
   ],
   "updates": [
     {
+      "date": "2026-12-15",
+      "title": "Military says it retook Kanpetlet in Chin State; resistance says it withdrew",
+      "summary": "Myanmar's military says it took full control of Kanpetlet town in southern Chin State by 15 Dec after a seven-month offensive. Chin resistance forces had held the town for nearly two years. A resistance source says they pulled back temporarily, and a Chin outlet reported fighting continuing on 15 Dec. The map is unchanged until independent sources agree on who holds the area.",
+      "places": [
+        "Kanpetlet"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "military",
+          "who": "Military government, via Eleven Media",
+          "claim": "Troops fully recaptured Kanpetlet by the afternoon of 15 Dec after 89 clashes.",
+          "source_id": "eleven-1216"
+        },
+        {
+          "side": "resistance",
+          "who": "Resistance frontline source, via DVB",
+          "claim": "Chin forces withdrew temporarily ahead of about 1,700 troops.",
+          "source_id": "dvb-1216"
+        },
+        {
+          "side": "resistance",
+          "who": "Chin World, via DVB",
+          "claim": "Fighting continued on 15 Dec and only about half the town had been retaken.",
+          "source_id": "dvb-1216"
+        }
+      ],
+      "source_ids": [
+        "eleven-1216",
+        "dvb-1216",
+        "irrawaddy-1215"
+      ]
+    },
+    {
       "date": "2026-12-14",
       "title": "Government drafts a peace plan while the offensive goes on",
       "summary": "A government negotiating committee is drafting a framework that offers armed groups several ways into talks while the military keeps fighting to retake territory, Reuters reported. Several groups rejected an earlier peace offer in April.",
@@ -158,6 +192,31 @@
     }
   ],
   "sources": [
+    {
+      "id": "eleven-1216",
+      "name": "Eleven Media, via The Star",
+      "origin": "Myanmar newspaper, carried by a Malaysian news site",
+      "side": "military",
+      "date": "2026-12-16",
+      "title": "Kanpetlet town fully recaptured by Myanmar military forces",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/16/kanpetlet-town-fully-recaptured-by-myanmar-military-forces"
+    },
+    {
+      "id": "dvb-1216",
+      "name": "DVB",
+      "origin": "Independent Myanmar broadcaster in exile",
+      "date": "2026-12-16",
+      "title": "Military claims control over Chin State's Kanpetlet amid fighting between regime and resistance forces",
+      "url": "https://english.dvb.no/military-claims-control-over-chin-states-kanpetlet-amid-fighting-between-regime-and-resistance-forces/"
+    },
+    {
+      "id": "irrawaddy-1215",
+      "name": "The Irrawaddy",
+      "origin": "Independent Myanmar outlet in exile",
+      "date": "2026-12-15",
+      "title": "Myanmar Regime Retakes Kanpetlet After Seven-Month Offensive",
+      "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-retakes-kanpetlet-after-seven-month-offensive.html"
+    },
     {
       "id": "reuters-1214",
       "name": "Reuters, via bdnews24",

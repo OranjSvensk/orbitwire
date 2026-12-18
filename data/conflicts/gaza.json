@@ -2,7 +2,7 @@
   "id": "gaza",
   "name": "Gaza ceasefire under strain",
   "region": "Middle East",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "status": "Deadly Israeli strikes continue under the October 2025 ceasefire as Israel's new government takes office.",
   "summary": "A ceasefire between Israel and Hamas took effect on 11 October 2025 after two years of war. Israel says it keeps striking fighters who threaten its troops or rebuild armed groups, which the ceasefire allows. Palestinian health officials say more than 1,700 people have been killed in Gaza since the ceasefire began. A new Israeli government led by Gadi Eisenkot was sworn in on 10 December and says it will carry out the US-backed Gaza plan.",
   "view": {
@@ -91,6 +91,44 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-17",
+      "title": "Egypt to train a new Gaza police force; Israel's approval disputed",
+      "summary": "The Trump-led Board of Peace signed a deal with Egypt to train a new Palestinian police force for Gaza, starting with about 400 recruits already in Egypt from mid-January. Whether Israel has approved the plan is disputed, and Hamas objects to giving up its weapons. The Gaza health ministry counts at least 1,735 people killed since the ceasefire began.",
+      "places": [],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": "hamas",
+          "who": "Gaza health ministry, via AFP",
+          "claim": "At least 1,735 people have been killed in Gaza since the ceasefire.",
+          "source_id": "afp-1218"
+        },
+        {
+          "side": "israel",
+          "who": "Israeli military, via AFP",
+          "claim": "Seven soldiers and one contractor have been killed in Gaza since the ceasefire.",
+          "source_id": "afp-1218"
+        },
+        {
+          "side": "israel",
+          "who": "Office of Israeli minister Gadi Eisenkot",
+          "claim": "The report that Israel approved the police plan is completely false.",
+          "source_id": "toi-1218"
+        },
+        {
+          "side": "hamas",
+          "who": "Hamas",
+          "claim": "It objects to destroying its weapons.",
+          "source_id": "toi-1218"
+        }
+      ],
+      "source_ids": [
+        "national-gaza-1218",
+        "toi-1218",
+        "afp-1218"
+      ]
+    },
     {
       "date": "2026-12-14",
       "title": "Eight countries condemn new strikes as Israel's new foreign minister backs the Gaza plan",
@@ -186,6 +224,31 @@
     }
   ],
   "sources": [
+    {
+      "id": "national-gaza-1218",
+      "name": "The National",
+      "origin": "UAE-based newspaper",
+      "date": "2026-12-18",
+      "title": "Egypt signs agreement with Board of Peace for Gaza police training",
+      "url": "https://www.thenationalnews.com/news/mena/2026/12/18/egypt-signs-agreement-with-board-of-peace-for-gaza-police-training/"
+    },
+    {
+      "id": "toi-1218",
+      "name": "The Times of Israel",
+      "origin": "Israeli news site",
+      "side": "israel",
+      "date": "2026-12-18",
+      "title": "Board of Peace inks deal with Egypt to start training new Gaza police force",
+      "url": "https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/"
+    },
+    {
+      "id": "afp-1218",
+      "name": "AFP, via Free Malaysia Today",
+      "origin": "French news agency, carried by a Malaysian news site",
+      "date": "2026-12-18",
+      "title": "Trump-led 'Board of Peace' says Egypt to help train Gaza police force",
+      "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police-force"
+    },
     {
       "id": "cgtn-1214",
       "name": "CGTN",

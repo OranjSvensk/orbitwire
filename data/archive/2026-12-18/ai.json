@@ -1,0 +1,1035 @@
+{
+  "date": "2026-12-18",
+  "written_at": "2026-12-18T15:59:44Z",
+  "news": {
+    "headline": "Ukraine is blamed for another attack on the Crimea bridge, the Epstein files bill becomes law, and Micron's forecast cools the chip rally.",
+    "headline_simple": "The bridge to Crimea was attacked again, the Epstein files law is going ahead, and chip stocks cooled off after Micron's report.",
+    "sections": [
+      {
+        "category": "local",
+        "title": "Loveland and Fort Collins",
+        "points": [
+          {
+            "text": "CSU expects the keys to its $160 million ATLAS laser building in Fort Collins in mid-February, with first experiments around mid-2027 and fusion company Marvel Fusion installing two lasers there in 2027.",
+            "simple": "Colorado State University is almost done with a $160 million laser building in Fort Collins. Scientists should start experiments there around the middle of 2027, as part of research into fusion, a possible new way to make electricity.",
+            "sources": [
+              {
+                "name": "North Forty News",
+                "url": "https://northfortynews.com/category/news/powering-tomorrow-northern-colorados-fusion-future/"
+              }
+            ],
+            "story_ids": [
+              "rss-495b527c5ee6"
+            ]
+          },
+          {
+            "text": "Platte River Power Authority, which plans to retire its Rawhide coal unit in 2029, says fusion would have to be commercially viable and cost-competitive before it could play a part.",
+            "simple": "Platte River, which makes power for Fort Collins and Loveland, plans to close its coal unit at Rawhide in 2029. It says fusion would only help if it works as a business and costs no more than other power.",
+            "sources": [
+              {
+                "name": "North Forty News",
+                "url": "https://northfortynews.com/category/news/powering-tomorrow-northern-colorados-fusion-future/"
+              }
+            ],
+            "story_ids": [
+              "rss-495b527c5ee6"
+            ]
+          },
+          {
+            "text": "Colorado's economic development commission unanimously approved millions of dollars in incentives for an unnamed energy and defense company that is considering an expansion in Larimer County.",
+            "simple": "A state board voted to offer money to a company that makes energy and defense products, so that it grows in Larimer County. The company's name hasn't been made public.",
+            "sources": [
+              {
+                "name": "BizWest",
+                "url": "https://bizwest.com/2026/12/17/state-oks-incentives-for-company-eyeing-expansion-in-larimer/"
+              }
+            ],
+            "story_ids": [
+              "rss-c05771125311"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "metro",
+        "title": "Denver metro",
+        "points": [
+          {
+            "text": "State regulators approved Xcel Energy's tariff for very large power users such as data centers, lowering the threshold from 50 to 25 megawatts and adding a $2 per megawatt-hour charge, which Earthjustice says shields other customers from the costs.",
+            "simple": "Colorado's utility regulators set new rules for very big power users like data centers. They have to pay extra, so that regular customers don't end up paying for the power lines and plants those buildings need.",
+            "sources": [
+              {
+                "name": "Earthjustice",
+                "url": "https://earthjustice.org/press/2026/colorado-public-utilities-commission-adopts-protections-for-utility-customers-from-data-center-impacts"
+              }
+            ],
+            "story_ids": [
+              "rss-ed48ef92e5a4"
+            ]
+          },
+          {
+            "text": "Vail Resorts, based in Broomfield, says former Disney chief Bob Chapek would win a board seat if late shareholder votes are counted, and that it would support a Delaware court order to count them.",
+            "simple": "Vail Resorts, the ski company based in Broomfield, says some shareholder votes came in late. If they count, former Disney boss Bob Chapek gets a seat on its board. Vail wants a court to let them count.",
+            "sources": [
+              {
+                "name": "Vail Resorts (SEC filing)",
+                "url": "https://www.sec.gov/Archives/edgar/data/0000812011/000081201126000186/a20261217pressrelease.htm"
+              }
+            ],
+            "story_ids": [
+              "rss-e44f3c8ede57"
+            ]
+          },
+          {
+            "text": "With Waymo running more than 100 driverless taxis in Denver, state lawmakers are drafting a 2027 bill on how to ticket driverless cars and how they serve riders with disabilities.",
+            "simple": "Waymo has more than 100 taxis with no driver in Denver. Colorado lawmakers are writing a law for 2027 about how police can give these cars tickets, and how they can work for people with disabilities.",
+            "sources": [
+              {
+                "name": "KUNC",
+                "url": "https://www.kunc.org/news/2026-12-04/colorado-lawmakers-seek-new-rules-for-driverless-cars"
+              }
+            ],
+            "story_ids": [
+              "rss-b9e206969f4f"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "us",
+        "title": "United States",
+        "points": [
+          {
+            "text": "The Senate joined the House in overriding President Trump's veto, so the Epstein files bill becomes law; it lets victims and states see unredacted files and sue.",
+            "simple": "The Senate voted to overrule President Trump, as the House did a day earlier, so the Epstein files law goes into effect anyway. Victims and states will be able to see the full files and take the matter to court.",
+            "sources": [
+              {
+                "name": "Forbes",
+                "url": "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/"
+              }
+            ],
+            "story_ids": []
+          },
+          {
+            "text": "New federal limits on hemp THC products, in effect since December 11, cap total THC at 0.4 milligrams per container, and at least nine states, Colorado among them, are keeping their own rules.",
+            "simple": "New national rules on hemp products with THC, the part of cannabis that gets people high, started December 11. They allow only a tiny amount in each package. At least nine states, including Colorado, are keeping their own rules.",
+            "sources": [
+              {
+                "name": "Newsweek",
+                "url": "https://newsweek.com/map-shows-states-push-back-new-federal-thc-rules-12826192"
+              }
+            ],
+            "story_ids": [
+              "rss-ca11901fd2c7"
+            ]
+          },
+          {
+            "text": "Commerce Secretary Lutnick said Nvidia could face steep fines over how it vets the customers that buy its chips.",
+            "simple": "Commerce Secretary Lutnick said the chip maker Nvidia could have to pay big fines over how it checks who is buying its chips.",
+            "sources": [
+              {
+                "name": "Investing.com via Yahoo Finance",
+                "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+              },
+              {
+                "name": "Investing.com",
+                "url": "https://investing.com/news/stock-market-news/micron-nike-cryptoexposed-stocks-slip-premarket-accenture-rises-5094871"
+              }
+            ],
+            "story_ids": []
+          }
+        ]
+      },
+      {
+        "category": "europe",
+        "title": "Europe",
+        "points": [
+          {
+            "text": "The bridge from Russia to Crimea was attacked again overnight. Moscow-installed officials blamed Ukraine, traffic and rail service were halted, and Kyiv made no official claim.",
+            "simple": "The bridge that links Russia to Crimea was attacked again in the night. Russia took Crimea from Ukraine in 2014. Officials put in place by Russia blamed Ukraine and closed the bridge to cars and trains. Ukraine's government didn't say whether it was behind the attack.",
+            "sources": [
+              {
+                "name": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+              },
+              {
+                "name": "TASS",
+                "url": "https://tass.com/emergencies/2237543"
+              },
+              {
+                "name": "Ukrinform",
+                "url": "https://ukrinform.net/rubric-ato/4196678-russian-occupation-authorities-confirm-overnight-attack-on-kerch-bridge.html"
+              },
+              {
+                "name": "Meduza",
+                "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended"
+              }
+            ],
+            "story_ids": [
+              "rss-d83eb5efb341",
+              "rss-a23ede57b57a"
+            ]
+          },
+          {
+            "text": "Russia and Ukraine have agreed three 48-hour holiday ceasefires between December 24 and January 8, after swapping 1,002 prisoners each this week.",
+            "simple": "Russia and Ukraine agreed to stop fighting for three short holiday breaks of two days each between December 24 and January 8. This week they also traded 1,002 prisoners each.",
+            "sources": [
+              {
+                "name": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+              },
+              {
+                "name": "Al Jazeera",
+                "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+              }
+            ],
+            "story_ids": []
+          },
+          {
+            "text": "The European Commission proposed a €45 billion loan for Ukraine for 2027, with a decision expected at January's summit, after this week's EU summit was cut to one day and budget talks were put off.",
+            "simple": "The European Union's leaders proposed lending Ukraine 45 billion euros for 2027 and plan to decide in January. Their meeting this week was shortened to one day.",
+            "sources": [
+              {
+                "name": "China Daily",
+                "url": "https://www.chinadaily.com.cn/a/202612/18/WS6b248fcae4b03ebf851a30cc.html"
+              }
+            ],
+            "story_ids": []
+          }
+        ]
+      },
+      {
+        "category": "middle-east",
+        "title": "Middle East",
+        "points": [
+          {
+            "text": "The Trump-led Board of Peace signed a deal with Egypt to train a new Gaza police force, starting with about 400 recruits already in Egypt in mid-January. A member of Gaza's governing body said Israel had given early approval, which Israeli minister Eisenkot's office called completely false.",
+            "simple": "A group led by President Trump signed a deal with Egypt to train a new police force for Gaza, starting in January. One official said Israel had already agreed, but an Israeli minister's office said that wasn't true.",
+            "sources": [
+              {
+                "name": "The National",
+                "url": "https://www.thenationalnews.com/news/mena/2026/12/18/egypt-signs-agreement-with-board-of-peace-for-gaza-police-training/"
+              },
+              {
+                "name": "Times of Israel",
+                "url": "https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/"
+              },
+              {
+                "name": "AFP via Free Malaysia Today",
+                "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police-force"
+              }
+            ],
+            "story_ids": [
+              "rss-f860cf4db07c",
+              "rss-d8dcf0a7e0e2"
+            ]
+          },
+          {
+            "text": "Reuters counted at least eight oil tankers struck in 24 hours around the Strait of Hormuz. Iran's Revolutionary Guards reported explosions on four vessels they called violators but did not directly claim the attacks.",
+            "simple": "At least eight oil tankers were hit in one day near the Strait of Hormuz, a narrow sea route that much of the world's oil goes through. Iran's military reported explosions on four ships but didn't say it caused them.",
+            "sources": [
+              {
+                "name": "Reuters via Iran International",
+                "url": "https://www.iranintl.com/en/202612177177"
+              },
+              {
+                "name": "Tasnim",
+                "url": "https://www.tasnimnews.ir/en/news/2026/12/17/3774815/irgc-reports-four-tanker-explosions-in-strait-of-hormuz"
+              }
+            ],
+            "story_ids": [
+              "rss-8de84418be7a"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "asia-pacific",
+        "title": "Asia-Pacific",
+        "points": [
+          {
+            "text": "The Bank of Japan raised its key rate to 1.50%, the highest since 1995 and its third increase this year, on a 7-2 vote.",
+            "simple": "Japan's central bank raised its main interest rate to 1.5%, the highest in more than 30 years. That makes borrowing in Japan cost more.",
+            "sources": [
+              {
+                "name": "Investing.com via Yahoo Finance",
+                "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+              }
+            ],
+            "story_ids": [
+              "rss-01cd84fd7f07"
+            ]
+          },
+          {
+            "text": "Japan adopted a security strategy calling for ¥66.3 trillion (about $410 billion) in defense spending over five years, about 3% of GDP by 2031, and calling China its greatest strategic challenge.",
+            "simple": "Japan approved a plan to spend about $410 billion on its military over five years, more than ever before. The plan says China is the biggest challenge to Japan's safety.",
+            "sources": [
+              {
+                "name": "AP via Yahoo News",
+                "url": "https://www.yahoo.com/news/world/articles/japan-adopts-security-strategy-calling-132235169.html"
+              }
+            ],
+            "story_ids": [
+              "rss-50dc5e0fc38b"
+            ]
+          },
+          {
+            "text": "Former Philippine Vice President Sara Duterte said she accepts the Senate verdict that removed her from office, while saying it raises many valid legal questions.",
+            "simple": "Sara Duterte, who the Philippine Senate removed as vice president this week, said she accepts the decision, though she still questions parts of it.",
+            "sources": [
+              {
+                "name": "AFP via The Sun (Malaysia)",
+                "url": "https://thesun.my/news/deposed-philippine-vp-says-accepts-senate-verdict/"
+              }
+            ],
+            "story_ids": [
+              "rss-60f2044f7157"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "africa",
+        "title": "Africa",
+        "points": [
+          {
+            "text": "Nigeria's national power grid collapsed for the second time in two days, cutting electricity across much of the country.",
+            "simple": "Nigeria's power system failed for the second time in two days, so large parts of the country lost electricity.",
+            "sources": [
+              {
+                "name": "Channels TV",
+                "url": "https://www.channelstv.com/2026/12/17/nigerias-national-grid-collapses-for-second-time-in-two-days/"
+              },
+              {
+                "name": "Daily Trust",
+                "url": "https://dailytrust.com/again-national-grid-collapses"
+              }
+            ],
+            "story_ids": [
+              "rss-520f6c06212c"
+            ]
+          },
+          {
+            "text": "South Africa's exclusion from the G20 summit in Miami drew criticism from Brazil's Lula, France's Macron, the African Union chair and Russia's Foreign Ministry. Trump said he did not regret it.",
+            "simple": "South Africa wasn't invited to this year's meeting of the G20, a group of the world's biggest economies, held in Miami. Leaders from Brazil, France and the African Union criticized that. President Trump said he doesn't regret it.",
+            "sources": [
+              {
+                "name": "Daily Maverick",
+                "url": "https://www.dailymaverick.co.za/article/2026-12-15-world-leaders-push-back-against-trump-over-sas-g20-summit-exclusion"
+              }
+            ],
+            "story_ids": []
+          }
+        ]
+      },
+      {
+        "category": "americas",
+        "title": "Americas",
+        "points": [
+          {
+            "text": "A mudslide in Peru's Huancavelica region killed at least 13 people, left four missing and destroyed 23 homes after heavy rain broke a water channel.",
+            "simple": "In the mountains of Peru, heavy rain broke a water channel and sent mud sliding into a village. At least 13 people died and 23 homes were destroyed.",
+            "sources": [
+              {
+                "name": "AFP via Jamaica Observer",
+                "url": "https://www.jamaicaobserver.com/2026/12/17/mudslide-kills-least-13-peruvian-andes/"
+              }
+            ],
+            "story_ids": [
+              "rss-8da0d7688135"
+            ]
+          },
+          {
+            "text": "The International Criminal Court unsealed arrest warrants, issued in October 2025, for two senior Venezuelan security officials over alleged crimes against humanity from 2017 to 2020.",
+            "simple": "The International Criminal Court made public its arrest warrants for two top Venezuelan security officials. They are accused of crimes against humanity against protesters and opponents from 2017 to 2020.",
+            "sources": [
+              {
+                "name": "Amnesty International USA",
+                "url": "https://www.amnestyusa.org/press-releases/venezuela-icc-arrest-warrants-bring-victims-one-step-closer-to-justice/"
+              }
+            ],
+            "story_ids": [
+              "rss-3c96f6176c6c"
+            ]
+          }
+        ]
+      },
+      {
+        "category": "sports",
+        "title": "Sports",
+        "points": [
+          {
+            "text": "Brock Purdy threw three touchdown passes as the 49ers beat the Chargers 31-21 for a 13-1 start and their seventh straight win. Mike Evans left with an Achilles injury.",
+            "simple": "The San Francisco 49ers beat the Los Angeles Chargers 31-21 and have now won 13 of 14 games. Quarterback Brock Purdy threw three touchdowns.",
+            "sources": [
+              {
+                "name": "AP via WSLS",
+                "url": "https://www.wsls.com/sports/2026/12/18/brock-purdy-throws-for-3-tds-as-the-49ers-beat-the-chargers-31-21-for-a-13-1-start/"
+              }
+            ],
+            "story_ids": [
+              "rss-6f6dc7984333"
+            ]
+          },
+          {
+            "text": "The College Football Playoff first round starts tonight with No. 9 Indiana at No. 8 BYU (6 p.m. Mountain on ESPN), followed by three games Saturday.",
+            "simple": "The college football playoff starts tonight. Indiana plays at BYU at 6 p.m. Colorado time, and three more games are on Saturday.",
+            "sources": [
+              {
+                "name": "NBC New York",
+                "url": "https://www.nbcnewyork.com/news/sports/ncaaf/cfp-bracket-schedule-first-round-2026"
+              }
+            ],
+            "story_ids": []
+          }
+        ]
+      },
+      {
+        "category": "world-finance",
+        "title": "World finance",
+        "points": [
+          {
+            "text": "Brent crude was near $89 a barrel and on pace for a weekly gain of about 5.5% as tanker attacks around the Gulf revived worries about supply.",
+            "simple": "Oil prices are up about 5% this week, to about $89 a barrel, because attacks on tankers made people worry that less oil will get through.",
+            "sources": [
+              {
+                "name": "The National",
+                "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+              },
+              {
+                "name": "Reuters via Yahoo Finance",
+                "url": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html"
+              }
+            ],
+            "story_ids": [
+              "rss-8de84418be7a"
+            ]
+          },
+          {
+            "text": "A record $7.6 trillion in options expire today, a quarterly event known as quadruple witching that can make trading choppy.",
+            "simple": "A record amount of stock market contracts expire today. It happens four times a year and can make prices jump around more than usual.",
+            "sources": [
+              {
+                "name": "Investing.com via Yahoo Finance",
+                "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+              },
+              {
+                "name": "Reuters via Investing.com",
+                "url": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715"
+              }
+            ],
+            "story_ids": []
+          },
+          {
+            "text": "The 10-year Treasury yield rose about 7 basis points to around 4.97% as elevated November inflation kept bets on Fed rate hikes alive.",
+            "simple": "Interest rates on 10-year US government bonds rose to nearly 5%. Prices are still rising fast, so many investors expect the Federal Reserve to raise interest rates.",
+            "sources": [
+              {
+                "name": "Yahoo Finance",
+                "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+              },
+              {
+                "name": "Reuters via Investing.com",
+                "url": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715"
+              }
+            ],
+            "story_ids": []
+          }
+        ]
+      }
+    ],
+    "lens": {
+      "story": "The attack on the bridge from Russia to Crimea",
+      "why": "The day's most widely covered world story, and one where Russian, Ukrainian and outside outlets describe the same night very differently. Here's how outlets in six regions put it.",
+      "story_ids": [
+        "rss-d83eb5efb341",
+        "rss-a23ede57b57a"
+      ],
+      "headlines": [
+        {
+          "region": "Russia",
+          "outlet": "TASS",
+          "based_in": "Moscow",
+          "headline": "What is known about Ukrainian armed forces' attack on Crimean Bridge, with traffic halted",
+          "url": "https://tass.com/emergencies/2237543",
+          "leads_with": "the halted traffic"
+        },
+        {
+          "region": "Ukraine",
+          "outlet": "Ukrinform",
+          "based_in": "Kyiv",
+          "headline": "Russian occupation authorities confirm overnight attack on Kerch Bridge",
+          "url": "https://ukrinform.net/rubric-ato/4196678-russian-occupation-authorities-confirm-overnight-attack-on-kerch-bridge.html",
+          "published_at": "2026-12-18T11:25:00Z",
+          "leads_with": "Russia's own confirmation"
+        },
+        {
+          "region": "Ukraine",
+          "outlet": "RBC-Ukraine",
+          "based_in": "Kyiv",
+          "headline": "Crimean Bridge attacked again: Railway section of crossing out of service",
+          "url": "https://newsukraine.rbc.ua/news/crimean-bridge-attacked-again-railway-section-1797574850.html",
+          "published_at": "2026-12-18T06:20:00Z",
+          "leads_with": "damage to the railway"
+        },
+        {
+          "region": "Europe",
+          "outlet": "Meduza",
+          "based_in": "Riga",
+          "headline": "Ukrainian forces attack Crimean Bridge again. Train service across it suspended.",
+          "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended",
+          "leads_with": "the suspended trains"
+        },
+        {
+          "region": "Middle East",
+          "outlet": "Al Jazeera",
+          "based_in": "Doha",
+          "headline": "Ukraine strikes key bridge that connects Russia with Crimea",
+          "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea",
+          "leads_with": "the bridge's importance"
+        },
+        {
+          "region": "United States",
+          "outlet": "ABC News",
+          "based_in": "New York",
+          "headline": "Crimean Bridge shut down following reported overnight attack",
+          "url": "https://abcnews.com/International/crimean-bridge-shut-reported-overnight-attack/story?id=139031078",
+          "published_at": "2026-12-18T10:09:00Z",
+          "leads_with": "the shutdown, with the attack as reported"
+        },
+        {
+          "region": "Caucasus",
+          "outlet": "APA",
+          "based_in": "Baku",
+          "headline": "Crimean Bridge comes under missile attack again",
+          "url": "https://en.apa.az/cis-countries/crimean-bridge-comes-under-missile-attack-again-543047",
+          "published_at": "2026-12-18T05:47:00Z",
+          "leads_with": "missiles"
+        }
+      ],
+      "differences": [
+        {
+          "text": "Even the name differs. Russian and most outside outlets say \"Crimean Bridge\"; Ukrinform says \"Kerch Bridge\" and calls the Russian officials \"occupation authorities\".",
+          "sources": [
+            {
+              "name": "TASS",
+              "url": "https://tass.com/emergencies/2237543"
+            },
+            {
+              "name": "Ukrinform",
+              "url": "https://ukrinform.net/rubric-ato/4196678-russian-occupation-authorities-confirm-overnight-attack-on-kerch-bridge.html"
+            },
+            {
+              "name": "Meduza",
+              "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended"
+            }
+          ]
+        },
+        {
+          "text": "TASS and Meduza state that Ukrainian forces attacked. ABC calls it a \"reported\" attack and notes only Russian officials had spoken, and Al Jazeera notes Kyiv made no claim. Ukrainian outlets lean on open-source reports of several hits.",
+          "sources": [
+            {
+              "name": "TASS",
+              "url": "https://tass.com/emergencies/2237543"
+            },
+            {
+              "name": "Meduza",
+              "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/crimean-bridge-shut-reported-overnight-attack/story?id=139031078"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+            },
+            {
+              "name": "RBC-Ukraine",
+              "url": "https://newsukraine.rbc.ua/news/crimean-bridge-attacked-again-railway-section-1797574850.html"
+            }
+          ]
+        },
+        {
+          "text": "On damage, RBC-Ukraine leads with the railway section being out of service, while ABC cites Russia's Transport Ministry saying no one was hurt. APA alone puts missiles in its headline, from reports it calls unconfirmed.",
+          "sources": [
+            {
+              "name": "RBC-Ukraine",
+              "url": "https://newsukraine.rbc.ua/news/crimean-bridge-attacked-again-railway-section-1797574850.html"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/International/crimean-bridge-shut-reported-overnight-attack/story?id=139031078"
+            },
+            {
+              "name": "APA",
+              "url": "https://en.apa.az/cis-countries/crimean-bridge-comes-under-missile-attack-again-543047"
+            }
+          ]
+        },
+        {
+          "text": "Al Jazeera sets the strike beside the holiday ceasefires and casualties on both sides; TASS adds background on Russia's terrorism case over earlier bridge attacks.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+            },
+            {
+              "name": "TASS",
+              "url": "https://tass.com/emergencies/2237543"
+            }
+          ]
+        }
+      ]
+    },
+    "terms": [
+      {
+        "term": "fusion",
+        "match": [
+          "fusion"
+        ],
+        "meaning": "Making energy by pushing tiny atoms together until they join, the way the sun makes its heat. Nobody has yet built a fusion power plant that makes more power than it uses."
+      },
+      {
+        "term": "shareholder",
+        "match": [
+          "shareholder"
+        ],
+        "meaning": "Someone who owns shares, small pieces, of a company. Shareholders vote on who sits on the company's board."
+      },
+      {
+        "term": "veto",
+        "match": [
+          "overrule"
+        ],
+        "meaning": "When a president refuses to sign a bill. Congress can still pass it if two-thirds of both the House and Senate vote to override."
+      },
+      {
+        "term": "ceasefire",
+        "match": [
+          "stop fighting"
+        ],
+        "meaning": "An agreement by both sides in a war to stop fighting for a time."
+      },
+      {
+        "term": "Strait of Hormuz",
+        "match": [
+          "Strait of Hormuz"
+        ],
+        "meaning": "The narrow sea passage between Iran and Oman. About a fifth of the world's oil normally travels through it."
+      },
+      {
+        "term": "central bank",
+        "match": [
+          "central bank",
+          "Federal Reserve"
+        ],
+        "meaning": "A country's main bank, which sets interest rates to keep prices steady. In the US it's the Federal Reserve."
+      },
+      {
+        "term": "interest rate",
+        "match": [
+          "interest rate"
+        ],
+        "meaning": "The extra money a borrower pays for a loan, shown as a percent each year."
+      },
+      {
+        "term": "G20",
+        "match": [
+          "G20"
+        ],
+        "meaning": "A group of 19 countries plus the European Union and the African Union whose leaders meet every year to talk about the world economy."
+      },
+      {
+        "term": "crimes against humanity",
+        "match": [
+          "crimes against humanity"
+        ],
+        "meaning": "Serious crimes, like murder or torture, carried out widely or as a plan against ordinary people."
+      },
+      {
+        "term": "earnings report",
+        "match": [
+          "earnings report",
+          "results"
+        ],
+        "meaning": "The report a company gives every three months on how much it sold and how much profit it made."
+      },
+      {
+        "term": "forecast",
+        "match": [
+          "forecast"
+        ],
+        "meaning": "A company's own guess of how much it will sell in the coming months. Stocks often move more on this than on the results themselves."
+      },
+      {
+        "term": "options",
+        "match": [
+          "contracts expire"
+        ],
+        "meaning": "Contracts that give the right to buy or sell a stock at a set price before a set date. When lots expire at once, prices can swing."
+      },
+      {
+        "term": "bond",
+        "match": [
+          "government bonds"
+        ],
+        "meaning": "A loan to a government or company that pays interest. When bond rates rise, borrowing costs rise for everyone."
+      }
+    ]
+  },
+  "markets": {
+    "headline": "Micron's forecast cools the chip rally",
+    "summary": "After Thursday's huge rally, the biggest one-day gain for all three indexes since late November, US stocks opened flat on Friday. Around 9:35 a.m. Eastern the Dow was up about 0.4%, the S&P 500 about flat and the Nasdaq down about 0.1%. Micron's revenue beat estimates, but its forecast for next quarter fell short of the highest hopes and it flagged export controls and weak China demand, so chip stocks paused. Nike slid on falling sales in China. A record $7.6 trillion in options expire today, and the 10-year Treasury yield rose to about 4.97%. The prices on the cards are from Thursday's close.",
+    "summary_simple": "Stocks went up a lot on Thursday, then started Friday about flat. Micron, a big chip maker, put out its earnings report. It sold more than expected, but its forecast for the next few months wasn't as big as some investors hoped, so its stock fell. That cooled off other chip stocks too. Nike's stock fell because its sales in China dropped a lot. Many stock market contracts expire today, which can make prices jump around.",
+    "sources": [
+      {
+        "name": "Reuters via Investing.com",
+        "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213"
+      },
+      {
+        "name": "Reuters via Investing.com",
+        "url": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715"
+      },
+      {
+        "name": "Investing.com via Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-091524896.html"
+      }
+    ],
+    "why_it_moved": [
+      {
+        "symbol": "MU",
+        "text": "Down about 5% to 6% before the open. Revenue of $63.6 billion beat estimates, but next quarter's guidance of $66.5 to $69.5 billion fell short of the highest hopes, Wells Fargo downgraded it, and the stock had gained about 20% in five sessions.",
+        "sources": [
+          {
+            "name": "Unusual Whales",
+            "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+          },
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715"
+          },
+          {
+            "name": "Investing.com via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+          }
+        ]
+      },
+      {
+        "symbol": "NKE",
+        "text": "Down about 3% before the open. Revenue fell 11% to $11.02 billion, a little under estimates, and Greater China sales dropped 29%, adding to doubts about CEO Elliott Hill's turnaround.",
+        "sources": [
+          {
+            "name": "Unusual Whales",
+            "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://investing.com/news/stock-market-news/micron-nike-cryptoexposed-stocks-slip-premarket-accenture-rises-5094871"
+          },
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715"
+          }
+        ]
+      },
+      {
+        "symbol": "NVDA",
+        "text": "Down about 1.5% before the open after jumping almost 12% on Thursday, as investors weighed Lutnick's comment that it could face steep fines and Micron's cautious forecast.",
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://investing.com/news/stock-market-news/micron-nike-cryptoexposed-stocks-slip-premarket-accenture-rises-5094871"
+          },
+          {
+            "name": "Investing.com via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+          }
+        ]
+      },
+      {
+        "symbol": "QQQ",
+        "text": "Nasdaq 100 fund roughly flat at the open after Thursday's gain of more than 4%, as the chip rally paused.",
+        "sources": [
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/sp-500-nasdaq-open-subdued-as-micron-results-halt-ai-rally-5095213"
+          },
+          {
+            "name": "Reuters via Investing.com",
+            "url": "https://www.investing.com/news/economy-news/us-stock-futures-dip-as-chip-rally-pauses-micron-nike-slide-after-results-5094715"
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "story": {
+          "title": "Micron's quarterly results and forecast",
+          "place": "Boise, Idaho",
+          "lat": 43.615,
+          "lon": -116.2023,
+          "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18",
+          "source": "Unusual Whales"
+        },
+        "moves": [
+          {
+            "symbol": "MU",
+            "text": "Likely moved by its forecast for next quarter, which fell short of the highest hopes even though revenue beat estimates."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Unusual Whales",
+            "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+          },
+          {
+            "name": "Investing.com via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+          }
+        ]
+      },
+      {
+        "story": {
+          "title": "Nike's quarterly results",
+          "place": "Beaverton, Oregon",
+          "lat": 45.4871,
+          "lon": -122.8037,
+          "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18",
+          "source": "Unusual Whales"
+        },
+        "moves": [
+          {
+            "symbol": "NKE",
+            "text": "Likely moved by an 11% drop in revenue and a 29% fall in Greater China sales."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Unusual Whales",
+            "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://investing.com/news/stock-market-news/micron-nike-cryptoexposed-stocks-slip-premarket-accenture-rises-5094871"
+          }
+        ]
+      },
+      {
+        "story": {
+          "title": "Lutnick says Nvidia could face steep fines over customer vetting",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html",
+          "source": "Investing.com via Yahoo Finance"
+        },
+        "moves": [
+          {
+            "symbol": "NVDA",
+            "text": "Likely moved partly by Lutnick's comment on possible fines, which Investing.com says investors were weighing before the open."
+          }
+        ],
+        "sources": [
+          {
+            "name": "Investing.com via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+          },
+          {
+            "name": "Investing.com",
+            "url": "https://investing.com/news/stock-market-news/micron-nike-cryptoexposed-stocks-slip-premarket-accenture-rises-5094871"
+          }
+        ]
+      }
+    ],
+    "worth_a_closer_look": [
+      {
+        "symbol": "DRI",
+        "name": "Darden Restaurants",
+        "reason": "Up about 3% before the open after sales rose 6% to $3.29 billion. It set next year's profit outlook and announced an exclusive Uber Eats delivery deal starting with Olive Garden in early 2027. A test of whether diners keep spending on sit-down chains.",
+        "sources": [
+          {
+            "name": "Unusual Whales",
+            "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+          }
+        ],
+        "price_when_picked": null
+      },
+      {
+        "symbol": "CCL",
+        "name": "Carnival",
+        "reason": "Rose before the open even though profit missed by a penny: it reported record revenue, record deposits, a 33% higher dividend and nearly two-thirds of 2027 already booked. Worth watching alongside oil prices, since fuel is a big cost for cruise lines.",
+        "sources": [
+          {
+            "name": "Investing.com via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/carnival-corp-fourth-quarter-earnings-145135859.html"
+          },
+          {
+            "name": "The National",
+            "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+          }
+        ],
+        "price_when_picked": null
+      },
+      {
+        "symbol": "MU",
+        "name": "Micron Technology",
+        "reason": "A lesson in expectations: revenue grew 366% from a year ago and beat estimates, yet the stock fell because its forecast didn't match the highest hopes after a 172% gain this year.",
+        "sources": [
+          {
+            "name": "Investing.com via Yahoo Finance",
+            "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+          },
+          {
+            "name": "Unusual Whales",
+            "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
+          }
+        ],
+        "price_when_picked": 859.81
+      }
+    ],
+    "snapshot": [
+      {
+        "symbol": "SPY",
+        "price": 719.14,
+        "change_pct": 3.3,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "QQQ",
+        "price": 667.39,
+        "change_pct": 4.45,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "DIA",
+        "price": 490.23,
+        "change_pct": 2.25,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "IWM",
+        "price": 264.92,
+        "change_pct": 2.47,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "AAPL",
+        "price": 328.73,
+        "change_pct": 0.66,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "MSFT",
+        "price": 439.2,
+        "change_pct": 4.0,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "NVDA",
+        "price": 137.77,
+        "change_pct": 11.75,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "AMZN",
+        "price": 259.43,
+        "change_pct": 3.65,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "GOOGL",
+        "price": 279.92,
+        "change_pct": 5.23,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "META",
+        "price": 703.8,
+        "change_pct": 3.82,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "TSLA",
+        "price": 376.03,
+        "change_pct": 3.43,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "AVGO",
+        "price": 389.05,
+        "change_pct": 7.87,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "JPM",
+        "price": 300.9,
+        "change_pct": 3.04,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "XLK",
+        "price": 165.48,
+        "change_pct": 5.71,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "XLF",
+        "price": 54.25,
+        "change_pct": 2.03,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "XLE",
+        "price": 58.69,
+        "change_pct": 2.62,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "XLV",
+        "price": 177.8,
+        "change_pct": 0.83,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "GLD",
+        "price": 339.19,
+        "change_pct": 1.22,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "TLT",
+        "price": 80.58,
+        "change_pct": -1.3,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "MU",
+        "price": 859.81,
+        "change_pct": 7.24,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "NKE",
+        "price": 34.01,
+        "change_pct": 1.25,
+        "quote_at": "2026-12-17T21:00:00Z"
+      },
+      {
+        "symbol": "MRNA",
+        "price": 242.05,
+        "change_pct": 9.61,
+        "quote_at": "2026-12-17T21:00:00Z"
+      }
+    ],
+    "prices_as_of": "2026-12-18T00:26:05Z"
+  }
+}
