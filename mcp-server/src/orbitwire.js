@@ -12,8 +12,8 @@ const API = "https://api.github.com";
 // The settings every function needs, read from the Worker's environment.
 export function config(env) {
   return {
-    site: (env.SITE_URL || "https://oranjsvensk.github.io/orbitwire/").replace(/\/?$/, "/"),
-    repo: env.GITHUB_REPO || "OranjSvensk/orbitwire",
+    site: (env.SITE_URL || "https://oranjworks.github.io/orbitwire/").replace(/\/?$/, "/"),
+    repo: env.GITHUB_REPO || "OranjWorks/orbitwire",
     branch: env.GITHUB_BRANCH || "main",
     token: env.GITHUB_TOKEN || "",
   };

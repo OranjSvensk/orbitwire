@@ -25,7 +25,7 @@ import {
 // sets CATEGORIES in wrangler.toml.
 const DEFAULT_CATEGORIES = "local,metro,us,europe,middle-east,asia-pacific,africa,americas,sports,world-finance";
 
-const INSTRUCTIONS = `Orbitwire is a public daily news and markets site (https://oranjsvensk.github.io/orbitwire/) for learning and staying informed. It never gives investment advice.
+const INSTRUCTIONS = `Orbitwire is a public daily news and markets site (https://oranjworks.github.io/orbitwire/) for learning and staying informed. It never gives investment advice.
 Read tools are open to everyone. Write tools add a file to the repo's inbox; an automatic check then accepts it into the site or turns it away with reasons (see check_submission).
 When writing: only cite articles you opened and read, with their https links. Keep a neutral tone. For conflicts, cite at least two outlets that aren't all one side's and say who claims what. Never write buy, sell or hold advice.`;
 
@@ -191,7 +191,7 @@ const HELP = `Orbitwire MCP server
 
 Connect an MCP client to /mcp (streamable HTTP). Reading is open to everyone.
 Writing needs the server's key, sent as "Authorization: Bearer <key>" or as /mcp/<key>.
-Setup and tools: https://github.com/OranjSvensk/orbitwire/blob/main/docs/ai-access.md
+Setup and tools: https://github.com/OranjWorks/orbitwire/blob/main/docs/ai-access.md
 `;
 
 export default {

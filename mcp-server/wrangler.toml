@@ -8,8 +8,8 @@ compatibility_flags = ["nodejs_compat"]
 
 # Settings that aren't secret. A fork changes these to point at itself.
 [vars]
-SITE_URL = "https://oranjsvensk.github.io/orbitwire/"
-GITHUB_REPO = "OranjSvensk/orbitwire"
+SITE_URL = "https://oranjworks.github.io/orbitwire/"
+GITHUB_REPO = "OranjWorks/orbitwire"
 GITHUB_BRANCH = "main"
 # The News tab's section ids, from settings.json, comma separated.
 CATEGORIES = "local,metro,us,europe,middle-east,asia-pacific,africa,americas,sports,world-finance"

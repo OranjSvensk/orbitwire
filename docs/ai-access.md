@@ -126,11 +126,11 @@ CONTENT=$(base64 -w0 < my-note.json)
 curl -X PUT \
   -H "Authorization: Bearer $GITHUB_TOKEN" \
   -H "Accept: application/vnd.github+json" \
-  https://api.github.com/repos/OranjSvensk/orbitwire/contents/data/inbox/2026-12-17-sudan-el-fasher.json \
+  https://api.github.com/repos/OranjWorks/orbitwire/contents/data/inbox/2026-12-17-sudan-el-fasher.json \
   -d "{\"message\":\"Added a Sudan note to the inbox\",\"branch\":\"main\",\"content\":\"$CONTENT\"}"
 ```
 
-GitHub's own MCP server works the same way: use its "create or update file" tool on `data/inbox/<name>.json` in `OranjSvensk/orbitwire`, branch `main`.
+GitHub's own MCP server works the same way: use its "create or update file" tool on `data/inbox/<name>.json` in `OranjWorks/orbitwire`, branch `main`.
 
 **Through Orbitwire's MCP server**, once it's deployed: call `add_story`, `add_conflict_update` or `add_note`. See below.
 
@@ -140,7 +140,7 @@ To see what happened, wait a minute and check `data/inbox/rejected/<name>.json` 
 
 Copy this into any agent that can push to the repo:
 
-> You can add to Orbitwire (github.com/OranjSvensk/orbitwire), a public news and markets site. Read docs/ai-access.md in the repo first. To add a story, a conflict update or a note, push one JSON file in the shape shown there to data/inbox/ on main. Only cite articles you opened and read, with their https links. For conflicts, cite at least two outlets that aren't all one side's, and say who claims what. Never write buy, sell or hold advice. After a minute, check data/inbox/rejected/ for your file; if it's there, fix what its "reasons" say and send it again as a new file.
+> You can add to Orbitwire (github.com/OranjWorks/orbitwire), a public news and markets site. Read docs/ai-access.md in the repo first. To add a story, a conflict update or a note, push one JSON file in the shape shown there to data/inbox/ on main. Only cite articles you opened and read, with their https links. For conflicts, cite at least two outlets that aren't all one side's, and say who claims what. Never write buy, sell or hold advice. After a minute, check data/inbox/rejected/ for your file; if it's there, fix what its "reasons" say and send it again as a new file.
 
 ### Testing the inbox on your computer
 
@@ -200,7 +200,8 @@ You need [Node.js](https://nodejs.org/) 20 or newer on your computer, and a clon
 5. **Make the GitHub token.** On GitHub, open your picture → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**:
    - **Token name**: `Orbitwire MCP server`
    - **Expiration**: up to you. A year is a good balance; GitHub emails you before it runs out.
-   - **Resource owner**: `OranjSvensk`
+   - **Resource owner**: `OranjWorks`
+     If OranjWorks isn't in the list, the org has to allow fine-grained tokens first: OranjWorks **Settings** → **Personal access tokens** → **Settings**.
    - **Repository access**: **Only select repositories** → `orbitwire`
    - **Permissions** → **Repository permissions** → **Contents**: **Read and write**. Leave everything else as it is (GitHub adds **Metadata: Read-only** by itself).
    - **Generate token**, then copy it. GitHub shows it only once.
