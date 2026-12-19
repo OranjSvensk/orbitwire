@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:13:13Z",
+  "updated_at": "2026-12-19T05:43:04Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -346,6 +346,63 @@
       ]
     },
     {
+      "id": "rss-a23ede57b57a",
+      "category": "europe",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+      "details": null,
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17
+      },
+      "published_at": "2026-12-19T05:13:33Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-b62dcf34158f",
+      "category": "europe",
+      "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+      "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with…",
+      "details": null,
+      "location": {
+        "name": "Russia",
+        "lat": 61.52,
+        "lon": 105.32
+      },
+      "published_at": "2026-12-19T05:00:28Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+        }
+      ]
+    },
+    {
+      "id": "rss-d1cd596243cd",
+      "category": "europe",
+      "title": "Ten lessons for leaders and for life – from the man who rescued Barcelona | Elena Moya i Pereira",
+      "summary": "Pasqual Maragall brought the Olympics and Freddie Mercury to the city. But his inspiring, inclusive vision went way beyond that Barcelonians of all political stripes, and none, queued in their thousands for hours this week to bid farewell to their former mayor Pasqual Maragall…",
+      "details": null,
+      "location": {
+        "name": "Spain",
+        "lat": 40.46,
+        "lon": -3.75
+      },
+      "published_at": "2026-12-19T05:00:27Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration"
+        }
+      ]
+    },
+    {
       "id": "rss-7160876be2e3",
       "category": "europe",
       "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
@@ -361,25 +418,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire"
-        }
-      ]
-    },
-    {
-      "id": "rss-a23ede57b57a",
-      "category": "europe",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "details": null,
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.38,
-        "lon": 31.17
-      },
-      "published_at": "2026-12-18T21:45:15Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -418,44 +456,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-ed1af532a82c",
-      "category": "europe",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-      "details": null,
-      "location": {
-        "name": "Germany",
-        "lat": 51.17,
-        "lon": 10.45
-      },
-      "published_at": "2026-12-18T15:51:58Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-08c7eda79307",
-      "category": "europe",
-      "title": "Thousands of artworks seized as experts say pieces in Picasso show were fake",
-      "summary": "Prosecutors say raids are part of investigation into vast forgery network, also thought to have struck Dalí, Monet and Matisse exhibitions Thousands of artworks have been seized as part of an investigation into a vast international forgery network that duped leading exhibitors…",
-      "details": null,
-      "location": {
-        "name": "Europe",
-        "lat": 50.1,
-        "lon": 9.7
-      },
-      "published_at": "2026-12-18T15:28:37Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/thousands-of-artworks-seized-as-experts-say-pieces-in-picasso-show-were-fake"
         }
       ]
     },
@@ -916,66 +916,13 @@
       ]
     },
     {
-      "id": "rss-83022b94684e",
-      "category": "sports",
-      "title": "Where to watch Iowa vs. Tennessee: College Football Playoff first round live stream, TV, kickoff, predict",
-      "summary": "The Hawkeyes are heading to the road to face the Volunteers in their first CFP game",
-      "details": null,
-      "location": {
-        "name": "Tennessee",
-        "lat": 35.52,
-        "lon": -86.58
-      },
-      "published_at": "2026-12-19T04:56:20Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/iowa-tennessee-prediction-pick-odds-spread-hawkeyes-volunteers-cfp/"
-        }
-      ]
-    },
-    {
-      "id": "rss-bece6a168f3a",
-      "category": "sports",
-      "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
-      "summary": "After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field",
-      "details": null,
-      "location": {
-        "name": "Miami",
-        "lat": 25.7617,
-        "lon": -80.1918
-      },
-      "published_at": "2026-12-19T04:53:15Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-57dd81a844ce",
-      "category": "sports",
-      "title": "What's next for Indiana after devastating CFP loss to BYU? Curt Cignetti faces rebuilding golden generation",
-      "summary": "With at least a dozen starting seniors departing and an unsettled quarterback room, Curt Cignetti faces his biggest roster rebuild yet in Bloomington",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T04:42:15Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/indiana-whats-next-cfp-loss-byu/"
-        }
-      ]
-    },
-    {
       "id": "rss-94599171379e",
       "category": "sports",
       "title": "Georgia vs. BYU: Peach Bowl preview, odds as Cougars advance to face Bulldogs in College Football Playoff",
       "summary": "The Bulldogs will begin their College Football Playoff journey against BYU in the Peach Bowl",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T04:29:43Z",
+      "published_at": "2026-12-19T05:33:40Z",
       "sources": [
         {
           "name": "CBS Sports",
@@ -984,36 +931,81 @@
       ]
     },
     {
-      "id": "rss-df385e1f6ef6",
+      "id": "rss-5268ded2bd30",
       "category": "sports",
-      "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
-      "summary": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
+      "title": "College Football Playoff schedule: 12-team bracket, scores, games, kickoff times, locations for 2026-27 CFP",
+      "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
       "details": null,
-      "location": {
-        "name": "Texas",
-        "lat": 31.0,
-        "lon": -99.0
-      },
-      "published_at": "2026-12-19T04:06:55Z",
+      "location": null,
+      "published_at": "2026-12-19T05:32:13Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/"
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-scores-2026-27/"
         }
       ]
     },
     {
-      "id": "rss-751706ae3f49",
+      "id": "rss-687c869b8242",
       "category": "sports",
-      "title": "Wake Forest to hire Fresno State coach Matt Entz as next coach to replace outgoing Jake Dickert",
-      "summary": "Entz led North Dakota State to a pair of FCS national championships",
+      "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+      "summary": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T03:33:57Z",
+      "published_at": "2026-12-19T05:29:27Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/wake-forest-hire-matt-entz-fresno-state-jake-dickert/"
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/"
+        }
+      ]
+    },
+    {
+      "id": "rss-cb468fe2a6e9",
+      "category": "sports",
+      "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+      "summary": "The full schedule for the 2026-27 college football bowl season",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T05:29:08Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-df77fe5288e4",
+      "category": "sports",
+      "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
+      "summary": "A closer look at every game from the College Football Playoff's first round",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T05:09:43Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-13971355f421",
+      "category": "sports",
+      "title": "Whitecaps' MLS Cup win serves as powerful argument to keep club in Vancouver",
+      "summary": "The Whitecaps defeated the New England Revolution 1-0 in front of a raucous home crowd",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-19T05:06:12Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/soccer/news/whitecaps-mls-cup-win-serves-as-powerful-argument-to-keep-club-in-vancouver/"
         }
       ]
     },

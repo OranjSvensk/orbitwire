@@ -1,10 +1,43 @@
 {
-  "updated_at": "2026-12-19T05:13:13Z",
+  "updated_at": "2026-12-19T05:43:04Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-18",
       "stories": [
+        {
+          "id": "rss-13971355f421",
+          "category": "sports",
+          "title": "Whitecaps' MLS Cup win serves as powerful argument to keep club in Vancouver",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-19T05:06:12Z",
+          "url": "https://www.cbssports.com/soccer/news/whitecaps-mls-cup-win-serves-as-powerful-argument-to-keep-club-in-vancouver/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-b62dcf34158f",
+          "category": "europe",
+          "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-19T05:00:28Z",
+          "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-d1cd596243cd",
+          "category": "europe",
+          "title": "Ten lessons for leaders and for life – from the man who rescued Barcelona | Elena Moya i Pereira",
+          "place": "Spain",
+          "lat": 40.46,
+          "lon": -3.75,
+          "published_at": "2026-12-19T05:00:27Z",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration",
+          "source": "The Guardian"
+        },
         {
           "id": "rss-83022b94684e",
           "category": "sports",
@@ -81,17 +114,6 @@
           "published_at": "2026-12-19T02:06:57Z",
           "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-f401cabc72f5",
-          "category": "sports",
-          "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
-          "place": "Tennessee",
-          "lat": 35.52,
-          "lon": -86.58,
-          "published_at": "2026-12-19T02:00:19Z",
-          "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-89d6c095e5e6",
@@ -501,17 +523,6 @@
           "source": "BBC News"
         },
         {
-          "id": "rss-ed1af532a82c",
-          "category": "europe",
-          "title": "German states back commission to assess possible ban on far-right AfD",
-          "place": "Germany",
-          "lat": 51.17,
-          "lon": 10.45,
-          "published_at": "2026-12-18T15:51:58Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
           "id": "rss-772c49f9167d",
           "category": "africa",
           "title": "Superb England take charge of first Test in SA",
@@ -521,17 +532,6 @@
           "published_at": "2026-12-18T15:48:04Z",
           "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
-        },
-        {
-          "id": "rss-08c7eda79307",
-          "category": "europe",
-          "title": "Thousands of artworks seized as experts say pieces in Picasso show were fake",
-          "place": "Europe",
-          "lat": 50.1,
-          "lon": 9.7,
-          "published_at": "2026-12-18T15:28:37Z",
-          "url": "https://www.theguardian.com/world/2026/dec/18/thousands-of-artworks-seized-as-experts-say-pieces-in-picasso-show-were-fake",
-          "source": "The Guardian"
         },
         {
           "id": "rss-4cbfe7b063bc",
