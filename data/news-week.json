@@ -1,10 +1,32 @@
 {
-  "updated_at": "2026-12-19T12:12:58Z",
+  "updated_at": "2026-12-19T12:42:57Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-a37498864983",
+          "category": "sports",
+          "title": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
+          "place": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918,
+          "published_at": "2026-12-19T12:31:21Z",
+          "url": "https://www.cbssports.com/betting/news/miami-texas-tech-odds-prediction-start-time-2026-college-football-playoff-first-round-picks-bets/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-918ed32f1206",
+          "category": "sports",
+          "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-19T12:12:16Z",
+          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-bets/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-a442854376fc",
           "category": "sports",
@@ -39,6 +61,17 @@
           "source": "The Guardian"
         },
         {
+          "id": "rss-c52e07bc5f5c",
+          "category": "europe",
+          "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
+          "place": "New Zealand",
+          "lat": -40.9,
+          "lon": 174.89,
+          "published_at": "2026-12-19T12:00:38Z",
+          "url": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
+          "source": "The Guardian"
+        },
+        {
           "id": "rss-f3e7e6d33836",
           "category": "sports",
           "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
@@ -69,17 +102,6 @@
           "lon": 8.47,
           "published_at": "2026-12-19T11:51:31Z",
           "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "id": "rss-0bafb11bebec",
-          "category": "sports",
-          "title": "Door 'even more closed' on Endrick exit - Mourinho",
-          "place": "Spain",
-          "lat": 40.46,
-          "lon": -3.75,
-          "published_at": "2026-12-19T11:42:40Z",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
         },
         {
@@ -125,17 +147,6 @@
           "published_at": "2026-12-19T11:00:00Z",
           "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
           "source": "NPR"
-        },
-        {
-          "id": "rss-a5e476e18d71",
-          "category": "sports",
-          "title": "New Zealand lead despite another Head century",
-          "place": "New Zealand",
-          "lat": -40.9,
-          "lon": 174.89,
-          "published_at": "2026-12-19T10:21:17Z",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
         },
         {
           "id": "rss-ed1af532a82c",

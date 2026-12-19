@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:12:57Z",
+  "updated_at": "2026-12-19T12:42:57Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -346,6 +346,25 @@
       ]
     },
     {
+      "id": "rss-c52e07bc5f5c",
+      "category": "europe",
+      "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
+      "summary": "Governments around the world are advising citizens to put together an emergency kit. Here’s what you need to know Governments around the world have been advising their citizens to put together a kit to help them survive an emergency. This week New Zealand’s national emergency…",
+      "details": null,
+      "location": {
+        "name": "New Zealand",
+        "lat": -40.9,
+        "lon": 174.89
+      },
+      "published_at": "2026-12-19T12:00:38Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters"
+        }
+      ]
+    },
+    {
       "id": "rss-ed1af532a82c",
       "category": "europe",
       "title": "German states back commission to assess possible ban on far-right AfD",
@@ -437,25 +456,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
-        }
-      ]
-    },
-    {
-      "id": "rss-d1cd596243cd",
-      "category": "europe",
-      "title": "Ten lessons for leaders and for life – from the man who rescued Barcelona | Elena Moya i Pereira",
-      "summary": "Pasqual Maragall brought the Olympics and Freddie Mercury to the city. But his inspiring, inclusive vision went way beyond that Barcelonians of all political stripes, and none, queued in their thousands for hours this week to bid farewell to their former mayor Pasqual Maragall…",
-      "details": null,
-      "location": {
-        "name": "Spain",
-        "lat": 40.46,
-        "lon": -3.75
-      },
-      "published_at": "2026-12-19T05:00:27Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration"
         }
       ]
     },
@@ -652,7 +652,7 @@
     {
       "id": "rss-c85842f0f44b",
       "category": "asia-pacific",
-      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "title": "'Our activist friend got 10 more years in jail and now he's scared we'll forget him'",
       "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "details": null,
       "location": {
@@ -916,6 +916,44 @@
       ]
     },
     {
+      "id": "rss-a37498864983",
+      "category": "sports",
+      "title": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
+      "summary": "SportsLine's model has locked in best bets for Texas Tech vs. Miami in a CFP First Round matchup on Saturday with Tech quarterback Thomas Castellanos cleared to play",
+      "details": null,
+      "location": {
+        "name": "Miami",
+        "lat": 25.7617,
+        "lon": -80.1918
+      },
+      "published_at": "2026-12-19T12:31:21Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/miami-texas-tech-odds-prediction-start-time-2026-college-football-playoff-first-round-picks-bets/"
+        }
+      ]
+    },
+    {
+      "id": "rss-918ed32f1206",
+      "category": "sports",
+      "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
+      "summary": "SportsLine's model has locked in its best bets for Arch Manning and the Texas Longhorns vs. the Boise State Broncos in a CFP First Round matchup on Saturday",
+      "details": null,
+      "location": {
+        "name": "Texas",
+        "lat": 31.0,
+        "lon": -99.0
+      },
+      "published_at": "2026-12-19T12:12:16Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-bets/"
+        }
+      ]
+    },
+    {
       "id": "rss-a442854376fc",
       "category": "sports",
       "title": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
@@ -988,40 +1026,6 @@
         {
           "name": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-5448c201ce04",
-      "category": "sports",
-      "title": "Muller and Gauld help Vancouver win first MLS Cup",
-      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
-      "details": null,
-      "location": {
-        "name": "Germany",
-        "lat": 51.17,
-        "lon": 10.45
-      },
-      "published_at": "2026-12-19T10:38:08Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-221ee9b1e8b5",
-      "category": "sports",
-      "title": "World title storm brewing between Cacace and Ball",
-      "summary": "WBA super-featherweight champion Anthony Cacace and Nick Ball ready to produce a pre-Christmas cracker in Belfast on Saturday.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T10:29:38Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
