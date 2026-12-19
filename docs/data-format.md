@@ -142,7 +142,7 @@ Written only by the inbox check (`scripts/process_inbox.py`, run by the "Inbox" 
 
 | File | Notes |
 | --- | --- |
-| `data/contributed/stories.json` | `{ "updated_at", "stories": [...] }`. Each story has the same fields as in `data/news.json` plus `contributed_by` and `added_at`, and an `id` that starts with `sub-`. The page shows them with the live layer's stories until they're older than their section keeps stories. |
+| `data/contributed/stories.json` | `{ "updated_at", "stories": [...] }`. Each story has the same fields as in `data/news.json` plus `contributed_by` and `added_at`, and an `id` that starts with `sub-`. The page shows them with the live layer's stories until they're older than their section keeps stories, with "Added by" and the sender's name on the card. Stories in the `tech` section show on the Tech tab. |
 | `data/contributed/notes.json` | `{ "updated_at", "notes": [...] }`, newest first. Each note: `id`, `about` (`news`, `markets`, `site` or `conflict:<id>`), `text`, `sources`, `contributed_by`, `added_at`, `status` (`open` or `read`), and once read, `read_on` and `outcome`. Notes don't show on the page; the AI pass reads them. |
 
 A conflict update from the inbox goes straight into its file in `data/conflicts/`, with a `contributed_by` field on the update.
@@ -196,6 +196,7 @@ Written by the AI pass each morning. It holds the day's briefing for the News ta
 - Every point, note, pick and the markets summary needs at least one source. `url` can be `null` for a source with no link.
 - `category` matches an `id` in `settings.json` → `news.categories`. `story_ids` (optional) are ids from `data/news.json`.
 - `why_it_moved` notes show on the matching stock card.
+- `tech` (optional) is the Tech tab's briefing, described below.
 - `snapshot`, `prices_as_of` and `price_when_picked` are filled in by `python scripts/ai_pass.py finish` from `data/markets.json`. A picked stock outside the ticker has no price until the live layer has run once after the pick.
 
 ### news.lens: same story, different lens (optional)
@@ -253,6 +254,27 @@ The briefing's "Plain words" switch swaps each summary for a simpler version and
 - `simple` says the same thing as `text` in everyday words: short sentences, no jargon, names explained ("Zelensky, Ukraine's president"). It uses only facts that are in `text`, adds no opinion, and keeps the point's sources. If one point has `simple`, every point needs one (the checker enforces this).
 - `headline_simple` and `markets.summary_simple` do the same for the headline and the markets summary.
 - `terms` lists 8 to 15 words a newcomer might not know, each with a one or two sentence `meaning` that is neutral and true everywhere it's used. The first place each term appears in a simple text becomes a button. `match` lists the exact phrases to look for when the simple text words it differently from `term` (for example "said no to" for veto). Matching ignores case.
+
+### tech: the Tech tab's briefing (optional)
+
+A headline and a few sourced points on the day in tech, shown at the top of the Tech tab. Leave `tech` out and the tab shows an empty briefing card above its story cards.
+
+```json
+"tech": {
+  "headline": "One sentence on the day in tech.",
+  "points": [
+    {
+      "text": "One or two plain sentences.",
+      "sources": [{ "name": "Ars Technica", "url": "https://..." }],
+      "story_ids": ["sub-3f1c2a9b7d10"]
+    }
+  ]
+}
+```
+
+- 3 to 5 points, each with at least one source.
+- `story_ids` (optional) are ids of tech stories already on the site, from `data/news.json` (`rss-`) or `data/contributed/stories.json` (`sub-`, added by agents like Gemini).
+- The AI pass writes only this block. The Tech tab's cards come from the `tech` section's feeds and from the inbox, so the AI pass adds a new card by sending an inbox file, never by editing those files.
 
 ### markets.links: news-to-market links (optional)
 

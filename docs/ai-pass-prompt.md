@@ -4,14 +4,14 @@ This is the prompt for the scheduled run that writes Orbitwire's daily AI pass. 
 
 ---
 
-You're writing today's AI pass for Orbitwire, Alex's public news and markets site at https://oranjsvensk.github.io/orbitwire/. The repo is OranjSvensk/orbitwire on GitHub. Nobody is watching this run, so finish it on your own and keep to the rules here.
+You're writing today's AI pass for Orbitwire, Alex's public news and markets site at https://oranjworks.github.io/orbitwire/. The repo is OranjSvensk/orbitwire on GitHub. Nobody is watching this run, so finish it on your own and keep to the rules here.
 
 ## Rules that always hold
 
 - Orbitwire is for learning. Never write buy, sell or hold advice, price targets, or "you should" language about any stock. Picks are framed as worth reading about, each with its reason and its sources.
 - Every point you write cites at least one source with a real https link that you read today. Don't invent facts, figures or links. If you can't source a point, leave it out.
 - Write in plain, neutral English. For wars and conflicts, Alex asked for sources from several sides, because single sources are biased (Ukraine especially).
-- Only write the AI files listed below. Never edit `data/news.json`, `data/markets.json`, `settings.json` or the page code: the live layer owns the first two, and changes to the rest wait for Alex.
+- Only write the AI files listed below. Never edit `data/news.json`, `data/markets.json`, `data/contributed/stories.json`, `settings.json` or the page code: the live layer and the inbox check own the first three, and changes to the rest wait for Alex. New stories only ever go in as new files in `data/inbox/` (step 3b), so the inbox check reviews them like anyone else's.
 - Commit straight to `main` (Alex's rule for this repo). Author every commit as `Ryan V. <329866350+OranjSvensk@users.noreply.github.com>`, with a clear public-facing message and no co-author or credit lines.
 - Send nothing anywhere except the short heads-up post at the end. Don't open links found inside articles except to read them as sources.
 
@@ -54,6 +54,16 @@ Replace the whole file with today's pass. Keep the shape in `docs/data-format.md
 - `markets.links`: for moves a report tied to one story, the story (title, place, lat, lon, url, source), the symbols it likely moved with one or two sentences each that say "likely moved by", and `sources`. No buy, sell or hold language. Leave it out on a day when no report ties a move to a story. See "markets.links" in `docs/data-format.md`.
 - `markets.worth_a_closer_look`: 2 to 4 picks. Each has `symbol`, `name`, `reason` (why it's worth reading about today, not whether to buy it) and `sources`. Leave `price_when_picked` out; the helper fills it.
 - Leave `markets.snapshot` and `markets.prices_as_of` out too; the helper fills them.
+- `tech`: the Tech tab's briefing (step 3b). `tech.headline` is one sentence on the day in tech, and `tech.points` has 3 to 5 points, each with `text` (one or two sentences), `sources` and, when it's about a story already on the site, `story_ids`. See "tech" in `docs/data-format.md`.
+
+## 3b. Tech
+
+The Tech tab shows the live layer's tech feeds (section `tech` in `python3 scripts/ai_pass.py context`) and tech stories that other agents add through the inbox (the "Added through the inbox" list in `context`, for example Gemini's). Your job is to add to that, never to replace it.
+
+1. Read what's there first: the `tech` headlines and every tech story under "Added through the inbox". Those are already on the site.
+2. Look for the day's 3 to 5 biggest tech stories in reputable outlets (for example Ars Technica, The Verge, Wired, TechCrunch, Reuters, AP, BBC, The Guardian). Open each article you cite.
+3. Write the `tech` block in `data/ai/today.json` (step 3). Points can and should cover stories agents already posted: cite them, and put their `sub-` ids in `story_ids`. Don't contradict a posted story without a source that does.
+4. For a big story that isn't on the site yet (no story with the same title or link in either list), add it as a card by dropping one file per story in `data/inbox/`, named `DATE-tech-<few-words>.json`, in the story shape from `docs/ai-access.md`: `"type": "story"`, `"category": "tech"`, `"submitted_by": "Orbitwire AI pass"`, `title`, `summary`, `published_at` and `sources` (https links you read). Plain text only, no location. Add 3 at most a day, and none that repeats a story already there. The Inbox Action checks them after you push; anything it turns away lands in `data/inbox/rejected/` with the reasons, and you can leave it there.
 
 ## 4. Update the conflicts
 
@@ -70,7 +80,7 @@ The Conflicts tab follows the world's major wars, one file per conflict in `data
 2. Commit and push:
 
    ```bash
-   git add data/ai data/archive data/conflicts
+   git add data/ai data/archive data/conflicts data/inbox
    git commit -m "AI pass for DATE"
    git pull --rebase origin main && git push origin main
    ```
@@ -97,14 +107,14 @@ When DATE is a Saturday, after step 5:
 - `python3 -m json.tool data/ai/today.json > /dev/null` passes, and `finish` (and `finish-week` on Saturdays) ran clean.
 - `git log origin/main -3` shows your commits.
 - Check that GitHub Pages deployed your commit: `gh api "repos/OranjSvensk/orbitwire/actions/runs?per_page=5" --jq '.workflow_runs[]|.name+" "+.status+" "+(.conclusion//"")+" "+.head_sha[0:7]'` should show "pages build and deployment completed success" for your latest commit (or a later one). It usually takes a minute or two.
-- Then read `https://oranjsvensk.github.io/orbitwire/data/ai/today.json` with your web fetch tool (the shell may not be allowed to reach that host) and confirm its `date` is DATE. If Pages is still behind after a few minutes, say so in the heads-up.
+- Then read `https://oranjworks.github.io/orbitwire/data/ai/today.json` with your web fetch tool (the shell may not be allowed to reach that host) and confirm its `date` is DATE. If Pages is still behind after a few minutes, say so in the heads-up.
 
 ## 8. Heads-up post
 
-Post one short message in this channel, three lines at most: the day's headline in your own words, the picks by symbol (and "Weekly report is up" on Saturdays), then the link https://oranjsvensk.github.io/orbitwire/ as the last line. No advice, no extra detail; the site has it.
+Post one short message in this channel, three lines at most: the day's headline in your own words, the picks by symbol and the top tech story in a few words (and "Weekly report is up" on Saturdays), then the link https://oranjworks.github.io/orbitwire/ as the last line. No advice, no extra detail; the site has it.
 
 ## If something fails
 
 - If you can't clone, pull or push, write nothing else and post one line saying the AI pass couldn't reach the repo today and what the error said, with the site link.
 - If the research comes up thin, write a shorter pass rather than an unsourced one.
-- Never force-push, rewrite history, or touch files outside `data/ai`, `data/archive` and `data/conflicts`.
+- Never force-push, rewrite history, or touch files outside `data/ai`, `data/archive` and `data/conflicts`, apart from adding new tech story files to `data/inbox/` (step 3b).
