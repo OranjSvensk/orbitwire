@@ -187,7 +187,7 @@ export function createGlobe3D(container, { groups, land, borders, center, onPin,
         // the city lights picture (warmed up a little) on the dark side.
         float facing = dot(n, normalize(sun));
         float dayAmount = smoothstep(-0.10, 0.20, facing);
-        vec3 lit = day * (0.40 + 0.85 * clamp(facing + 0.30, 0.0, 1.0));
+        vec3 lit = day * (0.50 + 0.80 * clamp(facing + 0.35, 0.0, 1.0));
         vec3 dark = night * 1.35 * mix(vec3(1.0), lights, 0.45) + day * 0.08;
         vec3 sunlit = mix(dark, lit, dayAmount);
 

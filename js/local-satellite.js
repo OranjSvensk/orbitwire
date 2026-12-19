@@ -7,8 +7,10 @@
 //
 // Imagery: USGS The National Map. It's made by the US government, so it's
 // public domain, free for any site, and needs no account or key. It covers
-// the United States only. A fork for another country can point at other
-// tiles with "local.satellite" in settings.json:
+// the United States only. If it doesn't answer, the map tries EOX's
+// Sentinel-2 cloudless pictures of 2016 next (worldwide, coarser, free with
+// credit under CC BY 4.0). A fork can point at other tiles with
+// "local.satellite" in settings.json:
 //
 //   "satellite": {
 //     "imagery": "https://…/{z}/{y}/{x}",     picture tiles
@@ -29,13 +31,22 @@ import { createLocalMap } from "./local-map.js";
 import { prefersLite } from "./globe.js";
 
 const USGS = "https://basemap.nationalmap.gov/arcgis/rest/services";
-const DEFAULTS = {
-  imagery: `${USGS}/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}`,
-  labeled: `${USGS}/USGSImageryTopo/MapServer/tile/{z}/{y}/{x}`,
-  attribution: "Imagery: USGS The National Map",
-  attribution_url: "https://www.usgs.gov/programs/national-geospatial-program/national-map",
-  max_zoom: 16,
-};
+const SOURCES = [
+  {
+    imagery: `${USGS}/USGSImageryOnly/MapServer/tile/{z}/{y}/{x}`,
+    labeled: `${USGS}/USGSImageryTopo/MapServer/tile/{z}/{y}/{x}`,
+    attribution: "Imagery: USGS The National Map",
+    attribution_url: "https://www.usgs.gov/programs/national-geospatial-program/national-map",
+    max_zoom: 16,
+  },
+  {
+    // The 2016 layer is the one under CC BY 4.0. Later years are non-commercial only.
+    imagery: "https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg",
+    attribution: "Sentinel-2 cloudless 2016 by EOX IT Services GmbH (contains modified Copernicus Sentinel data 2016), CC BY 4.0",
+    attribution_url: "https://s2maps.eu",
+    max_zoom: 14,
+  },
+];
 const LABELS_KEY = "orbitwire-satellite-labels";
 
 let leafletPromise = null;
@@ -80,7 +91,9 @@ function spread(pins) {
 export function createLocalSatellite(container, { places = [], pins = [], onSelect, settings } = {}) {
   // The drawn map first: it's instant and works offline.
   createLocalMap(container, { places, pins, onSelect });
-  const config = settings === false ? null : { ...DEFAULTS, ...(settings || {}) };
+  const sources = settings === false ? [] : settings ? [settings] : SOURCES;
+  let sourceIndex = 0;
+  let config = sources[0];
   const points = [...places, ...pins];
   if (!config || !config.imagery || points.length === 0) return { destroy() {} };
 
@@ -103,9 +116,24 @@ export function createLocalSatellite(container, { places = [], pins = [], onSele
     showNote(reason, el("button", { class: "link-button", type: "button", onclick: start }, "Try again"));
   }
 
+  // The current source isn't answering: try the next one, then the drawn map.
+  function nextSource(L) {
+    if (sourceIndex + 1 < sources.length) {
+      map?.remove();
+      map = null;
+      sourceIndex += 1;
+      config = sources[sourceIndex];
+      build(L);
+    } else {
+      backToDrawnMap("Satellite pictures aren't loading right now, so this is the drawn map.");
+    }
+  }
+
   async function start() {
     note?.remove();
     note = null;
+    sourceIndex = 0;
+    config = sources[0];
     let L;
     try {
       L = await loadLeaflet();
@@ -138,6 +166,7 @@ export function createLocalSatellite(container, { places = [], pins = [], onSele
       maxZoom: maxZoom + 2,
     });
     map.attributionControl.setPrefix(false);
+    const thisMap = map;
 
     // Credit for the pictures, as the source asks, plus Leaflet's.
     const credit = el("span", {},
@@ -161,12 +190,12 @@ export function createLocalSatellite(container, { places = [], pins = [], onSele
       .on("tileload", () => { loaded += 1; })
       .on("tileerror", () => {
         failed += 1;
-        if (loaded === 0 && failed >= 6 && map) backToDrawnMap("Satellite pictures aren't loading right now, so this is the drawn map.");
+        if (loaded === 0 && failed === 6 && map === thisMap) nextSource(L);
       });
     let layer = makeLayer(useLabels ? config.labeled : config.imagery).addTo(map);
     const giveUp = setTimeout(() => {
-      if (map && loaded === 0) backToDrawnMap("Satellite pictures aren't loading right now, so this is the drawn map.");
-    }, 15000);
+      if (map === thisMap && loaded === 0) nextSource(L);
+    }, 12000);
     map.on("unload", () => clearTimeout(giveUp));
 
     // Town names (only when the pictures don't have their own names).

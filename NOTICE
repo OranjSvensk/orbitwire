@@ -31,6 +31,9 @@ NASA Earth pictures
 USGS satellite imagery (not stored here)
   The local satellite view loads its pictures live from USGS The National
   Map (public domain, US government). https://www.usgs.gov/programs/national-geospatial-program/national-map
+  When USGS doesn't answer it uses Sentinel-2 cloudless - https://s2maps.eu
+  by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016),
+  CC BY 4.0, also loaded live and not stored here.
 
 Natural Earth land and country outlines
   Files: assets/land-dots.json, assets/borders.json and data/conflicts/basemaps/*.json are made
