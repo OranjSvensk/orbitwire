@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T14:13:04Z",
+  "updated_at": "2026-12-19T14:42:56Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -422,6 +422,25 @@
       ]
     },
     {
+      "id": "rss-679c72a2f2e9",
+      "category": "europe",
+      "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+      "summary": "Paola Del Din, 103, tells the BBC she fears that the lessons of WW2 are being forgotten.",
+      "details": null,
+      "location": {
+        "name": "Europe",
+        "lat": 50.1,
+        "lon": 9.7
+      },
+      "published_at": "2026-12-19T05:57:02Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-a23ede57b57a",
       "category": "europe",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -437,25 +456,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-b62dcf34158f",
-      "category": "europe",
-      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
-      "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with…",
-      "details": null,
-      "location": {
-        "name": "Russia",
-        "lat": 61.52,
-        "lon": 105.32
-      },
-      "published_at": "2026-12-19T05:00:28Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
         }
       ]
     },
@@ -805,7 +805,7 @@
       "id": "rss-cd24f801044d",
       "category": "americas",
       "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
-      "summary": "Olivier Janssens wants to build a ‘Monaco-Dubai’ for 30,000 people on an island of just 13,500, but residents of Nevis fear the Destiny project would be a ‘state within a state’, with its own criminal procedure and private security Palatial villas cascade down the mountainside…",
+      "summary": "Residents of Nevis say plans for a ‘Monaco-Dubai’, with its own criminal procedure and security, would create a ‘state within a state’ Palatial villas cascade down the mountainside to meet the ocean, each with its own pool and floor-to-ceiling windows overlooking the sea. This…",
       "details": null,
       "location": {
         "name": "Latin America",
@@ -916,108 +916,116 @@
       ]
     },
     {
-      "id": "rss-a2ad1638258c",
+      "id": "rss-c08e9d6d8562",
       "category": "sports",
-      "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Miami, Oregon",
-      "summary": "SportsLine's model has revealed its college football score predictions for every 2026-27 postseason game",
+      "title": "Oregon State All-American WR Jesse Legree reacts to Braden Atkinson's transfer portal decision: What's next?",
+      "summary": "The top first-year wideout in college football re-signed with the Beavers last month",
+      "details": null,
+      "location": {
+        "name": "Oregon",
+        "lat": 43.8,
+        "lon": -120.55
+      },
+      "published_at": "2026-12-19T14:37:24Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/oregon-state-jesse-legree-reacts-braden-atkinsons-transfer-portal-decision/"
+        }
+      ]
+    },
+    {
+      "id": "rss-bece6a168f3a",
+      "category": "sports",
+      "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
+      "summary": "After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field",
       "details": null,
       "location": {
         "name": "Miami",
         "lat": 25.7617,
         "lon": -80.1918
       },
-      "published_at": "2026-12-19T14:05:19Z",
+      "published_at": "2026-12-19T14:23:59Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-for-bowl-games-playoff-first-round-saturday-2026-27/"
+          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/"
         }
       ]
     },
     {
-      "id": "rss-0b0b5c23908a",
+      "id": "rss-56e0b7daab79",
       "category": "sports",
-      "title": "Cowboys vs. Rams prediction, odds, time: 2026 Week 15 NFL picks from proven model",
-      "summary": "SportsLine's model reveals its Dallas Cowboys vs. Los Angeles Rams picks and NFL best bets",
+      "title": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
+      "summary": "The Hurricanes and Red Raiders close out the first round Saturday night, with quarterback issues in Lubbock taking center stage",
       "details": null,
       "location": {
-        "name": "Dallas",
-        "lat": 32.7767,
-        "lon": -96.797
+        "name": "Miami",
+        "lat": 25.7617,
+        "lon": -80.1918
       },
-      "published_at": "2026-12-19T13:59:37Z",
+      "published_at": "2026-12-19T14:22:58Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/cowboys-rams-prediction-odds-time-2026-week-15-nfl-picks/"
+          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/"
         }
       ]
     },
     {
-      "id": "rss-c2b59475fd8d",
+      "id": "rss-83022b94684e",
       "category": "sports",
-      "title": "NFL odds, picks: Brinson's Week 15 best bets, player props, anytime TD scorers for Sunday's matchups",
-      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 15",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T13:55:14Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-week-15-best-bets-player-props-anytime-td-scorers-for-sundays-matchups/"
-        }
-      ]
-    },
-    {
-      "id": "rss-6cd56425cf2b",
-      "category": "sports",
-      "title": "Lions vs. Vikings prediction, odds, time: NFL Week 15 'Sunday Night Football' picks by proven model",
-      "summary": "SportsLine's model reveals its Detroit vs. Minnesota picks for their 'Sunday Night Football' matchup",
+      "title": "Where to watch Iowa vs. Tennessee: College Football Playoff first round live stream, TV, kickoff, predict",
+      "summary": "The Hawkeyes are heading to the road to face the Volunteers in their first CFP game",
       "details": null,
       "location": {
-        "name": "Detroit",
-        "lat": 42.3314,
-        "lon": -83.0458
+        "name": "Tennessee",
+        "lat": 35.52,
+        "lon": -86.58
       },
-      "published_at": "2026-12-19T13:52:57Z",
+      "published_at": "2026-12-19T14:22:06Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/lions-vikings-prediction-odds-time-nfl-week-15-sunday-night-football-picks/"
+          "url": "https://www.cbssports.com/college-football/news/iowa-tennessee-prediction-pick-odds-spread-hawkeyes-volunteers-cfp/"
         }
       ]
     },
     {
-      "id": "rss-e662eceb6f94",
+      "id": "rss-bf95b6617ef4",
       "category": "sports",
-      "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 15 from proven model",
-      "summary": "SportsLine's model reveals its Week 15 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T13:45:19Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-playoffs-lineup-picks-start-sit-advice-week-15-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-b77ce47eb0ef",
-      "category": "sports",
-      "title": "Giants vs. Browns prediction, odds, time: 2026 Week 15 NFL picks from proven model",
-      "summary": "SportsLine's model reveals its Cleveland Browns vs. New York Giants best bets for Sunday's matchup on CBS and Paramount+",
+      "title": "Tennessee vs. Iowa prediction, pick, odds, spread: Two defensive-minded teams meet in first-round CFP clash",
+      "summary": "Tennessee and Iowa bring two of college football's best defenses to the first round of the College Football Playoff on Saturday",
       "details": null,
       "location": {
-        "name": "New York",
-        "lat": 40.7128,
-        "lon": -74.006
+        "name": "Tennessee",
+        "lat": 35.52,
+        "lon": -86.58
       },
-      "published_at": "2026-12-19T13:40:00Z",
+      "published_at": "2026-12-19T14:21:27Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/giants-browns-prediction-odds-time-2026-week-15-nfl-picks/"
+          "url": "https://www.cbssports.com/college-football/news/tennessee-iowa-prediction-picks-cfp-first-round-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-18aff0d93628",
+      "category": "sports",
+      "title": "All-in-one CBS Sports Classic preview: Keys, X-Factors, early grades for Kansas-Ohio State, Kentucky-UNC",
+      "summary": "A blue blood showdown between surging Kentucky and North Carolina headlines Saturday's CBS Sports Classic, featuring an appetizer of potential No. 1 pick Tyran Stokes and Kansas vs. Ohio State.",
+      "details": null,
+      "location": {
+        "name": "North Carolina",
+        "lat": 35.76,
+        "lon": -79.02
+      },
+      "published_at": "2026-12-19T14:15:34Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-basketball/news/cbs-sports-classic-preview-kansas-ohio-state-kentucky-north-carolina-tyran-stokes/"
         }
       ]
     },
@@ -1033,6 +1041,25 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-2c0deb85597d",
+      "category": "world-finance",
+      "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+      "summary": "Predictions and forecasts are made by humans and companies looking to get a few clicks or advance their agendas A few weeks ago, a retired professor in Philadelphia was ticketed for interfering with a delivery robot on a city street, and it wasn’t the first time. She is…",
+      "details": null,
+      "location": {
+        "name": "Philadelphia",
+        "lat": 39.9526,
+        "lon": -75.1652
+      },
+      "published_at": "2026-12-19T12:00:38Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement"
         }
       ]
     },
@@ -1101,21 +1128,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-3d0677e5a928",
-      "category": "world-finance",
-      "title": "Flat owners complain about 'unfair' service charges",
-      "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T07:12:39Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }

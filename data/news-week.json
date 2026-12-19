@@ -1,52 +1,74 @@
 {
-  "updated_at": "2026-12-19T14:13:04Z",
+  "updated_at": "2026-12-19T14:42:57Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
         {
-          "id": "rss-a2ad1638258c",
+          "id": "rss-c08e9d6d8562",
           "category": "sports",
-          "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Miami, Oregon",
+          "title": "Oregon State All-American WR Jesse Legree reacts to Braden Atkinson's transfer portal decision: What's next?",
+          "place": "Oregon",
+          "lat": 43.8,
+          "lon": -120.55,
+          "published_at": "2026-12-19T14:37:24Z",
+          "url": "https://www.cbssports.com/college-football/news/oregon-state-jesse-legree-reacts-braden-atkinsons-transfer-portal-decision/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-bece6a168f3a",
+          "category": "sports",
+          "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
           "place": "Miami",
           "lat": 25.7617,
           "lon": -80.1918,
-          "published_at": "2026-12-19T14:05:19Z",
-          "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-for-bowl-games-playoff-first-round-saturday-2026-27/",
+          "published_at": "2026-12-19T14:23:59Z",
+          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
           "source": "CBS Sports"
         },
         {
-          "id": "rss-0b0b5c23908a",
+          "id": "rss-56e0b7daab79",
           "category": "sports",
-          "title": "Cowboys vs. Rams prediction, odds, time: 2026 Week 15 NFL picks from proven model",
-          "place": "Dallas",
-          "lat": 32.7767,
-          "lon": -96.797,
-          "published_at": "2026-12-19T13:59:37Z",
-          "url": "https://www.cbssports.com/betting/news/cowboys-rams-prediction-odds-time-2026-week-15-nfl-picks/",
+          "title": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
+          "place": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918,
+          "published_at": "2026-12-19T14:22:58Z",
+          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/",
           "source": "CBS Sports"
         },
         {
-          "id": "rss-6cd56425cf2b",
+          "id": "rss-83022b94684e",
           "category": "sports",
-          "title": "Lions vs. Vikings prediction, odds, time: NFL Week 15 'Sunday Night Football' picks by proven model",
-          "place": "Detroit",
-          "lat": 42.3314,
-          "lon": -83.0458,
-          "published_at": "2026-12-19T13:52:57Z",
-          "url": "https://www.cbssports.com/betting/news/lions-vikings-prediction-odds-time-nfl-week-15-sunday-night-football-picks/",
+          "title": "Where to watch Iowa vs. Tennessee: College Football Playoff first round live stream, TV, kickoff, predict",
+          "place": "Tennessee",
+          "lat": 35.52,
+          "lon": -86.58,
+          "published_at": "2026-12-19T14:22:06Z",
+          "url": "https://www.cbssports.com/college-football/news/iowa-tennessee-prediction-pick-odds-spread-hawkeyes-volunteers-cfp/",
           "source": "CBS Sports"
         },
         {
-          "id": "rss-b77ce47eb0ef",
+          "id": "rss-bf95b6617ef4",
           "category": "sports",
-          "title": "Giants vs. Browns prediction, odds, time: 2026 Week 15 NFL picks from proven model",
-          "place": "New York",
-          "lat": 40.7128,
-          "lon": -74.006,
-          "published_at": "2026-12-19T13:40:00Z",
-          "url": "https://www.cbssports.com/betting/news/giants-browns-prediction-odds-time-2026-week-15-nfl-picks/",
+          "title": "Tennessee vs. Iowa prediction, pick, odds, spread: Two defensive-minded teams meet in first-round CFP clash",
+          "place": "Tennessee",
+          "lat": 35.52,
+          "lon": -86.58,
+          "published_at": "2026-12-19T14:21:27Z",
+          "url": "https://www.cbssports.com/college-football/news/tennessee-iowa-prediction-picks-cfp-first-round-2026/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-18aff0d93628",
+          "category": "sports",
+          "title": "All-in-one CBS Sports Classic preview: Keys, X-Factors, early grades for Kansas-Ohio State, Kentucky-UNC",
+          "place": "North Carolina",
+          "lat": 35.76,
+          "lon": -79.02,
+          "published_at": "2026-12-19T14:15:34Z",
+          "url": "https://www.cbssports.com/college-basketball/news/cbs-sports-classic-preview-kansas-ohio-state-kentucky-north-carolina-tyran-stokes/",
           "source": "CBS Sports"
         },
         {
@@ -59,28 +81,6 @@
           "published_at": "2026-12-19T13:00:37Z",
           "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-f4dddd850590",
-          "category": "sports",
-          "title": "Bills vs. Bears odds, picks, spread, line: 2026 NFL Week 15 Saturday predictions by expert on 22-12 roll",
-          "place": "Chicago",
-          "lat": 41.8781,
-          "lon": -87.6298,
-          "published_at": "2026-12-19T12:55:27Z",
-          "url": "https://www.cbssports.com/betting/news/bills-bears-odds-picks-spread-line-2026-nfl-week-15-saturday-expert-predictions/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-78c082148879",
-          "category": "sports",
-          "title": "Seahawks vs. Eagles odds, picks, spread, line: 2026 NFL Week 15 Saturday predictions by expert on 29-16 run",
-          "place": "Seattle",
-          "lat": 47.6062,
-          "lon": -122.3321,
-          "published_at": "2026-12-19T12:47:35Z",
-          "url": "https://www.cbssports.com/betting/news/seahawks-eagles-odds-picks-spread-line-2026-nfl-week-15-saturday-expert-predictions/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-f366c74dba7c",
@@ -113,6 +113,17 @@
           "lon": 174.89,
           "published_at": "2026-12-19T12:00:38Z",
           "url": "https://www.theguardian.com/society/2026/dec/19/how-to-be-prepared-for-any-emergency-cyber-attacks-natural-disasters",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-2c0deb85597d",
+          "category": "world-finance",
+          "title": "AI is supposed to replace millions of workers. I still can’t get my printer to work | Gene Marks",
+          "place": "Philadelphia",
+          "lat": 39.9526,
+          "lon": -75.1652,
+          "published_at": "2026-12-19T12:00:38Z",
+          "url": "https://www.theguardian.com/business/2026/dec/19/ai-workers-job-replacement",
           "source": "The Guardian"
         },
         {
@@ -251,6 +262,17 @@
           "published_at": "2026-12-19T06:00:29Z",
           "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
           "source": "The Guardian"
+        },
+        {
+          "id": "rss-679c72a2f2e9",
+          "category": "europe",
+          "title": "Churchill's last surviving female spy tells how she smuggled secrets past the Nazis",
+          "place": "Europe",
+          "lat": 50.1,
+          "lon": 9.7,
+          "published_at": "2026-12-19T05:57:02Z",
+          "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
         },
         {
           "id": "rss-bf95b6617ef4",
@@ -702,17 +724,6 @@
           "published_at": "2026-12-18T19:00:29Z",
           "url": "https://denverite.com/2026/12/18/denver-bikeways-audit/",
           "source": "Denverite"
-        },
-        {
-          "id": "rss-a23ede57b57a",
-          "category": "europe",
-          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-          "place": "Ukraine",
-          "lat": 48.38,
-          "lon": 31.17,
-          "published_at": "2026-12-18T18:22:59Z",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
         },
         {
           "id": "rss-6f8d80744074",
