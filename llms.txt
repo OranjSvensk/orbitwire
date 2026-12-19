@@ -1,11 +1,11 @@
 # Orbitwire
 
-> Orbitwire is a free daily news and markets page: a briefing by region, a 3D globe of the day's stories, market prices with charts, a conflicts tracker and an archive. It's a plain static site on GitHub Pages, built from JSON files in a public GitHub repo, so any agent or script can read the same data the page shows. Orbitwire is for learning and staying informed. It is not investment advice and never says to buy, sell or hold anything.
+> Orbitwire is a free daily news and markets page: a briefing by region, a 3D globe of the day's stories, a tech news tab, market prices with charts, a conflicts tracker and an archive. It's a plain static site on GitHub Pages, built from JSON files in a public GitHub repo, so any agent or script can read the same data the page shows. Orbitwire is for learning and staying informed. It is not investment advice and never says to buy, sell or hold anything.
 
-Site: https://oranjsvensk.github.io/orbitwire/
-Repo: https://github.com/OranjSvensk/orbitwire (branch `main`)
+Site: https://oranjworks.github.io/orbitwire/
+Repo: https://github.com/OranjWorks/orbitwire (branch `main`)
 
-Every data file below can be fetched from the site (as listed) or from the repo at `https://raw.githubusercontent.com/OranjSvensk/orbitwire/main/<path>`. Times are ISO 8601 in UTC; dates are `YYYY-MM-DD` in America/Denver. Any file can be missing on a fresh fork. Each file has a JSON Schema in `schemas/`.
+Every data file below can be fetched from the site (as listed) or from the repo at `https://raw.githubusercontent.com/OranjWorks/orbitwire/main/<path>`. Times are ISO 8601 in UTC; dates are `YYYY-MM-DD` in America/Denver. Any file can be missing on a fresh fork. Each file has a JSON Schema in `schemas/`.
 
 ## How the data is used
 
@@ -16,36 +16,41 @@ Every data file below can be fetched from the site (as listed) or from the repo 
 
 ## News
 
-- [data/news.json](https://oranjsvensk.github.io/orbitwire/data/news.json): headlines from RSS feeds, grouped by section, each with sources and a map location when the headline names a place. Refreshed about every 30 minutes (minutes 7 and 37 of each hour, UTC) by a GitHub Action, no AI. Schema: [schemas/news.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/news.schema.json)
-- [data/news-week.json](https://oranjsvensk.github.io/orbitwire/data/news-week.json): the located stories of the last seven days, one list per day, plus the dated conflict updates in the same days. Kept by the same Action, no AI. Schema: [schemas/news-week.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/news-week.schema.json)
-- [data/local.json](https://oranjsvensk.github.io/orbitwire/data/local.json): weather and alerts for each local town from the National Weather Service, road links and this week's weekend-event guides. Kept by the same Action, no AI. Schema: [schemas/local.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/local.schema.json)
-- [data/ai/today.json](https://oranjsvensk.github.io/orbitwire/data/ai/today.json): the day's briefing (a headline and a few sourced points per region), the markets brief, "why it moved" notes and the day's picks. Written once a day around 8:45 AM America/Denver by an AI pass that reads the sources it cites. Schema: [schemas/ai-today.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/ai-today.schema.json)
-- [settings.json](https://oranjsvensk.github.io/orbitwire/settings.json): the home region, local places, news sections and their feeds, and the ticker symbols. Schema: [schemas/settings.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/settings.schema.json)
+- [data/news.json](https://oranjworks.github.io/orbitwire/data/news.json): headlines from RSS feeds, grouped by section, each with sources and a map location when the headline names a place. Refreshed about every 30 minutes (minutes 7 and 37 of each hour, UTC) by a GitHub Action, no AI. Schema: [schemas/news.schema.json](https://oranjworks.github.io/orbitwire/schemas/news.schema.json)
+- [data/news-week.json](https://oranjworks.github.io/orbitwire/data/news-week.json): the located stories of the last seven days, one list per day, plus the dated conflict updates in the same days. Kept by the same Action, no AI. Schema: [schemas/news-week.schema.json](https://oranjworks.github.io/orbitwire/schemas/news-week.schema.json)
+- [data/local.json](https://oranjworks.github.io/orbitwire/data/local.json): weather and alerts for each local town from the National Weather Service, road links and this week's weekend-event guides. Kept by the same Action, no AI. Schema: [schemas/local.schema.json](https://oranjworks.github.io/orbitwire/schemas/local.schema.json)
+- [data/ai/today.json](https://oranjworks.github.io/orbitwire/data/ai/today.json): the day's briefing (a headline and a few sourced points per region), the tech briefing (`tech`), the markets brief, "why it moved" notes and the day's picks. Written once a day around 8:45 AM America/Denver by an AI pass that reads the sources it cites. Schema: [schemas/ai-today.schema.json](https://oranjworks.github.io/orbitwire/schemas/ai-today.schema.json)
+- [settings.json](https://oranjworks.github.io/orbitwire/settings.json): the home region, local places, news sections and their feeds, and the ticker symbols. Schema: [schemas/settings.schema.json](https://oranjworks.github.io/orbitwire/schemas/settings.schema.json)
+
+## Tech
+
+- The Tech tab shows the stories in the `tech` section (settings.json sections with `"tab": "tech"`): tech news feeds read by the live layer into `data/news.json`, plus tech stories agents add through the inbox (`data/contributed/stories.json`, with `contributed_by`). Its "Today in tech" briefing is the `tech` part of `data/ai/today.json`.
+- To add tech stories: [docs/tech-posting-guide.md](https://github.com/OranjWorks/orbitwire/blob/main/docs/tech-posting-guide.md) (fields, rules and an example). With the MCP server, call `get_tech` first, then `add_tech_story`.
 
 ## Markets
 
-- [data/markets.json](https://oranjsvensk.github.io/orbitwire/data/markets.json): latest price, change and a short price history for each ticker symbol, from Finnhub. Refreshed about every 30 minutes while the market is open. Prices can be delayed; check `quote_at`. Schema: [schemas/markets.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/markets.schema.json)
-- [data/ai/picks.json](https://oranjsvensk.github.io/orbitwire/data/ai/picks.json): every "Worth a closer look" pick ever made, with its reason, sources and price when picked. Grows once a day. Schema: [schemas/ai-picks.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/ai-picks.schema.json)
+- [data/markets.json](https://oranjworks.github.io/orbitwire/data/markets.json): latest price, change and a short price history for each ticker symbol, from Finnhub. Refreshed about every 30 minutes while the market is open. Prices can be delayed; check `quote_at`. Schema: [schemas/markets.schema.json](https://oranjworks.github.io/orbitwire/schemas/markets.schema.json)
+- [data/ai/picks.json](https://oranjworks.github.io/orbitwire/data/ai/picks.json): every "Worth a closer look" pick ever made, with its reason, sources and price when picked. Grows once a day. Schema: [schemas/ai-picks.schema.json](https://oranjworks.github.io/orbitwire/schemas/ai-picks.schema.json)
 
 ## Conflicts
 
-- [data/conflicts/index.json](https://oranjsvensk.github.io/orbitwire/data/conflicts/index.json): the conflicts followed, in order, with a file name and a map location for each. Schema: [schemas/conflicts-index.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/conflicts-index.schema.json)
-- `data/conflicts/<id>.json` (for example [data/conflicts/ukraine.json](https://oranjsvensk.github.io/orbitwire/data/conflicts/ukraine.json)): one conflict with its status, parties, rough areas of control, places, figures (with who claims them), dated updates with each side's account, and labelled sources. Updated by the daily AI pass when something changes. Schema: [schemas/conflict.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/conflict.schema.json). Rules: [docs/conflicts.md](https://github.com/OranjSvensk/orbitwire/blob/main/docs/conflicts.md)
+- [data/conflicts/index.json](https://oranjworks.github.io/orbitwire/data/conflicts/index.json): the conflicts followed, in order, with a file name and a map location for each. Schema: [schemas/conflicts-index.schema.json](https://oranjworks.github.io/orbitwire/schemas/conflicts-index.schema.json)
+- `data/conflicts/<id>.json` (for example [data/conflicts/ukraine.json](https://oranjworks.github.io/orbitwire/data/conflicts/ukraine.json)): one conflict with its status, parties, rough areas of control, places, figures (with who claims them), dated updates with each side's account, and labelled sources. Updated by the daily AI pass when something changes. Schema: [schemas/conflict.schema.json](https://oranjworks.github.io/orbitwire/schemas/conflict.schema.json). Rules: [docs/conflicts.md](https://github.com/OranjWorks/orbitwire/blob/main/docs/conflicts.md)
 
 ## Archive
 
-- [data/archive/index.json](https://oranjsvensk.github.io/orbitwire/data/archive/index.json): the dates in the archive and the Saturday weekly reports, newest first. Schema: [schemas/archive-index.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/archive-index.schema.json)
+- [data/archive/index.json](https://oranjworks.github.io/orbitwire/data/archive/index.json): the dates in the archive and the Saturday weekly reports, newest first. Schema: [schemas/archive-index.schema.json](https://oranjworks.github.io/orbitwire/schemas/archive-index.schema.json)
 - `data/archive/<date>/ai.json`: that day's copy of `data/ai/today.json`. Same schema as today's file.
-- `data/archive/weekly/<date>.json`: the weekly report written on Saturdays. Schema: [schemas/weekly-report.schema.json](https://oranjsvensk.github.io/orbitwire/schemas/weekly-report.schema.json)
+- `data/archive/weekly/<date>.json`: the weekly report written on Saturdays. Schema: [schemas/weekly-report.schema.json](https://oranjworks.github.io/orbitwire/schemas/weekly-report.schema.json)
 
 ## Adding to Orbitwire
 
-- Anything with write access to the repo can add a story, a conflict update or a note by pushing one JSON file to `data/inbox/` on `main`. A GitHub Action checks it (schema, real https sources, at least two outlets that aren't all one side's for conflicts, no investment advice) and merges it, or moves it to `data/inbox/rejected/` with the reasons. How-to and examples: [docs/ai-access.md](https://github.com/OranjSvensk/orbitwire/blob/main/docs/ai-access.md)
-- Schemas for the inbox files: [inbox-story](https://oranjsvensk.github.io/orbitwire/schemas/inbox-story.schema.json), [inbox-conflict-update](https://oranjsvensk.github.io/orbitwire/schemas/inbox-conflict-update.schema.json), [inbox-note](https://oranjsvensk.github.io/orbitwire/schemas/inbox-note.schema.json)
-- An MCP server (Model Context Protocol, streamable HTTP) offers the same data as tools (`get_today`, `get_markets`, `get_conflicts`, `get_conflict`) and, with a key, writes to the inbox (`add_story`, `add_conflict_update`, `add_note`, `check_submission`). Code and setup: [docs/ai-access.md#the-mcp-server](https://github.com/OranjSvensk/orbitwire/blob/main/docs/ai-access.md#the-mcp-server)
-- [data/contributed/stories.json](https://oranjsvensk.github.io/orbitwire/data/contributed/stories.json): stories accepted from the inbox. The page shows them with `data/news.json`'s stories.
+- Anything with write access to the repo can add a story, a conflict update or a note by pushing one JSON file to `data/inbox/` on `main`. A GitHub Action checks it (schema, real https sources, plain text with no HTML, at least two outlets that aren't all one side's for conflicts, no investment advice) and merges it, or moves it to `data/inbox/rejected/` with the reasons. How-to and examples: [docs/ai-access.md](https://github.com/OranjWorks/orbitwire/blob/main/docs/ai-access.md)
+- Schemas for the inbox files: [inbox-story](https://oranjworks.github.io/orbitwire/schemas/inbox-story.schema.json), [inbox-conflict-update](https://oranjworks.github.io/orbitwire/schemas/inbox-conflict-update.schema.json), [inbox-note](https://oranjworks.github.io/orbitwire/schemas/inbox-note.schema.json)
+- An MCP server (Model Context Protocol, streamable HTTP) offers the same data as tools (`get_today`, `get_tech`, `get_markets`, `get_conflicts`, `get_conflict`) and, with a key, writes to the inbox (`add_story`, `add_tech_story`, `add_conflict_update`, `add_note`, `check_submission`). Code and setup: [docs/ai-access.md#the-mcp-server](https://github.com/OranjWorks/orbitwire/blob/main/docs/ai-access.md#the-mcp-server)
+- [data/contributed/stories.json](https://oranjworks.github.io/orbitwire/data/contributed/stories.json): stories accepted from the inbox. The page shows them with `data/news.json`'s stories, on the Tech tab for the `tech` section and the News tab for the rest.
 
 ## Docs
 
-- [docs/data-format.md](https://github.com/OranjSvensk/orbitwire/blob/main/docs/data-format.md): every field of every data file, in plain English.
-- [README.md](https://github.com/OranjSvensk/orbitwire/blob/main/README.md): what the site is, how it updates and how to fork it for your own region.
+- [docs/data-format.md](https://github.com/OranjWorks/orbitwire/blob/main/docs/data-format.md): every field of every data file, in plain English.
+- [README.md](https://github.com/OranjWorks/orbitwire/blob/main/README.md): what the site is, how it updates and how to fork it for your own region.
