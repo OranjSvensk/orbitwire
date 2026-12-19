@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:42:59Z",
+  "updated_at": "2026-12-19T16:12:59Z",
   "weather": [
     {
       "name": "Loveland",
@@ -7,7 +7,7 @@
       "lon": -105.075,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/62,92/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.3978&lon=-105.0750",
-      "forecast_updated_at": "2026-12-19T13:03:32+00:00",
+      "forecast_updated_at": "2026-12-19T13:30:45+00:00",
       "periods": [
         {
           "name": "Today",
@@ -54,7 +54,7 @@
       "lon": -105.0844,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,100/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.5853&lon=-105.0844",
-      "forecast_updated_at": "2026-12-19T15:28:35+00:00",
+      "forecast_updated_at": "2026-12-19T13:40:02+00:00",
       "periods": [
         {
           "name": "Today",
@@ -62,7 +62,7 @@
           "temp": 57,
           "unit": "F",
           "short": "Mostly Sunny",
-          "wind": "5 to 8 mph SW",
+          "wind": "5 to 8 mph WSW",
           "rain_chance": 0
         },
         {
@@ -101,7 +101,7 @@
       "lon": -104.9903,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,62/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=39.7392&lon=-104.9903",
-      "forecast_updated_at": "2026-12-19T13:55:42+00:00",
+      "forecast_updated_at": "2026-12-19T13:09:31+00:00",
       "periods": [
         {
           "name": "Today",

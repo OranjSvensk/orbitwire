@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T21:46:12Z",
+  "updated_at": "2026-12-19T16:13:32Z",
   "ai_updated_at": null,
   "summary": "",
   "stocks": [
@@ -790,6 +790,24 @@
       "history_at": [
         null,
         "2026-12-18T17:50:20Z",
+        "2026-12-18T21:00:00Z"
+      ],
+      "why_it_moved": null,
+      "past_mentions": []
+    },
+    {
+      "symbol": "PRGS",
+      "name": "Progress Software Corp",
+      "price": 29.16,
+      "change": -8.1,
+      "change_pct": -21.74,
+      "quote_at": "2026-12-18T21:00:00Z",
+      "history": [
+        37.26,
+        29.16
+      ],
+      "history_at": [
+        null,
         "2026-12-18T21:00:00Z"
       ],
       "why_it_moved": null,

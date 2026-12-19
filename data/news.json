@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T15:42:58Z",
+  "updated_at": "2026-12-19T16:12:59Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -292,7 +292,7 @@
       "id": "rss-8028952a0b25",
       "category": "us",
       "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
-      "summary": "A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges, including allegations that he used military secrets for personal gain.",
+      "summary": "A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges involving allegations that he used military secrets for personal gain.",
       "details": null,
       "location": {
         "name": "Venezuela",
@@ -346,17 +346,36 @@
       ]
     },
     {
-      "id": "rss-1841e82d0691",
+      "id": "rss-099878422194",
       "category": "europe",
-      "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
-      "summary": "Former military chief Valerii Zaluzhnyi was shown to be President Zelenskyy’s leading political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the…",
+      "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+      "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
       "details": null,
       "location": {
         "name": "Ukraine",
         "lat": 48.38,
         "lon": 31.17
       },
-      "published_at": "2026-12-19T15:12:04Z",
+      "published_at": "2026-12-19T15:59:59Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1841e82d0691",
+      "category": "europe",
+      "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+      "summary": "Former military chief Valerii Zaluzhnyi shown to be President Zelenskyy’s main political rival last month Valerii Zaluzhnyi, the popular former head of Ukraine’s armed forces, has resigned from his post as Ukrainian ambassador to the UK. Zaluzhnyi, 53, took up the diplomatic…",
+      "details": null,
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17
+      },
+      "published_at": "2026-12-19T15:44:06Z",
       "sources": [
         {
           "name": "The Guardian",
@@ -441,21 +460,21 @@
       ]
     },
     {
-      "id": "rss-2336d3dba4f1",
-      "category": "europe",
-      "title": "British man deported from Sweden ended up sleeping rough in UK",
-      "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles…",
+      "id": "rss-4d4879ce772c",
+      "category": "middle-east",
+      "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+      "summary": "Trump administration notified Congress of arms sales to Israel, the UAE, El Salvador and Georgia The Trump administration moved ⁠to advance nearly $7bn in offensive weapons to Israel despite opposition from some senior congressional Democrats, the New York Times reported ⁠on…",
       "details": null,
       "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
+        "name": "Israel",
+        "lat": 31.05,
+        "lon": 34.85
       },
-      "published_at": "2026-12-19T06:00:29Z",
+      "published_at": "2026-12-19T15:55:16Z",
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk"
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
         }
       ]
     },
@@ -551,25 +570,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza"
-        }
-      ]
-    },
-    {
-      "id": "rss-f860cf4db07c",
-      "category": "middle-east",
-      "title": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt",
-      "summary": "The new civilian force would help govern Gaza under a plan for the transfer of rule from Hamas.",
-      "details": null,
-      "location": {
-        "name": "Egypt",
-        "lat": 26.82,
-        "lon": 30.8
-      },
-      "published_at": "2026-12-18T02:02:10Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ckg5rrpvl33go?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -842,7 +842,7 @@
     {
       "id": "rss-784ec660dcc5",
       "category": "americas",
-      "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+      "title": "Rio beaches’ zero-tolerance operation ’targeting Black and poor people’",
       "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous…",
       "details": null,
       "location": {
@@ -916,6 +916,36 @@
       ]
     },
     {
+      "id": "rss-a5f5e185788b",
+      "category": "sports",
+      "title": "World Darts Championship schedule and results",
+      "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T16:09:54Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-fb2ae52c503d",
+      "category": "sports",
+      "title": "Sir Alex-owned 25-1 shot Wade Out wins Ascot's Long Walk",
+      "summary": "Jockey Gavin Sheehan produces a superb ride on 25-1 chance Wade Out, which is part-owned by Sir Alex Ferguson, to win the Long Walk Hurdle at Ascot.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T15:53:28Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/horse-racing/articles/cqy7r7jp6175o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-5c2742c828ed",
       "category": "sports",
       "title": "Emotional Root leads England before Ackerman ton",
@@ -926,7 +956,7 @@
         "lat": 54.0,
         "lon": -2.0
       },
-      "published_at": "2026-12-19T15:37:05Z",
+      "published_at": "2026-12-19T15:53:14Z",
       "sources": [
         {
           "name": "BBC Sport",
@@ -984,40 +1014,6 @@
         {
           "name": "CBS Sports",
           "url": "https://www.cbssports.com/betting/news/bears-vs-bills-odds-picks-prediction-start-time-nfl-week-15-betting-preview-best-bets-for-saturday/"
-        }
-      ]
-    },
-    {
-      "id": "rss-4926070ac666",
-      "category": "sports",
-      "title": "Iowa vs. Tennessee picks, spread, line, time: 2026 CFP First Round predictions by expert on 12-4 run",
-      "summary": "Josh Nagel reveals his picks for Iowa Hawkeyes vs. Tennessee Volunteers in their 2026 College Football Playoff matchup on Saturday",
-      "details": null,
-      "location": {
-        "name": "Tennessee",
-        "lat": 35.52,
-        "lon": -86.58
-      },
-      "published_at": "2026-12-19T15:15:13Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/iowa-tennessee-picks-spread-line-time-2026-cfp-first-round-expert-predictions-best-bets/"
-        }
-      ]
-    },
-    {
-      "id": "rss-a1a90c198066",
-      "category": "sports",
-      "title": "NFL Week 15 last-minute picks, predictions, best bets: Shedeur Sanders stays hot, Jets notch road win",
-      "summary": "Need some last-minute advice on how to bet the Week 15 slate? Allow us to be of assistance",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T15:13:47Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-last-minute-picks-predictions-best-bets-shedeur-sanders-jets/"
         }
       ]
     },
@@ -1120,6 +1116,160 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-eec795efd12e",
+      "category": "tech",
+      "title": "Modelling agencies urge fashion brands to disclose use of AI-generated models",
+      "summary": "Models said to be worried for their futures as brands turn to the technology due to mounting cost pressures Leading modelling agencies say they are increasingly losing bookings because brand are choosing to use AI-generated images and are calling for brands to be forced to…",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T14:00:38Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models"
+        }
+      ]
+    },
+    {
+      "id": "rss-99610d5858b0",
+      "category": "tech",
+      "title": "Trump aims to cement lax methane rules for oil and gas",
+      "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T12:15:32Z",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/"
+        }
+      ]
+    },
+    {
+      "id": "rss-df45eb822187",
+      "category": "tech",
+      "title": "‘It’s me but not me’: can AI give good beauty advice?",
+      "summary": "It’s low stakes, low judgment – and readily available. But can you trust makeover suggestions from Claude, ChatGPT and Gemini? On the greyest morning of the year, I open the AI system Claude on my phone browser, upload a selfie and pop in the following prompt: “How can I look…",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T12:00:38Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/lifeandstyle/2026/dec/19/can-ai-give-good-beauty-advice-claude-chatgpt-gemini-chatbots"
+        }
+      ]
+    },
+    {
+      "id": "rss-18f9dc8c2b1f",
+      "category": "tech",
+      "title": "Tech Now",
+      "summary": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T01:00:00Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/iplayer/episode/m00362r5?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-6a4469b64a5f",
+      "category": "tech",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T23:23:02Z",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/"
+        }
+      ]
+    },
+    {
+      "id": "rss-c4eafe5620a7",
+      "category": "tech",
+      "title": "PBS station learned “important lessons” after losing access to 50TB of data",
+      "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T22:55:08Z",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/"
+        }
+      ]
+    },
+    {
+      "id": "rss-153fb1ae792c",
+      "category": "tech",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T21:59:31Z",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/"
+        }
+      ]
+    },
+    {
+      "id": "rss-1292f17b6fc7",
+      "category": "tech",
+      "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+      "summary": "Fueling tests, engine integration, static fires, and another transoceanic shipment await.",
+      "details": null,
+      "location": {
+        "name": "Florida",
+        "lat": 27.6648,
+        "lon": -81.5158
+      },
+      "published_at": "2026-12-18T21:06:44Z",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/"
+        }
+      ]
+    },
+    {
+      "id": "rss-89e6da27de6d",
+      "category": "tech",
+      "title": "State Department takes systems offline amid cybersecurity investigation",
+      "summary": "The shutdown comes amid active exploitation of a critical Windows flaw.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T20:48:59Z",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/"
+        }
+      ]
+    },
+    {
+      "id": "rss-bd91b46a2a11",
+      "category": "tech",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T19:40:03Z",
+      "sources": [
+        {
+          "name": "Ars Technica",
+          "url": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/"
         }
       ]
     }

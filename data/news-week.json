@@ -1,10 +1,32 @@
 {
-  "updated_at": "2026-12-19T15:42:59Z",
+  "updated_at": "2026-12-19T16:12:59Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-099878422194",
+          "category": "europe",
+          "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+          "place": "Ukraine",
+          "lat": 48.38,
+          "lon": 31.17,
+          "published_at": "2026-12-19T15:59:59Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-4d4879ce772c",
+          "category": "middle-east",
+          "title": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-19T15:55:16Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
+          "source": "The Guardian"
+        },
         {
           "id": "rss-5c2742c828ed",
           "category": "sports",
@@ -15,6 +37,17 @@
           "published_at": "2026-12-19T15:37:05Z",
           "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
+        },
+        {
+          "id": "rss-87082ef2b056",
+          "category": "sports",
+          "title": "Eagles vs. Seahawks odds, NFL picks, prediction, start time: Betting preview, best bets for Saturday, Dec. 19",
+          "place": "Philadelphia",
+          "lat": 39.9526,
+          "lon": -75.1652,
+          "published_at": "2026-12-19T15:28:43Z",
+          "url": "https://www.cbssports.com/betting/news/eagles-vs-seahawks-odds-nfl-picks-prediction-start-time-betting-preview-best-bets-for-saturday-dec-19/",
+          "source": "CBS Sports"
         },
         {
           "id": "rss-6912fc7ca584",
@@ -80,17 +113,6 @@
           "lon": -79.02,
           "published_at": "2026-12-19T15:04:19Z",
           "url": "https://www.cbssports.com/betting/news/kentucky-north-carolina-picks-odds-prediction-time-2026-college-basketball-betting-preview-saturday/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-e396ab0ea39b",
-          "category": "sports",
-          "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
-          "place": "Tennessee",
-          "lat": 35.52,
-          "lon": -86.58,
-          "published_at": "2026-12-19T15:02:05Z",
-          "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks-best-bets/",
           "source": "CBS Sports"
         },
         {
@@ -660,6 +682,17 @@
           "source": "BBC News"
         },
         {
+          "id": "rss-1292f17b6fc7",
+          "category": "tech",
+          "title": "Here's the roadmap for Starship's first flight from Florida's Space Coast",
+          "place": "Florida",
+          "lat": 27.6648,
+          "lon": -81.5158,
+          "published_at": "2026-12-18T21:06:44Z",
+          "url": "https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/",
+          "source": "Ars Technica"
+        },
+        {
           "id": "rss-0dfeb19fb597",
           "category": "americas",
           "title": "Arizona becomes fastest growing supplier of guns trafficked to Mexico",
@@ -933,6 +966,28 @@
           "published_at": "2026-12-18T11:10:00Z",
           "url": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-excel-energy-tariff-on-data-centers/",
           "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-e390ab9a344c",
+          "category": "tech",
+          "title": "UK immigration used child refugees’ images without consent to test AI age verification",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-18T09:00:02Z",
+          "url": "https://www.theguardian.com/global-development/2026/dec/18/uk-immigration-asylum-seekers-home-office-ai-children-adults-age-verification",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-0d8a13b42e0e",
+          "category": "tech",
+          "title": "Britain hit by more than 100 cyber-attacks a week, watchdog says",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-18T08:22:11Z",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/britain-100-cyber-attacks-a-week",
+          "source": "The Guardian"
         }
       ]
     },
@@ -1509,6 +1564,39 @@
           "lon": 42.59,
           "published_at": "2026-12-17T14:42:20Z",
           "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-7866a76924ac",
+          "category": "tech",
+          "title": "The UK and New Zealand are telling people to stockpile essentials. Why isn’t Australia doing the same?",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-17T14:00:42Z",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/cyberattack-stockpile-labor-australia-uk-new-zealand",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-fcb1ec913b06",
+          "category": "tech",
+          "title": "HSBC prevents AI agents from accessing customer accounts",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-17T13:33:05Z",
+          "url": "https://www.theguardian.com/business/2026/dec/17/hsbc-prevents-ai-agents-from-accessing-customer-accounts",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-ec1cd22f2181",
+          "category": "tech",
+          "title": "England's esports team crowned champions of Europe",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-17T13:05:17Z",
+          "url": "https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
         },
         {
@@ -2166,6 +2254,17 @@
           "source": "The Guardian"
         },
         {
+          "id": "rss-711e0adf2dfb",
+          "category": "tech",
+          "title": "Is 2026 the year games awards finally got political?",
+          "place": "Los Angeles",
+          "lat": 34.0522,
+          "lon": -118.2437,
+          "published_at": "2026-12-16T15:00:41Z",
+          "url": "https://www.theguardian.com/games/2026/dec/16/pushing-button-is-2026-the-year-games-awards-finally-got-political",
+          "source": "The Guardian"
+        },
+        {
           "id": "rss-93b501f21101",
           "category": "africa",
           "title": "‘I really like who I am here’: why are young Black people leaving the west for Africa?",
@@ -2196,6 +2295,17 @@
           "lon": 42.5,
           "published_at": "2026-12-16T13:25:17Z",
           "url": "https://www.theguardian.com/film/2026/dec/16/kurdish-film-maker-ylmaz-guney-retrial-1974-conviction",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-934bf63fa266",
+          "category": "tech",
+          "title": "God’s rainmakers: the Christian tech bros who believe they can reindustrialise America",
+          "place": "San Francisco",
+          "lat": 37.7749,
+          "lon": -122.4194,
+          "published_at": "2026-12-16T13:00:38Z",
+          "url": "https://www.theguardian.com/technology/2026/dec/16/drones-rainmaking-and-christian-nationalism-inside-las-rightwing-hard-tech-hub",
           "source": "The Guardian"
         },
         {
@@ -2979,6 +3089,17 @@
           "source": "The Guardian"
         },
         {
+          "id": "rss-8ff3cf494e01",
+          "category": "tech",
+          "title": "How ‘FSB Centre 16’ has escalated Russian cyber-attacks against the UK",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-14T07:41:12Z",
+          "url": "https://www.theguardian.com/technology/2026/dec/14/fsb-centre-16-russian-cyber-attacks-uk-hybrid-conflict",
+          "source": "The Guardian"
+        },
+        {
           "id": "rss-73a2dff22744",
           "category": "sports",
           "title": "Battles England must win to have any chance of beating SA",
@@ -3130,6 +3251,16 @@
     }
   ],
   "conflicts": [
+    {
+      "conflict": "gaza",
+      "date": "2026-12-19",
+      "title": "Eisenkot says troops will stay a long time; strike in Maghazi kills a mother and daughter"
+    },
+    {
+      "conflict": "ukraine",
+      "date": "2026-12-18",
+      "title": "Drones hit three ships in Romanian waters; Romania blames Russia"
+    },
     {
       "conflict": "ukraine",
       "date": "2026-12-18",
