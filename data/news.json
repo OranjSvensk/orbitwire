@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:12:58Z",
+  "updated_at": "2026-12-19T09:43:10Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -612,6 +612,44 @@
       ]
     },
     {
+      "id": "rss-95e8e3513bfd",
+      "category": "asia-pacific",
+      "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+      "summary": "Abbas Mandegar showed his work at Paris Fashion Week this year, after escaping poverty as a child.",
+      "details": null,
+      "location": {
+        "name": "France",
+        "lat": 46.23,
+        "lon": 2.21
+      },
+      "published_at": "2026-12-19T01:13:58Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-4d8d4994bfcd",
+      "category": "asia-pacific",
+      "title": "A little boy's thank you letter takes this Indian film to Oscars",
+      "summary": "The 10-year-old in a strict boarding school in a remote village of Ladakh struggles to write to his Spanish sponsors.",
+      "details": null,
+      "location": {
+        "name": "India",
+        "lat": 20.59,
+        "lon": 78.96
+      },
+      "published_at": "2026-12-19T00:01:55Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-c85842f0f44b",
       "category": "asia-pacific",
       "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
@@ -650,40 +688,21 @@
       ]
     },
     {
-      "id": "rss-aa2ff73205ec",
-      "category": "asia-pacific",
-      "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-      "summary": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was…",
+      "id": "rss-309b41b52f86",
+      "category": "africa",
+      "title": "US says thousands of Somali refugees could be deported",
+      "summary": "The State Department claims Somali refugees present a \"persistent terrorist threat\" to the US.",
       "details": null,
       "location": {
-        "name": "Asia-Pacific",
-        "lat": 22.0,
-        "lon": 110.0
+        "name": "Somalia",
+        "lat": 5.15,
+        "lon": 46.2
       },
-      "published_at": "2026-12-18T17:58:54Z",
+      "published_at": "2026-12-19T07:27:23Z",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip"
-        }
-      ]
-    },
-    {
-      "id": "rss-705e8d6ab60b",
-      "category": "asia-pacific",
-      "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-      "summary": "Tornadoes swept across eastern US, while blizzards in Gansu province added to challenges for displaced people A big storm system swept across the eastern US on Monday and Tuesday, bringing heavy rainfall, strong winds and some tornadoes, with Florida among the hardest hit. The…",
-      "details": null,
-      "location": {
-        "name": "Florida",
-        "lat": 27.6648,
-        "lon": -81.5158
-      },
-      "published_at": "2026-12-18T11:17:06Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -741,25 +760,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c6wy4y9ekyypo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-772c49f9167d",
-      "category": "africa",
-      "title": "Superb England take charge of first Test in SA",
-      "summary": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-      "details": null,
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
-      },
-      "published_at": "2026-12-18T15:48:04Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -916,6 +916,25 @@
       ]
     },
     {
+      "id": "rss-c4e1eb3a6637",
+      "category": "sports",
+      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
+      "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-19T09:40:07Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-58ccd617fb65",
       "category": "sports",
       "title": "Fernandez v Cherki - Man City's revolving door at number 10",
@@ -991,21 +1010,6 @@
         {
           "name": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-f12eb30bba74",
-      "category": "sports",
-      "title": "The people in football with a mission to save lives",
-      "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T06:18:18Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },

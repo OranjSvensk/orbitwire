@@ -1,10 +1,21 @@
 {
-  "updated_at": "2026-12-19T08:43:15Z",
+  "updated_at": "2026-12-19T09:43:11Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-c4e1eb3a6637",
+          "category": "sports",
+          "title": "Do Celtic face goalkeeping conundrum for critical spell?",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-19T09:40:07Z",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
         {
           "id": "rss-bdcbe85d686b",
           "category": "metro",
@@ -37,6 +48,17 @@
           "published_at": "2026-12-19T07:34:41Z",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
+        },
+        {
+          "id": "rss-309b41b52f86",
+          "category": "africa",
+          "title": "US says thousands of Somali refugees could be deported",
+          "place": "Somalia",
+          "lat": 5.15,
+          "lon": 46.2,
+          "published_at": "2026-12-19T07:27:23Z",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
         },
         {
           "id": "rss-5362c2de5d33",
@@ -198,6 +220,17 @@
           "source": "The Guardian"
         },
         {
+          "id": "rss-95e8e3513bfd",
+          "category": "asia-pacific",
+          "title": "I make unsettling, spiky outfits out of the tools I used as a child labourer",
+          "place": "France",
+          "lat": 46.23,
+          "lon": 2.21,
+          "published_at": "2026-12-19T01:13:58Z",
+          "url": "https://www.bbc.co.uk/news/articles/credq33yx69vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
           "id": "rss-f5c3ce2d803a",
           "category": "local",
           "title": "Jury says Windsor didn’t violate wastewater pact with Greeley",
@@ -262,6 +295,17 @@
           "published_at": "2026-12-19T00:07:39Z",
           "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
           "source": "PBS News"
+        },
+        {
+          "id": "rss-4d8d4994bfcd",
+          "category": "asia-pacific",
+          "title": "A little boy's thank you letter takes this Indian film to Oscars",
+          "place": "India",
+          "lat": 20.59,
+          "lon": 78.96,
+          "published_at": "2026-12-19T00:01:55Z",
+          "url": "https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
         },
         {
           "id": "rss-b98be9000cd3",
@@ -528,17 +572,6 @@
           "source": "The Colorado Sun"
         },
         {
-          "id": "rss-aa2ff73205ec",
-          "category": "asia-pacific",
-          "title": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
-          "place": "Asia-Pacific",
-          "lat": 22.0,
-          "lon": 110.0,
-          "published_at": "2026-12-18T17:58:54Z",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip",
-          "source": "The Guardian"
-        },
-        {
           "id": "rss-c8d402093352",
           "category": "world-finance",
           "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
@@ -680,17 +713,6 @@
           "published_at": "2026-12-18T11:36:18Z",
           "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
           "source": "CNBC"
-        },
-        {
-          "id": "rss-705e8d6ab60b",
-          "category": "asia-pacific",
-          "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
-          "place": "Florida",
-          "lat": 27.6648,
-          "lon": -81.5158,
-          "published_at": "2026-12-18T11:17:06Z",
-          "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
-          "source": "The Guardian"
         },
         {
           "id": "rss-84a93e2769bf",
