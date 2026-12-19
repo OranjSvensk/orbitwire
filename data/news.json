@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:43:15Z",
+  "updated_at": "2026-12-19T09:12:58Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -1010,6 +1010,21 @@
       ]
     },
     {
+      "id": "rss-016037987418",
+      "category": "world-finance",
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T09:01:46Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-5362c2de5d33",
       "category": "world-finance",
       "title": "Is it still affordable to study in Bristol?",
@@ -1085,21 +1100,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-016037987418",
-      "category": "world-finance",
-      "title": "Late Christmas shopping surge 'essential' says retail association",
-      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T23:01:42Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
