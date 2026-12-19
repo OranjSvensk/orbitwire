@@ -1,74 +1,96 @@
 {
-  "updated_at": "2026-12-19T14:42:57Z",
+  "updated_at": "2026-12-19T15:13:01Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
         {
-          "id": "rss-c08e9d6d8562",
-          "category": "sports",
-          "title": "Oregon State All-American WR Jesse Legree reacts to Braden Atkinson's transfer portal decision: What's next?",
-          "place": "Oregon",
-          "lat": 43.8,
-          "lon": -120.55,
-          "published_at": "2026-12-19T14:37:24Z",
-          "url": "https://www.cbssports.com/college-football/news/oregon-state-jesse-legree-reacts-braden-atkinsons-transfer-portal-decision/",
-          "source": "CBS Sports"
+          "id": "rss-19d5fb45d90c",
+          "category": "europe",
+          "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+          "place": "Romania",
+          "lat": 45.94,
+          "lon": 24.97,
+          "published_at": "2026-12-19T15:05:05Z",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
         },
         {
-          "id": "rss-bece6a168f3a",
+          "id": "rss-46c6e2dcc814",
           "category": "sports",
-          "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
-          "place": "Miami",
-          "lat": 25.7617,
-          "lon": -80.1918,
-          "published_at": "2026-12-19T14:23:59Z",
-          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-56e0b7daab79",
-          "category": "sports",
-          "title": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
-          "place": "Miami",
-          "lat": 25.7617,
-          "lon": -80.1918,
-          "published_at": "2026-12-19T14:22:58Z",
-          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-83022b94684e",
-          "category": "sports",
-          "title": "Where to watch Iowa vs. Tennessee: College Football Playoff first round live stream, TV, kickoff, predict",
-          "place": "Tennessee",
-          "lat": 35.52,
-          "lon": -86.58,
-          "published_at": "2026-12-19T14:22:06Z",
-          "url": "https://www.cbssports.com/college-football/news/iowa-tennessee-prediction-pick-odds-spread-hawkeyes-volunteers-cfp/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-bf95b6617ef4",
-          "category": "sports",
-          "title": "Tennessee vs. Iowa prediction, pick, odds, spread: Two defensive-minded teams meet in first-round CFP clash",
-          "place": "Tennessee",
-          "lat": 35.52,
-          "lon": -86.58,
-          "published_at": "2026-12-19T14:21:27Z",
-          "url": "https://www.cbssports.com/college-football/news/tennessee-iowa-prediction-picks-cfp-first-round-2026/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-18aff0d93628",
-          "category": "sports",
-          "title": "All-in-one CBS Sports Classic preview: Keys, X-Factors, early grades for Kansas-Ohio State, Kentucky-UNC",
+          "title": "Kentucky-North Carolina picks, odds, prediction, time: 2026 college basketball betting preview for Saturday",
           "place": "North Carolina",
           "lat": 35.76,
           "lon": -79.02,
-          "published_at": "2026-12-19T14:15:34Z",
-          "url": "https://www.cbssports.com/college-basketball/news/cbs-sports-classic-preview-kansas-ohio-state-kentucky-north-carolina-tyran-stokes/",
+          "published_at": "2026-12-19T15:04:19Z",
+          "url": "https://www.cbssports.com/betting/news/kentucky-north-carolina-picks-odds-prediction-time-2026-college-basketball-betting-preview-saturday/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-e396ab0ea39b",
+          "category": "sports",
+          "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
+          "place": "Tennessee",
+          "lat": 35.52,
+          "lon": -86.58,
+          "published_at": "2026-12-19T15:02:05Z",
+          "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks-best-bets/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-491692bee9ac",
+          "category": "sports",
+          "title": "Kansas vs. Ohio State picks, odds, prediction, time: 2026 college basketball betting preview for Saturday",
+          "place": "Kansas",
+          "lat": 39.01,
+          "lon": -98.48,
+          "published_at": "2026-12-19T15:01:38Z",
+          "url": "https://www.cbssports.com/betting/news/kansas-vs-ohio-state-picks-odds-prediction-time-2026-college-basketball-betting-preview-saturday/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-7ca58656f984",
+          "category": "sports",
+          "title": "Devin Haney vs. Liam Paro fight predictions, odds, undercard, start time and more for title showdown",
+          "place": "San Francisco",
+          "lat": 37.7749,
+          "lon": -122.4194,
+          "published_at": "2026-12-19T15:00:20Z",
+          "url": "https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-fight-predictions-odds-undercard-start-time/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-4ad6a203b3ee",
+          "category": "local",
+          "title": "Greeley Police Stop Driver Traveling 102 MPH, Urge Holiday Travel Safety",
+          "place": "Greeley",
+          "lat": 40.4233,
+          "lon": -104.7091,
+          "published_at": "2026-12-19T14:55:48Z",
+          "url": "https://northfortynews.com/category/news/greeley-police-stop-driver-traveling-102-mph-urge-holiday-travel-safety/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-87082ef2b056",
+          "category": "sports",
+          "title": "Eagles vs. Seahawks odds, NFL picks, prediction, start time: Betting preview, best bets for Saturday, Dec. 19",
+          "place": "Philadelphia",
+          "lat": 39.9526,
+          "lon": -75.1652,
+          "published_at": "2026-12-19T14:55:22Z",
+          "url": "https://www.cbssports.com/betting/news/eagles-vs-seahawks-odds-nfl-picks-prediction-start-time-betting-preview-best-bets-for-saturday-dec-19/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-fef3eb857c74",
+          "category": "sports",
+          "title": "College basketball rankings: Kansas' Tyran Stokes takes center stage as the CBS Sports Classic tips off",
+          "place": "Kansas",
+          "lat": 39.01,
+          "lon": -98.48,
+          "published_at": "2026-12-19T14:48:31Z",
+          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-kansas-tyran-stokes-cbs-sports-classic-top-25-and-1/",
           "source": "CBS Sports"
         },
         {
@@ -295,6 +317,17 @@
           "published_at": "2026-12-19T05:26:12Z",
           "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
           "source": "CBS Sports"
+        },
+        {
+          "id": "rss-a23ede57b57a",
+          "category": "europe",
+          "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "place": "Ukraine",
+          "lat": 48.38,
+          "lon": 31.17,
+          "published_at": "2026-12-19T05:13:33Z",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
         },
         {
           "id": "rss-13971355f421",
@@ -690,17 +723,6 @@
           "lon": -75.02,
           "published_at": "2026-12-18T19:23:13Z",
           "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-ef4817c1bbcd",
-          "category": "europe",
-          "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
-          "place": "United Kingdom",
-          "lat": 54.0,
-          "lon": -2.0,
-          "published_at": "2026-12-18T19:16:22Z",
-          "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found",
           "source": "The Guardian"
         },
         {

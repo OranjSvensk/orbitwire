@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-19T14:42:56Z",
+  "updated_at": "2026-12-19T15:13:00Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
+    {
+      "id": "rss-4ad6a203b3ee",
+      "category": "local",
+      "title": "Greeley Police Stop Driver Traveling 102 MPH, Urge Holiday Travel Safety",
+      "summary": "Greeley police are urging motorists to slow down during holiday travel after an officer stopped a 21-year-old driver traveling 37 mph over the speed limit. → Read the full story: Greeley Police Stop Driver Traveling 102 MPH, Urge Holiday Travel Safety",
+      "details": null,
+      "location": {
+        "name": "Greeley",
+        "lat": 40.4233,
+        "lon": -104.7091
+      },
+      "published_at": "2026-12-19T14:55:48Z",
+      "sources": [
+        {
+          "name": "North Forty News",
+          "url": "https://northfortynews.com/category/news/greeley-police-stop-driver-traveling-102-mph-urge-holiday-travel-safety/"
+        }
+      ]
+    },
     {
       "id": "rss-f5c3ce2d803a",
       "category": "local",
@@ -95,25 +114,6 @@
         {
           "name": "BizWest",
           "url": "https://bizwest.com/2026/12/18/nederland-slashes-budget-to-cover-eldora-acquisition-costs/"
-        }
-      ]
-    },
-    {
-      "id": "rss-d64d9978bd55",
-      "category": "local",
-      "title": "Larimer, Broomfield post lowest local jobless rate",
-      "summary": "Colorado’s seasonally adjusted unemployment rate was flat at 4.4% from October to November, new...",
-      "details": null,
-      "location": {
-        "name": "Broomfield",
-        "lat": 39.9205,
-        "lon": -105.0867
-      },
-      "published_at": "2026-12-18T22:21:09Z",
-      "sources": [
-        {
-          "name": "BizWest",
-          "url": "https://bizwest.com/2026/12/18/larimer-broomfield-post-lowest-local-jobless-rate/"
         }
       ]
     },
@@ -346,6 +346,25 @@
       ]
     },
     {
+      "id": "rss-19d5fb45d90c",
+      "category": "europe",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
+      "details": null,
+      "location": {
+        "name": "Romania",
+        "lat": 45.94,
+        "lon": 24.97
+      },
+      "published_at": "2026-12-19T15:05:05Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-c52e07bc5f5c",
       "category": "europe",
       "title": "From cyber-attacks to natural disasters, how to be prepared for any emergency",
@@ -437,25 +456,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cr62ppey5peeo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-a23ede57b57a",
-      "category": "europe",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "details": null,
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.38,
-        "lon": 31.17
-      },
-      "published_at": "2026-12-19T05:13:33Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -916,116 +916,127 @@
       ]
     },
     {
-      "id": "rss-c08e9d6d8562",
+      "id": "rss-46c6e2dcc814",
       "category": "sports",
-      "title": "Oregon State All-American WR Jesse Legree reacts to Braden Atkinson's transfer portal decision: What's next?",
-      "summary": "The top first-year wideout in college football re-signed with the Beavers last month",
-      "details": null,
-      "location": {
-        "name": "Oregon",
-        "lat": 43.8,
-        "lon": -120.55
-      },
-      "published_at": "2026-12-19T14:37:24Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/oregon-state-jesse-legree-reacts-braden-atkinsons-transfer-portal-decision/"
-        }
-      ]
-    },
-    {
-      "id": "rss-bece6a168f3a",
-      "category": "sports",
-      "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
-      "summary": "After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field",
-      "details": null,
-      "location": {
-        "name": "Miami",
-        "lat": 25.7617,
-        "lon": -80.1918
-      },
-      "published_at": "2026-12-19T14:23:59Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-56e0b7daab79",
-      "category": "sports",
-      "title": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
-      "summary": "The Hurricanes and Red Raiders close out the first round Saturday night, with quarterback issues in Lubbock taking center stage",
-      "details": null,
-      "location": {
-        "name": "Miami",
-        "lat": 25.7617,
-        "lon": -80.1918
-      },
-      "published_at": "2026-12-19T14:22:58Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-83022b94684e",
-      "category": "sports",
-      "title": "Where to watch Iowa vs. Tennessee: College Football Playoff first round live stream, TV, kickoff, predict",
-      "summary": "The Hawkeyes are heading to the road to face the Volunteers in their first CFP game",
-      "details": null,
-      "location": {
-        "name": "Tennessee",
-        "lat": 35.52,
-        "lon": -86.58
-      },
-      "published_at": "2026-12-19T14:22:06Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/iowa-tennessee-prediction-pick-odds-spread-hawkeyes-volunteers-cfp/"
-        }
-      ]
-    },
-    {
-      "id": "rss-bf95b6617ef4",
-      "category": "sports",
-      "title": "Tennessee vs. Iowa prediction, pick, odds, spread: Two defensive-minded teams meet in first-round CFP clash",
-      "summary": "Tennessee and Iowa bring two of college football's best defenses to the first round of the College Football Playoff on Saturday",
-      "details": null,
-      "location": {
-        "name": "Tennessee",
-        "lat": 35.52,
-        "lon": -86.58
-      },
-      "published_at": "2026-12-19T14:21:27Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/tennessee-iowa-prediction-picks-cfp-first-round-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-18aff0d93628",
-      "category": "sports",
-      "title": "All-in-one CBS Sports Classic preview: Keys, X-Factors, early grades for Kansas-Ohio State, Kentucky-UNC",
-      "summary": "A blue blood showdown between surging Kentucky and North Carolina headlines Saturday's CBS Sports Classic, featuring an appetizer of potential No. 1 pick Tyran Stokes and Kansas vs. Ohio State.",
+      "title": "Kentucky-North Carolina picks, odds, prediction, time: 2026 college basketball betting preview for Saturday",
+      "summary": "Kentucky seeks its fifth consecutive victory when it faces North Carolina in the CBS Sports Classic on Saturday.",
       "details": null,
       "location": {
         "name": "North Carolina",
         "lat": 35.76,
         "lon": -79.02
       },
-      "published_at": "2026-12-19T14:15:34Z",
+      "published_at": "2026-12-19T15:04:19Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/cbs-sports-classic-preview-kansas-ohio-state-kentucky-north-carolina-tyran-stokes/"
+          "url": "https://www.cbssports.com/betting/news/kentucky-north-carolina-picks-odds-prediction-time-2026-college-basketball-betting-preview-saturday/"
+        }
+      ]
+    },
+    {
+      "id": "rss-e396ab0ea39b",
+      "category": "sports",
+      "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
+      "summary": "SportsLine's model has locked in best bets for Iowa Hawkeyes vs. Tennessee Vols in a CFP First Round matchup Saturday at Neyland Stadium",
+      "details": null,
+      "location": {
+        "name": "Tennessee",
+        "lat": 35.52,
+        "lon": -86.58
+      },
+      "published_at": "2026-12-19T15:02:05Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks-best-bets/"
+        }
+      ]
+    },
+    {
+      "id": "rss-491692bee9ac",
+      "category": "sports",
+      "title": "Kansas vs. Ohio State picks, odds, prediction, time: 2026 college basketball betting preview for Saturday",
+      "summary": "Here's everything bettors need to know for Ohio State vs. Kansas in the CBS Sports Classic at Madison Square Garden on Saturday",
+      "details": null,
+      "location": {
+        "name": "Kansas",
+        "lat": 39.01,
+        "lon": -98.48
+      },
+      "published_at": "2026-12-19T15:01:38Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/kansas-vs-ohio-state-picks-odds-prediction-time-2026-college-basketball-betting-preview-saturday/"
+        }
+      ]
+    },
+    {
+      "id": "rss-7ca58656f984",
+      "category": "sports",
+      "title": "Devin Haney vs. Liam Paro fight predictions, odds, undercard, start time and more for title showdown",
+      "summary": "The pair of welterweight champions collide on Saturday night in San Francisco",
+      "details": null,
+      "location": {
+        "name": "San Francisco",
+        "lat": 37.7749,
+        "lon": -122.4194
+      },
+      "published_at": "2026-12-19T15:00:20Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-fight-predictions-odds-undercard-start-time/"
+        }
+      ]
+    },
+    {
+      "id": "rss-aba4fbfcb083",
+      "category": "sports",
+      "title": "NFL Week 15 underrated games: Three games to add to your watchlist this weekend as playoff pushes intensify",
+      "summary": "A divisional matchup, plus two key games with huge playoff implications make the list",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T14:55:53Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-underrated-games-watchlist-playoff-push/"
+        }
+      ]
+    },
+    {
+      "id": "rss-87082ef2b056",
+      "category": "sports",
+      "title": "Eagles vs. Seahawks odds, NFL picks, prediction, start time: Betting preview, best bets for Saturday, Dec. 19",
+      "summary": "Best bets and betting preview for Philadelphia Eagles vs. Seattle Seahawks on Saturday",
+      "details": null,
+      "location": {
+        "name": "Philadelphia",
+        "lat": 39.9526,
+        "lon": -75.1652
+      },
+      "published_at": "2026-12-19T14:55:22Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/eagles-vs-seahawks-odds-nfl-picks-prediction-start-time-betting-preview-best-bets-for-saturday-dec-19/"
+        }
+      ]
+    },
+    {
+      "id": "rss-cebcd543758a",
+      "category": "world-finance",
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T14:59:19Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
         }
       ]
     },
@@ -1079,21 +1090,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-cebcd543758a",
-      "category": "world-finance",
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T09:46:52Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
         }
       ]
     },
