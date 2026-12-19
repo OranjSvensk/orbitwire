@@ -809,7 +809,7 @@
             "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026"
           }
         ],
-        "price_when_picked": null
+        "price_when_picked": 29.16
       }
     ],
     "snapshot": [
@@ -956,8 +956,14 @@
         "price": 31.25,
         "change_pct": 6.51,
         "quote_at": "2026-12-18T21:00:00Z"
+      },
+      {
+        "symbol": "PRGS",
+        "price": 29.16,
+        "change_pct": -21.74,
+        "quote_at": "2026-12-18T21:00:00Z"
       }
     ],
-    "prices_as_of": "2026-12-18T21:46:12Z"
+    "prices_as_of": "2026-12-19T16:13:32Z"
   }
 }

@@ -112,7 +112,7 @@
       "symbol": "PRGS",
       "name": "Progress Software",
       "reason": "Fell about 22% on Friday after saying its fourth-quarter revenue of about $288 million came in below its own forecast of $297 million to $305 million, blaming deals slipping into next year and currency moves. A clear example of what happens when a company misses its own guidance; final results come January 19.",
-      "price_when_picked": null,
+      "price_when_picked": 29.16,
       "sources": [
         {
           "name": "Quiver Quantitative",
@@ -125,5 +125,5 @@
       ]
     }
   ],
-  "updated_at": "2026-12-19T15:54:07Z"
+  "updated_at": "2026-12-19T16:20:33Z"
 }
