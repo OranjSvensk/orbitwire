@@ -1,10 +1,21 @@
 {
-  "updated_at": "2026-12-19T03:12:58Z",
+  "updated_at": "2026-12-19T03:42:58Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-18",
       "stories": [
+        {
+          "id": "rss-bd0755e5894a",
+          "category": "asia-pacific",
+          "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+          "place": "Japan",
+          "lat": 36.2,
+          "lon": 138.25,
+          "published_at": "2026-12-19T03:10:23Z",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
         {
           "id": "rss-d94bcb2c097a",
           "category": "sports",
@@ -609,17 +620,6 @@
           "published_at": "2026-12-18T11:10:00Z",
           "url": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-excel-energy-tariff-on-data-centers/",
           "source": "The Colorado Sun"
-        },
-        {
-          "id": "rss-e6980b327cac",
-          "category": "asia-pacific",
-          "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
-          "place": "Asia-Pacific",
-          "lat": 22.0,
-          "lon": 110.0,
-          "published_at": "2026-12-18T11:00:06Z",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles",
-          "source": "The Guardian"
         },
         {
           "id": "rss-da7edd1271b4",

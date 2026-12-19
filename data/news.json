@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:12:58Z",
+  "updated_at": "2026-12-19T03:42:57Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -574,6 +574,25 @@
       ]
     },
     {
+      "id": "rss-bd0755e5894a",
+      "category": "asia-pacific",
+      "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+      "summary": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+      "details": null,
+      "location": {
+        "name": "Japan",
+        "lat": 36.2,
+        "lon": 138.25
+      },
+      "published_at": "2026-12-19T03:10:23Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-89d6c095e5e6",
       "category": "asia-pacific",
       "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
@@ -665,25 +684,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake"
-        }
-      ]
-    },
-    {
-      "id": "rss-e6980b327cac",
-      "category": "asia-pacific",
-      "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
-      "summary": "Kennedy’s testimony about his 2019 trip is under investigation in the Senate. An examination of exclusively obtained records reveals the untold story of why he went there Guardian publishes US government records on RFK Jr’s trip to Samoa Robert F Kennedy Jr flew to Samoa in 2019…",
-      "details": null,
-      "location": {
-        "name": "Asia-Pacific",
-        "lat": 22.0,
-        "lon": 110.0
-      },
-      "published_at": "2026-12-18T11:00:06Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles"
         }
       ]
     },
@@ -916,6 +916,21 @@
       ]
     },
     {
+      "id": "rss-751706ae3f49",
+      "category": "sports",
+      "title": "Wake Forest to hire Fresno State coach Matt Entz as next coach to replace outgoing Jake Dickert",
+      "summary": "Entz led North Dakota State to a pair of FCS national championships",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T03:33:57Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/wake-forest-hire-matt-entz-fresno-state-jake-dickert/"
+        }
+      ]
+    },
+    {
       "id": "rss-d94bcb2c097a",
       "category": "sports",
       "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
@@ -1003,25 +1018,6 @@
         {
           "name": "CBS Sports",
           "url": "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-2026-week-15-nfl-saturday-picks-bets/"
-        }
-      ]
-    },
-    {
-      "id": "rss-3499334b20ca",
-      "category": "sports",
-      "title": "Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-      "summary": "SportsLine's model reveals its Buffalo vs. Chicago best bets for Saturday's matchup on CBS and Paramount+",
-      "details": null,
-      "location": {
-        "name": "Chicago",
-        "lat": 41.8781,
-        "lon": -87.6298
-      },
-      "published_at": "2026-12-19T01:15:39Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-bets/"
         }
       ]
     },
