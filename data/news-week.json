@@ -1,7 +1,11 @@
 {
-  "updated_at": "2026-12-19T06:42:56Z",
+  "updated_at": "2026-12-19T07:13:11Z",
   "timezone": "America/Denver",
   "days": [
+    {
+      "date": "2026-12-19",
+      "stories": []
+    },
     {
       "date": "2026-12-18",
       "stories": [
@@ -2781,110 +2785,6 @@
           "source": "The Guardian"
         }
       ]
-    },
-    {
-      "date": "2026-12-12",
-      "stories": [
-        {
-          "id": "rss-21049551ae5e",
-          "category": "africa",
-          "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
-          "place": "Nigeria",
-          "lat": 9.08,
-          "lon": 8.68,
-          "published_at": "2026-12-13T06:00:01Z",
-          "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-9c26491a41fa",
-          "category": "africa",
-          "title": "Nigeria immigration system breach - could your identity be at risk?",
-          "place": "Nigeria",
-          "lat": 9.08,
-          "lon": 8.68,
-          "published_at": "2026-12-13T05:33:03Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6wy4erev2rxo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
-          "id": "rss-95368c3ba51d",
-          "category": "africa",
-          "title": "'My world fell apart' - Cuban migrant deported by US to Central African Republic",
-          "place": "Africa",
-          "lat": 4.0,
-          "lon": 20.0,
-          "published_at": "2026-12-13T04:13:21Z",
-          "url": "https://www.bbc.co.uk/news/videos/cq4gn63p2d35o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
-          "id": "rss-25f248d78729",
-          "category": "world-finance",
-          "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-          "place": "United Kingdom",
-          "lat": 54.0,
-          "lon": -2.0,
-          "published_at": "2026-12-13T00:03:30Z",
-          "url": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
-          "id": "rss-7577ac5d6815",
-          "category": "asia-pacific",
-          "title": "‘Your whole body, finished pain-free while you sleep’: inside Bali’s anaesthesia tattoo tourism boom",
-          "place": "Indonesia",
-          "lat": -0.79,
-          "lon": 113.92,
-          "published_at": "2026-12-12T19:00:43Z",
-          "url": "https://www.theguardian.com/fashion/ng-interactive/2026/dec/13/your-whole-body-finished-pain-free-while-you-sleep-inside-balis-anaesthesia-tattoo-tourism-boom",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-11fa03b33c97",
-          "category": "middle-east",
-          "title": "Gaza doctors save baby delivered from mother killed in Israeli air strike",
-          "place": "Gaza",
-          "lat": 31.35,
-          "lon": 34.31,
-          "published_at": "2026-12-12T12:44:39Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
-          "id": "rss-87c7978c7804",
-          "category": "world-finance",
-          "title": "What’s ruining grandma’s recipes? It’s probably Wall Street",
-          "place": "New York",
-          "lat": 40.7128,
-          "lon": -74.006,
-          "published_at": "2026-12-12T12:00:33Z",
-          "url": "https://www.theguardian.com/us-news/2026/dec/12/wall-street-ruining-grandmas-recipes",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-2c24a87895a6",
-          "category": "europe",
-          "title": "'It's a catastrophe': Moment blast rips through Serbia explosives factory",
-          "place": "Serbia",
-          "lat": 44.02,
-          "lon": 21.01,
-          "published_at": "2026-12-12T11:33:13Z",
-          "url": "https://www.bbc.co.uk/news/videos/c9772gv4elk3o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
-          "id": "rss-f61e8171569b",
-          "category": "americas",
-          "title": "‘It’s a climate war’: the Amazonian fire brigade fighting for the life of the forest and planet",
-          "place": "Latin America",
-          "lat": -8.0,
-          "lon": -60.0,
-          "published_at": "2026-12-12T07:00:29Z",
-          "url": "https://www.theguardian.com/society/2026/dec/12/amazonian-fire-brigade-fighting-rainforest",
-          "source": "The Guardian"
-        }
-      ]
     }
   ],
   "conflicts": [
@@ -2952,21 +2852,6 @@
       "conflict": "gaza",
       "date": "2026-12-13",
       "title": "Girl shot dead near Deir el-Balah; aid limits stay in place"
-    },
-    {
-      "conflict": "yemen",
-      "date": "2026-12-12",
-      "title": "Houthis say they hit five sites in Saudi Arabia"
-    },
-    {
-      "conflict": "yemen",
-      "date": "2026-12-12",
-      "title": "Drone attack on Aden's coastguard headquarters kills four"
-    },
-    {
-      "conflict": "gaza",
-      "date": "2026-12-12",
-      "title": "At least 15 killed over two days; Israel says it targeted fighters"
     }
   ]
 }

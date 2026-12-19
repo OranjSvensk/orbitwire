@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:42:56Z",
+  "updated_at": "2026-12-19T07:13:10Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -805,14 +805,14 @@
       "id": "rss-17cdd019e530",
       "category": "americas",
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "summary": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly…",
+      "summary": "Separate flooding also kills 11 in Ecuador and displaces more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly…",
       "details": null,
       "location": {
         "name": "Peru",
         "lat": -9.19,
         "lon": -75.02
       },
-      "published_at": "2026-12-19T05:08:46Z",
+      "published_at": "2026-12-19T06:49:56Z",
       "sources": [
         {
           "name": "The Guardian",
@@ -916,6 +916,21 @@
       ]
     },
     {
+      "id": "rss-df77fe5288e4",
+      "category": "sports",
+      "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
+      "summary": "A closer look at every game from the College Football Playoff's first round",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T07:04:11Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/"
+        }
+      ]
+    },
+    {
       "id": "rss-fa84cabbcaa0",
       "category": "sports",
       "title": "Who am I? Plus today's other quizzes",
@@ -995,17 +1010,17 @@
       ]
     },
     {
-      "id": "rss-8dda08e24d01",
-      "category": "sports",
-      "title": "2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations",
-      "summary": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
+      "id": "rss-3d0677e5a928",
+      "category": "world-finance",
+      "title": "Flat owners complain about 'unfair' service charges",
+      "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T05:35:49Z",
+      "published_at": "2026-12-19T07:12:39Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -1081,25 +1096,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-c8d402093352",
-      "category": "world-finance",
-      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-      "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-      "details": null,
-      "location": {
-        "name": "Canada",
-        "lat": 56.13,
-        "lon": -106.35
-      },
-      "published_at": "2026-12-18T21:47:27Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
         }
       ]
     }
