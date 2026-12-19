@@ -1,10 +1,21 @@
 {
-  "updated_at": "2026-12-19T07:43:00Z",
+  "updated_at": "2026-12-19T08:12:59Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-72e27fa2545a",
+          "category": "europe",
+          "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
+          "place": "Russia",
+          "lat": 61.52,
+          "lon": 105.32,
+          "published_at": "2026-12-19T08:00:32Z",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/angry-bird-wounded-bear-trump-putin-world-war",
+          "source": "The Guardian"
+        },
         {
           "id": "rss-5448c201ce04",
           "category": "sports",
@@ -26,6 +37,17 @@
           "published_at": "2026-12-19T07:20:07Z",
           "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
+        },
+        {
+          "id": "rss-a0625ec4e49a",
+          "category": "world-finance",
+          "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-19T07:00:32Z",
+          "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction",
+          "source": "The Guardian"
         }
       ]
     },
@@ -550,6 +572,17 @@
           "source": "The Guardian"
         },
         {
+          "id": "rss-5b06d002efd7",
+          "category": "world-finance",
+          "title": "Christmas ‘panic weekend’ shopping expected to hit record £3.6bn in UK",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-18T16:07:13Z",
+          "url": "https://www.theguardian.com/business/2026/dec/18/christmas-panic-weekend-shopping-sales-uk",
+          "source": "The Guardian"
+        },
+        {
           "id": "rss-772c49f9167d",
           "category": "africa",
           "title": "Superb England take charge of first Test in SA",
@@ -559,6 +592,28 @@
           "published_at": "2026-12-18T15:48:04Z",
           "url": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
+        },
+        {
+          "id": "rss-c6dacd8825f0",
+          "category": "world-finance",
+          "title": "Anthropic paid UK staff £1.2m on average last year",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-18T14:57:29Z",
+          "url": "https://www.theguardian.com/technology/2026/dec/18/anthropic-paid-uk-staff-12m-on-average-last-year",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-1789787f5aaf",
+          "category": "world-finance",
+          "title": "Contractors accused of ‘construction cartel’ involving Ibiza trips and playing golf",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-18T13:27:31Z",
+          "url": "https://www.theguardian.com/business/2026/dec/18/13-firms-accused-of-forming-cartel-to-rig-bids-uk-construction-projects-tenders-competition-watchdog-finds",
+          "source": "The Guardian"
         },
         {
           "id": "rss-4cbfe7b063bc",
@@ -647,17 +702,6 @@
           "published_at": "2026-12-18T11:10:00Z",
           "url": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-excel-energy-tariff-on-data-centers/",
           "source": "The Colorado Sun"
-        },
-        {
-          "id": "rss-da7edd1271b4",
-          "category": "world-finance",
-          "title": "Flood of console sales for GTA 6 drives up UK retail activity",
-          "place": "United Kingdom",
-          "lat": 54.0,
-          "lon": -2.0,
-          "published_at": "2026-12-18T10:28:56Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
         }
       ]
     },
@@ -685,6 +729,17 @@
           "published_at": "2026-12-18T06:14:58Z",
           "url": "https://www.bbc.co.uk/news/articles/cm2l5pv8zg7ro?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
+        },
+        {
+          "id": "rss-df042003b788",
+          "category": "world-finance",
+          "title": "Billionaire’s £40m land gift paves way for vast rewilding reserve in Scotland",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-18T06:00:03Z",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/billionaire-40m-land-gift-rewilding-reserve-scotland",
+          "source": "The Guardian"
         },
         {
           "id": "rss-2ca492c9a513",
@@ -739,6 +794,17 @@
           "lon": 110.0,
           "published_at": "2026-12-18T05:00:01Z",
           "url": "https://www.theguardian.com/news/audio/2026/dec/18/best-of-2026-the-devils-child-the-rise-and-fall-of-the-only-female-yakuza-podcast",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-7a40243dd87e",
+          "category": "world-finance",
+          "title": "Traffic on UK roads expected to peak on Friday as Christmas getaway begins",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-18T05:00:01Z",
+          "url": "https://www.theguardian.com/uk-news/2026/dec/18/traffic-britain-motorways-peak-christmas",
           "source": "The Guardian"
         },
         {
@@ -852,17 +918,6 @@
           "source": "CBS Sports"
         },
         {
-          "id": "rss-26ed773834d3",
-          "category": "world-finance",
-          "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-          "place": "United Kingdom",
-          "lat": 54.0,
-          "lon": -2.0,
-          "published_at": "2026-12-18T00:42:47Z",
-          "url": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
           "id": "rss-b5b4a1442e6f",
           "category": "europe",
           "title": "Tragedy of a social media moderator in Spain and her family's fight for justice",
@@ -927,17 +982,6 @@
           "published_at": "2026-12-18T00:03:30Z",
           "url": "https://www.theguardian.com/us-news/2026/dec/17/howard-lutnick-senate-hearing-nvidia",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-dcd6a6f306e6",
-          "category": "world-finance",
-          "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-          "place": "Japan",
-          "lat": 36.2,
-          "lon": 138.25,
-          "published_at": "2026-12-18T00:00:10Z",
-          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-          "source": "CNBC"
         },
         {
           "id": "rss-495b527c5ee6",
@@ -1374,6 +1418,17 @@
           "source": "The Guardian"
         },
         {
+          "id": "rss-d0451d770060",
+          "category": "world-finance",
+          "title": "Toxic fumes, trespassers and 100lb fish: the strange final days of the UK’s last coal plant",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-17T05:00:06Z",
+          "url": "https://www.theguardian.com/news/2026/dec/17/toxic-fumes-trespassers-and-100lb-fish-the-strange-final-days-of-the-uks-last-coal-plant",
+          "source": "The Guardian"
+        },
+        {
           "id": "rss-13c11414749d",
           "category": "americas",
           "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
@@ -1559,17 +1614,6 @@
           "published_at": "2026-12-17T00:01:26Z",
           "url": "https://northfortynews.com/category/art-lifestyle/fort-collins-metal-scene-amplifies-mental-health-awareness/",
           "source": "North Forty News"
-        },
-        {
-          "id": "rss-c24ed0221eef",
-          "category": "world-finance",
-          "title": "How Trump's tariffs are reshaping Irish whiskey sales",
-          "place": "Ireland",
-          "lat": 53.41,
-          "lon": -8.24,
-          "published_at": "2026-12-17T00:01:02Z",
-          "url": "https://www.bbc.co.uk/news/articles/ckvg2y59w9npo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
         },
         {
           "id": "rss-fba8df5f0812",
@@ -2344,6 +2388,28 @@
           "lon": 8.68,
           "published_at": "2026-12-15T09:31:49Z",
           "url": "https://www.theguardian.com/world/2026/dec/15/nigeria-conflict-related-deaths",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-93b45a0ad76f",
+          "category": "world-finance",
+          "title": "Short-dated gilts: why savvy UK savers are flocking to government bonds",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-15T08:56:01Z",
+          "url": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-4f05b1b71cfc",
+          "category": "world-finance",
+          "title": "Why do Royal Mail’s postboxes keep disappearing?",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-15T07:00:14Z",
+          "url": "https://www.theguardian.com/money/2026/dec/15/why-do-royal-mails-postboxes-keep-disappearing",
           "source": "The Guardian"
         }
       ]

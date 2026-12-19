@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:43:00Z",
+  "updated_at": "2026-12-19T08:12:59Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -346,6 +346,25 @@
       ]
     },
     {
+      "id": "rss-72e27fa2545a",
+      "category": "europe",
+      "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
+      "summary": "Two thin-skinned autocrats, both increasingly unpredictable. It’s a recipe for a chaotic world where any misstep could mean global war Not so much a lame duck as an angry bird. The British ambassador to Washington’s candid assessment of Donald Trump, revealed in a leaked cable…",
+      "details": null,
+      "location": {
+        "name": "Russia",
+        "lat": 61.52,
+        "lon": 105.32
+      },
+      "published_at": "2026-12-19T08:00:32Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/angry-bird-wounded-bear-trump-putin-world-war"
+        }
+      ]
+    },
+    {
       "id": "rss-2336d3dba4f1",
       "category": "europe",
       "title": "British man deported from Sweden ended up sleeping rough in UK",
@@ -386,7 +405,7 @@
     {
       "id": "rss-b62dcf34158f",
       "category": "europe",
-      "title": "Europe-Russia relations are on a knife edge. Spy agencies disagree on what could happen next",
+      "title": "Will Russia attack Europe? Spy agencies on what could happen next",
       "summary": "As Russian rhetoric hardens, and its sabotage campaign becomes more brazen, there are fears that Putin will test Nato’s boundaries For the first time since the cold war, the prospect of a broad European conflict with Russia has reached the top of the political agenda, with…",
       "details": null,
       "location": {
@@ -437,25 +456,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire"
-        }
-      ]
-    },
-    {
-      "id": "rss-ef4817c1bbcd",
-      "category": "europe",
-      "title": "First-edition copy of Copernicus’s landmark 1543 book found 30 years after being stolen",
-      "summary": "On the Revolutions of the Heavenly Spheres recovered in London after allegedly being smuggled from Poland in 1998 A first-edition copy of Nicolaus Copernicus’s 1543 masterpiece that first argued that the Earth orbits the sun and not the other way round has been recovered thanks…",
-      "details": null,
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
-      },
-      "published_at": "2026-12-18T19:16:22Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found"
         }
       ]
     },
@@ -1044,6 +1044,25 @@
       ]
     },
     {
+      "id": "rss-a0625ec4e49a",
+      "category": "world-finance",
+      "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
+      "summary": "On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan? It was once Andy Burnham’s very own Rail…",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-19T07:00:32Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction"
+        }
+      ]
+    },
+    {
       "id": "rss-3825c9b901c6",
       "category": "world-finance",
       "title": "What's your total Christmas present spend?",
@@ -1085,21 +1104,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-016037987418",
-      "category": "world-finance",
-      "title": "Late Christmas shopping surge 'essential' says retail association",
-      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T23:01:42Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
