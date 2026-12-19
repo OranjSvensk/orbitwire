@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T19:42:58Z",
+  "updated_at": "2026-12-19T20:08:59Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -232,6 +232,25 @@
       ]
     },
     {
+      "id": "rss-96c94b8d3b89",
+      "category": "us",
+      "title": "What parents should know about the federal school choice tax credit taking effect in 2027",
+      "summary": "The administration has called the Education Freedom Tax Credit initiative \"America's first nationwide school choice program.\" But state governors are largely split along party lines on the controversial plan, which takes effect on Jan. 1.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-19T19:47:14Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/education/what-parents-should-know-about-the-federal-school-choice-tax-credit-taking-effect-in-2027"
+        }
+      ]
+    },
+    {
       "id": "rss-516e19384e4e",
       "category": "us",
       "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
@@ -323,25 +342,6 @@
         {
           "name": "PBS News",
           "url": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects"
-        }
-      ]
-    },
-    {
-      "id": "rss-f366c74dba7c",
-      "category": "us",
-      "title": "Congress passes first farm bill in eight years, updating subsidies for farmers",
-      "summary": "Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.",
-      "details": null,
-      "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
-      },
-      "published_at": "2026-12-19T12:37:34Z",
-      "sources": [
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers"
         }
       ]
     },
@@ -931,85 +931,81 @@
       ]
     },
     {
-      "id": "rss-1ec332f25595",
+      "id": "rss-fb3aa7f20efb",
       "category": "sports",
-      "title": "NFL Week 15 Saturday props: Eagles vs. Seahawks, Bills vs. Bears picks, best bets from SportsLine AI",
-      "summary": "SportsLine's Machine Learning Model AI reveals its top NFL props for Seahawks vs. Eagles and Bears vs. Bills on Saturday",
+      "title": "Seahawks vs. Eagles odds, picks, spread, line: 2026 NFL Week 15 Saturday predictions by expert on 29-16 run",
+      "summary": "Emory Hunt reveals his picks for Seattle Seahawks vs. Philadelphia Eagles in the 2026 Week 15 Saturday afternoon matchup",
       "details": null,
-      "location": null,
-      "published_at": "2026-12-19T19:33:15Z",
+      "location": {
+        "name": "Seattle",
+        "lat": 47.6062,
+        "lon": -122.3321
+      },
+      "published_at": "2026-12-19T20:03:51Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/nfl-week-15-saturday-props-eagles-seahawks-bills-bears-picks-predictions-best-bets/"
+          "url": "https://www.cbssports.com/betting/news/seahawks-eagles-odds-picks-spread-line-2026-nfl-week-15-saturday-expert-predictions-best-bets/"
         }
       ]
     },
     {
-      "id": "rss-b07ba10f2455",
+      "id": "rss-9c60a662d405",
       "category": "sports",
-      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-      "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
+      "title": "Coventry earn late point to extend Bournemouth's winless run",
+      "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T19:24:58Z",
+      "published_at": "2026-12-19T20:00:40Z",
       "sources": [
         {
           "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "rss-61a10dc0c8f7",
+      "id": "rss-0ae871bc8eb0",
       "category": "sports",
-      "title": "Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-      "summary": "SportsLine's model reveals its Buffalo vs. Chicago best bets for Saturday's matchup on CBS and Paramount+",
-      "details": null,
-      "location": {
-        "name": "Chicago",
-        "lat": 41.8781,
-        "lon": -87.6298
-      },
-      "published_at": "2026-12-19T19:24:31Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-best-bets/"
-        }
-      ]
-    },
-    {
-      "id": "rss-3e9f83a8d997",
-      "category": "sports",
-      "title": "Clement celebrates Norwich win on call with team",
-      "summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
+      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
+      "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T19:24:12Z",
+      "published_at": "2026-12-19T20:00:34Z",
       "sources": [
         {
           "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "rss-1bdcd21c574b",
+      "id": "rss-b83a6761592d",
       "category": "sports",
-      "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
-      "summary": "SportsLine's model has locked in its best bets for Arch Manning and the Texas Longhorns vs. the Boise State Broncos in a CFP First Round matchup on Saturday",
+      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
+      "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
       "details": null,
-      "location": {
-        "name": "Texas",
-        "lat": 31.0,
-        "lon": -99.0
-      },
-      "published_at": "2026-12-19T19:17:08Z",
+      "location": null,
+      "published_at": "2026-12-19T20:00:31Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-best-bets/"
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-85acbbfb7d38",
+      "category": "sports",
+      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T20:00:18Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
