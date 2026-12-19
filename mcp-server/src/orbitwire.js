@@ -245,3 +245,63 @@ export function sameKey(given, expected) {
   for (let i = 0; i < b.length; i++) diff |= (a[i] ?? 0) ^ b[i];
   return diff === 0;
 }
+
+// ---------- the live update timer ----------
+//
+// GitHub often skips or delays the Live update workflow's own schedule, so
+// the Worker also starts it on a Cloudflare Cron Trigger (see wrangler.toml).
+// Each time the timer fires, it first looks at the workflow's latest run. If
+// one started recently (GitHub's own schedule did fire, or someone pressed
+// "Run workflow"), it does nothing. Otherwise it asks GitHub to start a run.
+// This needs the token to have Actions: Read and write on the repo.
+
+function githubApi(cfg, path, init = {}) {
+  if (!cfg.token) throw new Error("This server has no GITHUB_TOKEN secret set, so it can't start the live update.");
+  return fetch(`${API}/repos/${cfg.repo}/${path}`, {
+    ...init,
+    headers: {
+      authorization: `Bearer ${cfg.token}`,
+      accept: "application/vnd.github+json",
+      "x-github-api-version": "2022-11-28",
+      "user-agent": "orbitwire-mcp",
+      ...(init.body ? { "content-type": "application/json" } : {}),
+    },
+  });
+}
+
+// GitHub's error message, short, for the logs. Never includes the token.
+async function githubError(response) {
+  const text = await response.text().catch(() => "");
+  let message = text;
+  try { message = JSON.parse(text).message || text; } catch { /* not JSON */ }
+  return `${response.status} ${String(message).slice(0, 200)}`;
+}
+
+export async function startLiveUpdate(cfg, { workflow = "live-update.yml", skipIfRunWithinMinutes = 20, now = new Date() } = {}) {
+  const runsPath = `actions/workflows/${encodeURIComponent(workflow)}/runs?branch=${encodeURIComponent(cfg.branch)}&per_page=1`;
+  const runs = await githubApi(cfg, runsPath);
+  if (runs.ok) {
+    const latest = (await runs.json()).workflow_runs?.[0];
+    if (latest) {
+      const minutesAgo = (now - new Date(latest.created_at)) / 60000;
+      if (minutesAgo >= 0 && minutesAgo < skipIfRunWithinMinutes) {
+        return { started: false, reason: `a run started ${Math.round(minutesAgo)} minutes ago (${latest.event}, ${latest.status})` };
+      }
+    }
+  }
+  // If the runs list couldn't be read, start a run anyway: an extra run only
+  // commits when something changed, while a missed one leaves prices stale.
+  const listNote = runs.ok ? "" : ` (couldn't read recent runs: ${await githubError(runs)})`;
+
+  const dispatch = await githubApi(cfg, `actions/workflows/${encodeURIComponent(workflow)}/dispatches`, {
+    method: "POST",
+    body: JSON.stringify({ ref: cfg.branch }),
+  });
+  if (!dispatch.ok) {
+    const hint = dispatch.status === 403 || dispatch.status === 404
+      ? " The GitHub token probably needs Actions: Read and write on the repo."
+      : "";
+    throw new Error(`GitHub didn't start the ${workflow} workflow: ${await githubError(dispatch)}.${hint}${listNote}`);
+  }
+  return { started: true, reason: `started ${workflow} on ${cfg.branch}${listNote}` };
+}

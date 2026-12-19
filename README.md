@@ -88,7 +88,7 @@ The workflow in `.github/workflows/live-update.yml` runs `scripts/update_live.py
 3. Gets the latest price for each symbol in `markets.ticker` from [Finnhub](https://finnhub.io). Finnhub's free plan has no past prices, so each run adds its price to the stock's stored history, and the mini chart grows from there. Nothing is added while the market is closed.
 4. Commits the files in `data/` to `main`, but only when something in them changed.
 
-It uses only Python's standard library, so there's nothing to install. GitHub sometimes runs scheduled jobs late when it's busy, so expect "about every 30 minutes", not exactly.
+It uses only Python's standard library, so there's nothing to install. GitHub sometimes runs scheduled jobs late, or skips them, when it's busy. So the MCP server on Cloudflare also starts the workflow every 30 minutes when GitHub hasn't (see [The live update timer](docs/ai-access.md#the-live-update-timer)). Expect "about every 30 minutes", not exactly.
 
 To run an update right now, open the **Actions** tab, pick **Live update**, then **Run workflow**.
 

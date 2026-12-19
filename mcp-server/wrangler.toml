@@ -14,9 +14,25 @@ preview_urls = false
 SITE_URL = "https://oranjworks.github.io/orbitwire/"
 GITHUB_REPO = "OranjWorks/orbitwire"
 GITHUB_BRANCH = "main"
+# The workflow the timer below starts, from .github/workflows/.
+LIVE_WORKFLOW = "live-update.yml"
 # The News tab's section ids, from settings.json, comma separated.
 CATEGORIES = "local,metro,us,europe,middle-east,asia-pacific,africa,americas,sports,world-finance"
 
 # Two secrets are set with wrangler, never written here:
-#   GITHUB_TOKEN  a fine-grained GitHub token with Contents read and write on this repo only
+#   GITHUB_TOKEN  a fine-grained GitHub token on this repo only, with
+#                 Contents: Read and write (inbox writes) and
+#                 Actions: Read and write (the live update timer)
 #   WRITE_KEY     the key AI apps send to use the write tools
+
+# The live update timer. GitHub often skips or delays the Live update
+# workflow's own schedule (minutes 7 and 37), so at minutes 12 and 42 the
+# Worker checks it and starts a run if none began in the last 20 minutes.
+# The times are UTC. GitHub's schedule stays on as a backup.
+[triggers]
+crons = ["12,42 * * * *"]
+
+# Keep the Worker's logs, so the timer's results show in the dashboard
+# (Workers & Pages -> orbitwire-mcp -> Logs).
+[observability]
+enabled = true

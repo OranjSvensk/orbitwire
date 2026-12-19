@@ -19,6 +19,7 @@ import { z } from "zod";
 import {
   config, getToday, getMarkets, getConflicts, getConflict,
   sendToInbox, checkSubmission, storyItem, conflictUpdateItem, noteItem, sameKey,
+  startLiveUpdate,
 } from "./orbitwire.js";
 
 // The News tab's sections, from settings.json. A fork with other sections
@@ -219,5 +220,19 @@ export default {
     const transport = new WebStandardStreamableHTTPServerTransport({ sessionIdGenerator: undefined, enableJsonResponse: true });
     await server.connect(transport);
     return transport.handleRequest(request);
+  },
+
+  // Runs on the Cron Trigger in wrangler.toml (every 30 minutes) and starts
+  // the repo's Live update workflow if GitHub hasn't run it recently.
+  // Results go to the Worker's logs (Cloudflare dashboard, or wrangler tail).
+  async scheduled(controller, env, ctx) {
+    ctx.waitUntil((async () => {
+      try {
+        const result = await startLiveUpdate(config(env), { workflow: env.LIVE_WORKFLOW || "live-update.yml" });
+        console.log(`Live update timer: ${result.started ? "" : "skipped, "}${result.reason}`);
+      } catch (error) {
+        console.error(`Live update timer failed: ${error.message}`);
+      }
+    })());
   },
 };

@@ -188,3 +188,77 @@ test("helpers", () => {
   assert.ok(!sameKey("abc", undefined));
   assert.match(inboxFileName("conflict_update", "Sudan: Ünïcode & spaces!", new Date("2026-12-17T00:00:00Z")), /^2026-12-17-conflict-update-sudan-unicode-spaces-[a-f0-9]{6}\.json$/);
 });
+
+// ---------- the live update timer ----------
+
+// Fakes GitHub's Actions API: the latest run (or none), and whether a
+// dispatch is allowed. Returns the list of requests made.
+function fakeActions({ latest = null, runsStatus = 200, dispatchStatus = 204 } = {}) {
+  const seen = [];
+  globalThis.fetch = async (input, init = {}) => {
+    const url = String(input);
+    seen.push({ url, init });
+    const base = `https://api.github.com/repos/${ENV.GITHUB_REPO}/actions/workflows/live-update.yml/`;
+    if (url.startsWith(base + "runs?")) {
+      if (runsStatus !== 200) return Response.json({ message: "Resource not accessible by personal access token" }, { status: runsStatus });
+      return Response.json({ workflow_runs: latest ? [latest] : [] });
+    }
+    if (url === base + "dispatches" && init.method === "POST") {
+      if (dispatchStatus !== 204) return Response.json({ message: "Resource not accessible by personal access token" }, { status: dispatchStatus });
+      return new Response(null, { status: 204 });
+    }
+    throw new Error(`Unexpected fetch: ${url}`);
+  };
+  return seen;
+}
+
+// Runs the Worker's scheduled handler and returns what it logged.
+async function runTimer(env = ENV) {
+  const logs = [];
+  const waits = [];
+  const { log, error } = console;
+  console.log = (m) => logs.push(m);
+  console.error = (m) => logs.push(m);
+  try {
+    await worker.scheduled({ cron: "12,42 * * * *" }, env, { waitUntil: (p) => waits.push(p) });
+    await Promise.all(waits);
+  } finally {
+    console.log = log;
+    console.error = error;
+  }
+  return logs;
+}
+
+const dispatches = (seen) => seen.filter((c) => c.url.endsWith("/dispatches"));
+
+test("the timer starts the live update when no run is recent", async () => {
+  const seen = fakeActions({ latest: { created_at: new Date(Date.now() - 50 * 60000).toISOString(), event: "schedule", status: "completed" } });
+  const logs = await runTimer();
+  assert.equal(dispatches(seen).length, 1);
+  assert.deepEqual(JSON.parse(dispatches(seen)[0].init.body), { ref: "main" });
+  assert.equal(dispatches(seen)[0].init.headers.authorization, "Bearer test-token");
+  assert.match(logs[0], /started live-update\.yml on main/);
+});
+
+test("the timer skips when a run started in the last 20 minutes", async () => {
+  const seen = fakeActions({ latest: { created_at: new Date(Date.now() - 5 * 60000).toISOString(), event: "schedule", status: "in_progress" } });
+  const logs = await runTimer();
+  assert.equal(dispatches(seen).length, 0);
+  assert.match(logs[0], /skipped, a run started 5 minutes ago/);
+});
+
+test("the timer still starts a run if it can't read recent runs", async () => {
+  const seen = fakeActions({ runsStatus: 403 });
+  const logs = await runTimer();
+  assert.equal(dispatches(seen).length, 1);
+  assert.match(logs[0], /couldn't read recent runs: 403/);
+});
+
+test("the timer logs a clear failure without the token", async () => {
+  fakeActions({ dispatchStatus: 403 });
+  const logs = await runTimer();
+  assert.match(logs[0], /Live update timer failed: GitHub didn't start .*403.*Actions: Read and write/);
+  assert.ok(!logs[0].includes("test-token"));
+  const noToken = await runTimer({ ...ENV, GITHUB_TOKEN: "" });
+  assert.match(noToken[0], /no GITHUB_TOKEN secret/);
+});

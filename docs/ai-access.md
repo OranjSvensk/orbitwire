@@ -173,7 +173,7 @@ The read tools read the live site, so anyone can use them. The write tools only 
 ### How it stays locked
 
 - **The write key** (`WRITE_KEY`): a long random string you make up. AI apps send it to use the write tools, either as a header (`Authorization: Bearer <key>`) or at the end of the address (`/mcp/<key>`) for apps that can't send headers. Without it, the write tools say no and never touch GitHub. A wrong key gets turned away.
-- **The GitHub token** (`GITHUB_TOKEN`): a fine-grained token that can only read and write files in this one repo. It lives in Cloudflare as a secret, so it never leaves the server. Its commits show up as yours, with messages like "Added a story to the inbox from Claude".
+- **The GitHub token** (`GITHUB_TOKEN`): a fine-grained token that can only read and write files in this one repo, and start its workflows. It lives in Cloudflare as a secret, so it never leaves the server. Its commits show up as yours, with messages like "Added a story to the inbox from Claude".
 
 Both are Cloudflare secrets: they're not in the code, not in the repo, and not shown in Cloudflare's logs.
 
@@ -203,7 +203,7 @@ You need [Node.js](https://nodejs.org/) 20 or newer on your computer, and a clon
    - **Resource owner**: `OranjWorks`
      If OranjWorks isn't in the list, the org has to allow fine-grained tokens first: OranjWorks **Settings** → **Personal access tokens** → **Settings**.
    - **Repository access**: **Only select repositories** → `orbitwire`
-   - **Permissions** → **Repository permissions** → **Contents**: **Read and write**. Leave everything else as it is (GitHub adds **Metadata: Read-only** by itself).
+   - **Permissions** → **Repository permissions** → **Contents**: **Read and write** (for the inbox), and **Actions**: **Read and write** (for the live update timer, below). Leave everything else as it is (GitHub adds **Metadata: Read-only** by itself).
    - **Generate token**, then copy it. GitHub shows it only once.
 6. **Give the token to the server.** Back in the `mcp-server` folder:
    ```bash
@@ -232,6 +232,15 @@ Use the address from step 4 with `/mcp` on the end.
 - **Other AI apps** that take a remote MCP server: the same two choices. Send the key as an `Authorization: Bearer` header if the app allows headers, or use the `/mcp/<key>` address.
 
 To check it, ask Claude something like "Use Orbitwire to list the conflicts it follows."
+
+### The live update timer
+
+GitHub often skips or delays the Live update workflow's own schedule (minutes 7 and 37 of each hour), which leaves prices stale. So the server also has a Cloudflare Cron Trigger, set in `mcp-server/wrangler.toml`, that fires at minutes 12 and 42 (UTC). Each time, it looks at the workflow's latest run. If one started in the last 20 minutes, it does nothing. Otherwise it asks GitHub to start a run on `main`, the same as pressing **Run workflow** on the Actions tab. GitHub's own schedule stays on as a backup, so the site keeps updating even if the timer stops.
+
+- It needs the token's **Actions: Read and write** permission (step 5). If an older token only has Contents, edit it on GitHub: **Settings** → **Developer settings** → **Fine-grained tokens** → the token → **Edit** → add **Actions: Read and write** → **Update**. Editing keeps the same token, so nothing changes in Cloudflare.
+- Its results show in the Worker's logs: Cloudflare dashboard → **Workers & Pages** → `orbitwire-mcp` → **Logs**, or `npx wrangler tail`. Look for lines that start with "Live update timer".
+- To test it on your computer without waiting: put the token in `.dev.vars`, run `npx wrangler dev --test-scheduled`, and open http://localhost:8787/__scheduled. The dashboard's **Settings** → **Trigger Events** shows the timer's times.
+- To change the times, edit `crons` in `wrangler.toml`. To turn the timer off, delete the `[triggers]` section and deploy.
 
 ### Looking after it
 
