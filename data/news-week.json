@@ -1,10 +1,54 @@
 {
-  "updated_at": "2026-12-19T13:42:58Z",
+  "updated_at": "2026-12-19T14:13:04Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-a2ad1638258c",
+          "category": "sports",
+          "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Miami, Oregon",
+          "place": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918,
+          "published_at": "2026-12-19T14:05:19Z",
+          "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-for-bowl-games-playoff-first-round-saturday-2026-27/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-0b0b5c23908a",
+          "category": "sports",
+          "title": "Cowboys vs. Rams prediction, odds, time: 2026 Week 15 NFL picks from proven model",
+          "place": "Dallas",
+          "lat": 32.7767,
+          "lon": -96.797,
+          "published_at": "2026-12-19T13:59:37Z",
+          "url": "https://www.cbssports.com/betting/news/cowboys-rams-prediction-odds-time-2026-week-15-nfl-picks/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-6cd56425cf2b",
+          "category": "sports",
+          "title": "Lions vs. Vikings prediction, odds, time: NFL Week 15 'Sunday Night Football' picks by proven model",
+          "place": "Detroit",
+          "lat": 42.3314,
+          "lon": -83.0458,
+          "published_at": "2026-12-19T13:52:57Z",
+          "url": "https://www.cbssports.com/betting/news/lions-vikings-prediction-odds-time-nfl-week-15-sunday-night-football-picks/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-b77ce47eb0ef",
+          "category": "sports",
+          "title": "Giants vs. Browns prediction, odds, time: 2026 Week 15 NFL picks from proven model",
+          "place": "New York",
+          "lat": 40.7128,
+          "lon": -74.006,
+          "published_at": "2026-12-19T13:40:00Z",
+          "url": "https://www.cbssports.com/betting/news/giants-browns-prediction-odds-time-2026-week-15-nfl-picks/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-cd24f801044d",
           "category": "americas",
@@ -39,17 +83,6 @@
           "source": "CBS Sports"
         },
         {
-          "id": "rss-801028f0b6ba",
-          "category": "sports",
-          "title": "Iowa vs. Tennessee picks, spread, line, time: 2026 CFP First Round predictions by expert on 12-4 run",
-          "place": "Tennessee",
-          "lat": 35.52,
-          "lon": -86.58,
-          "published_at": "2026-12-19T12:41:34Z",
-          "url": "https://www.cbssports.com/betting/news/iowa-tennessee-picks-spread-line-time-2026-cfp-first-round-expert-predictions/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-f366c74dba7c",
           "category": "us",
           "title": "Congress passes first farm bill in eight years, updating subsidies for farmers",
@@ -59,39 +92,6 @@
           "published_at": "2026-12-19T12:37:34Z",
           "url": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers",
           "source": "NPR"
-        },
-        {
-          "id": "rss-a37498864983",
-          "category": "sports",
-          "title": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
-          "place": "Miami",
-          "lat": 25.7617,
-          "lon": -80.1918,
-          "published_at": "2026-12-19T12:31:21Z",
-          "url": "https://www.cbssports.com/betting/news/miami-texas-tech-odds-prediction-start-time-2026-college-football-playoff-first-round-picks-bets/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-918ed32f1206",
-          "category": "sports",
-          "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
-          "place": "Texas",
-          "lat": 31.0,
-          "lon": -99.0,
-          "published_at": "2026-12-19T12:12:16Z",
-          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-bets/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-a442854376fc",
-          "category": "sports",
-          "title": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-          "place": "Seattle",
-          "lat": 47.6062,
-          "lon": -122.3321,
-          "published_at": "2026-12-19T12:03:27Z",
-          "url": "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-2026-week-15-nfl-saturday-picks-best-bets/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-9f5388bf9b18",
@@ -264,6 +264,17 @@
           "source": "CBS Sports"
         },
         {
+          "id": "rss-9e8302f50f4f",
+          "category": "sports",
+          "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-19T05:26:12Z",
+          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
+          "source": "CBS Sports"
+        },
+        {
           "id": "rss-13971355f421",
           "category": "sports",
           "title": "Whitecaps' MLS Cup win serves as powerful argument to keep club in Vancouver",
@@ -339,17 +350,6 @@
           "published_at": "2026-12-19T03:10:23Z",
           "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
-        },
-        {
-          "id": "rss-d94bcb2c097a",
-          "category": "sports",
-          "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
-          "place": "Texas",
-          "lat": 31.0,
-          "lon": -99.0,
-          "published_at": "2026-12-19T03:00:21Z",
-          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-7160876be2e3",

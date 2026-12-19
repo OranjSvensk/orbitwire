@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:42:58Z",
+  "updated_at": "2026-12-19T14:13:04Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -916,96 +916,108 @@
       ]
     },
     {
-      "id": "rss-a5f5e185788b",
+      "id": "rss-a2ad1638258c",
       "category": "sports",
-      "title": "World Darts Championship schedule and results",
-      "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T13:31:53Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-e0cc36fd80dc",
-      "category": "sports",
-      "title": "Funeral home worker Sevada aiming to shock Littler",
-      "summary": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T13:30:33Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-64eebb790108",
-      "category": "sports",
-      "title": "NFL Week 15 Saturday props: Eagles vs. Seahawks, Bills vs. Bears picks, best bets from SportsLine AI",
-      "summary": "SportsLine's Machine Learning Model AI reveals its top NFL props for Seahawks vs. Eagles and Bears vs. Bills on Saturday",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T13:25:29Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/nfl-week-15-saturday-props-eagles-seahawks-bills-bears-picks-best-bets/"
-        }
-      ]
-    },
-    {
-      "id": "rss-cfe5a542f966",
-      "category": "sports",
-      "title": "SportsLine Newsletter December 19, 2026",
-      "summary": "Saturday Betting Guide: Picks for the CFP and Eagles-Seahawks, Bills-Bears",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T13:20:27Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/"
-        }
-      ]
-    },
-    {
-      "id": "rss-f4b4b4c1ce8c",
-      "category": "sports",
-      "title": "Week 15 NFL score predictions, best picks today: Expert reveals exact scores for each game",
-      "summary": "SportsLine expert Eric Cohen reveals his score predictions for every game on the Week 15 NFL schedule",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T13:00:14Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/nfl-score-predictions-picks-best-bets-today-week-15-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-f4dddd850590",
-      "category": "sports",
-      "title": "Bills vs. Bears odds, picks, spread, line: 2026 NFL Week 15 Saturday predictions by expert on 22-12 roll",
-      "summary": "Mike Tierney reveals his picks for Chicago Bears vs. Buffalo Bills in the 2026 Week 15 Saturday night matchup",
+      "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Miami, Oregon",
+      "summary": "SportsLine's model has revealed its college football score predictions for every 2026-27 postseason game",
       "details": null,
       "location": {
-        "name": "Chicago",
-        "lat": 41.8781,
-        "lon": -87.6298
+        "name": "Miami",
+        "lat": 25.7617,
+        "lon": -80.1918
       },
-      "published_at": "2026-12-19T12:55:27Z",
+      "published_at": "2026-12-19T14:05:19Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/bills-bears-odds-picks-spread-line-2026-nfl-week-15-saturday-expert-predictions/"
+          "url": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-for-bowl-games-playoff-first-round-saturday-2026-27/"
+        }
+      ]
+    },
+    {
+      "id": "rss-0b0b5c23908a",
+      "category": "sports",
+      "title": "Cowboys vs. Rams prediction, odds, time: 2026 Week 15 NFL picks from proven model",
+      "summary": "SportsLine's model reveals its Dallas Cowboys vs. Los Angeles Rams picks and NFL best bets",
+      "details": null,
+      "location": {
+        "name": "Dallas",
+        "lat": 32.7767,
+        "lon": -96.797
+      },
+      "published_at": "2026-12-19T13:59:37Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/cowboys-rams-prediction-odds-time-2026-week-15-nfl-picks/"
+        }
+      ]
+    },
+    {
+      "id": "rss-c2b59475fd8d",
+      "category": "sports",
+      "title": "NFL odds, picks: Brinson's Week 15 best bets, player props, anytime TD scorers for Sunday's matchups",
+      "summary": "CBS Sports NFL expert Will Brinson shares his top picks and props for Sunday's games in NFL Week 15",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T13:55:14Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-brinsons-week-15-best-bets-player-props-anytime-td-scorers-for-sundays-matchups/"
+        }
+      ]
+    },
+    {
+      "id": "rss-6cd56425cf2b",
+      "category": "sports",
+      "title": "Lions vs. Vikings prediction, odds, time: NFL Week 15 'Sunday Night Football' picks by proven model",
+      "summary": "SportsLine's model reveals its Detroit vs. Minnesota picks for their 'Sunday Night Football' matchup",
+      "details": null,
+      "location": {
+        "name": "Detroit",
+        "lat": 42.3314,
+        "lon": -83.0458
+      },
+      "published_at": "2026-12-19T13:52:57Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/lions-vikings-prediction-odds-time-nfl-week-15-sunday-night-football-picks/"
+        }
+      ]
+    },
+    {
+      "id": "rss-e662eceb6f94",
+      "category": "sports",
+      "title": "Fantasy football rankings, projections, lineup advice, sleeper picks for Week 15 from proven model",
+      "summary": "SportsLine's model reveals its Week 15 Fantasy football projections, PPR rankings, start-sit advice for sites like CBS Sports, ESPN and Yahoo",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T13:45:19Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-projections-playoffs-lineup-picks-start-sit-advice-week-15-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-b77ce47eb0ef",
+      "category": "sports",
+      "title": "Giants vs. Browns prediction, odds, time: 2026 Week 15 NFL picks from proven model",
+      "summary": "SportsLine's model reveals its Cleveland Browns vs. New York Giants best bets for Sunday's matchup on CBS and Paramount+",
+      "details": null,
+      "location": {
+        "name": "New York",
+        "lat": 40.7128,
+        "lon": -74.006
+      },
+      "published_at": "2026-12-19T13:40:00Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/giants-browns-prediction-odds-time-2026-week-15-nfl-picks/"
         }
       ]
     },
