@@ -1,10 +1,32 @@
 {
-  "updated_at": "2026-12-19T11:12:59Z",
+  "updated_at": "2026-12-19T11:52:42Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-a4c2e98d0cab",
+          "category": "sports",
+          "title": "Plymouth give Cleverley permission for Rosenborg talks",
+          "place": "Norway",
+          "lat": 60.47,
+          "lon": 8.47,
+          "published_at": "2026-12-19T11:51:31Z",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-0bafb11bebec",
+          "category": "sports",
+          "title": "Door 'even more closed' on Endrick exit - Mourinho",
+          "place": "Spain",
+          "lat": 40.46,
+          "lon": -3.75,
+          "published_at": "2026-12-19T11:42:40Z",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
         {
           "id": "rss-784ec660dcc5",
           "category": "americas",

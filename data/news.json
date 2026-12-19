@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:12:58Z",
+  "updated_at": "2026-12-19T11:52:41Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -916,6 +916,44 @@
       ]
     },
     {
+      "id": "rss-a4c2e98d0cab",
+      "category": "sports",
+      "title": "Plymouth give Cleverley permission for Rosenborg talks",
+      "summary": "Plymouth Argyle confirm boss Tom Cleverley is in talks with Norwegian club Rosenborg.",
+      "details": null,
+      "location": {
+        "name": "Norway",
+        "lat": 60.47,
+        "lon": 8.47
+      },
+      "published_at": "2026-12-19T11:51:31Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-0bafb11bebec",
+      "category": "sports",
+      "title": "Door 'even more closed' on Endrick exit - Mourinho",
+      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+      "details": null,
+      "location": {
+        "name": "Spain",
+        "lat": 40.46,
+        "lon": -3.75
+      },
+      "published_at": "2026-12-19T11:42:40Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-5448c201ce04",
       "category": "sports",
       "title": "Muller and Gauld help Vancouver win first MLS Cup",
@@ -980,40 +1018,6 @@
         {
           "name": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-c4e1eb3a6637",
-      "category": "sports",
-      "title": "Do Celtic face goalkeeping conundrum for critical spell?",
-      "summary": "With a potentially season-defining period approaching, BBC Scotland examines the uncertainty surrounding Celtic's goalkeeping situation.",
-      "details": null,
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
-      },
-      "published_at": "2026-12-19T09:40:07Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm2d96wnp87zo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-58ccd617fb65",
-      "category": "sports",
-      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
-      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T07:39:44Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
