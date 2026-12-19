@@ -1,10 +1,32 @@
 {
-  "updated_at": "2026-12-19T12:42:57Z",
+  "updated_at": "2026-12-19T13:12:57Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-cd24f801044d",
+          "category": "americas",
+          "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+          "place": "Latin America",
+          "lat": -8.0,
+          "lon": -60.0,
+          "published_at": "2026-12-19T13:00:37Z",
+          "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-f366c74dba7c",
+          "category": "us",
+          "title": "Congress passes first farm bill in eight years, updating subsidies for farmers",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-19T12:37:34Z",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers",
+          "source": "NPR"
+        },
         {
           "id": "rss-a37498864983",
           "category": "sports",
@@ -2576,6 +2598,17 @@
           "published_at": "2026-12-15T08:56:01Z",
           "url": "https://www.theguardian.com/money/2026/dec/15/short-dated-gilts-uk-savers-government-bonds-pay-less-tax-interest",
           "source": "The Guardian"
+        },
+        {
+          "id": "rss-4ce5652de18b",
+          "category": "world-finance",
+          "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+          "place": "India",
+          "lat": 20.59,
+          "lon": 78.96,
+          "published_at": "2026-12-15T08:33:48Z",
+          "url": "https://www.cnbc.com/2026/12/15/india-us-trade-g20-trump-modi.html",
+          "source": "CNBC"
         },
         {
           "id": "rss-4f05b1b71cfc",

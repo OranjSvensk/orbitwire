@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T12:42:57Z",
+  "updated_at": "2026-12-19T13:12:56Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -232,6 +232,25 @@
       ]
     },
     {
+      "id": "rss-f366c74dba7c",
+      "category": "us",
+      "title": "Congress passes first farm bill in eight years, updating subsidies for farmers",
+      "summary": "Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-19T12:37:34Z",
+      "sources": [
+        {
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers"
+        }
+      ]
+    },
+    {
       "id": "rss-9d8bf11a5f7e",
       "category": "us",
       "title": "High fuel costs are eating into city budgets, which has a domino effect",
@@ -323,25 +342,6 @@
         {
           "name": "PBS News",
           "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing"
-        }
-      ]
-    },
-    {
-      "id": "rss-578123297ab8",
-      "category": "us",
-      "title": "Congo races to contain Ebola as outbreak nears city of 17 million",
-      "summary": "The Democratic Republic of the Congo is in the grip of the second-largest Ebola outbreak on record, with more than 13,000 confirmed cases, over 6,500 deaths and no approved vaccine for the rare strain driving it. Geoff Bennett discussed the growing crisis with Anne Rimoin, a…",
-      "details": null,
-      "location": {
-        "name": "DR Congo",
-        "lat": -4.04,
-        "lon": 21.76
-      },
-      "published_at": "2026-12-18T23:50:58Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million"
         }
       ]
     },
@@ -652,7 +652,7 @@
     {
       "id": "rss-c85842f0f44b",
       "category": "asia-pacific",
-      "title": "'Our activist friend got 10 more years in jail and now he's scared we'll forget him'",
+      "title": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
       "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "details": null,
       "location": {
@@ -802,6 +802,25 @@
       ]
     },
     {
+      "id": "rss-cd24f801044d",
+      "category": "americas",
+      "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
+      "summary": "Olivier Janssens wants to build a ‘Monaco-Dubai’ for 30,000 people on an island of just 13,500, but residents of Nevis fear the Destiny project would be a ‘state within a state’, with its own criminal procedure and private security Palatial villas cascade down the mountainside…",
+      "details": null,
+      "location": {
+        "name": "Latin America",
+        "lat": -8.0,
+        "lon": -60.0
+      },
+      "published_at": "2026-12-19T13:00:37Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage"
+        }
+      ]
+    },
+    {
       "id": "rss-9f5388bf9b18",
       "category": "americas",
       "title": "‘Psychological torture’: the vulnerable, legal immigrants pulled into Trump’s chaotic third-country deportations",
@@ -893,44 +912,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-0dfeb19fb597",
-      "category": "americas",
-      "title": "Arizona becomes fastest growing supplier of guns trafficked to Mexico",
-      "summary": "The annual number of crime guns recovered in Mexico and traced to Arizona dealers has more than tripled since 2021 as Trump backs away from anti-trafficking enforcement This story is published in partnership with the Trace , a non-profit newsroom covering gun violence in the US…",
-      "details": null,
-      "location": {
-        "name": "Arizona",
-        "lat": 34.0489,
-        "lon": -111.0937
-      },
-      "published_at": "2026-12-18T20:58:21Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/arizona-guns-trafficking-mexico"
-        }
-      ]
-    },
-    {
-      "id": "rss-a37498864983",
-      "category": "sports",
-      "title": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
-      "summary": "SportsLine's model has locked in best bets for Texas Tech vs. Miami in a CFP First Round matchup on Saturday with Tech quarterback Thomas Castellanos cleared to play",
-      "details": null,
-      "location": {
-        "name": "Miami",
-        "lat": 25.7617,
-        "lon": -80.1918
-      },
-      "published_at": "2026-12-19T12:31:21Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/miami-texas-tech-odds-prediction-start-time-2026-college-football-playoff-first-round-picks-bets/"
         }
       ]
     },
@@ -1030,6 +1011,36 @@
       ]
     },
     {
+      "id": "rss-1296bac9ce39",
+      "category": "sports",
+      "title": "Beauden who? Russell shows off Prem star quality",
+      "summary": "Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a \"world class\" performance.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T10:54:13Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-5bb7ffc06084",
+      "category": "world-finance",
+      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "summary": "A recent CNBC survey shows policy gaps between voters who identify with the Democratic Socialists of America and other Democrats.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T13:00:01Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html"
+        }
+      ]
+    },
+    {
       "id": "rss-63fd4f17ae0c",
       "category": "world-finance",
       "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
@@ -1109,21 +1120,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-3825c9b901c6",
-      "category": "world-finance",
-      "title": "What's your total Christmas present spend?",
-      "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T06:39:30Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss"
         }
       ]
     }
