@@ -2,7 +2,7 @@
   "id": "gaza",
   "name": "Gaza ceasefire under strain",
   "region": "Middle East",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "status": "Deadly Israeli strikes continue under the October 2025 ceasefire as Israel's new government takes office.",
   "summary": "A ceasefire between Israel and Hamas took effect on 11 October 2025 after two years of war. Israel says it keeps striking fighters who threaten its troops or rebuild armed groups, which the ceasefire allows. Palestinian health officials say more than 1,700 people have been killed in Gaza since the ceasefire began. A new Israeli government led by Gadi Eisenkot was sworn in on 10 December and says it will carry out the US-backed Gaza plan.",
   "view": {
@@ -91,6 +91,46 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-19",
+      "title": "Eisenkot says troops will stay a long time; strike in Maghazi kills a mother and daughter",
+      "summary": "Touring the Gaza border on 18 Dec, Prime Minister Gadi Eisenkot said Israeli troops will stay in Gaza 'a very long time' until Hamas's military and governing power is dismantled, a goal he has set for within 18 months. Before dawn on 19 Dec an Israeli air strike on a home in Maghazi camp killed a woman and her 14-year-old daughter, according to Palestinian medical sources. Israel's military had not commented. Gaza health officials say nearly 1,800 people have been killed since the ceasefire began.",
+      "places": [
+        "Maghazi camp"
+      ],
+      "disputed": false,
+      "accounts": [
+        {
+          "side": "israel",
+          "who": "Prime Minister Gadi Eisenkot",
+          "claim": "This is a deployment that will last a very long time; within a year and a half Hamas will either be destroyed or dismantled.",
+          "source_id": "aljazeera-eis-1218"
+        },
+        {
+          "side": "israel",
+          "who": "Prime Minister Gadi Eisenkot, at a cabinet meeting",
+          "claim": "Within a year and a half Hamas will either be destroyed or dismantled.",
+          "source_id": "toi-1214"
+        },
+        {
+          "side": null,
+          "who": "Palestinian medical sources and the Wafa news agency, via Al Jazeera",
+          "claim": "An Israeli strike in Maghazi killed Suha Abu Shawarib, 43, and her daughter Alma, 14, and wounded several others.",
+          "source_id": "aljazeera-1219"
+        },
+        {
+          "side": "hamas",
+          "who": "Gaza health officials, via Al Jazeera",
+          "claim": "Nearly 1,800 Palestinians have been killed since the ceasefire, about 39 of them since the new Israeli government took office.",
+          "source_id": "aljazeera-1219"
+        }
+      ],
+      "source_ids": [
+        "aljazeera-eis-1218",
+        "aljazeera-1219",
+        "toi-1214"
+      ]
+    },
     {
       "date": "2026-12-17",
       "title": "Egypt to train a new Gaza police force; Israel's approval disputed",
@@ -273,6 +313,30 @@
       "date": "2026-12-12",
       "title": "Strikes in Gaza said to kill 15 including girl; IDF says terror operatives targeted",
       "url": "https://www.timesofisrael.com/strikes-in-gaza-said-to-kill-15-including-girl-idf-says-terror-operatives-targeted"
+    },
+    {
+      "id": "aljazeera-eis-1218",
+      "name": "Al Jazeera",
+      "origin": "Qatar-based broadcaster",
+      "date": "2026-12-18",
+      "title": "Israeli military to remain in Gaza 'a very long time': Eisenkot",
+      "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
+    },
+    {
+      "id": "aljazeera-1219",
+      "name": "Al Jazeera",
+      "origin": "Qatar-based broadcaster",
+      "date": "2026-12-19",
+      "title": "Israeli air attack on central Gaza kills mother and her teenage daughter",
+      "url": "https://www.aljazeera.com/news/2026/12/19/israeli-air-attack-on-central-gaza-kills-mother-and-her-teenage-daughter"
+    },
+    {
+      "id": "toi-1214",
+      "name": "The Times of Israel",
+      "origin": "Israeli news site",
+      "date": "2026-12-14",
+      "title": "Eisenkot reiterates pledge to dismantle Hamas within 18 months of taking office",
+      "url": "https://timesofisrael.com/eisenkot-reiterates-pledge-to-dismantle-hamas-within-18-months-of-taking-office"
     }
   ],
   "caveats": [

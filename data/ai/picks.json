@@ -89,7 +89,41 @@
           "url": "https://unusualwhales.com/news/premarket-brief-stocks-micron-nike-darden-2026-12-18"
         }
       ]
+    },
+    {
+      "date": "2026-12-19",
+      "symbol": "TSLA",
+      "name": "Tesla",
+      "reason": "Rose 4.6% on Friday as attention turned to its pending California permit to test cars without safety drivers and the EU's approval of its supervised self-driving system. A chance to learn how regulators' decisions on self-driving cars feed into a carmaker's story.",
+      "price_when_picked": 393.33,
+      "sources": [
+        {
+          "name": "Benzinga",
+          "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64298567/whats-going-on-with-tesla-stock-friday-3"
+        },
+        {
+          "name": "Meta Trading Club",
+          "url": "https://www.metatradingclub.com/close-recap-dec-18-2026-stock-market-rally-micron-carnival/"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "symbol": "PRGS",
+      "name": "Progress Software",
+      "reason": "Fell about 22% on Friday after saying its fourth-quarter revenue of about $288 million came in below its own forecast of $297 million to $305 million, blaming deals slipping into next year and currency moves. A clear example of what happens when a company misses its own guidance; final results come January 19.",
+      "price_when_picked": null,
+      "sources": [
+        {
+          "name": "Quiver Quantitative",
+          "url": "https://www.quiverquant.com/news/Progress+Software+Expects+Q4+Revenue+of+%24288+Million"
+        },
+        {
+          "name": "Stock Titan",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-18-2026"
+        }
+      ]
     }
   ],
-  "updated_at": "2026-12-18T15:59:44Z"
+  "updated_at": "2026-12-19T15:54:07Z"
 }

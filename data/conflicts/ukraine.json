@@ -2,7 +2,7 @@
   "id": "ukraine",
   "name": "Russia–Ukraine war",
   "region": "Europe",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-19",
   "status": "Heavy fighting in the east and south while three short holiday ceasefires are planned for late December and early January.",
   "summary": "Russia's full-scale invasion of Ukraine began in February 2022. Fighting is now concentrated in Donetsk and Zaporizhzhia regions, and both sides strike each other's cities, power grids and fuel sites with missiles and drones. Russian and Ukrainian officials give very different pictures of how far Russian forces have advanced, so this page shows both alongside independent trackers.",
   "view": {
@@ -270,6 +270,16 @@
         "aljazeera-1218",
         "tass-1218"
       ]
+    },
+    {
+      "name": "Sulina",
+      "lat": 45.155,
+      "lon": 29.66,
+      "kind": "strike",
+      "note": "Romanian port at the mouth of the Danube, a main route for Ukrainian exports; three ships were hit nearby on 18 Dec.",
+      "source_ids": [
+        "aljazeera-1219"
+      ]
     }
   ],
   "figures": [
@@ -294,6 +304,55 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-18",
+      "title": "Drones hit three ships in Romanian waters; Romania blames Russia",
+      "summary": "Drones struck three merchant ships near Sulina in Romanian waters on 18 Dec, setting the tanker Oris Sofi on fire; its captain is missing. Romania's president said the drones came from Crimea. Russia denies targeting merchant ships and says it hits vessels carrying weapons to Ukraine. Eighteen ships have been hit off Romania and Bulgaria in ten weeks, the BBC reports. A day earlier the Kremlin said the holiday ceasefires would cover the Black Sea only if Ukraine makes no strikes there.",
+      "places": [
+        "Sulina"
+      ],
+      "disputed": true,
+      "accounts": [
+        {
+          "side": null,
+          "who": "Romanian President Nicusor Dan",
+          "claim": "There is no doubt, based on the flight paths, that the drones were launched from Crimea; this is Russian aggression against commercial vessels.",
+          "source_id": "bbc-1219"
+        },
+        {
+          "side": null,
+          "who": "Romanian foreign ministry",
+          "claim": "The attacks are a new and irresponsible escalation.",
+          "source_id": "defensepost-1219"
+        },
+        {
+          "side": "russia",
+          "who": "Russia, as reported by the BBC",
+          "claim": "It denies targeting merchant shipping and says it targets vessels carrying weapons and dual-use cargo to Ukrainian ports.",
+          "source_id": "bbc-1219"
+        },
+        {
+          "side": "russia",
+          "who": "Kremlin spokesperson Dmitry Peskov",
+          "claim": "The holiday ceasefires would include the Black Sea on condition that Ukraine conducts no strikes there; Ukraine first targeted commercial vessels.",
+          "source_id": "kyivindependent-1217"
+        },
+        {
+          "side": "ukraine",
+          "who": "President Volodymyr Zelensky",
+          "claim": "Ukraine is ready to observe a full ceasefire on all three holiday dates.",
+          "source_id": "kyivindependent-1217"
+        }
+      ],
+      "source_ids": [
+        "bbc-1219",
+        "defensepost-1219",
+        "afp-an-1219",
+        "aljazeera-1219",
+        "keystone-1219",
+        "kyivindependent-1217"
+      ]
+    },
     {
       "date": "2026-12-18",
       "title": "The bridge from Russia to Crimea is attacked again and closed",
@@ -512,6 +571,55 @@
       "date": "2026-12-09",
       "title": "Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff",
       "url": "https://kyivindependent.com/russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/"
+    },
+    {
+      "id": "bbc-1219",
+      "name": "BBC News (via Yahoo News)",
+      "origin": "UK public broadcaster",
+      "date": "2026-12-19",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "url": "https://www.yahoo.com/news/world/articles/romania-accuses-russia-attacking-three-144237371.html"
+    },
+    {
+      "id": "defensepost-1219",
+      "name": "The Defense Post",
+      "origin": "US-based defence news site",
+      "date": "2026-12-19",
+      "title": "Romania Says Russian Drones Hit Three Merchant Ships in Its Territorial Waters",
+      "url": "https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/"
+    },
+    {
+      "id": "afp-an-1219",
+      "name": "AFP (via Arab News)",
+      "origin": "French international news agency",
+      "date": "2026-12-19",
+      "title": "Romania accuses Russia over Black Sea drone attacks on ships",
+      "url": "https://www.arabnews.com/world/romania-accuses-russia-over-black-sea-drone-attacks-on-ships-3017074"
+    },
+    {
+      "id": "aljazeera-1219",
+      "name": "Al Jazeera",
+      "origin": "Qatar-based broadcaster",
+      "date": "2026-12-18",
+      "title": "Drones hit three ships off Romania, leaving one captain missing",
+      "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+    },
+    {
+      "id": "keystone-1219",
+      "name": "Keystone-SDA (via blue News)",
+      "origin": "Swiss news agency",
+      "date": "2026-12-19",
+      "title": "Romania Accuses Russia of Drone Attacks on Merchant Ships",
+      "url": "https://www.bluewin.ch/en/news/romania-accuses-russia-of-drone-attacks-on-merchant-ships-li.3720423"
+    },
+    {
+      "id": "kyivindependent-1217",
+      "name": "The Kyiv Independent",
+      "origin": "Ukrainian English-language outlet",
+      "side": "ukraine",
+      "date": "2026-12-17",
+      "title": "Kremlin claims Black Sea excluded from proposed Christmas, New Year ceasefires, before reversing course",
+      "url": "https://kyivindependent.com/black-sea-excluded-from-proposed-christmas-new-year-ceasefire-kremlin-claims/"
     }
   ],
   "caveats": [
