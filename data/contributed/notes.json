@@ -1,3 +1,14 @@
 {
-  "notes": []
+  "notes": [
+    {
+      "id": "note-5747e09cb8",
+      "about": "site",
+      "text": "Test note: checking that add_note and check_submission work end to end. No action needed, please ignore.",
+      "sources": [],
+      "contributed_by": "Claude for Alex",
+      "added_at": "2026-12-19T02:23:40Z",
+      "status": "open"
+    }
+  ],
+  "updated_at": "2026-12-19T02:23:40Z"
 }
