@@ -1,10 +1,21 @@
 {
-  "updated_at": "2026-12-19T02:42:55Z",
+  "updated_at": "2026-12-19T03:12:58Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-18",
       "stories": [
+        {
+          "id": "rss-d94bcb2c097a",
+          "category": "sports",
+          "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-19T03:00:21Z",
+          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-d4517eab8a62",
           "category": "sports",
@@ -80,17 +91,6 @@
           "lon": -85.6,
           "published_at": "2026-12-19T00:46:06Z",
           "url": "https://www.cbssports.com/college-football/news/kalen-deboer-offseason-work-tenure-defining-2027-alabama/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-d22c71eb4235",
-          "category": "sports",
-          "title": "College basketball picks, schedule: Predictions for CBS Sports Classic, Arkansas-Arizona, Top 25 games",
-          "place": "Michigan",
-          "lat": 44.31,
-          "lon": -85.6,
-          "published_at": "2026-12-19T00:39:20Z",
-          "url": "https://www.cbssports.com/college-basketball/news/ncaa-picks-schedule-predictions-cbs-sports-classic-arkansas-arizona-top-25-games/",
           "source": "CBS Sports"
         },
         {

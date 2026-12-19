@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T02:42:55Z",
+  "updated_at": "2026-12-19T03:12:58Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -329,7 +329,7 @@
     {
       "id": "rss-07d3f0b97438",
       "category": "us",
-      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
       "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
       "details": null,
       "location": {
@@ -916,6 +916,25 @@
       ]
     },
     {
+      "id": "rss-d94bcb2c097a",
+      "category": "sports",
+      "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
+      "summary": "SportsLine's model has locked in its best bets for the Texas Longhorns vs. Boise State Broncos in a CFP First Round matchup on Saturday",
+      "details": null,
+      "location": {
+        "name": "Texas",
+        "lat": 31.0,
+        "lon": -99.0
+      },
+      "published_at": "2026-12-19T03:00:21Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks/"
+        }
+      ]
+    },
+    {
       "id": "rss-d4517eab8a62",
       "category": "sports",
       "title": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
@@ -1003,25 +1022,6 @@
         {
           "name": "CBS Sports",
           "url": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-bets/"
-        }
-      ]
-    },
-    {
-      "id": "rss-596ac51c7ef6",
-      "category": "sports",
-      "title": "Kalen DeBoer has work to do and fences to mend ahead of tenure-defining 2027 at Alabama",
-      "summary": "There are boosters deeply frustrated over how DeBoer and his camp have handled Michigan's interest the last two years, but he'll need their money to bolster the 2027 offense",
-      "details": null,
-      "location": {
-        "name": "Michigan",
-        "lat": 44.31,
-        "lon": -85.6
-      },
-      "published_at": "2026-12-19T00:46:06Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/kalen-deboer-offseason-work-tenure-defining-2027-alabama/"
         }
       ]
     },
