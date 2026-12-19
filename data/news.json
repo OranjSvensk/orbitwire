@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T04:42:58Z",
+  "updated_at": "2026-12-19T05:13:13Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -802,6 +802,25 @@
       ]
     },
     {
+      "id": "rss-17cdd019e530",
+      "category": "americas",
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "summary": "Separate flooding also killed 11 in Ecuador and displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come increasingly…",
+      "details": null,
+      "location": {
+        "name": "Peru",
+        "lat": -9.19,
+        "lon": -75.02
+      },
+      "published_at": "2026-12-19T05:08:46Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
+        }
+      ]
+    },
+    {
       "id": "rss-a68b529a9987",
       "category": "americas",
       "title": "Nicaraguan poet Madeline Mendieta Sevilla reportedly detained by ICE",
@@ -878,25 +897,6 @@
       ]
     },
     {
-      "id": "rss-17cdd019e530",
-      "category": "americas",
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "summary": "Flooding caused by the climate phenomenon has also displaced more than 30,000 households in Paraguay A landslide has killed more than 20 people in Peru while flooding has forced more than 30,000 households from their homes in Paraguay as Latin American countries come…",
-      "details": null,
-      "location": {
-        "name": "Peru",
-        "lat": -9.19,
-        "lon": -75.02
-      },
-      "published_at": "2026-12-18T19:23:13Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"
-        }
-      ]
-    },
-    {
       "id": "rss-bb76c48a6797",
       "category": "americas",
       "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
@@ -912,6 +912,59 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police"
+        }
+      ]
+    },
+    {
+      "id": "rss-83022b94684e",
+      "category": "sports",
+      "title": "Where to watch Iowa vs. Tennessee: College Football Playoff first round live stream, TV, kickoff, predict",
+      "summary": "The Hawkeyes are heading to the road to face the Volunteers in their first CFP game",
+      "details": null,
+      "location": {
+        "name": "Tennessee",
+        "lat": 35.52,
+        "lon": -86.58
+      },
+      "published_at": "2026-12-19T04:56:20Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/iowa-tennessee-prediction-pick-odds-spread-hawkeyes-volunteers-cfp/"
+        }
+      ]
+    },
+    {
+      "id": "rss-bece6a168f3a",
+      "category": "sports",
+      "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
+      "summary": "After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field",
+      "details": null,
+      "location": {
+        "name": "Miami",
+        "lat": 25.7617,
+        "lon": -80.1918
+      },
+      "published_at": "2026-12-19T04:53:15Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-57dd81a844ce",
+      "category": "sports",
+      "title": "What's next for Indiana after devastating CFP loss to BYU? Curt Cignetti faces rebuilding golden generation",
+      "summary": "With at least a dozen starting seniors departing and an unsettled quarterback room, Curt Cignetti faces his biggest roster rebuild yet in Bloomington",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T04:42:15Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/indiana-whats-next-cfp-loss-byu/"
         }
       ]
     },
@@ -961,59 +1014,6 @@
         {
           "name": "CBS Sports",
           "url": "https://www.cbssports.com/college-football/news/wake-forest-hire-matt-entz-fresno-state-jake-dickert/"
-        }
-      ]
-    },
-    {
-      "id": "rss-d94bcb2c097a",
-      "category": "sports",
-      "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
-      "summary": "SportsLine's model has locked in its best bets for the Texas Longhorns vs. Boise State Broncos in a CFP First Round matchup on Saturday",
-      "details": null,
-      "location": {
-        "name": "Texas",
-        "lat": 31.0,
-        "lon": -99.0
-      },
-      "published_at": "2026-12-19T03:00:21Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks/"
-        }
-      ]
-    },
-    {
-      "id": "rss-d4517eab8a62",
-      "category": "sports",
-      "title": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
-      "summary": "SportsLine's model has locked in best bets for Texas Tech vs. Miami in a CFP First Round matchup on Saturday with TTU quarterback Thomas Castellanos cleared to play",
-      "details": null,
-      "location": {
-        "name": "Miami",
-        "lat": 25.7617,
-        "lon": -80.1918
-      },
-      "published_at": "2026-12-19T02:30:15Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/miami-texas-tech-odds-prediction-start-time-2026-college-football-playoff-first-round-picks/"
-        }
-      ]
-    },
-    {
-      "id": "rss-687c869b8242",
-      "category": "sports",
-      "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
-      "summary": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T02:00:56Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/"
         }
       ]
     },

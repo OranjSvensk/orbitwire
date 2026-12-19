@@ -1,10 +1,32 @@
 {
-  "updated_at": "2026-12-19T04:42:59Z",
+  "updated_at": "2026-12-19T05:13:13Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-18",
       "stories": [
+        {
+          "id": "rss-83022b94684e",
+          "category": "sports",
+          "title": "Where to watch Iowa vs. Tennessee: College Football Playoff first round live stream, TV, kickoff, predict",
+          "place": "Tennessee",
+          "lat": 35.52,
+          "lon": -86.58,
+          "published_at": "2026-12-19T04:56:20Z",
+          "url": "https://www.cbssports.com/college-football/news/iowa-tennessee-prediction-pick-odds-spread-hawkeyes-volunteers-cfp/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-bece6a168f3a",
+          "category": "sports",
+          "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
+          "place": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918,
+          "published_at": "2026-12-19T04:53:15Z",
+          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-df385e1f6ef6",
           "category": "sports",
@@ -72,17 +94,6 @@
           "source": "CBS Sports"
         },
         {
-          "id": "rss-6bf4dfe08e4d",
-          "category": "sports",
-          "title": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-          "place": "Seattle",
-          "lat": 47.6062,
-          "lon": -122.3321,
-          "published_at": "2026-12-19T01:42:19Z",
-          "url": "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-2026-week-15-nfl-saturday-picks-bets/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-89d6c095e5e6",
           "category": "asia-pacific",
           "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
@@ -92,17 +103,6 @@
           "published_at": "2026-12-19T01:17:07Z",
           "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-3499334b20ca",
-          "category": "sports",
-          "title": "Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-          "place": "Chicago",
-          "lat": 41.8781,
-          "lon": -87.6298,
-          "published_at": "2026-12-19T01:15:39Z",
-          "url": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-bets/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-f5c3ce2d803a",
