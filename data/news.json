@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-19T18:42:57Z",
+  "updated_at": "2026-12-19T19:12:57Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
+    {
+      "id": "rss-ad07fc42f14f",
+      "category": "local",
+      "title": "Healing Warriors seeks $50,000 in year-end campaign",
+      "summary": "Healing Warriors Program, a Fort Collins-based nonprofit that provides free therapeutic services...",
+      "details": null,
+      "location": {
+        "name": "Loveland",
+        "lat": 40.3978,
+        "lon": -105.075
+      },
+      "published_at": "2026-12-19T18:58:18Z",
+      "sources": [
+        {
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/19/healing-warriors-seeks-50000-in-year-end-campaign/"
+        }
+      ]
+    },
     {
       "id": "rss-2b3f6160f323",
       "category": "local",
@@ -95,25 +114,6 @@
         {
           "name": "BizWest",
           "url": "https://bizwest.com/2026/12/18/vail-concedes-board-seat-to-ex-disney-chief/"
-        }
-      ]
-    },
-    {
-      "id": "rss-2453a3800912",
-      "category": "local",
-      "title": "Paul set to retire after 28 years at Elevations",
-      "summary": "For Dennis Paul, who is retiring this month after 28 years with Elevations Credit Union, what...",
-      "details": null,
-      "location": {
-        "name": "Loveland",
-        "lat": 40.3978,
-        "lon": -105.075
-      },
-      "published_at": "2026-12-18T22:32:01Z",
-      "sources": [
-        {
-          "name": "BizWest",
-          "url": "https://bizwest.com/2026/12/18/paul-set-to-retire-after-28-years-at-elevations/"
         }
       ]
     },
@@ -346,6 +346,25 @@
       ]
     },
     {
+      "id": "rss-a1f2e364ff99",
+      "category": "europe",
+      "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+      "summary": "Russian-born 66-year-old who fled to Belarus suspected of bringing vehicle into Ukraine on instructions from Russia Ukraine’s security service has charged a man with organising a bombing in central Kyiv earlier this month that killed a decorated Ukrainian commander and three…",
+      "details": null,
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17
+      },
+      "published_at": "2026-12-19T18:33:48Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+        }
+      ]
+    },
+    {
       "id": "rss-19d5fb45d90c",
       "category": "europe",
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -437,25 +456,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-72e27fa2545a",
-      "category": "europe",
-      "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
-      "summary": "Two thin-skinned autocrats, both increasingly unpredictable. It’s a recipe for a chaotic world where any misstep could mean global war Not so much a lame duck as an angry bird. The British ambassador to Washington’s candid assessment of Donald Trump, revealed in a leaked cable…",
-      "details": null,
-      "location": {
-        "name": "Russia",
-        "lat": 61.52,
-        "lon": 105.32
-      },
-      "published_at": "2026-12-19T08:00:32Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/angry-bird-wounded-bear-trump-putin-world-war"
         }
       ]
     },
@@ -802,6 +802,25 @@
       ]
     },
     {
+      "id": "rss-e38d62729d66",
+      "category": "americas",
+      "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+      "summary": "Chile's environmental watchdog has ordered the mine, east of the capital, to halt work for 10 days.",
+      "details": null,
+      "location": {
+        "name": "Chile",
+        "lat": -35.68,
+        "lon": -71.54
+      },
+      "published_at": "2026-12-19T19:07:20Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-1cb18d0a228e",
       "category": "americas",
       "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
@@ -897,21 +916,78 @@
       ]
     },
     {
-      "id": "rss-a68b529a9987",
-      "category": "americas",
-      "title": "Nicaraguan poet Madeline Mendieta Sevilla reportedly detained by ICE",
-      "summary": "PEN America has called for Mendieta, who has faced persecution by the Nicaraguan government, to be released Nicaraguan poet Madeline Mendieta Sevilla has been detained by US Immigration and Customs Enforcement (ICE), and is being held at a detention center in California. A…",
+      "id": "rss-9e8302f50f4f",
+      "category": "sports",
+      "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
+      "summary": "Texas will try to avoid a monumental upset when it hosts a first-round College Football Playoff home game against Boise State",
       "details": null,
       "location": {
-        "name": "California",
-        "lat": 36.7783,
-        "lon": -119.4179
+        "name": "Texas",
+        "lat": 31.0,
+        "lon": -99.0
       },
-      "published_at": "2026-12-19T00:26:18Z",
+      "published_at": "2026-12-19T19:09:20Z",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/us-news/2026/dec/18/nicaraguan-poet-madeline-mendieta-sevilla-detained-ice"
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-df385e1f6ef6",
+      "category": "sports",
+      "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+      "summary": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
+      "details": null,
+      "location": {
+        "name": "Texas",
+        "lat": 31.0,
+        "lon": -99.0
+      },
+      "published_at": "2026-12-19T19:06:14Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-61c2aa09f663",
+      "category": "sports",
+      "title": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
+      "summary": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
+      "details": null,
+      "location": {
+        "name": "Minnesota",
+        "lat": 46.73,
+        "lon": -94.69
+      },
+      "published_at": "2026-12-19T18:45:35Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense/"
+        }
+      ]
+    },
+    {
+      "id": "rss-afd982e99ed6",
+      "category": "sports",
+      "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
+      "summary": "Wilson, 30, is coming off her third consecutive MVP season",
+      "details": null,
+      "location": {
+        "name": "Miami",
+        "lat": 25.7617,
+        "lon": -80.1918
+      },
+      "published_at": "2026-12-19T18:39:53Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/"
         }
       ]
     },
@@ -946,74 +1022,6 @@
         {
           "name": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-d05b64f0ad1a",
-      "category": "sports",
-      "title": "Wales flanker Botham faces Six Nations fitness race",
-      "summary": "Wales and Cardiff flanker James Botham faces a race to be for the start of next year's Six Nations.",
-      "details": null,
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
-      },
-      "published_at": "2026-12-19T18:30:46Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-1cf81612d395",
-      "category": "sports",
-      "title": "Week 15 NFL betting guide, props, spreads: Model, expert, parlay, DFS and season-long fantasy picks revealed",
-      "summary": "SportsLine's team of Vegas experts and its proven model and experts to get you ready for Week 15 NFL betting",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T18:10:07Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/nfl-betting-guide-props-spreads-parlay-dfs-fantasy-football-picks-week-15-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-d26c526cb227",
-      "category": "sports",
-      "title": "Brook defended after ugly dismissal in first Test",
-      "summary": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
-      "details": null,
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
-      },
-      "published_at": "2026-12-19T18:09:04Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-f0f6798faf15",
-      "category": "sports",
-      "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
-      "summary": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T18:09:03Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },

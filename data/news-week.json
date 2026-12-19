@@ -1,10 +1,54 @@
 {
-  "updated_at": "2026-12-19T18:42:58Z",
+  "updated_at": "2026-12-19T19:12:58Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-e38d62729d66",
+          "category": "americas",
+          "title": "Anglo American copper mine in Chile ordered to suspend operations after spill",
+          "place": "Chile",
+          "lat": -35.68,
+          "lon": -71.54,
+          "published_at": "2026-12-19T19:07:20Z",
+          "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-ad07fc42f14f",
+          "category": "local",
+          "title": "Healing Warriors seeks $50,000 in year-end campaign",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-19T18:58:18Z",
+          "url": "https://bizwest.com/2026/12/19/healing-warriors-seeks-50000-in-year-end-campaign/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-61c2aa09f663",
+          "category": "sports",
+          "title": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
+          "place": "Minnesota",
+          "lat": 46.73,
+          "lon": -94.69,
+          "published_at": "2026-12-19T18:45:35Z",
+          "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-afd982e99ed6",
+          "category": "sports",
+          "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
+          "place": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918,
+          "published_at": "2026-12-19T18:39:53Z",
+          "url": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-b75b2ebc491f",
           "category": "sports",
@@ -15,6 +59,17 @@
           "published_at": "2026-12-19T18:37:52Z",
           "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss",
           "source": "BBC Sport"
+        },
+        {
+          "id": "rss-a1f2e364ff99",
+          "category": "europe",
+          "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
+          "place": "Ukraine",
+          "lat": 48.38,
+          "lon": 31.17,
+          "published_at": "2026-12-19T18:33:48Z",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander",
+          "source": "The Guardian"
         },
         {
           "id": "rss-1cb18d0a228e",
@@ -83,17 +138,6 @@
           "source": "PBS News"
         },
         {
-          "id": "rss-df385e1f6ef6",
-          "category": "sports",
-          "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
-          "place": "Texas",
-          "lat": 31.0,
-          "lon": -99.0,
-          "published_at": "2026-12-19T17:04:40Z",
-          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-2b3f6160f323",
           "category": "local",
           "title": "Poudre High School’s New Manufacturing Lab Prepares Students for Future Careers",
@@ -114,17 +158,6 @@
           "published_at": "2026-12-19T16:52:21Z",
           "url": "https://www.pbs.org/newshour/nation/richard-glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution-9-times",
           "source": "PBS News"
-        },
-        {
-          "id": "rss-3b1bde122709",
-          "category": "sports",
-          "title": "Kansas vs. Ohio State prediction, pick, odds, spread: Matchups to know in CBS Sports Classic",
-          "place": "Kansas",
-          "lat": 39.01,
-          "lon": -98.48,
-          "published_at": "2026-12-19T16:47:33Z",
-          "url": "https://www.cbssports.com/college-basketball/news/kansas-ohio-state-cbs-sports-classic-prediction-pick-odds-spread/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-cae783e1e810",
@@ -345,17 +378,6 @@
           "published_at": "2026-12-19T08:30:00Z",
           "url": "https://coloradosun.com/2026/12/19/opinion-vail-skiing-accident-lesson-letting-go/",
           "source": "The Colorado Sun"
-        },
-        {
-          "id": "rss-72e27fa2545a",
-          "category": "europe",
-          "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
-          "place": "Russia",
-          "lat": 61.52,
-          "lon": 105.32,
-          "published_at": "2026-12-19T08:00:32Z",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/19/angry-bird-wounded-bear-trump-putin-world-war",
-          "source": "The Guardian"
         },
         {
           "id": "rss-309b41b52f86",
