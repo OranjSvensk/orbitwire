@@ -1,10 +1,32 @@
 {
-  "updated_at": "2026-12-19T05:43:04Z",
+  "updated_at": "2026-12-19T06:42:56Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-18",
       "stories": [
+        {
+          "id": "rss-2336d3dba4f1",
+          "category": "europe",
+          "title": "British man deported from Sweden ended up sleeping rough in UK",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-19T06:00:29Z",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-bf95b6617ef4",
+          "category": "sports",
+          "title": "Tennessee vs. Iowa prediction, pick, odds, spread: Two defensive-minded teams meet in first-round CFP clash",
+          "place": "Tennessee",
+          "lat": 35.52,
+          "lon": -86.58,
+          "published_at": "2026-12-19T05:36:39Z",
+          "url": "https://www.cbssports.com/college-football/news/tennessee-iowa-prediction-picks-cfp-first-round-2026/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-13971355f421",
           "category": "sports",
@@ -91,17 +113,6 @@
           "lon": -99.0,
           "published_at": "2026-12-19T03:00:21Z",
           "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-d4517eab8a62",
-          "category": "sports",
-          "title": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
-          "place": "Miami",
-          "lat": 25.7617,
-          "lon": -80.1918,
-          "published_at": "2026-12-19T02:30:15Z",
-          "url": "https://www.cbssports.com/betting/news/miami-texas-tech-odds-prediction-start-time-2026-college-football-playoff-first-round-picks/",
           "source": "CBS Sports"
         },
         {
@@ -510,17 +521,6 @@
           "published_at": "2026-12-18T17:00:44Z",
           "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-54358e75fde0",
-          "category": "europe",
-          "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-          "place": "Italy",
-          "lat": 41.87,
-          "lon": 12.57,
-          "published_at": "2026-12-18T16:24:32Z",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
         },
         {
           "id": "rss-772c49f9167d",

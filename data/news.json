@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T06:04:58Z",
+  "updated_at": "2026-12-19T06:42:56Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -346,6 +346,25 @@
       ]
     },
     {
+      "id": "rss-2336d3dba4f1",
+      "category": "europe",
+      "title": "British man deported from Sweden ended up sleeping rough in UK",
+      "summary": "Charles lived in Sweden for nearly a decade before he was forcibly separated from his wife and home A 65-year-old British man ended up sleeping rough in the UK after being deported from Sweden and forcibly separated from his wife and his home. Although born in Britain, Charles…",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-19T06:00:29Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/politics/2026/dec/19/british-man-deported-from-sweden-ended-up-sleeping-rough-uk"
+        }
+      ]
+    },
+    {
       "id": "rss-a23ede57b57a",
       "category": "europe",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -437,25 +456,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found"
-        }
-      ]
-    },
-    {
-      "id": "rss-54358e75fde0",
-      "category": "europe",
-      "title": "At least 15 migrants dead as dinghy hits rocks off Italian island",
-      "summary": "Eight of them were women and seven were children. A further 32 people were rescued, while several others remain missing.",
-      "details": null,
-      "location": {
-        "name": "Italy",
-        "lat": 41.87,
-        "lon": 12.57
-      },
-      "published_at": "2026-12-18T16:24:32Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -916,6 +916,85 @@
       ]
     },
     {
+      "id": "rss-fa84cabbcaa0",
+      "category": "sports",
+      "title": "Who am I? Plus today's other quizzes",
+      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T06:30:52Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-f65cd76dbe14",
+      "category": "sports",
+      "title": "How swimming is trying to catch the eye beyond the Olympics",
+      "summary": "BBC Sport looks at the two competitions trying to help swimming outside of its Olympic \"mountain\".",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T06:26:40Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-f12eb30bba74",
+      "category": "sports",
+      "title": "The people in football with a mission to save lives",
+      "summary": "This season all 20 teams are taking part in the Premier League's Together Against Suicide campaign.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T06:18:18Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmwy8qeqpyjdo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-f91a429c825a",
+      "category": "sports",
+      "title": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
+      "summary": "Viewers have a tremendous weekend of college football ahead of them",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T05:38:09Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-schedule-where-to-watch-live-tv-channels-first-round/"
+        }
+      ]
+    },
+    {
+      "id": "rss-bf95b6617ef4",
+      "category": "sports",
+      "title": "Tennessee vs. Iowa prediction, pick, odds, spread: Two defensive-minded teams meet in first-round CFP clash",
+      "summary": "Tennessee and Iowa bring two of college football's best defenses to the first round of the College Football Playoff on Saturday",
+      "details": null,
+      "location": {
+        "name": "Tennessee",
+        "lat": 35.52,
+        "lon": -86.58
+      },
+      "published_at": "2026-12-19T05:36:39Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/tennessee-iowa-prediction-picks-cfp-first-round-2026/"
+        }
+      ]
+    },
+    {
       "id": "rss-8dda08e24d01",
       "category": "sports",
       "title": "2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations",
@@ -931,77 +1010,32 @@
       ]
     },
     {
-      "id": "rss-94599171379e",
-      "category": "sports",
-      "title": "Georgia vs. BYU: Peach Bowl preview, odds as Cougars advance to face Bulldogs in College Football Playoff",
-      "summary": "The Bulldogs will begin their College Football Playoff journey against BYU in the Peach Bowl",
+      "id": "rss-3825c9b901c6",
+      "category": "world-finance",
+      "title": "What's your total Christmas present spend?",
+      "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T05:33:40Z",
+      "published_at": "2026-12-19T06:39:30Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/georgia-byu-peach-bowl-preview-odds-college-football-playoff/"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "rss-5268ded2bd30",
-      "category": "sports",
-      "title": "College Football Playoff schedule: 12-team bracket, scores, games, kickoff times, locations for 2026-27 CFP",
-      "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
+      "id": "rss-4385865ddb04",
+      "category": "world-finance",
+      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+      "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T05:32:13Z",
+      "published_at": "2026-12-19T06:00:01Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-scores-2026-27/"
-        }
-      ]
-    },
-    {
-      "id": "rss-687c869b8242",
-      "category": "sports",
-      "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
-      "summary": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T05:29:27Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/"
-        }
-      ]
-    },
-    {
-      "id": "rss-cb468fe2a6e9",
-      "category": "sports",
-      "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-      "summary": "The full schedule for the 2026-27 college football bowl season",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T05:29:08Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-df77fe5288e4",
-      "category": "sports",
-      "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
-      "summary": "A closer look at every game from the College Football Playoff's first round",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T05:09:43Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
         }
       ]
     },
@@ -1066,40 +1100,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-ef99be9b5147",
-      "category": "world-finance",
-      "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-      "summary": "The Commerce Department has faced criticism over diversion of advanced Nvidia chips to China.",
-      "details": null,
-      "location": {
-        "name": "Indonesia",
-        "lat": -0.79,
-        "lon": 113.92
-      },
-      "published_at": "2026-12-18T21:38:05Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-0351a447dec7",
-      "category": "world-finance",
-      "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-      "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T21:27:34Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
         }
       ]
     }
