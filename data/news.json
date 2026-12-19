@@ -1,8 +1,27 @@
 {
-  "updated_at": "2026-12-19T17:43:16Z",
+  "updated_at": "2026-12-19T18:13:07Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
+    {
+      "id": "rss-2b3f6160f323",
+      "category": "local",
+      "title": "Poudre High School’s New Manufacturing Lab Prepares Students for Future Careers",
+      "summary": "A new Advanced Manufacturing Lab at Poudre High School gives students across Poudre School District hands-on experience in robotics, welding, engineering and technical trades. → Read the full story: Poudre High School’s New Manufacturing Lab Prepares Students for Future Careers",
+      "details": null,
+      "location": {
+        "name": "Loveland",
+        "lat": 40.3978,
+        "lon": -105.075
+      },
+      "published_at": "2026-12-19T17:00:00Z",
+      "sources": [
+        {
+          "name": "North Forty News",
+          "url": "https://northfortynews.com/category/business-education/poudre-high-schools-new-manufacturing-lab-prepares-students-for-future-careers/"
+        }
+      ]
+    },
     {
       "id": "rss-4ad6a203b3ee",
       "category": "local",
@@ -95,25 +114,6 @@
         {
           "name": "BizWest",
           "url": "https://bizwest.com/2026/12/18/paul-set-to-retire-after-28-years-at-elevations/"
-        }
-      ]
-    },
-    {
-      "id": "rss-976bfaee0db6",
-      "category": "local",
-      "title": "Nederland slashes budget to cover Eldora acquisition costs",
-      "summary": "Nederland officials this week approved a slashed 2027 budget that features transfers from the...",
-      "details": null,
-      "location": {
-        "name": "Loveland",
-        "lat": 40.3978,
-        "lon": -105.075
-      },
-      "published_at": "2026-12-18T22:26:40Z",
-      "sources": [
-        {
-          "name": "BizWest",
-          "url": "https://bizwest.com/2026/12/18/nederland-slashes-budget-to-cover-eldora-acquisition-costs/"
         }
       ]
     },
@@ -812,7 +812,7 @@
         "lat": -8.0,
         "lon": -60.0
       },
-      "published_at": "2026-12-19T13:00:37Z",
+      "published_at": "2026-12-19T17:46:33Z",
       "sources": [
         {
           "name": "The Guardian",
@@ -916,6 +916,36 @@
       ]
     },
     {
+      "id": "rss-f0f6798faf15",
+      "category": "sports",
+      "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
+      "summary": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T18:09:03Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-8780da7e1af4",
+      "category": "sports",
+      "title": "Jaissle's improving Newcastle are Premier League's best away team",
+      "summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T17:35:14Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-d62847efa9a0",
       "category": "sports",
       "title": "Cardiff continue derby dominance against Dragons",
@@ -980,40 +1010,6 @@
         {
           "name": "CBS Sports",
           "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-25e22a536817",
-      "category": "sports",
-      "title": "Greaves last woman standing as Chisnall beats Ashton",
-      "summary": "Lisa Ashton is defeated by Dave Chisnall to leave Beau Greaves as the final woman left in the PDC World Darts Championship.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T16:55:25Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/cm5y1yvveql2o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-3b1bde122709",
-      "category": "sports",
-      "title": "Kansas vs. Ohio State prediction, pick, odds, spread: Matchups to know in CBS Sports Classic",
-      "summary": "Potential 2027 NBA Draft top pick Tyran Stokes and an experienced Jayhawks squad take center stage at Madison Square Garden against sharpshooting Buckeyes guard John Mobley Jr",
-      "details": null,
-      "location": {
-        "name": "Kansas",
-        "lat": 39.01,
-        "lon": -98.48
-      },
-      "published_at": "2026-12-19T16:47:33Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/kansas-ohio-state-cbs-sports-classic-prediction-pick-odds-spread/"
         }
       ]
     },

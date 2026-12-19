@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:43:16Z",
+  "updated_at": "2026-12-19T18:13:07Z",
   "timezone": "America/Denver",
   "days": [
     {
@@ -48,6 +48,17 @@
           "published_at": "2026-12-19T17:04:40Z",
           "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
           "source": "CBS Sports"
+        },
+        {
+          "id": "rss-2b3f6160f323",
+          "category": "local",
+          "title": "Poudre High School’s New Manufacturing Lab Prepares Students for Future Careers",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-19T17:00:00Z",
+          "url": "https://northfortynews.com/category/business-education/poudre-high-schools-new-manufacturing-lab-prepares-students-for-future-careers/",
+          "source": "North Forty News"
         },
         {
           "id": "rss-2875af596304",
