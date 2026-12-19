@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:13:07Z",
+  "updated_at": "2026-12-19T18:42:57Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -802,6 +802,25 @@
       ]
     },
     {
+      "id": "rss-1cb18d0a228e",
+      "category": "americas",
+      "title": "At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño",
+      "summary": "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s…",
+      "details": null,
+      "location": {
+        "name": "Ecuador",
+        "lat": -1.83,
+        "lon": -78.18
+      },
+      "published_at": "2026-12-19T18:33:08Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"
+        }
+      ]
+    },
+    {
       "id": "rss-cd24f801044d",
       "category": "americas",
       "title": "‘An act of war’: why a crypto mogul’s plan for a private Caribbean enclave is causing outrage",
@@ -897,21 +916,89 @@
       ]
     },
     {
-      "id": "rss-029ccae4c659",
-      "category": "americas",
-      "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-      "summary": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+      "id": "rss-b75b2ebc491f",
+      "category": "sports",
+      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
+      "summary": "Mary Earps saves a penalty on her return to the London City Lionesses starting XI in the WSL, as the visitors secure a narrow 1-0 win over Aston Villa.",
       "details": null,
       "location": {
-        "name": "Chile",
-        "lat": -35.68,
-        "lon": -71.54
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
       },
-      "published_at": "2026-12-18T21:18:24Z",
+      "published_at": "2026-12-19T18:37:52Z",
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-304034d1b010",
+      "category": "sports",
+      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
+      "summary": "Chelsea earn a hard-fought 2-1 win away to Brighton & Hove Albion to extend their unbeaten run in the Women's Super League to 21 matches and stay top of the table going into the winter break.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T18:37:44Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-d05b64f0ad1a",
+      "category": "sports",
+      "title": "Wales flanker Botham faces Six Nations fitness race",
+      "summary": "Wales and Cardiff flanker James Botham faces a race to be for the start of next year's Six Nations.",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-19T18:30:46Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1cf81612d395",
+      "category": "sports",
+      "title": "Week 15 NFL betting guide, props, spreads: Model, expert, parlay, DFS and season-long fantasy picks revealed",
+      "summary": "SportsLine's team of Vegas experts and its proven model and experts to get you ready for Week 15 NFL betting",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T18:10:07Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/nfl-betting-guide-props-spreads-parlay-dfs-fantasy-football-picks-week-15-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-d26c526cb227",
+      "category": "sports",
+      "title": "Brook defended after ugly dismissal in first Test",
+      "summary": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-19T18:09:04Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -927,89 +1014,6 @@
         {
           "name": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-8780da7e1af4",
-      "category": "sports",
-      "title": "Jaissle's improving Newcastle are Premier League's best away team",
-      "summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T17:35:14Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-d62847efa9a0",
-      "category": "sports",
-      "title": "Cardiff continue derby dominance against Dragons",
-      "summary": "Cardiff continue their dominance against Dragons with a 22nd successive win over their Welsh rivals.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T17:13:29Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65y1y383lnro?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-331a93db974b",
-      "category": "sports",
-      "title": "Ford guides Sale to shock win at leaders Leicester",
-      "summary": "George Ford kicks 16 points as Sale upset the form book to win 31-24 at Prem leaders Leicester.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T17:13:03Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-9e8302f50f4f",
-      "category": "sports",
-      "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
-      "summary": "Texas will try to avoid a monumental upset when it hosts a first-round College Football Playoff home game against Boise State",
-      "details": null,
-      "location": {
-        "name": "Texas",
-        "lat": 31.0,
-        "lon": -99.0
-      },
-      "published_at": "2026-12-19T17:05:28Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-df385e1f6ef6",
-      "category": "sports",
-      "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
-      "summary": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
-      "details": null,
-      "location": {
-        "name": "Texas",
-        "lat": 31.0,
-        "lon": -99.0
-      },
-      "published_at": "2026-12-19T17:04:40Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/"
         }
       ]
     },

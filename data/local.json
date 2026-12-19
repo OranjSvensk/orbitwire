@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:13:07Z",
+  "updated_at": "2026-12-19T18:42:58Z",
   "weather": [
     {
       "name": "Loveland",
@@ -7,7 +7,7 @@
       "lon": -105.075,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/62,92/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.3978&lon=-105.0750",
-      "forecast_updated_at": "2026-12-19T18:13:07+00:00",
+      "forecast_updated_at": "2026-12-19T14:42:57+00:00",
       "periods": [
         {
           "name": "Today",
@@ -15,7 +15,7 @@
           "temp": 58,
           "unit": "F",
           "short": "Partly Sunny",
-          "wind": "5 to 8 mph SW",
+          "wind": "5 to 8 mph WSW",
           "rain_chance": 0
         },
         {
@@ -54,7 +54,7 @@
       "lon": -105.0844,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,100/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.5853&lon=-105.0844",
-      "forecast_updated_at": "2026-12-19T13:46:46+00:00",
+      "forecast_updated_at": "2026-12-19T14:18:49+00:00",
       "periods": [
         {
           "name": "Today",
@@ -101,7 +101,7 @@
       "lon": -104.9903,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,62/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=39.7392&lon=-104.9903",
-      "forecast_updated_at": "2026-12-19T13:41:54+00:00",
+      "forecast_updated_at": "2026-12-19T13:54:34+00:00",
       "periods": [
         {
           "name": "Today",
@@ -140,7 +140,15 @@
           "rain_chance": 0
         }
       ],
-      "alerts": []
+      "alerts": [
+        {
+          "id": "urn:oid:2.49.0.1.840.0.21b3e7b713cb2ee17de54f2da9e489ec407e17f8.001.1",
+          "event": "Fire Weather Watch",
+          "headline": "Fire Weather Watch issued December 19 at 11:33AM MST until December 21 at 6:00PM MST by NWS Denver CO",
+          "severity": "Severe",
+          "ends": "2026-12-21T18:00:00-07:00"
+        }
+      ]
     }
   ],
   "roads": [
