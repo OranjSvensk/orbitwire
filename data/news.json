@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:43:04Z",
+  "updated_at": "2026-12-19T06:04:58Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -916,6 +916,21 @@
       ]
     },
     {
+      "id": "rss-8dda08e24d01",
+      "category": "sports",
+      "title": "2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations",
+      "summary": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T05:35:49Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/"
+        }
+      ]
+    },
+    {
       "id": "rss-94599171379e",
       "category": "sports",
       "title": "Georgia vs. BYU: Peach Bowl preview, odds as Cougars advance to face Bulldogs in College Football Playoff",
@@ -987,25 +1002,6 @@
         {
           "name": "CBS Sports",
           "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-13971355f421",
-      "category": "sports",
-      "title": "Whitecaps' MLS Cup win serves as powerful argument to keep club in Vancouver",
-      "summary": "The Whitecaps defeated the New England Revolution 1-0 in front of a raucous home crowd",
-      "details": null,
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
-      },
-      "published_at": "2026-12-19T05:06:12Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/soccer/news/whitecaps-mls-cup-win-serves-as-powerful-argument-to-keep-club-in-vancouver/"
         }
       ]
     },
