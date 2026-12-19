@@ -1,10 +1,21 @@
 {
-  "updated_at": "2026-12-19T03:42:58Z",
+  "updated_at": "2026-12-19T04:42:59Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-18",
       "stories": [
+        {
+          "id": "rss-df385e1f6ef6",
+          "category": "sports",
+          "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-19T04:06:55Z",
+          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-bd0755e5894a",
           "category": "asia-pacific",
@@ -91,17 +102,6 @@
           "lon": -87.6298,
           "published_at": "2026-12-19T01:15:39Z",
           "url": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-bets/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-596ac51c7ef6",
-          "category": "sports",
-          "title": "Kalen DeBoer has work to do and fences to mend ahead of tenure-defining 2027 at Alabama",
-          "place": "Michigan",
-          "lat": 44.31,
-          "lon": -85.6,
-          "published_at": "2026-12-19T00:46:06Z",
-          "url": "https://www.cbssports.com/college-football/news/kalen-deboer-offseason-work-tenure-defining-2027-alabama/",
           "source": "CBS Sports"
         },
         {

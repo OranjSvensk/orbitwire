@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T03:42:57Z",
+  "updated_at": "2026-12-19T04:42:58Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -916,6 +916,40 @@
       ]
     },
     {
+      "id": "rss-94599171379e",
+      "category": "sports",
+      "title": "Georgia vs. BYU: Peach Bowl preview, odds as Cougars advance to face Bulldogs in College Football Playoff",
+      "summary": "The Bulldogs will begin their College Football Playoff journey against BYU in the Peach Bowl",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T04:29:43Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/georgia-byu-peach-bowl-preview-odds-college-football-playoff/"
+        }
+      ]
+    },
+    {
+      "id": "rss-df385e1f6ef6",
+      "category": "sports",
+      "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+      "summary": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
+      "details": null,
+      "location": {
+        "name": "Texas",
+        "lat": 31.0,
+        "lon": -99.0
+      },
+      "published_at": "2026-12-19T04:06:55Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/"
+        }
+      ]
+    },
+    {
       "id": "rss-751706ae3f49",
       "category": "sports",
       "title": "Wake Forest to hire Fresno State coach Matt Entz as next coach to replace outgoing Jake Dickert",
@@ -984,51 +1018,13 @@
       ]
     },
     {
-      "id": "rss-f401cabc72f5",
-      "category": "sports",
-      "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
-      "summary": "SportsLine's model has locked in its best bets for Iowa Hawkeyes vs. Tennessee Vols in a CFP First round matchup on Saturday",
-      "details": null,
-      "location": {
-        "name": "Tennessee",
-        "lat": 35.52,
-        "lon": -86.58
-      },
-      "published_at": "2026-12-19T02:00:19Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks/"
-        }
-      ]
-    },
-    {
-      "id": "rss-6bf4dfe08e4d",
-      "category": "sports",
-      "title": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-      "summary": "SportsLine's model reveals its Seattle vs. Philadelphia picks and NFL best bets for Saturday's matchup",
-      "details": null,
-      "location": {
-        "name": "Seattle",
-        "lat": 47.6062,
-        "lon": -122.3321
-      },
-      "published_at": "2026-12-19T01:42:19Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-2026-week-15-nfl-saturday-picks-bets/"
-        }
-      ]
-    },
-    {
       "id": "rss-65afb7f0bacb",
       "category": "world-finance",
       "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
       "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T23:35:23Z",
+      "published_at": "2026-12-19T04:28:46Z",
       "sources": [
         {
           "name": "CNBC",
