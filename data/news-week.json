@@ -1,10 +1,21 @@
 {
-  "updated_at": "2026-12-19T17:12:59Z",
+  "updated_at": "2026-12-19T17:43:16Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-b30c62842c2f",
+          "category": "us",
+          "title": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-19T17:26:33Z",
+          "url": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops",
+          "source": "PBS News"
+        },
         {
           "id": "rss-9e8302f50f4f",
           "category": "sports",
@@ -15,6 +26,17 @@
           "published_at": "2026-12-19T17:05:28Z",
           "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
           "source": "CBS Sports"
+        },
+        {
+          "id": "rss-f01ff1eca1bd",
+          "category": "us",
+          "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+          "place": "DR Congo",
+          "lat": -4.04,
+          "lon": 21.76,
+          "published_at": "2026-12-19T17:04:41Z",
+          "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
+          "source": "PBS News"
         },
         {
           "id": "rss-df385e1f6ef6",
@@ -92,6 +114,17 @@
           "published_at": "2026-12-19T15:55:16Z",
           "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
           "source": "The Guardian"
+        },
+        {
+          "id": "rss-5c2742c828ed",
+          "category": "africa",
+          "title": "Emotional Root leads England before Ackerman ton",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-19T15:53:14Z",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
         },
         {
           "id": "rss-94c6b8c7bb16",

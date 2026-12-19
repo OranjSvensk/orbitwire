@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T17:12:59Z",
+  "updated_at": "2026-12-19T17:43:16Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -232,6 +232,44 @@
       ]
     },
     {
+      "id": "rss-b30c62842c2f",
+      "category": "us",
+      "title": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
+      "summary": "Since Trump signed an emergency order in 2025, National Guard troops have become a highly visible reminder of the Republican president's outsize influence on a Democratic-run city that has limited self-government.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-19T17:26:33Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops"
+        }
+      ]
+    },
+    {
+      "id": "rss-f01ff1eca1bd",
+      "category": "us",
+      "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+      "summary": "Speaking upon arrival in the eastern Congolese city of Bunia, Tedros Adhanom Ghebreyesus called on all sides to pause the fighting and open humanitarian corridors so health workers can reach affected communities.",
+      "details": null,
+      "location": {
+        "name": "DR Congo",
+        "lat": -4.04,
+        "lon": 21.76
+      },
+      "published_at": "2026-12-19T17:04:41Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response"
+        }
+      ]
+    },
+    {
       "id": "rss-2875af596304",
       "category": "us",
       "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times",
@@ -308,44 +346,6 @@
       ]
     },
     {
-      "id": "rss-3afc98bed829",
-      "category": "us",
-      "title": "Somali refugees without permanent residence can be deported, Rubio determines",
-      "summary": "The State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings of all Somali refugees who have not become lawful permanent residents.",
-      "details": null,
-      "location": {
-        "name": "Somalia",
-        "lat": 5.15,
-        "lon": 46.2
-      },
-      "published_at": "2026-12-19T00:31:58Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
-        }
-      ]
-    },
-    {
-      "id": "rss-8028952a0b25",
-      "category": "us",
-      "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
-      "summary": "A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges involving allegations that he used military secrets for personal gain.",
-      "details": null,
-      "location": {
-        "name": "Venezuela",
-        "lat": 6.42,
-        "lon": -66.59
-      },
-      "published_at": "2026-12-19T00:13:48Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela"
-        }
-      ]
-    },
-    {
       "id": "rss-19d5fb45d90c",
       "category": "europe",
       "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -356,7 +356,7 @@
         "lat": 45.94,
         "lon": 24.97
       },
-      "published_at": "2026-12-19T16:20:25Z",
+      "published_at": "2026-12-19T17:22:40Z",
       "sources": [
         {
           "name": "BBC News",
@@ -688,6 +688,25 @@
       ]
     },
     {
+      "id": "rss-5c2742c828ed",
+      "category": "africa",
+      "title": "Emotional Root leads England before Ackerman ton",
+      "summary": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+      "details": null,
+      "location": {
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
+      },
+      "published_at": "2026-12-19T15:53:14Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-309b41b52f86",
       "category": "africa",
       "title": "US says thousands of Somali refugees could be deported",
@@ -779,25 +798,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/c3ly77yjyv94o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-bb8d46d14fcb",
-      "category": "africa",
-      "title": "Eight people die as floods hit Tanzania's main city",
-      "summary": "Weather agencies have warned that more rainfall is expected in the country in the coming days.",
-      "details": null,
-      "location": {
-        "name": "Tanzania",
-        "lat": -6.37,
-        "lon": 34.89
-      },
-      "published_at": "2026-12-18T12:34:50Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -916,6 +916,36 @@
       ]
     },
     {
+      "id": "rss-d62847efa9a0",
+      "category": "sports",
+      "title": "Cardiff continue derby dominance against Dragons",
+      "summary": "Cardiff continue their dominance against Dragons with a 22nd successive win over their Welsh rivals.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T17:13:29Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/c65y1y383lnro?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-331a93db974b",
+      "category": "sports",
+      "title": "Ford guides Sale to shock win at leaders Leicester",
+      "summary": "George Ford kicks 16 points as Sale upset the form book to win 31-24 at Prem leaders Leicester.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T17:13:03Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmj4r7neknr9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-9e8302f50f4f",
       "category": "sports",
       "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
@@ -984,40 +1014,6 @@
         {
           "name": "CBS Sports",
           "url": "https://www.cbssports.com/college-basketball/news/kansas-ohio-state-cbs-sports-classic-prediction-pick-odds-spread/"
-        }
-      ]
-    },
-    {
-      "id": "rss-474f69693d04",
-      "category": "sports",
-      "title": "Japanese pitching sensation Shoki Oda signs with NPB's Yomiuri Giants despite strong interest from MLB teams",
-      "summary": "Oda, 18, is widely considered one of the top amateur pitchers in the world",
-      "details": null,
-      "location": {
-        "name": "Japan",
-        "lat": 36.2,
-        "lon": 138.25
-      },
-      "published_at": "2026-12-19T16:38:11Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/mlb/news/shoki-oda-mlb-japanese-pitching-phenom-npb-yomiuri-giants/"
-        }
-      ]
-    },
-    {
-      "id": "rss-751706ae3f49",
-      "category": "sports",
-      "title": "Wake Forest hires Matt Entz: Demon Deacons tap Fresno State coach to replace Jake Dickert",
-      "summary": "Entz led North Dakota State to a pair of FCS national championships",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T16:33:33Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/wake-forest-hire-matt-entz-fresno-state-jake-dickert/"
         }
       ]
     },
