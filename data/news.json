@@ -1,119 +1,138 @@
 {
-  "updated_at": "2026-12-18T21:45:40Z",
+  "updated_at": "2026-12-19T01:05:57Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
     {
-      "id": "rss-bcc4bd64b0b0",
+      "id": "rss-f5c3ce2d803a",
       "category": "local",
-      "title": "Armed Robbery at Fort Collins Gas Station Prompts Search",
-      "summary": "Authorities have released surveillance images of a suspect wanted in connection with an armed robbery at a Fort Collins-area gas station. → Read the full story: Armed Robbery at Fort Collins Gas Station Prompts Search",
+      "title": "Jury says Windsor didn’t violate wastewater pact with Greeley",
+      "summary": "A Weld District Court jury decided Friday that the Town of Windsor did not breach a 2008...",
       "details": null,
       "location": {
-        "name": "Fort Collins",
-        "lat": 40.5853,
-        "lon": -105.0844
+        "name": "Greeley",
+        "lat": 40.4233,
+        "lon": -104.7091
       },
-      "published_at": "2026-12-18T18:46:38Z",
+      "published_at": "2026-12-19T00:37:25Z",
       "sources": [
         {
-          "name": "North Forty News",
-          "url": "https://northfortynews.com/category/news/armed-robbery-at-fort-collins-gas-station-prompts-search/"
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/18/jury-says-windsor-didnt-violate-wastewater-pact-with-greeley/"
         }
       ]
     },
     {
-      "id": "rss-0dfbe0c24a06",
+      "id": "rss-f1d07ac96df9",
       "category": "local",
-      "title": "North Forty Gardener: Creating Winter Beauty with Evergreens",
-      "summary": "Empty summer flowerpots can find new purpose this winter. Learn how to use evergreen branches, colorful twigs and dried garden plants to create outdoor arrangements that last beyond the holidays, even in Northern Colorado's dry and windy climate. → Read the full story: North…",
+      "title": "Judge to rule ‘shortly’ on Greeley campaign-finance complaint",
+      "summary": "After hearing nearly two and a half hours of testimony Friday, an administrative law judge said he...",
       "details": null,
       "location": {
-        "name": "Colorado",
-        "lat": 39.0,
-        "lon": -105.5
+        "name": "Greeley",
+        "lat": 40.4233,
+        "lon": -104.7091
       },
-      "published_at": "2026-12-18T17:00:00Z",
+      "published_at": "2026-12-18T22:45:08Z",
       "sources": [
         {
-          "name": "North Forty News",
-          "url": "https://northfortynews.com/category/gardens-landscapes/north-forty-gardener-creating-winter-beauty-with-evergreens/"
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/18/judge-to-rule-shortly-on-greeley-campaign-finance-complaint/"
         }
       ]
     },
     {
-      "id": "rss-4e406532f089",
+      "id": "rss-1c395a8608e2",
       "category": "local",
-      "title": "EDC’s new CHIPS Zone in Weld to aid BAE, future firms",
-      "summary": "A CHIPS Zone including several noncontiguous parcels in Weld County was approved Thursday by the...",
+      "title": "Vail concedes board seat to ex-Disney chief",
+      "summary": "Vail Resorts Inc. said Thursday that former Disney CEO Robert Chapek, a nominee for the ski-area...",
+      "details": null,
+      "location": {
+        "name": "Vail",
+        "lat": 39.6403,
+        "lon": -106.3742
+      },
+      "published_at": "2026-12-18T22:39:26Z",
+      "sources": [
+        {
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/18/vail-concedes-board-seat-to-ex-disney-chief/"
+        }
+      ]
+    },
+    {
+      "id": "rss-2453a3800912",
+      "category": "local",
+      "title": "Paul set to retire after 28 years at Elevations",
+      "summary": "For Dennis Paul, who is retiring this month after 28 years with Elevations Credit Union, what...",
       "details": null,
       "location": {
         "name": "Loveland",
         "lat": 40.3978,
         "lon": -105.075
       },
-      "published_at": "2026-12-18T15:25:29Z",
+      "published_at": "2026-12-18T22:32:01Z",
       "sources": [
         {
           "name": "BizWest",
-          "url": "https://bizwest.com/2026/12/18/edcs-new-chips-zone-in-weld-county-to-aid-bae-future-firms/"
+          "url": "https://bizwest.com/2026/12/18/paul-set-to-retire-after-28-years-at-elevations/"
         }
       ]
     },
     {
-      "id": "rss-75b66e636992",
+      "id": "rss-976bfaee0db6",
       "category": "local",
-      "title": "Dumler named Berthoud’s water utilities director",
-      "summary": "Savana Dumler has been named director of water utilities for the Town of...",
+      "title": "Nederland slashes budget to cover Eldora acquisition costs",
+      "summary": "Nederland officials this week approved a slashed 2027 budget that features transfers from the...",
       "details": null,
       "location": {
-        "name": "Berthoud",
-        "lat": 40.3083,
-        "lon": -105.0811
+        "name": "Loveland",
+        "lat": 40.3978,
+        "lon": -105.075
       },
-      "published_at": "2026-12-18T15:18:25Z",
+      "published_at": "2026-12-18T22:26:40Z",
       "sources": [
         {
           "name": "BizWest",
-          "url": "https://bizwest.com/2026/12/18/dumler-named-berthouds-water-utilities-director/"
+          "url": "https://bizwest.com/2026/12/18/nederland-slashes-budget-to-cover-eldora-acquisition-costs/"
         }
       ]
     },
     {
-      "id": "rss-04d5ae902e90",
+      "id": "rss-d64d9978bd55",
       "category": "local",
-      "title": "Smucker’s to increase production of Uncrustables",
-      "summary": "Despite efforts to increase production at plants including a seven-year-old facility in Longmont,...",
+      "title": "Larimer, Broomfield post lowest local jobless rate",
+      "summary": "Colorado’s seasonally adjusted unemployment rate was flat at 4.4% from October to November, new...",
       "details": null,
       "location": {
-        "name": "Longmont",
-        "lat": 40.1672,
-        "lon": -105.1019
+        "name": "Broomfield",
+        "lat": 39.9205,
+        "lon": -105.0867
       },
-      "published_at": "2026-12-18T14:54:16Z",
+      "published_at": "2026-12-18T22:21:09Z",
       "sources": [
         {
           "name": "BizWest",
-          "url": "https://bizwest.com/2026/12/18/smuckers-to-increase-production-of-uncrustables/"
+          "url": "https://bizwest.com/2026/12/18/larimer-broomfield-post-lowest-local-jobless-rate/"
         }
       ]
     },
     {
-      "id": "rss-7e0bfdc0a5eb",
-      "category": "local",
-      "title": "What’s Wrong With Our Value System (Chapter 6)",
-      "summary": "In his sixth annual examination of college football’s costly coaching decisions, Timnath columnist Phil Goldstein questions what hundreds of millions of dollars in contract buyouts reveal about our society’s values—and what that money could accomplish elsewhere. → Read the full…",
+      "id": "rss-289fe2a658f9",
+      "category": "metro",
+      "title": "Contractor is training staff at Hudson detention center while construction is on hold, ICE says",
+      "summary": "An ICE official told a federal judge the agency is complying with a court order prohibiting construction and operation of the nearly 1,200-bed facility",
       "details": null,
       "location": {
-        "name": "Timnath",
-        "lat": 40.5294,
-        "lon": -104.9858
+        "name": "Denver",
+        "lat": 39.7392,
+        "lon": -104.9903
       },
-      "published_at": "2026-12-18T14:00:00Z",
+      "published_at": "2026-12-18T22:55:45Z",
       "sources": [
         {
-          "name": "North Forty News",
-          "url": "https://northfortynews.com/category/columns/whats-wrong-with-our-value-system-chapter-6/"
+          "name": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/18/ice-says-contractor-is-training-staff-at-hudson-detention-center/"
         }
       ]
     },
@@ -213,135 +232,135 @@
       ]
     },
     {
-      "id": "rss-e44f3c8ede57",
-      "category": "metro",
-      "title": "Vail Resorts faces setback amid key season for world’s largest resort operator, Colorado mountain towns",
-      "summary": "Declining pass sales, slow-to-snow December and fewer bookings have resort town economies on edge.",
+      "id": "rss-3afc98bed829",
+      "category": "us",
+      "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+      "summary": "The State Department said Rubio made the decision Friday and it would allow the Department of Homeland Security to begin removal proceedings of all Somali refugees who have not become lawful permanent residents.",
       "details": null,
       "location": {
-        "name": "Vail",
-        "lat": 39.6403,
-        "lon": -106.3742
+        "name": "Somalia",
+        "lat": 5.15,
+        "lon": 46.2
       },
-      "published_at": "2026-12-18T11:05:00Z",
+      "published_at": "2026-12-19T00:31:58Z",
       "sources": [
         {
-          "name": "The Colorado Sun",
-          "url": "https://coloradosun.com/2026/12/18/vail-resorts-loses-proxy-battle-amid-key-season/"
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines"
         }
       ]
     },
     {
-      "id": "rss-576030d25832",
+      "id": "rss-8028952a0b25",
       "category": "us",
-      "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
-      "summary": "Luigi Mangione was sentenced to more than 35 years in prison on Friday for fatally stalking UnitedHealthcare CEO Brian Thompson, whose family tearfully told the court he wasn't a symbol of corporate greed and didn't deserve to be gunned down on a Manhattan sidewalk.",
+      "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+      "summary": "A Manhattan federal court jury returned the guilty verdict Friday against U.S. Special Forces soldier Gannon Ken Van Dyke. It acquitted him of four other charges, including allegations that he used military secrets for personal gain.",
+      "details": null,
+      "location": {
+        "name": "Venezuela",
+        "lat": 6.42,
+        "lon": -66.59
+      },
+      "published_at": "2026-12-19T00:13:48Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela"
+        }
+      ]
+    },
+    {
+      "id": "rss-f54ae6b6f6d8",
+      "category": "us",
+      "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+      "summary": "Some AI-powered talking toys have landed on the naughty lists of major U.S. retailers this holiday season for veering into sexually explicit topics, offering dangerous suggestions and potentially harming children's development during conversations.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-19T00:07:39Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice"
+        }
+      ]
+    },
+    {
+      "id": "rss-b98be9000cd3",
+      "category": "us",
+      "title": "News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing",
+      "summary": "In our news wrap Friday, a federal judge in New York sentenced Luigi Mangione to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson, Elizabeth Holmes is seeking to have her fraud conviction vacated in a bid to secure her release from prison and…",
       "details": null,
       "location": {
         "name": "New York",
         "lat": 40.7128,
         "lon": -74.006
       },
-      "published_at": "2026-12-18T21:34:54Z",
+      "published_at": "2026-12-18T23:55:20Z",
       "sources": [
         {
           "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo"
+          "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing"
         }
       ]
     },
     {
-      "id": "rss-b8a6f9b6841e",
+      "id": "rss-578123297ab8",
       "category": "us",
-      "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
-      "summary": "It's an ambitious undertaking for the Democrats, who swept to power after the blowout midterm elections and won a 260-seat House majority, one of the biggest for either party in more than 30 years.",
+      "title": "Congo races to contain Ebola as outbreak nears city of 17 million",
+      "summary": "The Democratic Republic of the Congo is in the grip of the second-largest Ebola outbreak on record, with more than 13,000 confirmed cases, over 6,500 deaths and no approved vaccine for the rare strain driving it. Geoff Bennett discussed the growing crisis with Anne Rimoin, a…",
+      "details": null,
+      "location": {
+        "name": "DR Congo",
+        "lat": -4.04,
+        "lon": 21.76
+      },
+      "published_at": "2026-12-18T23:50:58Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million"
+        }
+      ]
+    },
+    {
+      "id": "rss-07d3f0b97438",
+      "category": "us",
+      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
       "details": null,
       "location": {
         "name": "Washington, DC",
         "lat": 38.9072,
         "lon": -77.0369
       },
-      "published_at": "2026-12-18T21:17:51Z",
+      "published_at": "2026-12-18T23:47:40Z",
       "sources": [
         {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
         }
       ]
     },
     {
-      "id": "rss-ad8b94bbc788",
-      "category": "us",
-      "title": "11 favorite movies to watch from 2026, according to our experts",
-      "summary": "As life slows down during the holidays, there is no better time to catch up on the year's best films.",
+      "id": "rss-a23ede57b57a",
+      "category": "europe",
+      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
       "details": null,
       "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17
       },
-      "published_at": "2026-12-18T21:05:29Z",
+      "published_at": "2026-12-18T21:45:15Z",
       "sources": [
         {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/arts/11-favorite-movies-to-watch-from-2026-according-to-our-experts"
-        }
-      ]
-    },
-    {
-      "id": "rss-358427764e8c",
-      "category": "us",
-      "title": "UN approves conditions for drawdown of the nearly 50-year peacekeeping force in Lebanon",
-      "summary": "The resolution enables the peacekeeping force, known as the U.N. Interim Force in Lebanon, to escort humanitarian convoys and assist the Lebanese armed forces with certain tasks during the yearlong drawdown that is set to begin Dec. 31.",
-      "details": null,
-      "location": {
-        "name": "Lebanon",
-        "lat": 33.85,
-        "lon": 35.86
-      },
-      "published_at": "2026-12-18T19:51:09Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/world/un-approves-conditions-for-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon"
-        }
-      ]
-    },
-    {
-      "id": "rss-c4f8afef6851",
-      "category": "us",
-      "title": "Ex-Philippine vice president accepts her removal from office, asks followers not to protest",
-      "summary": "Duterte, however, said the vice presidency was stolen from her as part of what she regarded as continuing political attacks. She said she would wait until the New Year for her lawyers' recommendations on what she should do next.",
-      "details": null,
-      "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
-      },
-      "published_at": "2026-12-18T19:35:37Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest"
-        }
-      ]
-    },
-    {
-      "id": "rss-4c587e5f5bd6",
-      "category": "us",
-      "title": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
-      "summary": "After a dinner on Tuesday between Chinese leader Xi Jinping and Trump on the sidelines of the Group of 20 summit, the Chinese Foreign Ministry said Trump told Xi that the United States \"did not support the views and actions of Taiwan's leader.\"",
-      "details": null,
-      "location": {
-        "name": "China",
-        "lat": 35.86,
-        "lon": 104.2
-      },
-      "published_at": "2026-12-18T19:23:08Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -361,25 +380,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found"
-        }
-      ]
-    },
-    {
-      "id": "rss-a23ede57b57a",
-      "category": "europe",
-      "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-      "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-      "details": null,
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.38,
-        "lon": 31.17
-      },
-      "published_at": "2026-12-18T18:22:59Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -574,6 +574,25 @@
       ]
     },
     {
+      "id": "rss-c85842f0f44b",
+      "category": "asia-pacific",
+      "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+      "summary": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+      "details": null,
+      "location": {
+        "name": "Hong Kong",
+        "lat": 22.3193,
+        "lon": 114.1694
+      },
+      "published_at": "2026-12-18T23:01:59Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-156d7bca4ddf",
       "category": "asia-pacific",
       "title": "First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment",
@@ -669,21 +688,21 @@
       ]
     },
     {
-      "id": "rss-01cd84fd7f07",
-      "category": "asia-pacific",
-      "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-      "summary": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
+      "id": "rss-5235b0ec7e22",
+      "category": "africa",
+      "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+      "summary": "A deal to provide cheaper drugs will help some patients, but experts say this does not go far enough.",
       "details": null,
       "location": {
-        "name": "Japan",
-        "lat": 36.2,
-        "lon": 138.25
+        "name": "Kenya",
+        "lat": -0.02,
+        "lon": 37.91
       },
-      "published_at": "2026-12-18T08:12:12Z",
+      "published_at": "2026-12-19T00:28:59Z",
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -783,21 +802,21 @@
       ]
     },
     {
-      "id": "rss-96bff36a4352",
-      "category": "africa",
-      "title": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
-      "summary": "Recent attacks have added to a longstanding conflict involving land, grazing rights, farming and cattle rustling.",
+      "id": "rss-a68b529a9987",
+      "category": "americas",
+      "title": "Nicaraguan poet Madeline Mendieta Sevilla reportedly detained by ICE",
+      "summary": "PEN America has called for Mendieta, who has faced persecution by the Nicaraguan government, to be released Nicaraguan poet Madeline Mendieta Sevilla has reportedly been detained by US Immigration and Customs Enforcement (ICE), and is being held at a detention center in…",
       "details": null,
       "location": {
-        "name": "Nigeria",
-        "lat": 9.08,
-        "lon": 8.68
+        "name": "Latin America",
+        "lat": -8.0,
+        "lon": -60.0
       },
-      "published_at": "2026-12-18T00:17:57Z",
+      "published_at": "2026-12-19T00:26:18Z",
       "sources": [
         {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/nicaraguan-poet-madeline-mendieta-sevilla-detained-ice"
         }
       ]
     },
@@ -897,123 +916,172 @@
       ]
     },
     {
-      "id": "rss-8da0d7688135",
-      "category": "americas",
-      "title": "At least 21 killed by mudslide in Peruvian Andes",
-      "summary": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+      "id": "rss-596ac51c7ef6",
+      "category": "sports",
+      "title": "Kalen DeBoer has work to do and fences to mend ahead of tenure-defining 2027 at Alabama",
+      "summary": "There are boosters deeply frustrated over how DeBoer and his camp have handled Michigan's interest the last two years, but he'll need their money to bolster the 2027 offense",
       "details": null,
       "location": {
-        "name": "Peru",
-        "lat": -9.19,
-        "lon": -75.02
+        "name": "Michigan",
+        "lat": 44.31,
+        "lon": -85.6
       },
-      "published_at": "2026-12-18T17:01:26Z",
+      "published_at": "2026-12-19T00:46:06Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/kalen-deboer-offseason-work-tenure-defining-2027-alabama/"
+        }
+      ]
+    },
+    {
+      "id": "rss-04af95cb2939",
+      "category": "sports",
+      "title": "Indiana vs. BYU prediction, pick, odds, spread: Reigning champs carry a grievance into CFP opener",
+      "summary": "The 2026-27 College Football Playoff kicks off Friday night with an intriguing first-round matchup",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T00:43:30Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-d22c71eb4235",
+      "category": "sports",
+      "title": "College basketball picks, schedule: Predictions for CBS Sports Classic, Arkansas-Arizona, Top 25 games",
+      "summary": "Against-the-spread picks and analysis for a loaded Saturday slate featuring a CBS tripleheader of Kansas-Ohio State, Kentucky-North Carolina and Michigan State-Gonzaga",
+      "details": null,
+      "location": {
+        "name": "Michigan",
+        "lat": 44.31,
+        "lon": -85.6
+      },
+      "published_at": "2026-12-19T00:39:20Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-basketball/news/ncaa-picks-schedule-predictions-cbs-sports-classic-arkansas-arizona-top-25-games/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a76b34bebeaa",
+      "category": "sports",
+      "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
+      "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T00:37:43Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/"
+        }
+      ]
+    },
+    {
+      "id": "rss-3b1bde122709",
+      "category": "sports",
+      "title": "Kansas vs. Ohio State prediction, pick, odds, spread: Matchups to know in CBS Sports Classic",
+      "summary": "Potential 2027 NBA Draft top pick Tyran Stokes and an experienced Jayhawks squad take center stage at Madison Square Garden against sharpshooting Buckeyes guard John Mobley Jr",
+      "details": null,
+      "location": {
+        "name": "Kansas",
+        "lat": 39.01,
+        "lon": -98.48
+      },
+      "published_at": "2026-12-19T00:37:00Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-basketball/news/kansas-ohio-state-cbs-sports-classic-prediction-pick-odds-spread/"
+        }
+      ]
+    },
+    {
+      "id": "rss-5188ddefadf4",
+      "category": "sports",
+      "title": "Kentucky vs. North Carolina prediction, pick, odds, spread: Wildcats meet Tar Heels in CBS Sports Classic",
+      "summary": "Both blue bloods have found their footing after rough starts, and the winner at Madison Square Garden could climb straight into the next AP Top 25",
+      "details": null,
+      "location": {
+        "name": "North Carolina",
+        "lat": 35.76,
+        "lon": -79.02
+      },
+      "published_at": "2026-12-19T00:34:32Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-basketball/news/kentucky-north-carolina-prediction-pick-odds-spread/"
+        }
+      ]
+    },
+    {
+      "id": "rss-65afb7f0bacb",
+      "category": "world-finance",
+      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T23:35:23Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-016037987418",
+      "category": "world-finance",
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T23:01:42Z",
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "rss-a6d080ffac44",
-      "category": "sports",
-      "title": "Fantasy football rankings Week 15: Dave Richard's tough start/sit calls for the first round of the playoffs",
-      "summary": "Every NFL team is playing as the postseason draws near, making key backfield splits, target distributions, and matchup trends essential for setting lineups",
+      "id": "rss-3f6d47e6f2b9",
+      "category": "world-finance",
+      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
+      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-18T21:27:14Z",
+      "published_at": "2026-12-18T22:13:40Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-rankings-week-15-dave-richards-tough-startsit-calls-for-the-first-round-of-the-playoffs/"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
         }
       ]
     },
     {
-      "id": "rss-5446bafdb7f9",
-      "category": "sports",
-      "title": "Fantasy football Week 15 PPR Cheat Sheet: Saquon Barkley faces a playoff reckoning against Seattle",
-      "summary": "Saquon Barkley and DeVonta Smith draw unfavorable matchups, while Anthony Richardson and Blake Corum earn higher confidence scores",
+      "id": "rss-c8d402093352",
+      "category": "world-finance",
+      "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+      "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
       "details": null,
       "location": {
-        "name": "Seattle",
-        "lat": 47.6062,
-        "lon": -122.3321
+        "name": "Canada",
+        "lat": 56.13,
+        "lon": -106.35
       },
-      "published_at": "2026-12-18T21:27:00Z",
+      "published_at": "2026-12-18T21:47:27Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-ppr-cheat-sheet/"
-        }
-      ]
-    },
-    {
-      "id": "rss-19fee4e0cc11",
-      "category": "sports",
-      "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "details": null,
-      "location": {
-        "name": "Denver",
-        "lat": 39.7392,
-        "lon": -104.9903
-      },
-      "published_at": "2026-12-18T21:24:08Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-for-week-15-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-a4c2e98d0cab",
-      "category": "sports",
-      "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
-      "summary": "Plymouth Argyle boss Tom Cleverley on brink of joining Norwegian club Rosenborg.",
-      "details": null,
-      "location": {
-        "name": "Norway",
-        "lat": 60.47,
-        "lon": 8.47
-      },
-      "published_at": "2026-12-18T21:17:26Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-5479a1f23177",
-      "category": "sports",
-      "title": "Debutant Coates, 20, beats two-time winner Wright",
-      "summary": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T21:14:45Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-7a1f444423bb",
-      "category": "sports",
-      "title": "Pacers put in major bind with Tyrese Haliburton expected to miss 'extended' time with another hamstring injury",
-      "summary": "Indiana hoped to return to contention in the East with Haliburton back on the court, but things have not gone according to plan",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T21:13:00Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nba/news/tyrese-haliburton-injury-update-timeline-hamstring-pacers/"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html"
         }
       ]
     },
@@ -1048,70 +1116,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-9300250b8464",
-      "category": "world-finance",
-      "title": "Gas bills to rise by £237 a year from January",
-      "summary": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T21:26:25Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-8de84418be7a",
-      "category": "world-finance",
-      "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-      "summary": "Iran's Revolutionary Guards Navy on Wednesday declared a \"new phase\" of management of the strategically vital Strait of Hormuz.",
-      "details": null,
-      "location": {
-        "name": "Iran",
-        "lat": 32.43,
-        "lon": 53.69
-      },
-      "published_at": "2026-12-18T20:06:55Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-2414218535d5",
-      "category": "world-finance",
-      "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-      "summary": "The National Security Agency flagged AI discoveries as it urged vendors to speed up adoption of quantum-hardened encryption systems.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T19:58:58Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-ea35ae01875e",
-      "category": "world-finance",
-      "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
-      "summary": "Zipline will shuttle same-day and ultrafast Amazon deliveries in select areas beginning next year.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T19:25:48Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html"
         }
       ]
     }

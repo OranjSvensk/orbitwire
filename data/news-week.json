@@ -1,10 +1,252 @@
 {
-  "updated_at": "2026-12-18T21:45:41Z",
+  "updated_at": "2026-12-19T01:05:57Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-18",
       "stories": [
+        {
+          "id": "rss-596ac51c7ef6",
+          "category": "sports",
+          "title": "Kalen DeBoer has work to do and fences to mend ahead of tenure-defining 2027 at Alabama",
+          "place": "Michigan",
+          "lat": 44.31,
+          "lon": -85.6,
+          "published_at": "2026-12-19T00:46:06Z",
+          "url": "https://www.cbssports.com/college-football/news/kalen-deboer-offseason-work-tenure-defining-2027-alabama/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-d22c71eb4235",
+          "category": "sports",
+          "title": "College basketball picks, schedule: Predictions for CBS Sports Classic, Arkansas-Arizona, Top 25 games",
+          "place": "Michigan",
+          "lat": 44.31,
+          "lon": -85.6,
+          "published_at": "2026-12-19T00:39:20Z",
+          "url": "https://www.cbssports.com/college-basketball/news/ncaa-picks-schedule-predictions-cbs-sports-classic-arkansas-arizona-top-25-games/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-f5c3ce2d803a",
+          "category": "local",
+          "title": "Jury says Windsor didn’t violate wastewater pact with Greeley",
+          "place": "Greeley",
+          "lat": 40.4233,
+          "lon": -104.7091,
+          "published_at": "2026-12-19T00:37:25Z",
+          "url": "https://bizwest.com/2026/12/18/jury-says-windsor-didnt-violate-wastewater-pact-with-greeley/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-3b1bde122709",
+          "category": "sports",
+          "title": "Kansas vs. Ohio State prediction, pick, odds, spread: Matchups to know in CBS Sports Classic",
+          "place": "Kansas",
+          "lat": 39.01,
+          "lon": -98.48,
+          "published_at": "2026-12-19T00:37:00Z",
+          "url": "https://www.cbssports.com/college-basketball/news/kansas-ohio-state-cbs-sports-classic-prediction-pick-odds-spread/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-5188ddefadf4",
+          "category": "sports",
+          "title": "Kentucky vs. North Carolina prediction, pick, odds, spread: Wildcats meet Tar Heels in CBS Sports Classic",
+          "place": "North Carolina",
+          "lat": 35.76,
+          "lon": -79.02,
+          "published_at": "2026-12-19T00:34:32Z",
+          "url": "https://www.cbssports.com/college-basketball/news/kentucky-north-carolina-prediction-pick-odds-spread/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-95438c530aa6",
+          "category": "sports",
+          "title": "Michigan State vs. Gonzaga prediction, pick, odds, spread: Spartans meet Bulldogs in marquee matchup",
+          "place": "Michigan",
+          "lat": 44.31,
+          "lon": -85.6,
+          "published_at": "2026-12-19T00:32:32Z",
+          "url": "https://www.cbssports.com/college-basketball/news/michigan-state-gonzaga-prediction-pick-odds-spread-acrisure/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-3afc98bed829",
+          "category": "us",
+          "title": "Somali refugees without permanent residence can be deported, Rubio determines",
+          "place": "Somalia",
+          "lat": 5.15,
+          "lon": 46.2,
+          "published_at": "2026-12-19T00:31:58Z",
+          "url": "https://www.pbs.org/newshour/politics/somali-refugees-without-permanent-residence-can-be-deported-rubio-determines",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-5235b0ec7e22",
+          "category": "africa",
+          "title": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+          "place": "Kenya",
+          "lat": -0.02,
+          "lon": 37.91,
+          "published_at": "2026-12-19T00:28:59Z",
+          "url": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-a68b529a9987",
+          "category": "americas",
+          "title": "Nicaraguan poet Madeline Mendieta Sevilla reportedly detained by ICE",
+          "place": "Latin America",
+          "lat": -8.0,
+          "lon": -60.0,
+          "published_at": "2026-12-19T00:26:18Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/nicaraguan-poet-madeline-mendieta-sevilla-detained-ice",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-8028952a0b25",
+          "category": "us",
+          "title": "U.S. soldier convicted of wire fraud in case involving bets on Maduro's ouster in Venezuela",
+          "place": "Venezuela",
+          "lat": 6.42,
+          "lon": -66.59,
+          "published_at": "2026-12-19T00:13:48Z",
+          "url": "https://www.pbs.org/newshour/nation/u-s-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-f54ae6b6f6d8",
+          "category": "us",
+          "title": "Major retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-19T00:07:39Z",
+          "url": "https://www.pbs.org/newshour/economy/major-retailers-pull-ai-chatbot-toys-after-consumer-tests-yield-sex-talk-and-dangerous-advice",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-b98be9000cd3",
+          "category": "us",
+          "title": "News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing",
+          "place": "New York",
+          "lat": 40.7128,
+          "lon": -74.006,
+          "published_at": "2026-12-18T23:55:20Z",
+          "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-578123297ab8",
+          "category": "us",
+          "title": "Congo races to contain Ebola as outbreak nears city of 17 million",
+          "place": "DR Congo",
+          "lat": -4.04,
+          "lon": 21.76,
+          "published_at": "2026-12-18T23:50:58Z",
+          "url": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-07d3f0b97438",
+          "category": "us",
+          "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-18T23:47:40Z",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
+          "source": "NPR"
+        },
+        {
+          "id": "rss-232e07f29d6d",
+          "category": "sports",
+          "title": "Texas court denies NCAA's appeal in Thomas Castellanos College Football Playoff eligibility case",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-18T23:10:55Z",
+          "url": "https://www.cbssports.com/college-football/news/ncaa-appeals-court-thomas-castellanos-texas-techs-cfp-miami/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-c85842f0f44b",
+          "category": "asia-pacific",
+          "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
+          "place": "Hong Kong",
+          "lat": 22.3193,
+          "lon": 114.1694,
+          "published_at": "2026-12-18T23:01:59Z",
+          "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-289fe2a658f9",
+          "category": "metro",
+          "title": "Contractor is training staff at Hudson detention center while construction is on hold, ICE says",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-18T22:55:45Z",
+          "url": "https://coloradosun.com/2026/12/18/ice-says-contractor-is-training-staff-at-hudson-detention-center/",
+          "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-f1d07ac96df9",
+          "category": "local",
+          "title": "Judge to rule ‘shortly’ on Greeley campaign-finance complaint",
+          "place": "Greeley",
+          "lat": 40.4233,
+          "lon": -104.7091,
+          "published_at": "2026-12-18T22:45:08Z",
+          "url": "https://bizwest.com/2026/12/18/judge-to-rule-shortly-on-greeley-campaign-finance-complaint/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-1c395a8608e2",
+          "category": "local",
+          "title": "Vail concedes board seat to ex-Disney chief",
+          "place": "Vail",
+          "lat": 39.6403,
+          "lon": -106.3742,
+          "published_at": "2026-12-18T22:39:26Z",
+          "url": "https://bizwest.com/2026/12/18/vail-concedes-board-seat-to-ex-disney-chief/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-2453a3800912",
+          "category": "local",
+          "title": "Paul set to retire after 28 years at Elevations",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-18T22:32:01Z",
+          "url": "https://bizwest.com/2026/12/18/paul-set-to-retire-after-28-years-at-elevations/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-976bfaee0db6",
+          "category": "local",
+          "title": "Nederland slashes budget to cover Eldora acquisition costs",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-18T22:26:40Z",
+          "url": "https://bizwest.com/2026/12/18/nederland-slashes-budget-to-cover-eldora-acquisition-costs/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-d64d9978bd55",
+          "category": "local",
+          "title": "Larimer, Broomfield post lowest local jobless rate",
+          "place": "Broomfield",
+          "lat": 39.9205,
+          "lon": -105.0867,
+          "published_at": "2026-12-18T22:21:09Z",
+          "url": "https://bizwest.com/2026/12/18/larimer-broomfield-post-lowest-local-jobless-rate/",
+          "source": "BizWest"
+        },
         {
           "id": "rss-ef99be9b5147",
           "category": "world-finance",
@@ -15,39 +257,6 @@
           "published_at": "2026-12-18T21:38:05Z",
           "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
           "source": "CNBC"
-        },
-        {
-          "id": "rss-576030d25832",
-          "category": "us",
-          "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
-          "place": "New York",
-          "lat": 40.7128,
-          "lon": -74.006,
-          "published_at": "2026-12-18T21:34:54Z",
-          "url": "https://www.pbs.org/newshour/nation/luigi-mangione-sentenced-to-more-than-35-years-in-prison-in-killing-of-unitedhealthcare-ceo",
-          "source": "PBS News"
-        },
-        {
-          "id": "rss-5446bafdb7f9",
-          "category": "sports",
-          "title": "Fantasy football Week 15 PPR Cheat Sheet: Saquon Barkley faces a playoff reckoning against Seattle",
-          "place": "Seattle",
-          "lat": 47.6062,
-          "lon": -122.3321,
-          "published_at": "2026-12-18T21:27:00Z",
-          "url": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-ppr-cheat-sheet/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-19fee4e0cc11",
-          "category": "sports",
-          "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
-          "place": "Denver",
-          "lat": 39.7392,
-          "lon": -104.9903,
-          "published_at": "2026-12-18T21:24:08Z",
-          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-lines-best-bets-for-week-15-2026/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-029ccae4c659",
@@ -61,48 +270,15 @@
           "source": "BBC News"
         },
         {
-          "id": "rss-b8a6f9b6841e",
-          "category": "us",
-          "title": "House Democratic Leader Jeffries unveils agenda for first 100 hours of the new Congress",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T21:17:51Z",
-          "url": "https://www.pbs.org/newshour/politics/house-democratic-leader-jeffries-unveils-agenda-for-first-100-hours-of-the-new-congress",
-          "source": "PBS News"
-        },
-        {
-          "id": "rss-a4c2e98d0cab",
-          "category": "sports",
-          "title": "Plymouth boss Cleverley on brink of leaving for Rosenborg",
-          "place": "Norway",
-          "lat": 60.47,
-          "lon": 8.47,
-          "published_at": "2026-12-18T21:17:26Z",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "id": "rss-ad8b94bbc788",
-          "category": "us",
-          "title": "11 favorite movies to watch from 2026, according to our experts",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T21:05:29Z",
-          "url": "https://www.pbs.org/newshour/arts/11-favorite-movies-to-watch-from-2026-according-to-our-experts",
-          "source": "PBS News"
-        },
-        {
-          "id": "rss-b176962dc9a1",
-          "category": "sports",
-          "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
-          "place": "Spain",
-          "lat": 40.46,
-          "lon": -3.75,
-          "published_at": "2026-12-18T20:53:24Z",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
+          "id": "rss-0dfeb19fb597",
+          "category": "americas",
+          "title": "Arizona becomes fastest growing supplier of guns trafficked to Mexico",
+          "place": "Arizona",
+          "lat": 34.0489,
+          "lon": -111.0937,
+          "published_at": "2026-12-18T20:58:21Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/18/arizona-guns-trafficking-mexico",
+          "source": "The Guardian"
         },
         {
           "id": "rss-0a2ed5945fe8",
@@ -114,28 +290,6 @@
           "published_at": "2026-12-18T20:48:02Z",
           "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-73b5c5f82c15",
-          "category": "sports",
-          "title": "Ranking every Players Era Showcase game: JuJu Watkins vs. Hannah Hidalgo leads the way",
-          "place": "Las Vegas",
-          "lat": 36.1699,
-          "lon": -115.1398,
-          "published_at": "2026-12-18T20:36:49Z",
-          "url": "https://www.cbssports.com/womens-college-basketball/news/players-era-showcase-rankings-juju-watkins-hannah-hidalgo-usc-notre-dame/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-aa732130ec08",
-          "category": "sports",
-          "title": "Heat vs. Clippers prediction, line, odds: Proven model reveals NBA picks for Friday, Dec. 18",
-          "place": "Miami",
-          "lat": 25.7617,
-          "lon": -80.1918,
-          "published_at": "2026-12-18T20:28:41Z",
-          "url": "https://www.cbssports.com/betting/news/heat-clippers-prediction-line-odds-proven-model-reveals-nba-picks-friday-december-18/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-5e68c4bcf657",
@@ -171,17 +325,6 @@
           "source": "Denverite"
         },
         {
-          "id": "rss-358427764e8c",
-          "category": "us",
-          "title": "UN approves conditions for drawdown of the nearly 50-year peacekeeping force in Lebanon",
-          "place": "Lebanon",
-          "lat": 33.85,
-          "lon": 35.86,
-          "published_at": "2026-12-18T19:51:09Z",
-          "url": "https://www.pbs.org/newshour/world/un-approves-conditions-for-drawdown-of-the-nearly-50-year-peacekeeping-force-in-lebanon",
-          "source": "PBS News"
-        },
-        {
           "id": "rss-6751a63dfcf2",
           "category": "africa",
           "title": "Fresh talks on future of Chagos Islands set for new year",
@@ -193,17 +336,6 @@
           "source": "BBC News"
         },
         {
-          "id": "rss-c4f8afef6851",
-          "category": "us",
-          "title": "Ex-Philippine vice president accepts her removal from office, asks followers not to protest",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-18T19:35:37Z",
-          "url": "https://www.pbs.org/newshour/world/ex-philippine-vice-president-accepts-her-removal-from-office-asks-followers-not-to-protest",
-          "source": "PBS News"
-        },
-        {
           "id": "rss-17cdd019e530",
           "category": "americas",
           "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
@@ -213,17 +345,6 @@
           "published_at": "2026-12-18T19:23:13Z",
           "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-4c587e5f5bd6",
-          "category": "us",
-          "title": "State Department disputes China's account of Trump's Taiwan remarks at dinner with Xi",
-          "place": "China",
-          "lat": 35.86,
-          "lon": 104.2,
-          "published_at": "2026-12-18T19:23:08Z",
-          "url": "https://www.pbs.org/newshour/politics/state-department-disputes-chinas-account-of-trumps-taiwan-remarks-at-dinner-with-xi",
-          "source": "PBS News"
         },
         {
           "id": "rss-ef4817c1bbcd",
@@ -257,17 +378,6 @@
           "published_at": "2026-12-18T19:00:29Z",
           "url": "https://denverite.com/2026/12/18/denver-bikeways-audit/",
           "source": "Denverite"
-        },
-        {
-          "id": "rss-bcc4bd64b0b0",
-          "category": "local",
-          "title": "Armed Robbery at Fort Collins Gas Station Prompts Search",
-          "place": "Fort Collins",
-          "lat": 40.5853,
-          "lon": -105.0844,
-          "published_at": "2026-12-18T18:46:38Z",
-          "url": "https://northfortynews.com/category/news/armed-robbery-at-fort-collins-gas-station-prompts-search/",
-          "source": "North Forty News"
         },
         {
           "id": "rss-a23ede57b57a",
@@ -336,17 +446,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-8da0d7688135",
-          "category": "americas",
-          "title": "At least 21 killed by mudslide in Peruvian Andes",
-          "place": "Peru",
-          "lat": -9.19,
-          "lon": -75.02,
-          "published_at": "2026-12-18T17:01:26Z",
-          "url": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
-        },
-        {
           "id": "rss-0952a6af727e",
           "category": "middle-east",
           "title": "Gadi Eisenkot accuses Israeli far right of inciting racist violence after attacks on Palestinians",
@@ -356,17 +455,6 @@
           "published_at": "2026-12-18T17:00:44Z",
           "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-0dfbe0c24a06",
-          "category": "local",
-          "title": "North Forty Gardener: Creating Winter Beauty with Evergreens",
-          "place": "Colorado",
-          "lat": 39.0,
-          "lon": -105.5,
-          "published_at": "2026-12-18T17:00:00Z",
-          "url": "https://northfortynews.com/category/gardens-landscapes/north-forty-gardener-creating-winter-beauty-with-evergreens/",
-          "source": "North Forty News"
         },
         {
           "id": "rss-54358e75fde0",
@@ -413,39 +501,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-4e406532f089",
-          "category": "local",
-          "title": "EDC’s new CHIPS Zone in Weld to aid BAE, future firms",
-          "place": "Loveland",
-          "lat": 40.3978,
-          "lon": -105.075,
-          "published_at": "2026-12-18T15:25:29Z",
-          "url": "https://bizwest.com/2026/12/18/edcs-new-chips-zone-in-weld-county-to-aid-bae-future-firms/",
-          "source": "BizWest"
-        },
-        {
-          "id": "rss-75b66e636992",
-          "category": "local",
-          "title": "Dumler named Berthoud’s water utilities director",
-          "place": "Berthoud",
-          "lat": 40.3083,
-          "lon": -105.0811,
-          "published_at": "2026-12-18T15:18:25Z",
-          "url": "https://bizwest.com/2026/12/18/dumler-named-berthouds-water-utilities-director/",
-          "source": "BizWest"
-        },
-        {
-          "id": "rss-04d5ae902e90",
-          "category": "local",
-          "title": "Smucker’s to increase production of Uncrustables",
-          "place": "Longmont",
-          "lat": 40.1672,
-          "lon": -105.1019,
-          "published_at": "2026-12-18T14:54:16Z",
-          "url": "https://bizwest.com/2026/12/18/smuckers-to-increase-production-of-uncrustables/",
-          "source": "BizWest"
-        },
-        {
           "id": "rss-b970ff5e7c86",
           "category": "europe",
           "title": "German states appoint working group to examine possible AfD ban",
@@ -457,17 +512,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-7e0bfdc0a5eb",
-          "category": "local",
-          "title": "What’s Wrong With Our Value System (Chapter 6)",
-          "place": "Timnath",
-          "lat": 40.5294,
-          "lon": -104.9858,
-          "published_at": "2026-12-18T14:00:00Z",
-          "url": "https://northfortynews.com/category/columns/whats-wrong-with-our-value-system-chapter-6/",
-          "source": "North Forty News"
-        },
-        {
           "id": "rss-4cbfe7b063bc",
           "category": "middle-east",
           "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
@@ -476,17 +520,6 @@
           "lon": 35.3,
           "published_at": "2026-12-18T13:06:17Z",
           "url": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-bf72cc428332",
-          "category": "americas",
-          "title": "‘Worst dengue season in history’: El Niño fuels health emergency in Peru",
-          "place": "Peru",
-          "lat": -9.19,
-          "lon": -75.02,
-          "published_at": "2026-12-18T13:00:09Z",
-          "url": "https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito",
           "source": "The Guardian"
         },
         {
@@ -567,17 +600,6 @@
           "source": "The Colorado Sun"
         },
         {
-          "id": "rss-e44f3c8ede57",
-          "category": "metro",
-          "title": "Vail Resorts faces setback amid key season for world’s largest resort operator, Colorado mountain towns",
-          "place": "Vail",
-          "lat": 39.6403,
-          "lon": -106.3742,
-          "published_at": "2026-12-18T11:05:00Z",
-          "url": "https://coloradosun.com/2026/12/18/vail-resorts-loses-proxy-battle-amid-key-season/",
-          "source": "The Colorado Sun"
-        },
-        {
           "id": "rss-e6980b327cac",
           "category": "asia-pacific",
           "title": "RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it",
@@ -609,17 +631,6 @@
           "published_at": "2026-12-18T10:14:12Z",
           "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-01cd84fd7f07",
-          "category": "asia-pacific",
-          "title": "Japan lifts interest rate again, ending the year with most hikes since 1989",
-          "place": "Japan",
-          "lat": 36.2,
-          "lon": 138.25,
-          "published_at": "2026-12-18T08:12:12Z",
-          "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
         }
       ]
     },
