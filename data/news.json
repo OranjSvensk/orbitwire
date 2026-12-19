@@ -1,8 +1,65 @@
 {
-  "updated_at": "2026-12-19T19:12:57Z",
+  "updated_at": "2026-12-19T19:42:58Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
+    {
+      "id": "rss-f2e9c3a52646",
+      "category": "local",
+      "title": "Dementia Together founder wins AARP award",
+      "summary": "Cyndy Hunt Luzinski, founder and executive director of Dementia Together, has been named one of...",
+      "details": null,
+      "location": {
+        "name": "Loveland",
+        "lat": 40.3978,
+        "lon": -105.075
+      },
+      "published_at": "2026-12-19T19:35:51Z",
+      "sources": [
+        {
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/19/dementia-together-founder-wins-aarp-award/"
+        }
+      ]
+    },
+    {
+      "id": "rss-66d1fa311a90",
+      "category": "local",
+      "title": "Frontier Academy donates $6,476 to Greeley-Weld Habitat",
+      "summary": "Frontier Academy has donated $5,476 to Greeley-Weld Habitat for Humanity, with proceeds from the...",
+      "details": null,
+      "location": {
+        "name": "Loveland",
+        "lat": 40.3978,
+        "lon": -105.075
+      },
+      "published_at": "2026-12-19T19:25:01Z",
+      "sources": [
+        {
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/19/frontier-academy-donates-6476-to-greeley-weld-habitat/"
+        }
+      ]
+    },
+    {
+      "id": "rss-ce64e056870e",
+      "category": "local",
+      "title": "Boulder County, partners awarded $1.06M for homeless services",
+      "summary": "BOULDER — Boulder County and three nonprofit organizations have been awarded a combined $1.06...",
+      "details": null,
+      "location": {
+        "name": "Boulder",
+        "lat": 40.015,
+        "lon": -105.2705
+      },
+      "published_at": "2026-12-19T19:15:16Z",
+      "sources": [
+        {
+          "name": "BizWest",
+          "url": "https://bizwest.com/2026/12/19/boulder-county-partners-awarded-1-06m-for-homeless-services/"
+        }
+      ]
+    },
     {
       "id": "rss-ad07fc42f14f",
       "category": "local",
@@ -57,63 +114,6 @@
         {
           "name": "North Forty News",
           "url": "https://northfortynews.com/category/news/greeley-police-stop-driver-traveling-102-mph-urge-holiday-travel-safety/"
-        }
-      ]
-    },
-    {
-      "id": "rss-f5c3ce2d803a",
-      "category": "local",
-      "title": "Jury says Windsor didn’t violate wastewater pact with Greeley",
-      "summary": "A Weld District Court jury decided Friday that the Town of Windsor did not breach a 2008...",
-      "details": null,
-      "location": {
-        "name": "Greeley",
-        "lat": 40.4233,
-        "lon": -104.7091
-      },
-      "published_at": "2026-12-19T00:37:25Z",
-      "sources": [
-        {
-          "name": "BizWest",
-          "url": "https://bizwest.com/2026/12/18/jury-says-windsor-didnt-violate-wastewater-pact-with-greeley/"
-        }
-      ]
-    },
-    {
-      "id": "rss-f1d07ac96df9",
-      "category": "local",
-      "title": "Judge to rule ‘shortly’ on Greeley campaign-finance complaint",
-      "summary": "After hearing nearly two and a half hours of testimony Friday, an administrative law judge said he...",
-      "details": null,
-      "location": {
-        "name": "Greeley",
-        "lat": 40.4233,
-        "lon": -104.7091
-      },
-      "published_at": "2026-12-18T22:45:08Z",
-      "sources": [
-        {
-          "name": "BizWest",
-          "url": "https://bizwest.com/2026/12/18/judge-to-rule-shortly-on-greeley-campaign-finance-complaint/"
-        }
-      ]
-    },
-    {
-      "id": "rss-1c395a8608e2",
-      "category": "local",
-      "title": "Vail concedes board seat to ex-Disney chief",
-      "summary": "Vail Resorts Inc. said Thursday that former Disney CEO Robert Chapek, a nominee for the ski-area...",
-      "details": null,
-      "location": {
-        "name": "Vail",
-        "lat": 39.6403,
-        "lon": -106.3742
-      },
-      "published_at": "2026-12-18T22:39:26Z",
-      "sources": [
-        {
-          "name": "BizWest",
-          "url": "https://bizwest.com/2026/12/18/vail-concedes-board-seat-to-ex-disney-chief/"
         }
       ]
     },
@@ -232,6 +232,25 @@
       ]
     },
     {
+      "id": "rss-516e19384e4e",
+      "category": "us",
+      "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+      "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as the massive storm system still carries some uncertainty around the timing and magnitude of rainfall or snowfall.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-19T19:06:56Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s"
+        }
+      ]
+    },
+    {
       "id": "rss-b30c62842c2f",
       "category": "us",
       "title": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
@@ -327,21 +346,21 @@
       ]
     },
     {
-      "id": "rss-9d8bf11a5f7e",
-      "category": "us",
-      "title": "High fuel costs are eating into city budgets, which has a domino effect",
-      "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
+      "id": "rss-91a106bd0a4b",
+      "category": "europe",
+      "title": "Police and courts crack down on France’s pre-Christmas protests",
+      "summary": "Courts ban planned march through Paris, while police check bags at train stations and use teargas in clashes with protesters French police using teargas clashed with protesters Saturday as authorities used a mass presence of security forces and court orders to prevent unrest on…",
       "details": null,
       "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
+        "name": "France",
+        "lat": 46.23,
+        "lon": 2.21
       },
-      "published_at": "2026-12-19T11:00:00Z",
+      "published_at": "2026-12-19T19:19:10Z",
       "sources": [
         {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
         }
       ]
     },
@@ -441,21 +460,21 @@
       ]
     },
     {
-      "id": "rss-ed1af532a82c",
-      "category": "europe",
-      "title": "German states back commission to assess possible ban on far-right AfD",
-      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "id": "rss-bf895e4f045a",
+      "category": "middle-east",
+      "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+      "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
       "details": null,
       "location": {
-        "name": "Germany",
-        "lat": 51.17,
-        "lon": 10.45
+        "name": "Israel",
+        "lat": 31.05,
+        "lon": 34.85
       },
-      "published_at": "2026-12-19T10:16:49Z",
+      "published_at": "2026-12-19T19:12:38Z",
       "sources": [
         {
           "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -551,25 +570,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/18/gadi-eisenkot-israel-far-right-racist-violence-attacks-palestinians"
-        }
-      ]
-    },
-    {
-      "id": "rss-e28e0b5905e2",
-      "category": "middle-east",
-      "title": "From a QR code to a counter-film: the backlash against NAZA",
-      "summary": "The Israeli government and grassroots activists have used several tactics to distract from the documentary’s revelations about the mass killing of civilians in Gaza Watch NAZA for free on the Guardian’s website Support the Guardian The woman who approached cinemagoers outside…",
-      "details": null,
-      "location": {
-        "name": "Israel",
-        "lat": 31.05,
-        "lon": 34.85
-      },
-      "published_at": "2026-12-18T12:38:14Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/film/ng-interactive/2026/dec/18/from-a-qr-code-to-a-counter-film-the-backlash-against-naza"
         }
       ]
     },
@@ -916,112 +916,100 @@
       ]
     },
     {
-      "id": "rss-9e8302f50f4f",
+      "id": "rss-ad096ef7b475",
       "category": "sports",
-      "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
-      "summary": "Texas will try to avoid a monumental upset when it hosts a first-round College Football Playoff home game against Boise State",
-      "details": null,
-      "location": {
-        "name": "Texas",
-        "lat": 31.0,
-        "lon": -99.0
-      },
-      "published_at": "2026-12-19T19:09:20Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-df385e1f6ef6",
-      "category": "sports",
-      "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
-      "summary": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
-      "details": null,
-      "location": {
-        "name": "Texas",
-        "lat": 31.0,
-        "lon": -99.0
-      },
-      "published_at": "2026-12-19T19:06:14Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-61c2aa09f663",
-      "category": "sports",
-      "title": "Vikings vs. Lions: Minnesota aims to clinch playoff berth against ailing Detroit offense",
-      "summary": "Injuries on the Lions' offensive line tilt the AFC North showdown in the Vikings' favor, but Jahmyr Gibbs will be back in action",
-      "details": null,
-      "location": {
-        "name": "Minnesota",
-        "lat": 46.73,
-        "lon": -94.69
-      },
-      "published_at": "2026-12-19T18:45:35Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/vikings-vs-lions-minnesota-clinch-playoff-berth-ailing-detroit-offense/"
-        }
-      ]
-    },
-    {
-      "id": "rss-afd982e99ed6",
-      "category": "sports",
-      "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
-      "summary": "Wilson, 30, is coming off her third consecutive MVP season",
-      "details": null,
-      "location": {
-        "name": "Miami",
-        "lat": 25.7617,
-        "lon": -80.1918
-      },
-      "published_at": "2026-12-19T18:39:53Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/"
-        }
-      ]
-    },
-    {
-      "id": "rss-b75b2ebc491f",
-      "category": "sports",
-      "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
-      "summary": "Mary Earps saves a penalty on her return to the London City Lionesses starting XI in the WSL, as the visitors secure a narrow 1-0 win over Aston Villa.",
-      "details": null,
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
-      },
-      "published_at": "2026-12-19T18:37:52Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-304034d1b010",
-      "category": "sports",
-      "title": "WSL leaders Chelsea beat gutsy Brighton to extend unbeaten run",
-      "summary": "Chelsea earn a hard-fought 2-1 win away to Brighton & Hove Albion to extend their unbeaten run in the Women's Super League to 21 matches and stay top of the table going into the winter break.",
+      "title": "Watch Sportscene highlights",
+      "summary": "Extended highlights from the afternoon's fixtures in the Scottish Premiership.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T18:37:44Z",
+      "published_at": "2026-12-19T20:14:54Z",
       "sources": [
         {
           "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c6wy0kk7epjvo?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/iplayer/episode/m00361v1?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1ec332f25595",
+      "category": "sports",
+      "title": "NFL Week 15 Saturday props: Eagles vs. Seahawks, Bills vs. Bears picks, best bets from SportsLine AI",
+      "summary": "SportsLine's Machine Learning Model AI reveals its top NFL props for Seahawks vs. Eagles and Bears vs. Bills on Saturday",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T19:33:15Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/nfl-week-15-saturday-props-eagles-seahawks-bills-bears-picks-predictions-best-bets/"
+        }
+      ]
+    },
+    {
+      "id": "rss-b07ba10f2455",
+      "category": "sports",
+      "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
+      "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T19:24:58Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-61a10dc0c8f7",
+      "category": "sports",
+      "title": "Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
+      "summary": "SportsLine's model reveals its Buffalo vs. Chicago best bets for Saturday's matchup on CBS and Paramount+",
+      "details": null,
+      "location": {
+        "name": "Chicago",
+        "lat": 41.8781,
+        "lon": -87.6298
+      },
+      "published_at": "2026-12-19T19:24:31Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-best-bets/"
+        }
+      ]
+    },
+    {
+      "id": "rss-3e9f83a8d997",
+      "category": "sports",
+      "title": "Clement celebrates Norwich win on call with team",
+      "summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T19:24:12Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-1bdcd21c574b",
+      "category": "sports",
+      "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
+      "summary": "SportsLine's model has locked in its best bets for Arch Manning and the Texas Longhorns vs. the Boise State Broncos in a CFP First Round matchup on Saturday",
+      "details": null,
+      "location": {
+        "name": "Texas",
+        "lat": 31.0,
+        "lon": -99.0
+      },
+      "published_at": "2026-12-19T19:17:08Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-best-bets/"
         }
       ]
     },

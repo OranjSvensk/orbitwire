@@ -1,10 +1,109 @@
 {
-  "updated_at": "2026-12-19T19:12:58Z",
+  "updated_at": "2026-12-19T19:42:59Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-f2e9c3a52646",
+          "category": "local",
+          "title": "Dementia Together founder wins AARP award",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-19T19:35:51Z",
+          "url": "https://bizwest.com/2026/12/19/dementia-together-founder-wins-aarp-award/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-66d1fa311a90",
+          "category": "local",
+          "title": "Frontier Academy donates $6,476 to Greeley-Weld Habitat",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-19T19:25:01Z",
+          "url": "https://bizwest.com/2026/12/19/frontier-academy-donates-6476-to-greeley-weld-habitat/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-61a10dc0c8f7",
+          "category": "sports",
+          "title": "Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
+          "place": "Chicago",
+          "lat": 41.8781,
+          "lon": -87.6298,
+          "published_at": "2026-12-19T19:24:31Z",
+          "url": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-best-bets/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-91a106bd0a4b",
+          "category": "europe",
+          "title": "Police and courts crack down on France’s pre-Christmas protests",
+          "place": "France",
+          "lat": 46.23,
+          "lon": 2.21,
+          "published_at": "2026-12-19T19:19:10Z",
+          "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-1bdcd21c574b",
+          "category": "sports",
+          "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-19T19:17:08Z",
+          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-best-bets/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-ce64e056870e",
+          "category": "local",
+          "title": "Boulder County, partners awarded $1.06M for homeless services",
+          "place": "Boulder",
+          "lat": 40.015,
+          "lon": -105.2705,
+          "published_at": "2026-12-19T19:15:16Z",
+          "url": "https://bizwest.com/2026/12/19/boulder-county-partners-awarded-1-06m-for-homeless-services/",
+          "source": "BizWest"
+        },
+        {
+          "id": "rss-bece6a168f3a",
+          "category": "sports",
+          "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
+          "place": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918,
+          "published_at": "2026-12-19T19:13:03Z",
+          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-bf895e4f045a",
+          "category": "middle-east",
+          "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-19T19:12:38Z",
+          "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        },
+        {
+          "id": "rss-56e0b7daab79",
+          "category": "sports",
+          "title": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
+          "place": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918,
+          "published_at": "2026-12-19T19:10:38Z",
+          "url": "https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-e38d62729d66",
           "category": "americas",
@@ -15,6 +114,28 @@
           "published_at": "2026-12-19T19:07:20Z",
           "url": "https://www.bbc.co.uk/news/articles/cm8686eyen6vo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
+        },
+        {
+          "id": "rss-516e19384e4e",
+          "category": "us",
+          "title": "Massive storm threatens travel ahead of Christmas across the Eastern half of the U.S.",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-19T19:06:56Z",
+          "url": "https://www.pbs.org/newshour/nation/massive-storm-threatens-travel-ahead-of-christmas-across-the-eastern-half-of-the-u-s",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-df385e1f6ef6",
+          "category": "sports",
+          "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-19T19:06:14Z",
+          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
+          "source": "CBS Sports"
         },
         {
           "id": "rss-ad07fc42f14f",
@@ -39,28 +160,6 @@
           "source": "CBS Sports"
         },
         {
-          "id": "rss-afd982e99ed6",
-          "category": "sports",
-          "title": "Five-time WNBA MVP A'ja Wilson announces pregnancy, engagement to Miami Heat star Bam Adebayo",
-          "place": "Miami",
-          "lat": 25.7617,
-          "lon": -80.1918,
-          "published_at": "2026-12-19T18:39:53Z",
-          "url": "https://www.cbssports.com/wnba/news/aja-wilson-pregnancy-engagement-bam-adebayo/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-b75b2ebc491f",
-          "category": "sports",
-          "title": "Earps saves penalty on WSL return in narrow London City win over Villa",
-          "place": "United Kingdom",
-          "lat": 54.0,
-          "lon": -2.0,
-          "published_at": "2026-12-19T18:37:52Z",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cqn4e4803eewo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
           "id": "rss-a1f2e364ff99",
           "category": "europe",
           "title": "Ukraine charges man over Kyiv car bomb that killed military commander",
@@ -83,28 +182,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-d05b64f0ad1a",
-          "category": "sports",
-          "title": "Wales flanker Botham faces Six Nations fitness race",
-          "place": "United Kingdom",
-          "lat": 54.0,
-          "lon": -2.0,
-          "published_at": "2026-12-19T18:30:46Z",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cwvg2gkxme44o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "id": "rss-d26c526cb227",
-          "category": "sports",
-          "title": "Brook defended after ugly dismissal in first Test",
-          "place": "United Kingdom",
-          "lat": 54.0,
-          "lon": -2.0,
-          "published_at": "2026-12-19T18:09:04Z",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
           "id": "rss-b30c62842c2f",
           "category": "us",
           "title": "Trump's D.C. National Guard mission is poised to rely on fewer Republican-run states for troops",
@@ -114,17 +191,6 @@
           "published_at": "2026-12-19T17:26:33Z",
           "url": "https://www.pbs.org/newshour/politics/trumps-d-c-national-guard-mission-is-poised-to-rely-on-fewer-republican-run-states-for-troops",
           "source": "PBS News"
-        },
-        {
-          "id": "rss-9e8302f50f4f",
-          "category": "sports",
-          "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
-          "place": "Texas",
-          "lat": 31.0,
-          "lon": -99.0,
-          "published_at": "2026-12-19T17:05:28Z",
-          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-f01ff1eca1bd",
@@ -345,28 +411,6 @@
           "published_at": "2026-12-19T11:00:00Z",
           "url": "https://coloradosun.com/2026/12/19/colorado-top-jobs-wages-growth-ai/",
           "source": "The Colorado Sun"
-        },
-        {
-          "id": "rss-9d8bf11a5f7e",
-          "category": "us",
-          "title": "High fuel costs are eating into city budgets, which has a domino effect",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-19T11:00:00Z",
-          "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-          "source": "NPR"
-        },
-        {
-          "id": "rss-ed1af532a82c",
-          "category": "europe",
-          "title": "German states back commission to assess possible ban on far-right AfD",
-          "place": "Germany",
-          "lat": 51.17,
-          "lon": 10.45,
-          "published_at": "2026-12-19T10:16:49Z",
-          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC News"
         },
         {
           "id": "rss-bdcbe85d686b",
