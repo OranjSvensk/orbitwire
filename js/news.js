@@ -26,8 +26,19 @@ function sourceItem(source) {
   return el("li", {}, source.url ? el("a", { href: source.url, target: "_blank", rel: "noopener" }, name) : name);
 }
 
-function storyCard(story, timeZone, onLocate) {
-  const meta = [story.location && story.location.name, formatTime(story.published_at, timeZone)]
+// Which tab a section's stories show on: "news" unless settings.json says
+// otherwise (the Tech tab's sections have "tab": "tech").
+export function tabOf(category) {
+  return category?.tab || "news";
+}
+
+export function storyCard(story, timeZone, onLocate) {
+  // Stories sent through the inbox say who sent them, like "Added by Gemini".
+  const meta = [
+    story.location && story.location.name,
+    formatTime(story.published_at, timeZone),
+    story.contributed_by && `Added by ${story.contributed_by}`,
+  ]
     .filter(Boolean)
     .join(" · ");
   const sources = story.sources || [];

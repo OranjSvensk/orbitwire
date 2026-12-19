@@ -305,6 +305,28 @@
             "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html"
           }
         ]
+      },
+      {
+        "id": "tech",
+        "label": "Tech",
+        "tab": "tech",
+        "max_age_hours": 72,
+        "stories_per_category": 10,
+        "location": null,
+        "feeds": [
+          {
+            "name": "Ars Technica",
+            "url": "https://feeds.arstechnica.com/arstechnica/index"
+          },
+          {
+            "name": "BBC News",
+            "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+          },
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/technology/rss"
+          }
+        ]
       }
     ]
   },

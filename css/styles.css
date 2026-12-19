@@ -1256,3 +1256,8 @@ main {
 .local-alert { padding: 8px 10px; border-left: 3px solid var(--accent); border-radius: 6px; background: color-mix(in srgb, var(--accent) 12%, transparent); }
 .local-alert.is-extreme, .local-alert.is-severe { border-left-color: var(--down, #d33); background: color-mix(in srgb, var(--down, #d33) 12%, transparent); }
 .local-alert-ends { color: var(--text-muted); }
+
+/* ---------- Tech tab (js/tech.js) ---------- */
+
+.tech-filter { margin: 12px 0 4px; }
+.tech-points { margin-top: 6px; }

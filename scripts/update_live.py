@@ -298,7 +298,7 @@ def update_news(settings):
                 **({"ai_written": True} if previous.get("ai_written") else {}),
             })
             kept += 1
-            if kept >= per_category:
+            if kept >= category.get("stories_per_category", per_category):
                 break
 
     data = {

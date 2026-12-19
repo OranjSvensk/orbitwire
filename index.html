@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Orbitwire</title>
-  <meta name="description" content="Daily news and markets on one interactive page.">
+  <meta name="description" content="Daily news, tech and markets on one interactive page.">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
@@ -24,7 +24,7 @@
       if (motion === "calm") document.documentElement.dataset.motion = "calm";
     })();
   </script>
-  <link rel="stylesheet" href="css/styles.css?v=5">
+  <link rel="stylesheet" href="css/styles.css?v=6">
   <link rel="stylesheet" href="css/conflicts.css?v=2">
   <script type="module" src="js/app.js"></script>
 </head>
@@ -63,6 +63,7 @@
   <nav class="tabs" role="tablist" aria-label="Sections">
     <button class="tab" role="tab" id="tab-news" aria-controls="panel-news" aria-selected="true">News</button>
     <button class="tab" role="tab" id="tab-markets" aria-controls="panel-markets" aria-selected="false" tabindex="-1">Markets</button>
+    <button class="tab" role="tab" id="tab-tech" aria-controls="panel-tech" aria-selected="false" tabindex="-1">Tech</button>
     <button class="tab" role="tab" id="tab-conflicts" aria-controls="panel-conflicts" aria-selected="false" tabindex="-1">Conflicts</button>
     <button class="tab" role="tab" id="tab-archive" aria-controls="panel-archive" aria-selected="false" tabindex="-1">Archive</button>
   </nav>
@@ -136,6 +137,17 @@
 
       <!-- Market words, in plain English (js/market-help.js) -->
       <div class="market-glossary" id="market-glossary"></div>
+    </section>
+
+    <!-- Tech tab: built by js/tech.js from the "tech" sections of the news and data/ai/today.json -->
+    <section class="panel" role="tabpanel" id="panel-tech" aria-labelledby="tab-tech" hidden>
+      <!-- Today in tech, written by the AI pass (data/ai/today.json) -->
+      <section class="briefing" id="tech-brief" aria-label="Today in tech"></section>
+
+      <h2 class="section-title">Latest in tech</h2>
+      <p class="muted small">From tech news feeds, plus stories agents add through the inbox once they pass its checks. Every card lists its sources.</p>
+      <div class="tech-filter" id="tech-filter"></div>
+      <div id="tech-stories"></div>
     </section>
 
     <!-- Conflicts tab: built by js/conflicts.js from data/conflicts/ -->
