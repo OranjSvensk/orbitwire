@@ -1,10 +1,54 @@
 {
-  "updated_at": "2026-12-19T10:43:06Z",
+  "updated_at": "2026-12-19T11:12:59Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-784ec660dcc5",
+          "category": "americas",
+          "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+          "place": "Brazil",
+          "lat": -14.24,
+          "lon": -51.93,
+          "published_at": "2026-12-19T11:00:36Z",
+          "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-b3ae4c51dd97",
+          "category": "metro",
+          "title": "Colorado Sun reporters pick their favorite stories of 2026",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-19T11:00:00Z",
+          "url": "https://coloradosun.com/2026/12/19/colorado-sun-reporters-pick-their-favorite-stories-from-2026/",
+          "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-7593de89bca6",
+          "category": "metro",
+          "title": "What’s Working: 177 occupations made Colorado’s top jobs list for growth, despite AI headwinds",
+          "place": "Colorado",
+          "lat": 39.0,
+          "lon": -105.5,
+          "published_at": "2026-12-19T11:00:00Z",
+          "url": "https://coloradosun.com/2026/12/19/colorado-top-jobs-wages-growth-ai/",
+          "source": "The Colorado Sun"
+        },
+        {
+          "id": "rss-9d8bf11a5f7e",
+          "category": "us",
+          "title": "High fuel costs are eating into city budgets, which has a domino effect",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-19T11:00:00Z",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+          "source": "NPR"
+        },
         {
           "id": "rss-a5e476e18d71",
           "category": "sports",

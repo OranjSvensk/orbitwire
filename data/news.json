@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:43:05Z",
+  "updated_at": "2026-12-19T11:12:58Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -118,6 +118,44 @@
       ]
     },
     {
+      "id": "rss-b3ae4c51dd97",
+      "category": "metro",
+      "title": "Colorado Sun reporters pick their favorite stories of 2026",
+      "summary": "We published thousands of stories in 2026. Here are some we won't forget.",
+      "details": null,
+      "location": {
+        "name": "Colorado",
+        "lat": 39.0,
+        "lon": -105.5
+      },
+      "published_at": "2026-12-19T11:00:00Z",
+      "sources": [
+        {
+          "name": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/19/colorado-sun-reporters-pick-their-favorite-stories-from-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-7593de89bca6",
+      "category": "metro",
+      "title": "What’s Working: 177 occupations made Colorado’s top jobs list for growth, despite AI headwinds",
+      "summary": "43 jobs fell off the list from last year including lawyers, computer hardware engineers and philosophy professors. Plus: Unemployment at 4.4%, which is higher than the nation.",
+      "details": null,
+      "location": {
+        "name": "Colorado",
+        "lat": 39.0,
+        "lon": -105.5
+      },
+      "published_at": "2026-12-19T11:00:00Z",
+      "sources": [
+        {
+          "name": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/19/colorado-top-jobs-wages-growth-ai/"
+        }
+      ]
+    },
+    {
       "id": "rss-bdcbe85d686b",
       "category": "metro",
       "title": "Essay: What a tree in Vail taught me about letting go",
@@ -194,40 +232,21 @@
       ]
     },
     {
-      "id": "rss-6f8d80744074",
-      "category": "metro",
-      "title": "Revenue from Colorado’s new graduated income tax system is highly unpredictable, state analysts warn",
-      "summary": "Lawmakers drafting the state budget must balance uncertain Amendment 87 income against Colorado’s ballooning Medicaid costs and funding other priorities, namely education",
+      "id": "rss-9d8bf11a5f7e",
+      "category": "us",
+      "title": "High fuel costs are eating into city budgets, which has a domino effect",
+      "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
       "details": null,
       "location": {
-        "name": "Colorado",
-        "lat": 39.0,
-        "lon": -105.5
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
       },
-      "published_at": "2026-12-18T18:21:50Z",
+      "published_at": "2026-12-19T11:00:00Z",
       "sources": [
         {
-          "name": "The Colorado Sun",
-          "url": "https://coloradosun.com/2026/12/18/graduated-income-tax-revenue-warning/"
-        }
-      ]
-    },
-    {
-      "id": "rss-84a93e2769bf",
-      "category": "metro",
-      "title": "Colorado’s largest reservoirs hit record lows heading into the new year",
-      "summary": "As a desperately dry 2026 comes to a close, the state’s Blue Mesa and Lake Granby are well below half full",
-      "details": null,
-      "location": {
-        "name": "Colorado",
-        "lat": 39.0,
-        "lon": -105.5
-      },
-      "published_at": "2026-12-18T11:16:00Z",
-      "sources": [
-        {
-          "name": "The Colorado Sun",
-          "url": "https://coloradosun.com/2026/12/18/colorado-reservoir-water-levels-drought-blue-mesa-lake-granby-dillon/"
+          "name": "NPR",
+          "url": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities"
         }
       ]
     },
@@ -323,25 +342,6 @@
         {
           "name": "PBS News",
           "url": "https://www.pbs.org/newshour/show/congo-races-to-contain-ebola-as-outbreak-nears-city-of-17-million"
-        }
-      ]
-    },
-    {
-      "id": "rss-07d3f0b97438",
-      "category": "us",
-      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
-      "summary": "The House Ethics Committee has referred Mills for a criminal investigation after a wide-ranging probe of his finances, travel and conduct with women.",
-      "details": null,
-      "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
-      },
-      "published_at": "2026-12-18T23:47:40Z",
-      "sources": [
-        {
-          "name": "NPR",
-          "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
         }
       ]
     },
@@ -802,6 +802,25 @@
       ]
     },
     {
+      "id": "rss-784ec660dcc5",
+      "category": "americas",
+      "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
+      "summary": "Prosecutors and activists say checkpoints aimed at deterring crime are denying rights to freedom of movement The grainy footage shows a young white Brazilian woman complaining that because “horrible people” were arriving on “horrendous buses” she could no longer go to the famous…",
+      "details": null,
+      "location": {
+        "name": "Brazil",
+        "lat": -14.24,
+        "lon": -51.93
+      },
+      "published_at": "2026-12-19T11:00:36Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/rio-beaches-zero-tolerance-operation-targeting-black-and-poor-people"
+        }
+      ]
+    },
+    {
       "id": "rss-17cdd019e530",
       "category": "americas",
       "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
@@ -893,25 +912,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead"
-        }
-      ]
-    },
-    {
-      "id": "rss-bb76c48a6797",
-      "category": "americas",
-      "title": "Canada’s top court cites racial profiling in forbidding arbitrary police stops",
-      "summary": "Quebec police had wide latitude to pull over drivers, but court found race played large role in who was stopped Canada ’s top court said on Friday that laws allowing police to arbitrarily stop motorists violated their rights, as such powers disproportionately led to racial…",
-      "details": null,
-      "location": {
-        "name": "Canada",
-        "lat": 56.13,
-        "lon": -106.35
-      },
-      "published_at": "2026-12-18T17:18:16Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/canada-court-racial-profiling-police"
         }
       ]
     },
