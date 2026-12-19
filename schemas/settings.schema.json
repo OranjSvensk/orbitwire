@@ -136,6 +136,19 @@
                     }
                   }
                 }
+              },
+              "tab": {
+                "type": "string",
+                "enum": [
+                  "news",
+                  "tech"
+                ],
+                "description": "Which tab shows this section's stories. Leave it out for the News tab; \"tech\" puts them on the Tech tab instead."
+              },
+              "stories_per_category": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "How many stories the live layer keeps for this section. Defaults to news.stories_per_category."
               }
             }
           }

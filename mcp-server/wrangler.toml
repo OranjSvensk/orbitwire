@@ -16,8 +16,11 @@ GITHUB_REPO = "OranjWorks/orbitwire"
 GITHUB_BRANCH = "main"
 # The workflow the timer below starts, from .github/workflows/.
 LIVE_WORKFLOW = "live-update.yml"
-# The News tab's section ids, from settings.json, comma separated.
-CATEGORIES = "local,metro,us,europe,middle-east,asia-pacific,africa,americas,sports,world-finance"
+# The site's section ids, from settings.json, comma separated.
+CATEGORIES = "local,metro,us,europe,middle-east,asia-pacific,africa,americas,sports,world-finance,tech"
+# The sections that show on the Tech tab ("tab": "tech" in settings.json).
+# add_tech_story sends stories to the first one.
+TECH_CATEGORIES = "tech"
 
 # Two secrets are set with wrangler, never written here:
 #   GITHUB_TOKEN  a fine-grained GitHub token on this repo only, with

@@ -19,8 +19,8 @@ const ENV = {
 // What the fake site serves.
 const SITE = {
   "data/news.json": { updated_at: "2026-12-17T18:00:00Z", stories: [{ id: "rss-1", category: "us", title: "A headline", summary: "S", location: { name: "Denver", lat: 1, lon: 2 }, published_at: "2026-12-17T17:00:00Z", sources: [{ name: "AP", url: "https://apnews.com/x" }] }] },
-  "data/contributed/stories.json": { stories: [] },
-  "data/ai/today.json": { date: "2026-12-17", news: { headline: "Day", sections: [{ category: "us", title: "US", points: [] }] }, markets: { headline: "Up", summary: "Rose", sources: [], why_it_moved: [{ symbol: "NVDA", text: "Chips", sources: [] }], worth_a_closer_look: [] } },
+  "data/contributed/stories.json": { stories: [{ id: "sub-1", category: "tech", title: "An agent's tech story", summary: "S", published_at: "2026-12-17T16:00:00Z", sources: [{ name: "Ars Technica", url: "https://arstechnica.com/y" }], contributed_by: "Gemini" }] },
+  "data/ai/today.json": { date: "2026-12-17", tech: { headline: "Chips day", points: [{ text: "A chip point.", sources: [{ name: "BBC News", url: "https://www.bbc.com/z" }] }] }, news: { headline: "Day", sections: [{ category: "us", title: "US", points: [] }] }, markets: { headline: "Up", summary: "Rose", sources: [], why_it_moved: [{ symbol: "NVDA", text: "Chips", sources: [] }], worth_a_closer_look: [] } },
   "data/ai/picks.json": { picks: [{ date: "2026-12-17", symbol: "MU", reason: "Earnings", sources: [] }] },
   "data/markets.json": { updated_at: "2026-12-17T18:00:00Z", stocks: [{ symbol: "NVDA", name: "NVIDIA", price: 200, change: 2, change_pct: 1, history: [198, 200] }] },
   "data/conflicts/index.json": { updated: "2026-12-17", conflicts: [{ id: "sudan", file: "sudan.json", name: "Sudan war", region: "Africa", place: "Kordofan", lat: 13, lon: 30 }] },
@@ -80,7 +80,7 @@ test("starts up and lists its tools", async () => {
   assert.equal(init.body.result.serverInfo.name, "orbitwire");
   const list = await rpc("tools/list");
   const names = list.body.result.tools.map((t) => t.name).sort();
-  assert.deepEqual(names, ["add_conflict_update", "add_note", "add_story", "check_submission", "get_conflict", "get_conflicts", "get_markets", "get_today"]);
+  assert.deepEqual(names, ["add_conflict_update", "add_note", "add_story", "add_tech_story", "check_submission", "get_conflict", "get_conflicts", "get_markets", "get_tech", "get_today"]);
 });
 
 test("read tools work without a key", async () => {
@@ -124,6 +124,33 @@ test("add_story with the key creates one inbox file", async () => {
   const item = JSON.parse(Buffer.from(body.content, "base64").toString("utf8"));
   assert.deepEqual(item, { type: "story", ...STORY });
   assert.equal(out.status, "waiting for the inbox check");
+});
+
+test("get_tech returns the tech briefing and only tech stories", async () => {
+  const tech = result(await callTool("get_tech", {}));
+  assert.equal(tech.headline, "Chips day");
+  assert.equal(tech.briefing.length, 1);
+  assert.deepEqual(tech.stories.map((s) => s.id), ["sub-1"]);
+  assert.equal(tech.stories[0].added_by, "Gemini");
+});
+
+test("add_tech_story files a story in the tech section", async () => {
+  const { category, ...rest } = STORY;
+  const r = await callTool("add_tech_story", { ...rest, title: "A test headline about a new laptop chip" }, KEY);
+  assert.equal(r.body.result.isError, undefined);
+  const puts = calls.filter((c) => c.init.method === "PUT");
+  assert.equal(puts.length, 1);
+  const item = JSON.parse(Buffer.from(JSON.parse(puts[0].init.body).content, "base64").toString("utf8"));
+  assert.equal(item.type, "story");
+  assert.equal(item.category, "tech");
+  assert.equal(item.title, "A test headline about a new laptop chip");
+});
+
+test("add_tech_story refuses without a key", async () => {
+  const { category, ...rest } = STORY;
+  const r = await callTool("add_tech_story", rest);
+  assert.equal(r.body.result.isError, true);
+  assert.equal(calls.filter((c) => c.init.method === "PUT").length, 0);
 });
 
 test("the key also works at the end of the address", async () => {

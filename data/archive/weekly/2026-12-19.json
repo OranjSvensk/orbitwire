@@ -1,0 +1,423 @@
+{
+  "date": "2026-12-19",
+  "week_start": "2026-12-13",
+  "week_end": "2026-12-19",
+  "headline": "Orbitwire's first week: the Epstein files bill became law over Trump's veto, Russia and Ukraine agreed holiday ceasefires as attacks went on around the Black Sea, and US stocks posted their first weekly gain in three weeks.",
+  "sections": [
+    {
+      "title": "Russia, Ukraine and the Black Sea",
+      "points": [
+        {
+          "text": "Russia and Ukraine swapped 1,002 prisoners each and agreed three 48-hour holiday ceasefires between December 24 and January 8, while missiles still hit Kyiv.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield"
+            }
+          ]
+        },
+        {
+          "text": "The bridge from Russia to Crimea was attacked again on Thursday night and closed. Moscow-installed officials blamed Ukraine, which made no official claim.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea"
+            },
+            {
+              "name": "TASS",
+              "url": "https://tass.com/emergencies/2237543"
+            },
+            {
+              "name": "Ukrinform",
+              "url": "https://ukrinform.net/rubric-ato/4196678-russian-occupation-authorities-confirm-overnight-attack-on-kerch-bridge.html"
+            },
+            {
+              "name": "Meduza",
+              "url": "https://meduza.io/en/news/2026/12/18/ukrainian-forces-attack-crimean-bridge-again-train-service-across-it-suspended"
+            }
+          ]
+        },
+        {
+          "text": "On Friday drones hit three merchant ships in Romanian waters, and Romania's president blamed Russia, which denies targeting merchant ships.",
+          "sources": [
+            {
+              "name": "BBC News via Yahoo News",
+              "url": "https://www.yahoo.com/news/world/articles/romania-accuses-russia-attacking-three-144237371.html"
+            },
+            {
+              "name": "The Defense Post",
+              "url": "https://thedefensepost.com/2026/12/19/romania-says-russian-drones-hit-three-merchant-ships-in-its-territorial-waters/"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The Epstein files bill becomes law",
+      "points": [
+        {
+          "text": "The House voted overwhelmingly on Wednesday to override President Trump's veto of the second Epstein files bill.",
+          "sources": [
+            {
+              "name": "PBS News",
+              "url": "https://www.pbs.org/newshour/politics/house-votes-overwhelmingly-to-override-trumps-epstein-transparency-bill-veto-senate-comes-next"
+            },
+            {
+              "name": "CNBC",
+              "url": "https://www.cnbc.com/2026/12/17/trump-vetoes-epstein-files-bill.html"
+            }
+          ]
+        },
+        {
+          "text": "The Senate followed on Thursday, so the bill became law; it lets victims and states see unredacted files and sue.",
+          "sources": [
+            {
+              "name": "Forbes",
+              "url": "https://www.forbes.com/sites/alisondurkee/2026/12/17/epstein-files-bill-will-become-law-as-senate-overrides-trumps-veto/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Congress passes a farm bill",
+      "points": [
+        {
+          "text": "The Senate passed a five-year, $1.4 trillion farm bill, the first since 2018, and President Trump has indicated he will sign it.",
+          "sources": [
+            {
+              "name": "PBS News",
+              "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Israel's new government and the Gulf",
+      "points": [
+        {
+          "text": "Israel's new government under Prime Minister Gadi Eisenkot faced criticism over settlement plans, signed on to a deal for Egypt to train a new Gaza police force, and said troops will stay in Gaza a long time.",
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o"
+            },
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/18/egypt-signs-agreement-with-board-of-peace-for-gaza-police-training/"
+            },
+            {
+              "name": "Times of Israel",
+              "url": "https://www.timesofisrael.com/board-of-peace-inks-deal-with-egypt-to-start-training-new-palestinian-police-force-for-gaza/"
+            },
+            {
+              "name": "AFP via Free Malaysia Today",
+              "url": "https://www.freemalaysiatoday.com/category/world/2026/12/18/trump-led-board-of-peace-says-egypt-to-help-train-gaza-police-force"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot"
+            },
+            {
+              "name": "The Times of Israel",
+              "url": "https://timesofisrael.com/eisenkot-reiterates-pledge-to-dismantle-hamas-within-18-months-of-taking-office"
+            }
+          ]
+        },
+        {
+          "text": "Reuters counted at least eight tankers struck in 24 hours around the Strait of Hormuz, and Brent crude headed for a weekly gain of about 5.5%.",
+          "sources": [
+            {
+              "name": "Reuters via Iran International",
+              "url": "https://www.iranintl.com/en/202612177177"
+            },
+            {
+              "name": "Tasnim",
+              "url": "https://www.tasnimnews.ir/en/news/2026/12/17/3774815/irgc-reports-four-tanker-explosions-in-strait-of-hormuz"
+            },
+            {
+              "name": "The National",
+              "url": "https://www.thenationalnews.com/business/energy/2026/12/18/oil-prices-on-pace-for-5-per-cent-weekly-gain-as-iran-escalates-hormuz-attacks/"
+            },
+            {
+              "name": "Reuters via Yahoo Finance",
+              "url": "https://finance.yahoo.com/energy/articles/oil-heads-5-weekly-gain-043244612.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Asia: a removal, a rate hike and defence",
+      "points": [
+        {
+          "text": "The Philippine Senate removed Vice President Sara Duterte from office and banned her from politics; she says she will accept the ruling.",
+          "sources": [
+            {
+              "name": "BBC News",
+              "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o"
+            },
+            {
+              "name": "The Guardian",
+              "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/philippines-ex-vp-duterte-accepts-removal-asks-followers-not-to-protest"
+            }
+          ]
+        },
+        {
+          "text": "The Bank of Japan raised its key rate to 1.50%, the highest since 1995, and Japan adopted a five-year defence plan naming China its greatest strategic challenge.",
+          "sources": [
+            {
+              "name": "Investing.com via Yahoo Finance",
+              "url": "https://finance.yahoo.com/markets/articles/micron-guidance-underwhelms-bank-japan-093423379.html"
+            },
+            {
+              "name": "AP via Yahoo News",
+              "url": "https://www.yahoo.com/news/world/articles/japan-adopts-security-strategy-calling-132235169.html"
+            }
+          ]
+        },
+        {
+          "text": "Trump told South Korea's president that US troops could leave unless Seoul cuts its trade surplus with the US.",
+          "sources": [
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Northern Colorado's energy future",
+      "points": [
+        {
+          "text": "Xcimer Energy and Platte River Power Authority are exploring a laser-fusion power plant, and CSU's $160 million ATLAS laser building in Fort Collins is due to open in February.",
+          "sources": [
+            {
+              "name": "BizWest",
+              "url": "https://bizwest.com/2026/12/17/xcimer-prpa-explore-developing-commercial-laser-fusion-power-plant/"
+            },
+            {
+              "name": "North Forty News",
+              "url": "https://northfortynews.com/category/news/powering-tomorrow-northern-colorados-fusion-future/"
+            }
+          ]
+        },
+        {
+          "text": "State regulators let Xcel keep Pueblo's Comanche 2 coal plant running through 2027 and approved a new tariff for very large power users such as data centers.",
+          "sources": [
+            {
+              "name": "The Colorado Sun",
+              "url": "https://coloradosun.com/2026/12/17/comanche-2-pueblo-data-center-demands-xcel-energy/"
+            },
+            {
+              "name": "Earthjustice",
+              "url": "https://earthjustice.org/press/2026/colorado-public-utilities-commission-adopts-protections-for-utility-customers-from-data-center-impacts"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "markets": {
+    "summary": "US stocks rose for the week: the S&P 500 gained 3.33%, the Nasdaq 5.51% and the Dow 1.19%, the first weekly gain for the S&P and Dow in three weeks, with a big chip-led rally on Thursday and a third straight gain on Friday. Micron and Nike fell after their results while Carnival and Darden rose. Gold and long-term Treasury bonds slipped. Orbitwire started on Wednesday, so the moves below run from Wednesday's first saved prices to Friday's close.",
+    "sources": [
+      {
+        "name": "CNA via World Online",
+        "url": "https://www.wol.com/2026/12/18/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531/"
+      },
+      {
+        "name": "Meta Trading Club",
+        "url": "https://www.metatradingclub.com/close-recap-dec-18-2026-stock-market-rally-micron-carnival/"
+      },
+      {
+        "name": "The Motley Fool",
+        "url": "https://fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+      }
+    ],
+    "week_moves": [
+      {
+        "symbol": "SPY",
+        "from": 717.21,
+        "to": 727.39,
+        "change_pct": 1.42
+      },
+      {
+        "symbol": "QQQ",
+        "from": 664.8,
+        "to": 677.9,
+        "change_pct": 1.97
+      },
+      {
+        "symbol": "DIA",
+        "from": 489.43,
+        "to": 495.34,
+        "change_pct": 1.21
+      },
+      {
+        "symbol": "IWM",
+        "from": 264.52,
+        "to": 266.81,
+        "change_pct": 0.87
+      },
+      {
+        "symbol": "AAPL",
+        "from": 329.83,
+        "to": 337.76,
+        "change_pct": 2.4
+      },
+      {
+        "symbol": "MSFT",
+        "from": 441.13,
+        "to": 452.15,
+        "change_pct": 2.5
+      },
+      {
+        "symbol": "NVDA",
+        "from": 137.07,
+        "to": 141.22,
+        "change_pct": 3.03
+      },
+      {
+        "symbol": "AMZN",
+        "from": 260.06,
+        "to": 264.38,
+        "change_pct": 1.66
+      },
+      {
+        "symbol": "GOOGL",
+        "from": 278.34,
+        "to": 282.49,
+        "change_pct": 1.49
+      },
+      {
+        "symbol": "META",
+        "from": 708.5,
+        "to": 712.46,
+        "change_pct": 0.56
+      },
+      {
+        "symbol": "TSLA",
+        "from": 376.61,
+        "to": 393.33,
+        "change_pct": 4.44
+      },
+      {
+        "symbol": "AVGO",
+        "from": 384.88,
+        "to": 391.05,
+        "change_pct": 1.6
+      },
+      {
+        "symbol": "JPM",
+        "from": 300.99,
+        "to": 304.23,
+        "change_pct": 1.08
+      },
+      {
+        "symbol": "XLK",
+        "from": 164.65,
+        "to": 168.27,
+        "change_pct": 2.2
+      },
+      {
+        "symbol": "XLF",
+        "from": 54.16,
+        "to": 54.91,
+        "change_pct": 1.38
+      },
+      {
+        "symbol": "XLE",
+        "from": 58.62,
+        "to": 60.05,
+        "change_pct": 2.44
+      },
+      {
+        "symbol": "XLV",
+        "from": 177.58,
+        "to": 178.04,
+        "change_pct": 0.26
+      },
+      {
+        "symbol": "GLD",
+        "from": 340.08,
+        "to": 333.99,
+        "change_pct": -1.79
+      },
+      {
+        "symbol": "TLT",
+        "from": 80.7,
+        "to": 80.34,
+        "change_pct": -0.45
+      }
+    ]
+  },
+  "picks_review": [
+    {
+      "symbol": "MU",
+      "picked_on": "2026-12-17",
+      "price_when_picked": 836.48,
+      "price_at_report": 806.37,
+      "change_pct": -3.6,
+      "note": "Reported after the close that day: record revenue beat estimates, but its forecast fell short of the highest hopes and it flagged export controls and weak China demand. It fell 6.2% on Friday."
+    },
+    {
+      "symbol": "NKE",
+      "picked_on": "2026-12-17",
+      "price_when_picked": 34.01,
+      "price_at_report": 31.75,
+      "change_pct": -6.65,
+      "note": "Reported after the close that day: revenue fell 11% and sales in Greater China fell 29%. It fell 6.7% on Friday."
+    },
+    {
+      "symbol": "MRNA",
+      "picked_on": "2026-12-17",
+      "price_when_picked": 268.28,
+      "price_at_report": 240.76,
+      "change_pct": -10.26,
+      "note": "Lower since the pick, after its jump on bladder cancer trial data; the reports we read gave no single reason for the drop."
+    },
+    {
+      "symbol": "DRI",
+      "picked_on": "2026-12-18",
+      "price_when_picked": null,
+      "price_at_report": 245.37,
+      "change_pct": null,
+      "note": "Rose 6% on Friday after its results. No price was recorded when it was picked, so there is no change to show."
+    },
+    {
+      "symbol": "CCL",
+      "picked_on": "2026-12-18",
+      "price_when_picked": null,
+      "price_at_report": 31.25,
+      "change_pct": null,
+      "note": "Rose 6.5% on Friday after record fourth-quarter revenue and a 33% dividend increase. No price was recorded when it was picked, so there is no change to show."
+    },
+    {
+      "symbol": "MU",
+      "picked_on": "2026-12-18",
+      "price_when_picked": 859.81,
+      "price_at_report": 806.37,
+      "change_pct": -6.22,
+      "note": "Fell 6.2% on Friday after its results and forecast."
+    }
+  ],
+  "written_at": "2026-12-19T15:55:57Z"
+}

@@ -1,7 +1,7 @@
 // Orbitwire's starting point. It runs once the page loads:
 //   1. turn on the dark mode switch and the tabs
 //   2. load settings.json and the data files
-//   3. build the ticker and the News, Markets, Conflicts and Archive tabs from them
+//   3. build the ticker and the News, Markets, Tech, Conflicts and Archive tabs from them
 //   4. keep checking for fresh data while the page is open (refresh.js)
 
 import { el } from "./dom.js";
@@ -12,7 +12,8 @@ import { formatTime } from "./format.js";
 import { createGlobe } from "./globe.js";
 import { createLocalSatellite } from "./local-satellite.js";
 import { renderLocalStrip } from "./local-strip.js";
-import { renderNews, storyPins, openStory } from "./news.js";
+import { renderNews, storyPins, openStory, tabOf } from "./news.js";
+import { renderTechBrief, createTechStories } from "./tech.js";
 import { renderMarkets, tickerEntries } from "./markets.js";
 import { renderTicker } from "./ticker.js";
 import { renderBriefing, renderMarketsBrief, renderPicksToday, renderTracker, whyItMoved, pastMentions } from "./ai.js";
@@ -70,6 +71,7 @@ let localView = null; // the satellite view beside the globe
 let storyFilter = null; // the News tab's search box and topic chips
 let conflictsView = null; // the Conflicts tab, once it's built
 let conflictsShown = ""; // the conflict list it was built from
+let techStories = null; // the Tech tab's cards and filter
 
 // Conflict pins on the globe open that conflict on the Conflicts tab;
 // every other pin is a news story.
@@ -95,7 +97,13 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
   $("news-sample").hidden = !news.sample;
   renderBriefing($("news-briefing"), { day: aiDay, timeZone });
   renderLens($("news-lens"), { day: aiDay, timeZone });
-  const stories = news.stories || [];
+  // Sections marked "tab": "tech" in settings.json go on the Tech tab, the
+  // rest on the News tab.
+  const allCategories = settings.news?.categories || [];
+  const newsCategories = allCategories.filter((c) => tabOf(c) === "news");
+  const techIds = new Set(allCategories.filter((c) => tabOf(c) === "tech").map((c) => c.id));
+  const allStories = news.stories || [];
+  const stories = allStories.filter((s) => !techIds.has(s.category));
   const pins = storyPins(stories);
   const center = settings.region?.center || { lat: 20, lon: 0 };
 
@@ -136,16 +144,21 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
   renderLocalStrip($("local-strip"), { local, timeZone });
   renderNews($("story-groups"), {
     stories,
-    categories: settings.news?.categories || [],
+    categories: newsCategories,
     timeZone,
     onLocate: locate,
   });
   markNewStories(stories);
   storyFilter ??= createStoryFilter($("story-filter"), $("story-groups"), {
     topics: settings.news?.topics,
-    categories: settings.news?.categories || [],
+    categories: newsCategories,
   });
   storyFilter.apply();
+
+  // Tech tab
+  renderTechBrief($("tech-brief"), { day: aiDay, timeZone });
+  techStories ??= createTechStories($("tech-filter"), $("tech-stories"), { onDrawn: markNewStories });
+  techStories.apply(allStories.filter((s) => techIds.has(s.category)), timeZone);
 
   // Conflicts tab. It's only rebuilt when the conflict list itself changes,
   // so a refresh of the news doesn't jump you back to the first conflict.

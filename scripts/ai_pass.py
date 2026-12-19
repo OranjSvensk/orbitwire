@@ -40,6 +40,7 @@ from urllib.parse import urlparse
 ROOT = Path(__file__).resolve().parent.parent
 SETTINGS_FILE = ROOT / "settings.json"
 NEWS_FILE = ROOT / "data" / "news.json"
+CONTRIBUTED_FILE = ROOT / "data" / "contributed" / "stories.json"
 MARKETS_FILE = ROOT / "data" / "markets.json"
 AI_DIR = ROOT / "data" / "ai"
 TODAY_FILE = AI_DIR / "today.json"
@@ -95,6 +96,17 @@ def cmd_context():
         print(f"    {src.get('url')}")
         if s.get("summary"):
             print(f"    {s['summary'][:220]}")
+    # Stories agents added through the inbox (for example Gemini's tech
+    # stories). They're already on the site, so build on them and don't
+    # send them again.
+    contributed = read_json(CONTRIBUTED_FILE, {}).get("stories", [])
+    if contributed:
+        print(f"\nAdded through the inbox (already on the site; don't send these again)")
+        for s in contributed:
+            src = (s.get("sources") or [{}])[0]
+            label = labels.get(s.get("category"), s.get("category"))
+            print(f"- [{s['id']}] ({label}, added by {s.get('contributed_by')}) {s['title']} ({src.get('name')}, {str(s.get('published_at', ''))[:16]}Z)")
+            print(f"    {src.get('url')}")
     print(f"\nPrices (updated {markets.get('updated_at')}; change is since the previous close)")
     for s in markets.get("stocks", []):
         print(f"- {s['symbol']:6} {s['price']:>10}  {s['change']:+.2f} ({s['change_pct']:+.2f}%)  as of {s.get('quote_at')}  {s.get('name', '')}")
@@ -176,6 +188,24 @@ def check_links(links, problems, warnings):
         check_sources(link.get("sources"), where, problems)
 
 
+def check_tech(tech, problems, warnings):
+    """tech (optional): the Tech tab's briefing, a headline and sourced points."""
+    if tech is None:
+        return
+    if not tech.get("headline"):
+        problems.append("tech.headline is missing")
+    check_text(tech.get("headline"), "tech.headline", warnings)
+    points = tech.get("points") or []
+    if not points:
+        problems.append("tech.points is empty; leave tech out on a day with no tech briefing")
+    for j, point in enumerate(points):
+        where = f"tech.points[{j}]"
+        if not point.get("text"):
+            problems.append(f"{where}: needs text")
+        check_text(point.get("text"), where, warnings)
+        check_sources(point.get("sources"), where, problems)
+
+
 def check_plain(news, markets, problems, warnings):
     """The Plain words versions are optional, but if one point has one,
     every point should, so the switch never shows half a briefing."""
@@ -222,6 +252,7 @@ def check_day(day):
             check_sources(point.get("sources"), f"{where}.points[{j}]", problems)
 
     check_lens(news.get("lens"), problems, warnings)
+    check_tech(day.get("tech"), problems, warnings)
 
     m = day.get("markets") or {}
     check_plain(news, m, problems, warnings)

@@ -42,7 +42,7 @@ export function todayIn(timeZone) {
 
 // "Written Dec 17" note, which also says when the briefing is from an
 // earlier day (the morning run hasn't happened yet, or was missed).
-function freshness(day, timeZone, what) {
+export function freshness(day, timeZone, what) {
   if (!day.date) return null;
   const stale = day.date !== todayIn(timeZone);
   return el("p", { class: `ai-when${stale ? " is-stale" : ""}` },

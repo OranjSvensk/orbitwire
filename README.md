@@ -124,7 +124,8 @@ Each section in `news.categories` has a list of RSS or Atom feeds:
   Some sites turn away automated readers like this one. If a feed shows `couldn't read (HTTP Error 403: Forbidden)` in the Action's log, that site is saying no, so swap in another source.
 - `max_age_hours`: skip stories older than this. Local news moves slower, so give it more time. Leave it out to use `news.max_age_hours`.
 - `location`: where a story's pin goes when its headline doesn't name a place. Use `null` for no pin.
-- `news.stories_per_category`: how many stories each section keeps.
+- `news.stories_per_category`: how many stories each section keeps. A section can set its own `stories_per_category` to keep more or fewer.
+- `tab`: set `"tab": "tech"` to show a section on the Tech tab instead of the News tab. The main site's `tech` section does this. Leave it out for the News tab.
 - `news.skip_words`: headlines with any of these words are left out, which keeps ads and betting promos off the page.
 - `news.topics`: the topic chips above the stories, each grouping a few sections by their `id`, like `{ "id": "world", "label": "World", "categories": ["europe", "africa"] }`. Leave it out to get one chip per section.
 

@@ -196,6 +196,51 @@
         }
       }
     },
+    "tech": {
+      "type": "object",
+      "description": "Optional. Today's tech briefing for the Tech tab: a headline and a few sourced points.",
+      "required": [
+        "headline",
+        "points"
+      ],
+      "properties": {
+        "headline": {
+          "type": "string",
+          "minLength": 1
+        },
+        "points": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": [
+              "text",
+              "sources"
+            ],
+            "properties": {
+              "text": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sources": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "$ref": "#/$defs/source"
+                }
+              },
+              "story_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "description": "Ids of the tech stories this point is about, from data/news.json or data/contributed/stories.json."
+              }
+            }
+          }
+        }
+      }
+    },
     "markets": {
       "type": "object",
       "properties": {
