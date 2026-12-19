@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:09:00Z",
+  "updated_at": "2026-12-19T20:42:58Z",
   "weather": [
     {
       "name": "Loveland",
@@ -7,7 +7,7 @@
       "lon": -105.075,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/62,92/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.3978&lon=-105.0750",
-      "forecast_updated_at": "2026-12-19T20:09:00+00:00",
+      "forecast_updated_at": "2026-12-19T20:42:58+00:00",
       "periods": [
         {
           "name": "This Afternoon",

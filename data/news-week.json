@@ -1,10 +1,65 @@
 {
-  "updated_at": "2026-12-19T20:08:59Z",
+  "updated_at": "2026-12-19T20:42:58Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-d22c71eb4235",
+          "category": "sports",
+          "title": "College basketball picks, schedule: Predictions for CBS Sports Classic, Arkansas-Arizona, Top 25 games",
+          "place": "Michigan",
+          "lat": 44.31,
+          "lon": -85.6,
+          "published_at": "2026-12-19T20:28:45Z",
+          "url": "https://www.cbssports.com/college-basketball/news/ncaa-picks-schedule-predictions-cbs-sports-classic-arkansas-arizona-top-25-games/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-df385e1f6ef6",
+          "category": "sports",
+          "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-19T20:25:21Z",
+          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-713b45057deb",
+          "category": "sports",
+          "title": "Cliftonville want venue change for Linfield cup game after protest",
+          "place": "Ireland",
+          "lat": 53.41,
+          "lon": -8.24,
+          "published_at": "2026-12-19T20:25:01Z",
+          "url": "https://www.bbc.co.uk/sport/articles/cwzr5r2ryn8yo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-8e13d2437937",
+          "category": "sports",
+          "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
+          "place": "Denver",
+          "lat": 39.7392,
+          "lon": -104.9903,
+          "published_at": "2026-12-19T20:10:15Z",
+          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-betting-lines-today-for-week-15-2026/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-c9b0199e963c",
+          "category": "us",
+          "title": "The last Saturday before Christmas means it's time for millions of people to go shopping",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-19T20:08:13Z",
+          "url": "https://www.pbs.org/newshour/economy/the-last-saturday-before-christmas-means-its-time-for-millions-of-people-to-go-shopping",
+          "source": "PBS News"
+        },
         {
           "id": "rss-fb3aa7f20efb",
           "category": "sports",
@@ -39,28 +94,6 @@
           "source": "PBS News"
         },
         {
-          "id": "rss-37b918b94643",
-          "category": "sports",
-          "title": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
-          "place": "Miami",
-          "lat": 25.7617,
-          "lon": -80.1918,
-          "published_at": "2026-12-19T19:44:25Z",
-          "url": "https://www.cbssports.com/betting/news/miami-texas-tech-odds-prediction-start-time-2026-college-football-playoff-first-round-picks-best-bets/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-72d3d620062e",
-          "category": "sports",
-          "title": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-          "place": "Seattle",
-          "lat": 47.6062,
-          "lon": -122.3321,
-          "published_at": "2026-12-19T19:38:51Z",
-          "url": "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-spread-2026-week-15-nfl-saturday-picks-best-bets/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-f2e9c3a52646",
           "category": "local",
           "title": "Dementia Together founder wins AARP award",
@@ -83,17 +116,6 @@
           "source": "BizWest"
         },
         {
-          "id": "rss-61a10dc0c8f7",
-          "category": "sports",
-          "title": "Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-          "place": "Chicago",
-          "lat": 41.8781,
-          "lon": -87.6298,
-          "published_at": "2026-12-19T19:24:31Z",
-          "url": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-best-bets/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-91a106bd0a4b",
           "category": "europe",
           "title": "Police and courts crack down on France’s pre-Christmas protests",
@@ -103,17 +125,6 @@
           "published_at": "2026-12-19T19:19:10Z",
           "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests",
           "source": "The Guardian"
-        },
-        {
-          "id": "rss-1bdcd21c574b",
-          "category": "sports",
-          "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
-          "place": "Texas",
-          "lat": 31.0,
-          "lon": -99.0,
-          "published_at": "2026-12-19T19:17:08Z",
-          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-best-bets/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-ce64e056870e",
@@ -234,17 +245,6 @@
           "lon": -77.0369,
           "published_at": "2026-12-19T16:52:21Z",
           "url": "https://www.pbs.org/newshour/nation/richard-glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution-9-times",
-          "source": "PBS News"
-        },
-        {
-          "id": "rss-cae783e1e810",
-          "category": "us",
-          "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-19T16:24:08Z",
-          "url": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects",
           "source": "PBS News"
         },
         {

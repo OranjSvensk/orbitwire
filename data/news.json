@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T20:08:59Z",
+  "updated_at": "2026-12-19T20:42:57Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -232,6 +232,25 @@
       ]
     },
     {
+      "id": "rss-c9b0199e963c",
+      "category": "us",
+      "title": "The last Saturday before Christmas means it's time for millions of people to go shopping",
+      "summary": "The retail industry calls it \"Super Saturday,\" and it's likely to be the nation's second-busiest day of the holiday shopping season after Black Friday, according to Sensormatic Solutions, which tracks foot traffic at stores.",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-19T20:08:13Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/economy/the-last-saturday-before-christmas-means-its-time-for-millions-of-people-to-go-shopping"
+        }
+      ]
+    },
+    {
       "id": "rss-96c94b8d3b89",
       "category": "us",
       "title": "What parents should know about the federal school choice tax credit taking effect in 2027",
@@ -323,25 +342,6 @@
         {
           "name": "PBS News",
           "url": "https://www.pbs.org/newshour/nation/richard-glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution-9-times"
-        }
-      ]
-    },
-    {
-      "id": "rss-cae783e1e810",
-      "category": "us",
-      "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects",
-      "summary": "A federal judge pressed a Trump administration lawyer Friday over a meeting of a key panel set to approve several of the president's projects in Washington, D.C., expressing skepticism over the administration and the panel's insistence that it be held days before a new Congress…",
-      "details": null,
-      "location": {
-        "name": "Washington, DC",
-        "lat": 38.9072,
-        "lon": -77.0369
-      },
-      "published_at": "2026-12-19T16:24:08Z",
-      "sources": [
-        {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects"
         }
       ]
     },
@@ -916,96 +916,104 @@
       ]
     },
     {
-      "id": "rss-ad096ef7b475",
+      "id": "rss-52af9ecdd9c5",
       "category": "sports",
-      "title": "Watch Sportscene highlights",
-      "summary": "Extended highlights from the afternoon's fixtures in the Scottish Premiership.",
+      "title": "Steve McClaren takes interim charge of Rotherham after Bruce sacking",
+      "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T20:14:54Z",
+      "published_at": "2026-12-19T20:35:02Z",
       "sources": [
         {
           "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/iplayer/episode/m00361v1?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
     {
-      "id": "rss-fb3aa7f20efb",
+      "id": "rss-834f839763fd",
       "category": "sports",
-      "title": "Seahawks vs. Eagles odds, picks, spread, line: 2026 NFL Week 15 Saturday predictions by expert on 29-16 run",
-      "summary": "Emory Hunt reveals his picks for Seattle Seahawks vs. Philadelphia Eagles in the 2026 Week 15 Saturday afternoon matchup",
+      "title": "Liverpool deserved win in 'high-level' game - Iraola",
+      "summary": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T20:29:47Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-d22c71eb4235",
+      "category": "sports",
+      "title": "College basketball picks, schedule: Predictions for CBS Sports Classic, Arkansas-Arizona, Top 25 games",
+      "summary": "Against-the-spread picks and analysis for a loaded Saturday slate featuring a CBS tripleheader of Kansas-Ohio State, Kentucky-North Carolina and Michigan State-Gonzaga",
       "details": null,
       "location": {
-        "name": "Seattle",
-        "lat": 47.6062,
-        "lon": -122.3321
+        "name": "Michigan",
+        "lat": 44.31,
+        "lon": -85.6
       },
-      "published_at": "2026-12-19T20:03:51Z",
+      "published_at": "2026-12-19T20:28:45Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/seahawks-eagles-odds-picks-spread-line-2026-nfl-week-15-saturday-expert-predictions-best-bets/"
+          "url": "https://www.cbssports.com/college-basketball/news/ncaa-picks-schedule-predictions-cbs-sports-classic-arkansas-arizona-top-25-games/"
         }
       ]
     },
     {
-      "id": "rss-9c60a662d405",
+      "id": "rss-bcb09f0acb5b",
       "category": "sports",
-      "title": "Coventry earn late point to extend Bournemouth's winless run",
-      "summary": "Substitute Tatsuhiro Sakamoto's 89th-minute equaliser earns Coventry City a 1-1 away draw at Bournemouth, as Marco Rose's side go six games without a win in all competitions.",
+      "title": "Ajay Mitchell suffers season-ending knee injury: What's next for Thunder as team loses another key player",
+      "summary": "Mitchell tore the ACL and MCL in his left knee during the Thunder's loss to the Hornets Friday night",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T20:00:40Z",
+      "published_at": "2026-12-19T20:27:08Z",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmy8611vnp78o?at_medium=RSS&at_campaign=rss"
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/news/ajay-mitchell-knee-injury-thunder-trade-options/"
         }
       ]
     },
     {
-      "id": "rss-0ae871bc8eb0",
+      "id": "rss-df385e1f6ef6",
       "category": "sports",
-      "title": "Barnes scores twice as Newcastle come back to thrash Brentford",
-      "summary": "Harvey Barnes scores twice as Newcastle United come from behind to beat 10-man Brentford 4-1 at the Gtech Community Stadium in the Premier League.",
+      "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+      "summary": "(5) Texas is looking for its second trip to the CFP quarterfinals in three years when it hosts (12) Boise State on Saturday",
       "details": null,
-      "location": null,
-      "published_at": "2026-12-19T20:00:34Z",
+      "location": {
+        "name": "Texas",
+        "lat": 31.0,
+        "lon": -99.0
+      },
+      "published_at": "2026-12-19T20:25:21Z",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cw7v2vjddpv5o?at_medium=RSS&at_campaign=rss"
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/"
         }
       ]
     },
     {
-      "id": "rss-b83a6761592d",
+      "id": "rss-713b45057deb",
       "category": "sports",
-      "title": "Calvert-Lewin at the double as Leeds see off 10-man Fulham",
-      "summary": "Dominic Calvert-Lewin scores twice as Leeds United beat 10-man Fulham 3-0 at Elland Road, to move up to fifth in the Premier League table.",
+      "title": "Cliftonville want venue change for Linfield cup game after protest",
+      "summary": "Cliftonville want their BetMcLean Cup semi-final against Linfield to be moved from Windsor Park after expressing \"deep concern\" at the treatment of supporters before Saturday's Irish Premiership game between the two teams.",
       "details": null,
-      "location": null,
-      "published_at": "2026-12-19T20:00:31Z",
+      "location": {
+        "name": "Ireland",
+        "lat": 53.41,
+        "lon": -8.24
+      },
+      "published_at": "2026-12-19T20:25:01Z",
       "sources": [
         {
           "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmq5v990lle9o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-85acbbfb7d38",
-      "category": "sports",
-      "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
-      "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to within three points of champions Arsenal at the top of the table.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T20:00:18Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/articles/cwzr5r2ryn8yo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
