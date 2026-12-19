@@ -1,10 +1,43 @@
 {
-  "updated_at": "2026-12-19T20:42:58Z",
+  "updated_at": "2026-12-19T21:13:04Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-7e0b33e9f908",
+          "category": "local",
+          "title": "Loveland Welcomes Winter with Sunrise Solstice Celebration",
+          "place": "Loveland",
+          "lat": 40.3978,
+          "lon": -105.075,
+          "published_at": "2026-12-19T21:00:00Z",
+          "url": "https://northfortynews.com/category/art-lifestyle/loveland-welcomes-winter-with-sunrise-solstice-celebration/",
+          "source": "North Forty News"
+        },
+        {
+          "id": "rss-944a03ea423a",
+          "category": "us",
+          "title": "WATCH: Vance speaks at Turning Point USA's AmericaFest conference in Phoenix",
+          "place": "Phoenix",
+          "lat": 33.4484,
+          "lon": -112.074,
+          "published_at": "2026-12-19T20:51:20Z",
+          "url": "https://www.pbs.org/newshour/politics/watch-vance-speaks-at-turning-point-usas-americafest-conference-in-phoenix",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-7610ad5db3e9",
+          "category": "us",
+          "title": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+          "place": "Israel",
+          "lat": 31.05,
+          "lon": 34.85,
+          "published_at": "2026-12-19T20:35:41Z",
+          "url": "https://www.pbs.org/newshour/world/thousands-gather-for-israels-biggest-protest-yet-since-prime-minister-eisenkot-took-office",
+          "source": "PBS News"
+        },
         {
           "id": "rss-d22c71eb4235",
           "category": "sports",
@@ -215,17 +248,6 @@
           "source": "PBS News"
         },
         {
-          "id": "rss-f01ff1eca1bd",
-          "category": "us",
-          "title": "WHO chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
-          "place": "DR Congo",
-          "lat": -4.04,
-          "lon": 21.76,
-          "published_at": "2026-12-19T17:04:41Z",
-          "url": "https://www.pbs.org/newshour/world/who-chief-arrives-in-eastern-congo-to-push-for-truce-as-violence-hampers-ebola-response",
-          "source": "PBS News"
-        },
-        {
           "id": "rss-2b3f6160f323",
           "category": "local",
           "title": "Poudre High School’s New Manufacturing Lab Prepares Students for Future Careers",
@@ -235,17 +257,6 @@
           "published_at": "2026-12-19T17:00:00Z",
           "url": "https://northfortynews.com/category/business-education/poudre-high-schools-new-manufacturing-lab-prepares-students-for-future-careers/",
           "source": "North Forty News"
-        },
-        {
-          "id": "rss-2875af596304",
-          "category": "us",
-          "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times",
-          "place": "Washington, DC",
-          "lat": 38.9072,
-          "lon": -77.0369,
-          "published_at": "2026-12-19T16:52:21Z",
-          "url": "https://www.pbs.org/newshour/nation/richard-glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution-9-times",
-          "source": "PBS News"
         },
         {
           "id": "rss-099878422194",
@@ -301,17 +312,6 @@
           "published_at": "2026-12-19T15:05:05Z",
           "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
-        },
-        {
-          "id": "rss-4ad6a203b3ee",
-          "category": "local",
-          "title": "Greeley Police Stop Driver Traveling 102 MPH, Urge Holiday Travel Safety",
-          "place": "Greeley",
-          "lat": 40.4233,
-          "lon": -104.7091,
-          "published_at": "2026-12-19T14:55:48Z",
-          "url": "https://northfortynews.com/category/news/greeley-police-stop-driver-traveling-102-mph-urge-holiday-travel-safety/",
-          "source": "North Forty News"
         },
         {
           "id": "rss-e63e72b3b61e",
