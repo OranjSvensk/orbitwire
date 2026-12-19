@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T11:52:41Z",
+  "updated_at": "2026-12-19T12:12:57Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -802,6 +802,25 @@
       ]
     },
     {
+      "id": "rss-9f5388bf9b18",
+      "category": "americas",
+      "title": "‘Psychological torture’: the vulnerable, legal immigrants pulled into Trump’s chaotic third-country deportations",
+      "summary": "Despite protections, LGBTQ+ people have been transported to Mexico, and onward to countries they fled for very real threats of persecution, with no apparent legal framework It started out as an ordinary fall evening for Laura Castro, eating takeout and catching up with a friend…",
+      "details": null,
+      "location": {
+        "name": "Mexico",
+        "lat": 23.63,
+        "lon": -102.55
+      },
+      "published_at": "2026-12-19T12:00:39Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations"
+        }
+      ]
+    },
+    {
       "id": "rss-784ec660dcc5",
       "category": "americas",
       "title": "Rio beaches zero-tolerance operation ’targeting Black and poor people’",
@@ -897,40 +916,59 @@
       ]
     },
     {
-      "id": "rss-0a2ed5945fe8",
-      "category": "americas",
-      "title": "Geneviève Bujold, star of Anne of the Thousand Days and Coma, dies aged 84",
-      "summary": "Bujold, nominated for an Oscar for her star-marking role as Anne Boleyn, appeared in over 70 films in 50-year career Geneviève Bujold, the Québécois actor who stole hearts as Anne Boleyn in Anne of the Thousand Days and starred in Dead Ringers, Obsession and Coma, died on Friday…",
+      "id": "rss-a442854376fc",
+      "category": "sports",
+      "title": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
+      "summary": "SportsLine's model reveals its Seattle vs. Philadelphia picks and NFL best bets for Saturday's matchup",
       "details": null,
       "location": {
-        "name": "Latin America",
-        "lat": -8.0,
-        "lon": -60.0
+        "name": "Seattle",
+        "lat": 47.6062,
+        "lon": -122.3321
       },
-      "published_at": "2026-12-18T20:48:02Z",
+      "published_at": "2026-12-19T12:03:27Z",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/film/2026/dec/18/genevieve-bujold-dead"
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-2026-week-15-nfl-saturday-picks-best-bets/"
         }
       ]
     },
     {
-      "id": "rss-a4c2e98d0cab",
+      "id": "rss-deb6ba07aa04",
       "category": "sports",
-      "title": "Plymouth give Cleverley permission for Rosenborg talks",
-      "summary": "Plymouth Argyle confirm boss Tom Cleverley is in talks with Norwegian club Rosenborg.",
+      "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
+      "summary": "SportsLine's model has locked in best bets for Iowa Hawkeyes vs. Tennessee Vols in a CFP First round matchup Saturday at Neyland Stadium",
       "details": null,
       "location": {
-        "name": "Norway",
-        "lat": 60.47,
-        "lon": 8.47
+        "name": "Tennessee",
+        "lat": 35.52,
+        "lon": -86.58
       },
-      "published_at": "2026-12-19T11:51:31Z",
+      "published_at": "2026-12-19T12:00:44Z",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss"
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks-bets/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f3e7e6d33836",
+      "category": "sports",
+      "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
+      "summary": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
+      "details": null,
+      "location": {
+        "name": "Denver",
+        "lat": 39.7392,
+        "lon": -104.9903
+      },
+      "published_at": "2026-12-19T12:00:19Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-betting-lines-for-week-15-2026/"
         }
       ]
     },
@@ -988,36 +1026,21 @@
       ]
     },
     {
-      "id": "rss-94094c5ebd49",
-      "category": "sports",
-      "title": "Rangers 'deeply concerned' over Rommens penalty denial",
-      "summary": "Rangers say they are \"deeply concerned\" with the process that led to no penalty being awarded for a challenge on Tuur Rommens in Sunday's Premier Sports Cup final victory over Hibernian.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T10:29:06Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-a5e476e18d71",
-      "category": "sports",
-      "title": "New Zealand lead despite another Head century",
-      "summary": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
+      "id": "rss-63fd4f17ae0c",
+      "category": "world-finance",
+      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+      "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
       "details": null,
       "location": {
-        "name": "New Zealand",
-        "lat": -40.9,
-        "lon": 174.89
+        "name": "New York",
+        "lat": 40.7128,
+        "lon": -74.006
       },
-      "published_at": "2026-12-19T10:21:17Z",
+      "published_at": "2026-12-19T12:00:01Z",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss"
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html"
         }
       ]
     },
@@ -1097,21 +1120,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-4385865ddb04",
-      "category": "world-finance",
-      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-      "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T06:00:01Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
         }
       ]
     }
