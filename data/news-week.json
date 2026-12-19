@@ -1,10 +1,76 @@
 {
-  "updated_at": "2026-12-19T01:05:57Z",
+  "updated_at": "2026-12-19T02:42:55Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-18",
       "stories": [
+        {
+          "id": "rss-d4517eab8a62",
+          "category": "sports",
+          "title": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
+          "place": "Miami",
+          "lat": 25.7617,
+          "lon": -80.1918,
+          "published_at": "2026-12-19T02:30:15Z",
+          "url": "https://www.cbssports.com/betting/news/miami-texas-tech-odds-prediction-start-time-2026-college-football-playoff-first-round-picks/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-7160876be2e3",
+          "category": "europe",
+          "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
+          "place": "Ukraine",
+          "lat": 48.38,
+          "lon": 31.17,
+          "published_at": "2026-12-19T02:06:57Z",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-f401cabc72f5",
+          "category": "sports",
+          "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
+          "place": "Tennessee",
+          "lat": 35.52,
+          "lon": -86.58,
+          "published_at": "2026-12-19T02:00:19Z",
+          "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-6bf4dfe08e4d",
+          "category": "sports",
+          "title": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
+          "place": "Seattle",
+          "lat": 47.6062,
+          "lon": -122.3321,
+          "published_at": "2026-12-19T01:42:19Z",
+          "url": "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-2026-week-15-nfl-saturday-picks-bets/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-89d6c095e5e6",
+          "category": "asia-pacific",
+          "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+          "place": "North Korea",
+          "lat": 40.34,
+          "lon": 127.51,
+          "published_at": "2026-12-19T01:17:07Z",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-3499334b20ca",
+          "category": "sports",
+          "title": "Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
+          "place": "Chicago",
+          "lat": 41.8781,
+          "lon": -87.6298,
+          "published_at": "2026-12-19T01:15:39Z",
+          "url": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-bets/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-596ac51c7ef6",
           "category": "sports",
@@ -37,39 +103,6 @@
           "published_at": "2026-12-19T00:37:25Z",
           "url": "https://bizwest.com/2026/12/18/jury-says-windsor-didnt-violate-wastewater-pact-with-greeley/",
           "source": "BizWest"
-        },
-        {
-          "id": "rss-3b1bde122709",
-          "category": "sports",
-          "title": "Kansas vs. Ohio State prediction, pick, odds, spread: Matchups to know in CBS Sports Classic",
-          "place": "Kansas",
-          "lat": 39.01,
-          "lon": -98.48,
-          "published_at": "2026-12-19T00:37:00Z",
-          "url": "https://www.cbssports.com/college-basketball/news/kansas-ohio-state-cbs-sports-classic-prediction-pick-odds-spread/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-5188ddefadf4",
-          "category": "sports",
-          "title": "Kentucky vs. North Carolina prediction, pick, odds, spread: Wildcats meet Tar Heels in CBS Sports Classic",
-          "place": "North Carolina",
-          "lat": 35.76,
-          "lon": -79.02,
-          "published_at": "2026-12-19T00:34:32Z",
-          "url": "https://www.cbssports.com/college-basketball/news/kentucky-north-carolina-prediction-pick-odds-spread/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-95438c530aa6",
-          "category": "sports",
-          "title": "Michigan State vs. Gonzaga prediction, pick, odds, spread: Spartans meet Bulldogs in marquee matchup",
-          "place": "Michigan",
-          "lat": 44.31,
-          "lon": -85.6,
-          "published_at": "2026-12-19T00:32:32Z",
-          "url": "https://www.cbssports.com/college-basketball/news/michigan-state-gonzaga-prediction-pick-odds-spread-acrisure/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-3afc98bed829",
@@ -158,17 +191,6 @@
           "published_at": "2026-12-18T23:47:40Z",
           "url": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash",
           "source": "NPR"
-        },
-        {
-          "id": "rss-232e07f29d6d",
-          "category": "sports",
-          "title": "Texas court denies NCAA's appeal in Thomas Castellanos College Football Playoff eligibility case",
-          "place": "Texas",
-          "lat": 31.0,
-          "lon": -99.0,
-          "published_at": "2026-12-18T23:10:55Z",
-          "url": "https://www.cbssports.com/college-football/news/ncaa-appeals-court-thomas-castellanos-texas-techs-cfp-miami/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-c85842f0f44b",
@@ -501,17 +523,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-b970ff5e7c86",
-          "category": "europe",
-          "title": "German states appoint working group to examine possible AfD ban",
-          "place": "Germany",
-          "lat": 51.17,
-          "lon": 10.45,
-          "published_at": "2026-12-18T14:39:08Z",
-          "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd",
-          "source": "The Guardian"
-        },
-        {
           "id": "rss-4cbfe7b063bc",
           "category": "middle-east",
           "title": "Palestinian woman with terminal cancer held by Israel for two months for carrying headphones",
@@ -620,17 +631,6 @@
           "published_at": "2026-12-18T10:28:56Z",
           "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
-        },
-        {
-          "id": "rss-50dc5e0fc38b",
-          "category": "asia-pacific",
-          "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-          "place": "Japan",
-          "lat": 36.2,
-          "lon": 138.25,
-          "published_at": "2026-12-18T10:14:12Z",
-          "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict",
-          "source": "The Guardian"
         }
       ]
     },

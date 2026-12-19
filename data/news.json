@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T01:05:57Z",
+  "updated_at": "2026-12-19T02:42:55Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -346,6 +346,25 @@
       ]
     },
     {
+      "id": "rss-7160876be2e3",
+      "category": "europe",
+      "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
+      "summary": "President says the upcoming truce will also extend to the Black Sea in Ukraine’s south. What we know on day 1,760 Ukraine’s president Volodymyr Zelenskyy has said upcoming ceasefires with Russia during Christmas and New Year offered a “good chance” to achieve a lasting truce in…",
+      "details": null,
+      "location": {
+        "name": "Ukraine",
+        "lat": 48.38,
+        "lon": 31.17
+      },
+      "published_at": "2026-12-19T02:06:57Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire"
+        }
+      ]
+    },
+    {
       "id": "rss-a23ede57b57a",
       "category": "europe",
       "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
@@ -437,25 +456,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/18/thousands-of-artworks-seized-as-experts-say-pieces-in-picasso-show-were-fake"
-        }
-      ]
-    },
-    {
-      "id": "rss-b970ff5e7c86",
-      "category": "europe",
-      "title": "German states appoint working group to examine possible AfD ban",
-      "summary": "Twelve of 16 federal states vote in Bundesrat to explore constitutional grounds for prohibition of far-right party Germany’s federal states have voted in favour of examining the feasibility of banning the far-right Alternative für Deutschland, despite concerns that such a move…",
-      "details": null,
-      "location": {
-        "name": "Germany",
-        "lat": 51.17,
-        "lon": 10.45
-      },
-      "published_at": "2026-12-18T14:39:08Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
         }
       ]
     },
@@ -574,10 +574,29 @@
       ]
     },
     {
+      "id": "rss-89d6c095e5e6",
+      "category": "asia-pacific",
+      "title": "Trump tells South Korean president US troops will be pulled unless trade deficit reduced",
+      "summary": "In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade…",
+      "details": null,
+      "location": {
+        "name": "North Korea",
+        "lat": 40.34,
+        "lon": 127.51
+      },
+      "published_at": "2026-12-19T01:17:07Z",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+        }
+      ]
+    },
+    {
       "id": "rss-c85842f0f44b",
       "category": "asia-pacific",
       "title": "Our activist friend got 10 more years in jail and now he's scared we'll forget him",
-      "summary": "The Hong Kong activist's letters to friends have become a way to hold onto the city as his world stopped.",
+      "summary": "Hong Kong activist Joshua Wong’s letters to friends have become a way to hold onto the city as his world stopped.",
       "details": null,
       "location": {
         "name": "Hong Kong",
@@ -665,25 +684,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-samoa-measles"
-        }
-      ]
-    },
-    {
-      "id": "rss-50dc5e0fc38b",
-      "category": "asia-pacific",
-      "title": "Japan announces record defence spending as it tells citizens to prepare for conflict",
-      "summary": "New security plan cites China as ‘greatest strategic challenge’ amid rising tensions over Taiwan Strait Japan must be prepared to endure a long conflict in an increasingly unstable world, its government has said in a new security and defence plan, with the war in Ukraine and…",
-      "details": null,
-      "location": {
-        "name": "Japan",
-        "lat": 36.2,
-        "lon": 138.25
-      },
-      "published_at": "2026-12-18T10:14:12Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"
         }
       ]
     },
@@ -805,12 +805,12 @@
       "id": "rss-a68b529a9987",
       "category": "americas",
       "title": "Nicaraguan poet Madeline Mendieta Sevilla reportedly detained by ICE",
-      "summary": "PEN America has called for Mendieta, who has faced persecution by the Nicaraguan government, to be released Nicaraguan poet Madeline Mendieta Sevilla has reportedly been detained by US Immigration and Customs Enforcement (ICE), and is being held at a detention center in…",
+      "summary": "PEN America has called for Mendieta, who has faced persecution by the Nicaraguan government, to be released Nicaraguan poet Madeline Mendieta Sevilla has been detained by US Immigration and Customs Enforcement (ICE), and is being held at a detention center in California. A…",
       "details": null,
       "location": {
-        "name": "Latin America",
-        "lat": -8.0,
-        "lon": -60.0
+        "name": "California",
+        "lat": 36.7783,
+        "lon": -119.4179
       },
       "published_at": "2026-12-19T00:26:18Z",
       "sources": [
@@ -916,6 +916,97 @@
       ]
     },
     {
+      "id": "rss-d4517eab8a62",
+      "category": "sports",
+      "title": "Miami vs. Texas Tech odds, prediction: 2026 College Football Playoff First Round picks from proven model",
+      "summary": "SportsLine's model has locked in best bets for Texas Tech vs. Miami in a CFP First Round matchup on Saturday with TTU quarterback Thomas Castellanos cleared to play",
+      "details": null,
+      "location": {
+        "name": "Miami",
+        "lat": 25.7617,
+        "lon": -80.1918
+      },
+      "published_at": "2026-12-19T02:30:15Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/miami-texas-tech-odds-prediction-start-time-2026-college-football-playoff-first-round-picks/"
+        }
+      ]
+    },
+    {
+      "id": "rss-687c869b8242",
+      "category": "sports",
+      "title": "NFL Week 15 injury report: Lions' Jahmyr Gibbs back in action, Rams' Myles Garrett questionable",
+      "summary": "The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T02:00:56Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f401cabc72f5",
+      "category": "sports",
+      "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
+      "summary": "SportsLine's model has locked in its best bets for Iowa Hawkeyes vs. Tennessee Vols in a CFP First round matchup on Saturday",
+      "details": null,
+      "location": {
+        "name": "Tennessee",
+        "lat": 35.52,
+        "lon": -86.58
+      },
+      "published_at": "2026-12-19T02:00:19Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks/"
+        }
+      ]
+    },
+    {
+      "id": "rss-6bf4dfe08e4d",
+      "category": "sports",
+      "title": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
+      "summary": "SportsLine's model reveals its Seattle vs. Philadelphia picks and NFL best bets for Saturday's matchup",
+      "details": null,
+      "location": {
+        "name": "Seattle",
+        "lat": 47.6062,
+        "lon": -122.3321
+      },
+      "published_at": "2026-12-19T01:42:19Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-2026-week-15-nfl-saturday-picks-bets/"
+        }
+      ]
+    },
+    {
+      "id": "rss-3499334b20ca",
+      "category": "sports",
+      "title": "Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
+      "summary": "SportsLine's model reveals its Buffalo vs. Chicago best bets for Saturday's matchup on CBS and Paramount+",
+      "details": null,
+      "location": {
+        "name": "Chicago",
+        "lat": 41.8781,
+        "lon": -87.6298
+      },
+      "published_at": "2026-12-19T01:15:39Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-bets/"
+        }
+      ]
+    },
+    {
       "id": "rss-596ac51c7ef6",
       "category": "sports",
       "title": "Kalen DeBoer has work to do and fences to mend ahead of tenure-defining 2027 at Alabama",
@@ -931,93 +1022,6 @@
         {
           "name": "CBS Sports",
           "url": "https://www.cbssports.com/college-football/news/kalen-deboer-offseason-work-tenure-defining-2027-alabama/"
-        }
-      ]
-    },
-    {
-      "id": "rss-04af95cb2939",
-      "category": "sports",
-      "title": "Indiana vs. BYU prediction, pick, odds, spread: Reigning champs carry a grievance into CFP opener",
-      "summary": "The 2026-27 College Football Playoff kicks off Friday night with an intriguing first-round matchup",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T00:43:30Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-d22c71eb4235",
-      "category": "sports",
-      "title": "College basketball picks, schedule: Predictions for CBS Sports Classic, Arkansas-Arizona, Top 25 games",
-      "summary": "Against-the-spread picks and analysis for a loaded Saturday slate featuring a CBS tripleheader of Kansas-Ohio State, Kentucky-North Carolina and Michigan State-Gonzaga",
-      "details": null,
-      "location": {
-        "name": "Michigan",
-        "lat": 44.31,
-        "lon": -85.6
-      },
-      "published_at": "2026-12-19T00:39:20Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/ncaa-picks-schedule-predictions-cbs-sports-classic-arkansas-arizona-top-25-games/"
-        }
-      ]
-    },
-    {
-      "id": "rss-a76b34bebeaa",
-      "category": "sports",
-      "title": "Bears vs. Bills prediction, odds, pick: Caleb Williams looks to outduel Josh Allen in Saturday night showdown",
-      "summary": "Both 11-2 powerhouses face off in a potential Super Bowl preview featuring two offenses averaging an identical 30 points per game with their starting QBs",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T00:37:43Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/bears-vs-bills-prediction-odds-pick-caleb-williams-josh-allen/"
-        }
-      ]
-    },
-    {
-      "id": "rss-3b1bde122709",
-      "category": "sports",
-      "title": "Kansas vs. Ohio State prediction, pick, odds, spread: Matchups to know in CBS Sports Classic",
-      "summary": "Potential 2027 NBA Draft top pick Tyran Stokes and an experienced Jayhawks squad take center stage at Madison Square Garden against sharpshooting Buckeyes guard John Mobley Jr",
-      "details": null,
-      "location": {
-        "name": "Kansas",
-        "lat": 39.01,
-        "lon": -98.48
-      },
-      "published_at": "2026-12-19T00:37:00Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/kansas-ohio-state-cbs-sports-classic-prediction-pick-odds-spread/"
-        }
-      ]
-    },
-    {
-      "id": "rss-5188ddefadf4",
-      "category": "sports",
-      "title": "Kentucky vs. North Carolina prediction, pick, odds, spread: Wildcats meet Tar Heels in CBS Sports Classic",
-      "summary": "Both blue bloods have found their footing after rough starts, and the winner at Madison Square Garden could climb straight into the next AP Top 25",
-      "details": null,
-      "location": {
-        "name": "North Carolina",
-        "lat": 35.76,
-        "lon": -79.02
-      },
-      "published_at": "2026-12-19T00:34:32Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-basketball/news/kentucky-north-carolina-prediction-pick-odds-spread/"
         }
       ]
     },
