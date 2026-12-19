@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T09:43:10Z",
+  "updated_at": "2026-12-19T10:12:58Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -1014,6 +1014,21 @@
       ]
     },
     {
+      "id": "rss-cebcd543758a",
+      "category": "world-finance",
+      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+      "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T09:46:52Z",
+      "sources": [
+        {
+          "name": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html"
+        }
+      ]
+    },
+    {
       "id": "rss-016037987418",
       "category": "world-finance",
       "title": "Late Christmas shopping surge 'essential' says retail association",
@@ -1089,21 +1104,6 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html"
-        }
-      ]
-    },
-    {
-      "id": "rss-65afb7f0bacb",
-      "category": "world-finance",
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T04:28:46Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
         }
       ]
     }
