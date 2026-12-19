@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T21:13:03Z",
+  "updated_at": "2026-12-19T21:42:57Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -916,6 +916,70 @@
       ]
     },
     {
+      "id": "rss-8dda08e24d01",
+      "category": "sports",
+      "title": "2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations",
+      "summary": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T21:24:33Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/"
+        }
+      ]
+    },
+    {
+      "id": "rss-5268ded2bd30",
+      "category": "sports",
+      "title": "College Football Playoff schedule: 12-team bracket, scores, games, kickoff times, locations for 2026-27 CFP",
+      "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T21:21:39Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-scores-2026-27/"
+        }
+      ]
+    },
+    {
+      "id": "rss-a0fa37f3986e",
+      "category": "sports",
+      "title": "Notre Dame vs. Iowa: Cotton Bowl preview, odds as Hawkeyes advance to face Fighting Irish in CFP quarterfinals",
+      "summary": "Iowa stunned Tennessee on the road in the first round to earn a shot at Notre Dame in the Cotton Bowl on New Year's Day",
+      "details": null,
+      "location": {
+        "name": "Ireland",
+        "lat": 53.41,
+        "lon": -8.24
+      },
+      "published_at": "2026-12-19T21:20:32Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/notre-dame-iowa-cotton-bowl-2027-preview-odds-college-football-playoff/"
+        }
+      ]
+    },
+    {
+      "id": "rss-cb468fe2a6e9",
+      "category": "sports",
+      "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+      "summary": "The full schedule for the 2026-27 college football bowl season",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T21:11:58Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/"
+        }
+      ]
+    },
+    {
       "id": "rss-a5f5e185788b",
       "category": "sports",
       "title": "World Darts Championship schedule and results",
@@ -931,51 +995,6 @@
       ]
     },
     {
-      "id": "rss-5268ded2bd30",
-      "category": "sports",
-      "title": "College Football Playoff schedule: 12-team bracket, scores, games, kickoff times, locations for 2026-27 CFP",
-      "summary": "Breaking down the schedule for the 12-team College Football Playoff bracket",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T20:51:25Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-schedule-scores-2026-27/"
-        }
-      ]
-    },
-    {
-      "id": "rss-cb468fe2a6e9",
-      "category": "sports",
-      "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-      "summary": "The full schedule for the 2026-27 college football bowl season",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T20:50:42Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-8dda08e24d01",
-      "category": "sports",
-      "title": "2026 College Football Playoff bracket: Full schedule, scores for 12-team field with dates, times, locations",
-      "summary": "How the 11 games of the 12-team College Football Playoff are set up as the postseason begins",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T20:49:52Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-scores-2026-27/"
-        }
-      ]
-    },
-    {
       "id": "rss-0c5e696e99fa",
       "category": "sports",
       "title": "Watkins attracting Premier League interest - Sunday's gossip",
@@ -987,21 +1006,6 @@
         {
           "name": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-60d13c771257",
-      "category": "sports",
-      "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-      "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T20:41:48Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },

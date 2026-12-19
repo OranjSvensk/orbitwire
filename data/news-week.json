@@ -1,10 +1,21 @@
 {
-  "updated_at": "2026-12-19T21:13:04Z",
+  "updated_at": "2026-12-19T21:42:58Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-a0fa37f3986e",
+          "category": "sports",
+          "title": "Notre Dame vs. Iowa: Cotton Bowl preview, odds as Hawkeyes advance to face Fighting Irish in CFP quarterfinals",
+          "place": "Ireland",
+          "lat": 53.41,
+          "lon": -8.24,
+          "published_at": "2026-12-19T21:20:32Z",
+          "url": "https://www.cbssports.com/college-football/news/notre-dame-iowa-cotton-bowl-2027-preview-odds-college-football-playoff/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-7e0b33e9f908",
           "category": "local",
@@ -102,17 +113,6 @@
           "lon": -122.3321,
           "published_at": "2026-12-19T20:03:51Z",
           "url": "https://www.cbssports.com/betting/news/seahawks-eagles-odds-picks-spread-line-2026-nfl-week-15-saturday-expert-predictions-best-bets/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-36c018358500",
-          "category": "sports",
-          "title": "Bills vs. Bears odds, picks, spread, line: 2026 NFL Week 15 Saturday predictions by expert on 22-12 roll",
-          "place": "Chicago",
-          "lat": 41.8781,
-          "lon": -87.6298,
-          "published_at": "2026-12-19T19:49:28Z",
-          "url": "https://www.cbssports.com/betting/news/bills-bears-odds-picks-spread-line-2026-nfl-week-15-saturday-expert-predictions-bets/",
           "source": "CBS Sports"
         },
         {
