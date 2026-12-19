@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T10:12:58Z",
+  "updated_at": "2026-12-19T10:43:05Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -346,6 +346,25 @@
       ]
     },
     {
+      "id": "rss-ed1af532a82c",
+      "category": "europe",
+      "title": "German states back commission to assess possible ban on far-right AfD",
+      "summary": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
+      "details": null,
+      "location": {
+        "name": "Germany",
+        "lat": 51.17,
+        "lon": 10.45
+      },
+      "published_at": "2026-12-19T10:16:49Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-72e27fa2545a",
       "category": "europe",
       "title": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
@@ -437,25 +456,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/commentisfree/2026/dec/19/barcelona-catalonia-mayor-president-pasqual-maragall-death-lessons-socialism-celebration"
-        }
-      ]
-    },
-    {
-      "id": "rss-7160876be2e3",
-      "category": "europe",
-      "title": "Ukraine war briefing: Zelenskyy says upcoming truces with Russia offer ‘good chance’ for longer ceasefire",
-      "summary": "President says the upcoming truce will also extend to the Black Sea in Ukraine’s south. What we know on day 1,760 Ukraine’s president Volodymyr Zelenskyy has said upcoming ceasefires with Russia during Christmas and New Year offered a “good chance” to achieve a lasting truce in…",
-      "details": null,
-      "location": {
-        "name": "Ukraine",
-        "lat": 48.38,
-        "lon": 31.17
-      },
-      "published_at": "2026-12-19T02:06:57Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-war-briefing-zelenskyy-says-upcoming-truces-with-russia-offer-good-chance-for-longer-ceasefire"
         }
       ]
     },
@@ -916,6 +916,74 @@
       ]
     },
     {
+      "id": "rss-5448c201ce04",
+      "category": "sports",
+      "title": "Muller and Gauld help Vancouver win first MLS Cup",
+      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "details": null,
+      "location": {
+        "name": "Germany",
+        "lat": 51.17,
+        "lon": 10.45
+      },
+      "published_at": "2026-12-19T10:38:08Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-221ee9b1e8b5",
+      "category": "sports",
+      "title": "World title storm brewing between Cacace and Ball",
+      "summary": "WBA super-featherweight champion Anthony Cacace and Nick Ball ready to produce a pre-Christmas cracker in Belfast on Saturday.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T10:29:38Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/boxing/articles/cvrlgl3rg905o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-94094c5ebd49",
+      "category": "sports",
+      "title": "Rangers 'deeply concerned' over Rommens penalty denial",
+      "summary": "Rangers say they are \"deeply concerned\" with the process that led to no penalty being awarded for a challenge on Tuur Rommens in Sunday's Premier Sports Cup final victory over Hibernian.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T10:29:06Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c6y808vm2r2zo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-a5e476e18d71",
+      "category": "sports",
+      "title": "New Zealand lead despite another Head century",
+      "summary": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
+      "details": null,
+      "location": {
+        "name": "New Zealand",
+        "lat": -40.9,
+        "lon": 174.89
+      },
+      "published_at": "2026-12-19T10:21:17Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-c4e1eb3a6637",
       "category": "sports",
       "title": "Do Celtic face goalkeeping conundrum for critical spell?",
@@ -946,70 +1014,6 @@
         {
           "name": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-5448c201ce04",
-      "category": "sports",
-      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
-      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
-      "details": null,
-      "location": {
-        "name": "Germany",
-        "lat": 51.17,
-        "lon": 10.45
-      },
-      "published_at": "2026-12-19T07:34:41Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-df77fe5288e4",
-      "category": "sports",
-      "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
-      "summary": "A closer look at every game from the College Football Playoff's first round",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T07:04:11Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-fa84cabbcaa0",
-      "category": "sports",
-      "title": "Who am I? Plus today's other quizzes",
-      "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T06:30:52Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm9q88v15x15o?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-f65cd76dbe14",
-      "category": "sports",
-      "title": "How swimming is trying to catch the eye beyond the Olympics",
-      "summary": "BBC Sport looks at the two competitions trying to help swimming outside of its Olympic \"mountain\".",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T06:26:40Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/swimming/articles/ckx27dxey1lwo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
