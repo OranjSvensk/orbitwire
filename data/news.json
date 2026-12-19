@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T07:13:10Z",
+  "updated_at": "2026-12-19T07:43:00Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -916,6 +916,40 @@
       ]
     },
     {
+      "id": "rss-58ccd617fb65",
+      "category": "sports",
+      "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+      "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T07:39:44Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-5448c201ce04",
+      "category": "sports",
+      "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+      "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
+      "details": null,
+      "location": {
+        "name": "Germany",
+        "lat": 51.17,
+        "lon": 10.45
+      },
+      "published_at": "2026-12-19T07:34:41Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
       "id": "rss-df77fe5288e4",
       "category": "sports",
       "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
@@ -976,36 +1010,21 @@
       ]
     },
     {
-      "id": "rss-f91a429c825a",
-      "category": "sports",
-      "title": "College Football Playoff 2026 schedule, where to watch: TV channels, stream, times for first-round games",
-      "summary": "Viewers have a tremendous weekend of college football ahead of them",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-19T05:38:09Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-2026-schedule-where-to-watch-live-tv-channels-first-round/"
-        }
-      ]
-    },
-    {
-      "id": "rss-bf95b6617ef4",
-      "category": "sports",
-      "title": "Tennessee vs. Iowa prediction, pick, odds, spread: Two defensive-minded teams meet in first-round CFP clash",
-      "summary": "Tennessee and Iowa bring two of college football's best defenses to the first round of the College Football Playoff on Saturday",
+      "id": "rss-5362c2de5d33",
+      "category": "world-finance",
+      "title": "Is it still affordable to study in Bristol?",
+      "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
       "details": null,
       "location": {
-        "name": "Tennessee",
-        "lat": 35.52,
-        "lon": -86.58
+        "name": "United Kingdom",
+        "lat": 54.0,
+        "lon": -2.0
       },
-      "published_at": "2026-12-19T05:36:39Z",
+      "published_at": "2026-12-19T07:20:07Z",
       "sources": [
         {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/college-football/news/tennessee-iowa-prediction-picks-cfp-first-round-2026/"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -1081,21 +1100,6 @@
         {
           "name": "BBC News",
           "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-3f6d47e6f2b9",
-      "category": "world-finance",
-      "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-      "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-      "details": null,
-      "location": null,
-      "published_at": "2026-12-18T22:13:40Z",
-      "sources": [
-        {
-          "name": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html"
         }
       ]
     }

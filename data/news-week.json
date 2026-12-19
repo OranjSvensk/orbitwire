@@ -1,10 +1,33 @@
 {
-  "updated_at": "2026-12-19T07:13:11Z",
+  "updated_at": "2026-12-19T07:43:00Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
-      "stories": []
+      "stories": [
+        {
+          "id": "rss-5448c201ce04",
+          "category": "sports",
+          "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
+          "place": "Germany",
+          "lat": 51.17,
+          "lon": 10.45,
+          "published_at": "2026-12-19T07:34:41Z",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmx272925q9do?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-5362c2de5d33",
+          "category": "world-finance",
+          "title": "Is it still affordable to study in Bristol?",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-19T07:20:07Z",
+          "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News"
+        }
+      ]
     },
     {
       "date": "2026-12-18",
