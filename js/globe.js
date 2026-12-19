@@ -379,7 +379,7 @@ function createSvgGlobe(container, { groups, land, center, onPin, isPaused, onZo
     for (const { group, node } of pinNodes) {
       const p = project(group.lat, group.lon);
       node.style.display = p.visible ? "" : "none";
-      if (p.visible) node.setAttribute("transform", `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) scale(${(1 / Math.sqrt(zoom)).toFixed(3)})`);
+      if (p.visible) node.setAttribute("transform", `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) scale(${(1 / zoom).toFixed(3)})`);
     }
   }
 
