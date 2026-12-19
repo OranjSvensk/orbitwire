@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T16:12:59Z",
+  "updated_at": "2026-12-19T16:42:57Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -232,6 +232,25 @@
       ]
     },
     {
+      "id": "rss-cae783e1e810",
+      "category": "us",
+      "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects",
+      "summary": "A federal judge pressed a Trump administration lawyer Friday over a meeting of a key panel set to approve several of the president's projects in Washington, D.C., expressing skepticism over the administration and the panel's insistence that it be held days before a new Congress…",
+      "details": null,
+      "location": {
+        "name": "Washington, DC",
+        "lat": 38.9072,
+        "lon": -77.0369
+      },
+      "published_at": "2026-12-19T16:24:08Z",
+      "sources": [
+        {
+          "name": "PBS News",
+          "url": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects"
+        }
+      ]
+    },
+    {
       "id": "rss-f366c74dba7c",
       "category": "us",
       "title": "Congress passes first farm bill in eight years, updating subsidies for farmers",
@@ -327,21 +346,21 @@
       ]
     },
     {
-      "id": "rss-b98be9000cd3",
-      "category": "us",
-      "title": "News Wrap: Luigi Mangione sentenced to 35 years in health insurance CEO killing",
-      "summary": "In our news wrap Friday, a federal judge in New York sentenced Luigi Mangione to more than 35 years in prison for the killing of UnitedHealthcare CEO Brian Thompson, Elizabeth Holmes is seeking to have her fraud conviction vacated in a bid to secure her release from prison and…",
+      "id": "rss-19d5fb45d90c",
+      "category": "europe",
+      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+      "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
       "details": null,
       "location": {
-        "name": "New York",
-        "lat": 40.7128,
-        "lon": -74.006
+        "name": "Romania",
+        "lat": 45.94,
+        "lon": 24.97
       },
-      "published_at": "2026-12-18T23:55:20Z",
+      "published_at": "2026-12-19T16:20:25Z",
       "sources": [
         {
-          "name": "PBS News",
-          "url": "https://www.pbs.org/newshour/show/news-wrap-luigi-mangione-sentenced-to-35-years-in-health-insurance-ceo-killing"
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -380,25 +399,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador"
-        }
-      ]
-    },
-    {
-      "id": "rss-19d5fb45d90c",
-      "category": "europe",
-      "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-      "summary": "Concern has been growing across Europe over Russian hybrid attacks against countries backing Ukraine.",
-      "details": null,
-      "location": {
-        "name": "Romania",
-        "lat": 45.94,
-        "lon": 24.97
-      },
-      "published_at": "2026-12-19T15:05:05Z",
-      "sources": [
-        {
-          "name": "BBC News",
-          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
         }
       ]
     },
@@ -922,11 +922,26 @@
       "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T16:09:54Z",
+      "published_at": "2026-12-19T16:16:36Z",
       "sources": [
         {
           "name": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-df77fe5288e4",
+      "category": "sports",
+      "title": "College Football Playoff picks: Predictions against the spread, odds, betting lines for first round games",
+      "summary": "A closer look at every game from the College Football Playoff's first round",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T15:56:37Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-predictions-spread-odds-betting-lines-first-round-2026/"
         }
       ]
     },
@@ -965,55 +980,40 @@
       ]
     },
     {
-      "id": "rss-aba4fbfcb083",
+      "id": "rss-94c6b8c7bb16",
       "category": "sports",
-      "title": "NFL Week 15 underrated games: Three games to add to your watchlist this weekend as playoff pushes intensify",
-      "summary": "A divisional matchup, plus two key games with huge playoff implications make the list",
+      "title": "Kentucky vs. North Carolina prediction, odds, time: 2026 college basketball picks for Saturday, Dec. 19",
+      "summary": "SportsLine's model reveals its college basketball picks for Kentucky vs. North Carolina matchup on Saturday as part of the CBS Sports Classic",
       "details": null,
-      "location": null,
-      "published_at": "2026-12-19T15:29:31Z",
+      "location": {
+        "name": "North Carolina",
+        "lat": 35.76,
+        "lon": -79.02
+      },
+      "published_at": "2026-12-19T15:46:06Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/nfl/news/nfl-week-15-underrated-games-watchlist-playoff-push/"
+          "url": "https://www.cbssports.com/betting/news/kentucky-vs-north-carolina-prediction-odds-time-2026-college-basketball-picks-saturday-dec-19/"
         }
       ]
     },
     {
-      "id": "rss-87082ef2b056",
+      "id": "rss-a2036bff4b54",
       "category": "sports",
-      "title": "Eagles vs. Seahawks odds, NFL picks, prediction, start time: Betting preview, best bets for Saturday, Dec. 19",
-      "summary": "Best bets and betting preview for Philadelphia Eagles vs. Seattle Seahawks on Saturday",
+      "title": "Is Polymarket Legal in California? December 2026 Status",
+      "summary": "Find out if Polymarket is legal in California, how it's regulated, and what you can trade there in 2026.",
       "details": null,
       "location": {
-        "name": "Philadelphia",
-        "lat": 39.9526,
-        "lon": -75.1652
+        "name": "California",
+        "lat": 36.7783,
+        "lon": -119.4179
       },
-      "published_at": "2026-12-19T15:28:43Z",
+      "published_at": "2026-12-19T15:45:25Z",
       "sources": [
         {
           "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/eagles-vs-seahawks-odds-nfl-picks-prediction-start-time-betting-preview-best-bets-for-saturday-dec-19/"
-        }
-      ]
-    },
-    {
-      "id": "rss-6912fc7ca584",
-      "category": "sports",
-      "title": "Bears vs. Bills odds, picks, prediction, start time: NFL Week 15 betting preview, best bets for Saturday",
-      "summary": "Best bets and betting preview for Buffalo Bills vs. Chicago Bears on Saturday",
-      "details": null,
-      "location": {
-        "name": "Chicago",
-        "lat": 41.8781,
-        "lon": -87.6298
-      },
-      "published_at": "2026-12-19T15:27:16Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/bears-vs-bills-odds-picks-prediction-start-time-nfl-week-15-betting-preview-best-bets-for-saturday/"
+          "url": "https://www.cbssports.com/prediction/news/polymarket-california/"
         }
       ]
     },

@@ -1,10 +1,21 @@
 {
-  "updated_at": "2026-12-19T16:12:59Z",
+  "updated_at": "2026-12-19T16:42:58Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-cae783e1e810",
+          "category": "us",
+          "title": "Judge dubious of timing of Dec. 31 commission hearing on Trump's D.C. projects",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-19T16:24:08Z",
+          "url": "https://www.pbs.org/newshour/politics/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-d-c-projects",
+          "source": "PBS News"
+        },
         {
           "id": "rss-099878422194",
           "category": "europe",
@@ -26,6 +37,39 @@
           "published_at": "2026-12-19T15:55:16Z",
           "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons",
           "source": "The Guardian"
+        },
+        {
+          "id": "rss-94c6b8c7bb16",
+          "category": "sports",
+          "title": "Kentucky vs. North Carolina prediction, odds, time: 2026 college basketball picks for Saturday, Dec. 19",
+          "place": "North Carolina",
+          "lat": 35.76,
+          "lon": -79.02,
+          "published_at": "2026-12-19T15:46:06Z",
+          "url": "https://www.cbssports.com/betting/news/kentucky-vs-north-carolina-prediction-odds-time-2026-college-basketball-picks-saturday-dec-19/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-a2036bff4b54",
+          "category": "sports",
+          "title": "Is Polymarket Legal in California? December 2026 Status",
+          "place": "California",
+          "lat": 36.7783,
+          "lon": -119.4179,
+          "published_at": "2026-12-19T15:45:25Z",
+          "url": "https://www.cbssports.com/prediction/news/polymarket-california/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-7d3852cf63f3",
+          "category": "sports",
+          "title": "Kansas vs. Ohio State prediction, odds, time: 2026 college basketball picks for Saturday, Dec. 19",
+          "place": "Kansas",
+          "lat": 39.01,
+          "lon": -98.48,
+          "published_at": "2026-12-19T15:40:19Z",
+          "url": "https://www.cbssports.com/betting/news/kansas-vs-ohio-state-prediction-odds-time-2026-college-basketball-picks-for-saturday-dec-19/",
+          "source": "CBS Sports"
         },
         {
           "id": "rss-5c2742c828ed",
@@ -61,17 +105,6 @@
           "source": "CBS Sports"
         },
         {
-          "id": "rss-4926070ac666",
-          "category": "sports",
-          "title": "Iowa vs. Tennessee picks, spread, line, time: 2026 CFP First Round predictions by expert on 12-4 run",
-          "place": "Tennessee",
-          "lat": 35.52,
-          "lon": -86.58,
-          "published_at": "2026-12-19T15:15:13Z",
-          "url": "https://www.cbssports.com/betting/news/iowa-tennessee-picks-spread-line-time-2026-cfp-first-round-expert-predictions-best-bets/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-1841e82d0691",
           "category": "europe",
           "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
@@ -83,17 +116,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-e6ff07478a9d",
-          "category": "sports",
-          "title": "Eagles vs. Seahawks where to watch: TV channel, live stream, prediction as Seattle looks to stay hot",
-          "place": "Seattle",
-          "lat": 47.6062,
-          "lon": -122.3321,
-          "published_at": "2026-12-19T15:11:48Z",
-          "url": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-where-to-watch-tv-channel-live-stream-prediction-2026/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-19d5fb45d90c",
           "category": "europe",
           "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
@@ -103,17 +125,6 @@
           "published_at": "2026-12-19T15:05:05Z",
           "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
           "source": "BBC News"
-        },
-        {
-          "id": "rss-46c6e2dcc814",
-          "category": "sports",
-          "title": "Kentucky-North Carolina picks, odds, prediction, time: 2026 college basketball betting preview for Saturday",
-          "place": "North Carolina",
-          "lat": 35.76,
-          "lon": -79.02,
-          "published_at": "2026-12-19T15:04:19Z",
-          "url": "https://www.cbssports.com/betting/news/kentucky-north-carolina-picks-odds-prediction-time-2026-college-basketball-betting-preview-saturday/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-4ad6a203b3ee",
