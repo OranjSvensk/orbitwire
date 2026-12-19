@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:12:59Z",
+  "updated_at": "2026-12-19T08:43:15Z",
   "weather": [
     {
       "name": "Loveland",
@@ -7,7 +7,7 @@
       "lon": -105.075,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/62,92/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.3978&lon=-105.0750",
-      "forecast_updated_at": "2026-12-19T08:13:00+00:00",
+      "forecast_updated_at": "2026-12-19T07:30:33+00:00",
       "periods": [
         {
           "name": "Overnight",
@@ -54,7 +54,7 @@
       "lon": -105.0844,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,100/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=40.5853&lon=-105.0844",
-      "forecast_updated_at": "2026-12-19T07:18:32+00:00",
+      "forecast_updated_at": "2026-12-19T07:15:04+00:00",
       "periods": [
         {
           "name": "Overnight",
@@ -101,7 +101,7 @@
       "lon": -104.9903,
       "forecast_api": "https://api.weather.gov/gridpoints/BOU/63,62/forecast",
       "link": "https://forecast.weather.gov/MapClick.php?lat=39.7392&lon=-104.9903",
-      "forecast_updated_at": "2026-12-19T07:09:48+00:00",
+      "forecast_updated_at": "2026-12-19T07:42:58+00:00",
       "periods": [
         {
           "name": "Overnight",

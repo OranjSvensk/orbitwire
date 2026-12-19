@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T08:12:59Z",
+  "updated_at": "2026-12-19T08:43:15Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -118,6 +118,25 @@
       ]
     },
     {
+      "id": "rss-bdcbe85d686b",
+      "category": "metro",
+      "title": "Essay: What a tree in Vail taught me about letting go",
+      "summary": "A skiing accident that shattered my leg and broke my body gave me a new perspective the hard way: Remove, release, rebuild",
+      "details": null,
+      "location": {
+        "name": "Vail",
+        "lat": 39.6403,
+        "lon": -106.3742
+      },
+      "published_at": "2026-12-19T08:30:00Z",
+      "sources": [
+        {
+          "name": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/19/opinion-vail-skiing-accident-lesson-letting-go/"
+        }
+      ]
+    },
+    {
       "id": "rss-289fe2a658f9",
       "category": "metro",
       "title": "Contractor is training staff at Hudson detention center while construction is on hold, ICE says",
@@ -209,25 +228,6 @@
         {
           "name": "The Colorado Sun",
           "url": "https://coloradosun.com/2026/12/18/colorado-reservoir-water-levels-drought-blue-mesa-lake-granby-dillon/"
-        }
-      ]
-    },
-    {
-      "id": "rss-08721be963e2",
-      "category": "metro",
-      "title": "Colorado utility commission OKs tariff on data centers to prevent raising Xcel customers’ bills",
-      "summary": "The state Public Utilities Commission approved a set of rates and requirements to be paid by data centers and other new high-demand consumers.",
-      "details": null,
-      "location": {
-        "name": "Colorado",
-        "lat": 39.0,
-        "lon": -105.5
-      },
-      "published_at": "2026-12-18T11:10:00Z",
-      "sources": [
-        {
-          "name": "The Colorado Sun",
-          "url": "https://coloradosun.com/2026/12/18/colorado-utility-commission-oks-xcel-energy-tariff-on-data-centers/"
         }
       ]
     },
@@ -1044,25 +1044,6 @@
       ]
     },
     {
-      "id": "rss-a0625ec4e49a",
-      "category": "world-finance",
-      "title": "End of the line for extortionate fares? Passengers react to Burnham’s rail plans",
-      "summary": "On the London to Manchester service once favoured by the prime minister, travellers welcome the prospect of cheaper tickets but question who will foot the bill From reversing privatisation to Brexit: what’s in Andy Burnham’s 10-year plan? It was once Andy Burnham’s very own Rail…",
-      "details": null,
-      "location": {
-        "name": "United Kingdom",
-        "lat": 54.0,
-        "lon": -2.0
-      },
-      "published_at": "2026-12-19T07:00:32Z",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/money/2026/dec/19/andy-burnham-rail-fare-cap-passenger-reaction"
-        }
-      ]
-    },
-    {
       "id": "rss-3825c9b901c6",
       "category": "world-finance",
       "title": "What's your total Christmas present spend?",
@@ -1104,6 +1085,21 @@
         {
           "name": "CNBC",
           "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html"
+        }
+      ]
+    },
+    {
+      "id": "rss-016037987418",
+      "category": "world-finance",
+      "title": "Late Christmas shopping surge 'essential' says retail association",
+      "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-18T23:01:42Z",
+      "sources": [
+        {
+          "name": "BBC News",
+          "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss"
         }
       ]
     }

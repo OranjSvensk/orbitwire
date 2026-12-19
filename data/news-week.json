@@ -1,10 +1,21 @@
 {
-  "updated_at": "2026-12-19T08:12:59Z",
+  "updated_at": "2026-12-19T08:43:15Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-bdcbe85d686b",
+          "category": "metro",
+          "title": "Essay: What a tree in Vail taught me about letting go",
+          "place": "Vail",
+          "lat": 39.6403,
+          "lon": -106.3742,
+          "published_at": "2026-12-19T08:30:00Z",
+          "url": "https://coloradosun.com/2026/12/19/opinion-vail-skiing-accident-lesson-letting-go/",
+          "source": "The Colorado Sun"
+        },
         {
           "id": "rss-72e27fa2545a",
           "category": "europe",
@@ -830,6 +841,17 @@
           "source": "The Guardian"
         },
         {
+          "id": "rss-dcd6a6f306e6",
+          "category": "world-finance",
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+          "place": "Japan",
+          "lat": 36.2,
+          "lon": 138.25,
+          "published_at": "2026-12-18T03:58:03Z",
+          "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "source": "CNBC"
+        },
+        {
           "id": "rss-266bf46eca59",
           "category": "sports",
           "title": "Texas Tech QB Thomas Castellanos cleared to play through College Football Playoff after judge grants TRO",
@@ -882,17 +904,6 @@
           "lon": 53.69,
           "published_at": "2026-12-18T01:34:24Z",
           "url": "https://www.theguardian.com/world/2026/dec/18/two-iranian-men-sentenced-jailed-for-spying-on-uk-based-journalists",
-          "source": "The Guardian"
-        },
-        {
-          "id": "rss-31721e6b3099",
-          "category": "world-finance",
-          "title": "California passes historic ban on some artificial stone products amid lung disease crisis",
-          "place": "California",
-          "lat": 36.7783,
-          "lon": -119.4179,
-          "published_at": "2026-12-18T01:28:32Z",
-          "url": "https://www.theguardian.com/us-news/2026/dec/17/california-ban-artificial-stone-countertops-silicosis",
           "source": "The Guardian"
         },
         {
@@ -1614,6 +1625,17 @@
           "published_at": "2026-12-17T00:01:26Z",
           "url": "https://northfortynews.com/category/art-lifestyle/fort-collins-metal-scene-amplifies-mental-health-awareness/",
           "source": "North Forty News"
+        },
+        {
+          "id": "rss-c28011b41703",
+          "category": "sports",
+          "title": "Second Test evenly poised after Head hits 151 - Australia v New Zealand scorecard",
+          "place": "Australia",
+          "lat": -25.27,
+          "lon": 133.78,
+          "published_at": "2026-12-17T00:00:00Z",
+          "url": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
         },
         {
           "id": "rss-fba8df5f0812",
