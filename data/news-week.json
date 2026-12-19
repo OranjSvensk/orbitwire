@@ -1,10 +1,65 @@
 {
-  "updated_at": "2026-12-19T16:42:58Z",
+  "updated_at": "2026-12-19T17:12:59Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-9e8302f50f4f",
+          "category": "sports",
+          "title": "Where to watch Texas vs. Boise State: TV channel, streaming, kickoff time, prediction for CFP matchup",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-19T17:05:28Z",
+          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-where-to-watch-cfp-2026/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-df385e1f6ef6",
+          "category": "sports",
+          "title": "Texas vs. Boise State prediction, pick, odds, spread: Longhorns host Broncos in first-round CFP showdown",
+          "place": "Texas",
+          "lat": 31.0,
+          "lon": -99.0,
+          "published_at": "2026-12-19T17:04:40Z",
+          "url": "https://www.cbssports.com/college-football/news/texas-boise-state-prediction-picks-odds-cfp-first-round-2026/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-2875af596304",
+          "category": "us",
+          "title": "Richard Glossip says he was called the 'cat man' of death row after avoiding execution 9 times",
+          "place": "Washington, DC",
+          "lat": 38.9072,
+          "lon": -77.0369,
+          "published_at": "2026-12-19T16:52:21Z",
+          "url": "https://www.pbs.org/newshour/nation/richard-glossip-says-he-was-called-the-cat-man-of-death-row-after-avoiding-execution-9-times",
+          "source": "PBS News"
+        },
+        {
+          "id": "rss-3b1bde122709",
+          "category": "sports",
+          "title": "Kansas vs. Ohio State prediction, pick, odds, spread: Matchups to know in CBS Sports Classic",
+          "place": "Kansas",
+          "lat": 39.01,
+          "lon": -98.48,
+          "published_at": "2026-12-19T16:47:33Z",
+          "url": "https://www.cbssports.com/college-basketball/news/kansas-ohio-state-cbs-sports-classic-prediction-pick-odds-spread/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-474f69693d04",
+          "category": "sports",
+          "title": "Japanese pitching sensation Shoki Oda signs with NPB's Yomiuri Giants despite strong interest from MLB teams",
+          "place": "Japan",
+          "lat": 36.2,
+          "lon": 138.25,
+          "published_at": "2026-12-19T16:38:11Z",
+          "url": "https://www.cbssports.com/mlb/news/shoki-oda-mlb-japanese-pitching-phenom-npb-yomiuri-giants/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-cae783e1e810",
           "category": "us",
@@ -61,50 +116,6 @@
           "source": "CBS Sports"
         },
         {
-          "id": "rss-7d3852cf63f3",
-          "category": "sports",
-          "title": "Kansas vs. Ohio State prediction, odds, time: 2026 college basketball picks for Saturday, Dec. 19",
-          "place": "Kansas",
-          "lat": 39.01,
-          "lon": -98.48,
-          "published_at": "2026-12-19T15:40:19Z",
-          "url": "https://www.cbssports.com/betting/news/kansas-vs-ohio-state-prediction-odds-time-2026-college-basketball-picks-for-saturday-dec-19/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-5c2742c828ed",
-          "category": "sports",
-          "title": "Emotional Root leads England before Ackerman ton",
-          "place": "United Kingdom",
-          "lat": 54.0,
-          "lon": -2.0,
-          "published_at": "2026-12-19T15:37:05Z",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
-        },
-        {
-          "id": "rss-87082ef2b056",
-          "category": "sports",
-          "title": "Eagles vs. Seahawks odds, NFL picks, prediction, start time: Betting preview, best bets for Saturday, Dec. 19",
-          "place": "Philadelphia",
-          "lat": 39.9526,
-          "lon": -75.1652,
-          "published_at": "2026-12-19T15:28:43Z",
-          "url": "https://www.cbssports.com/betting/news/eagles-vs-seahawks-odds-nfl-picks-prediction-start-time-betting-preview-best-bets-for-saturday-dec-19/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-6912fc7ca584",
-          "category": "sports",
-          "title": "Bears vs. Bills odds, picks, prediction, start time: NFL Week 15 betting preview, best bets for Saturday",
-          "place": "Chicago",
-          "lat": 41.8781,
-          "lon": -87.6298,
-          "published_at": "2026-12-19T15:27:16Z",
-          "url": "https://www.cbssports.com/betting/news/bears-vs-bills-odds-picks-prediction-start-time-nfl-week-15-betting-preview-best-bets-for-saturday/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-1841e82d0691",
           "category": "europe",
           "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
@@ -136,6 +147,17 @@
           "published_at": "2026-12-19T14:55:48Z",
           "url": "https://northfortynews.com/category/news/greeley-police-stop-driver-traveling-102-mph-urge-holiday-travel-safety/",
           "source": "North Forty News"
+        },
+        {
+          "id": "rss-e63e72b3b61e",
+          "category": "tech",
+          "title": "A four-week hunger strike in San Francisco, over AI safety standards, comes to an end",
+          "place": "San Francisco",
+          "lat": 37.7749,
+          "lon": -122.4194,
+          "published_at": "2026-12-19T14:00:39Z",
+          "url": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
+          "source": "The Guardian"
         },
         {
           "id": "rss-cd24f801044d",
