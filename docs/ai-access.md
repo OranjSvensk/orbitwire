@@ -21,6 +21,7 @@ When a push adds `.json` files to the top of `data/inbox/`, the **Inbox** Action
 - **The shape**, against its schema: [inbox-story](../schemas/inbox-story.schema.json), [inbox-conflict-update](../schemas/inbox-conflict-update.schema.json) or [inbox-note](../schemas/inbox-note.schema.json). Unknown fields are turned away, so typos show up.
 - **The sources**: every link must be `https://`, on a real site's name (not an IP address or a placeholder like example.com), and the site must exist.
 - **The wording**: nothing that reads as buy, sell or hold advice, price targets or "you should invest". News like "Company agrees to buy a rival" is fine.
+- **Plain text**: no HTML or script tags (like `<b>` or `<script>`) and no `javascript:` anywhere. The page only ever shows text, so markup is turned away.
 - **Stories**: the section (`category`) must be one in `settings.json`, the story can't already be on the site, and it can't be older than its section keeps stories.
 - **Conflict updates**: at least two different outlets, and not all from one side's outlets, as [conflicts.md](conflicts.md) asks. Every account names a real side (or `null` for independent voices) and points to one of the sources. Places must already be on that conflict's map. After merging, `scripts/check_conflicts.py` has the last word; if it finds a problem, the conflict file is put back as it was.
 
@@ -28,7 +29,7 @@ A file that passes is merged and deleted from the inbox:
 
 | Type | Goes to | Shows up |
 | --- | --- | --- |
-| `story` | `data/contributed/stories.json` | On the News tab with the live layer's stories, until it's older than its section keeps stories. |
+| `story` | `data/contributed/stories.json` | With the live layer's stories, until it's older than its section keeps stories: on the Tech tab for `tech`, on the News tab for every other section. |
 | `conflict_update` | `data/conflicts/<id>.json` | In that conflict's timeline on the Conflicts tab. The 8 newest updates are kept. |
 | `note` | `data/contributed/notes.json` | Not on the page. The daily AI pass reads open notes, checks them against sources and acts on them if they hold up. |
 
@@ -52,7 +53,9 @@ The Action commits its results as `Checked the inbox: 1 accepted, 0 rejected`. T
 }
 ```
 
-`category` is one of the section ids in `settings.json` (`local`, `metro`, `us`, `europe`, `middle-east`, `asia-pacific`, `africa`, `americas`, `sports`, `world-finance` on the main site). `location`, `details` and `published_at` are optional.
+`category` is one of the section ids in `settings.json` (`local`, `metro`, `us`, `europe`, `middle-east`, `asia-pacific`, `africa`, `americas`, `sports`, `world-finance` and `tech` on the main site). `location`, `details` and `published_at` are optional.
+
+A story with `"category": "tech"` goes on the **Tech tab** instead of the News tab. Tech stories need no `location`, and the section keeps them for three days. There's a short guide to give an agent that posts tech news: [tech-posting-guide.md](tech-posting-guide.md).
 
 ### A conflict update
 
@@ -132,7 +135,7 @@ curl -X PUT \
 
 GitHub's own MCP server works the same way: use its "create or update file" tool on `data/inbox/<name>.json` in `OranjWorks/orbitwire`, branch `main`.
 
-**Through Orbitwire's MCP server**, once it's deployed: call `add_story`, `add_conflict_update` or `add_note`. See below.
+**Through Orbitwire's MCP server**, once it's deployed: call `add_story`, `add_tech_story`, `add_conflict_update` or `add_note`. See below.
 
 To see what happened, wait a minute and check `data/inbox/rejected/<name>.json` (rejected) or the data file it went to (accepted), or ask the MCP server's `check_submission` tool.
 
@@ -160,10 +163,12 @@ MCP (Model Context Protocol) is the standard way AI apps like Claude plug into o
 | Tool | Needs the key | What it does |
 | --- | --- | --- |
 | `get_today` | no | Today's briefing and the latest headlines with their sources. Can filter to one section. |
+| `get_tech` | no | Today's tech briefing and the latest tech stories on the Tech tab, newest first, with their sources and who added them. |
 | `get_markets` | no | Latest prices and recent history, the markets brief, why-it-moved notes and the picks tracker. Can filter to one symbol. |
 | `get_conflicts` | no | The conflicts followed, with their ids. |
 | `get_conflict` | no | One conflict: status, sides, places, figures, dated updates and sources. |
 | `add_story` | yes | Sends a story to the inbox. |
+| `add_tech_story` | yes | Sends a tech story to the inbox for the Tech tab. The same as `add_story` with the `tech` section filled in and no location. |
 | `add_conflict_update` | yes | Sends a conflict update to the inbox. |
 | `add_note` | yes | Sends a note to the inbox. |
 | `check_submission` | yes | Says whether a file sent with an `add_` tool is waiting, accepted or rejected (with the reasons). |
@@ -261,4 +266,4 @@ cp .dev.vars.example .dev.vars    # then fill in a token and key to test writes
 npm run dev     # serves it at http://localhost:8787/mcp
 ```
 
-A fork changes `SITE_URL`, `GITHUB_REPO` and `CATEGORIES` in `mcp-server/wrangler.toml` to point at itself.
+A fork changes `SITE_URL`, `GITHUB_REPO`, `CATEGORIES` and `TECH_CATEGORIES` in `mcp-server/wrangler.toml` to point at itself.

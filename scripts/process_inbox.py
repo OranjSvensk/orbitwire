@@ -10,7 +10,8 @@ script on every push that adds one. For each file it:
    update or inbox-note),
 2. checks the sources: real https links to sites that exist, and for
    conflicts at least two outlets that aren't all one side's,
-3. checks the wording: no buy, sell or hold advice,
+3. checks the wording: no buy, sell or hold advice, and no HTML or
+   script tags (the page shows text only),
 4. merges an accepted item into its data file and removes the inbox file,
    or moves a rejected file to data/inbox/rejected/ with the reasons.
 
@@ -150,6 +151,21 @@ def advice_problems(item):
             match = re.search(pattern, text, re.IGNORECASE)
             if match:
                 out.append(f'"{match.group(0)}" reads as investment advice; Orbitwire never says to buy, sell or hold')
+    return sorted(set(out))
+
+
+# Anything that looks like an HTML tag, comment or script, like <b>, </p>,
+# <!-- or <script>. The page always shows plain text, so a tag would only
+# show up as stray symbols; turning it away keeps submissions plain.
+MARKUP = re.compile(r"<\s*[a-zA-Z/!?][^>]*>|javascript:", re.IGNORECASE)
+
+
+def markup_problems(item):
+    out = []
+    for text in all_text(item):
+        match = MARKUP.search(text)
+        if match:
+            out.append(f'"{match.group(0)[:40]}" looks like HTML or script; send plain text only')
     return sorted(set(out))
 
 
@@ -414,7 +430,7 @@ def handle(path, ctx):
     problems = schema_problems(kind, item)
     if problems:
         raise Rejected(problems)
-    problems = source_problems(item.get("sources", [])) + advice_problems(item) + CHECKS[kind](item, ctx)
+    problems = source_problems(item.get("sources", [])) + markup_problems(item) + advice_problems(item) + CHECKS[kind](item, ctx)
     if problems:
         raise Rejected(problems)
     return MERGES[kind](item, ctx)

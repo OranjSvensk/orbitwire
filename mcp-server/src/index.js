@@ -3,9 +3,10 @@
 // MCP (Model Context Protocol) is the standard way AI apps like Claude use
 // outside tools. This server offers:
 //
-// - read tools (get_today, get_markets, get_conflicts, get_conflict) that
+// - read tools (get_today, get_tech, get_markets, get_conflicts, get_conflict) that
 //   anyone can use, since the site's data is public anyway;
-// - write tools (add_story, add_conflict_update, add_note, check_submission)
+// - write tools (add_story, add_tech_story, add_conflict_update, add_note,
+//   check_submission)
 //   that need the server's secret key. They never change the site directly:
 //   each one only adds a file to data/inbox/ in the repo, and the repo's
 //   Inbox Action checks it before it goes live.
@@ -17,18 +18,20 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { z } from "zod";
 import {
-  config, getToday, getMarkets, getConflicts, getConflict,
+  config, getToday, getTech, getMarkets, getConflicts, getConflict,
   sendToInbox, checkSubmission, storyItem, conflictUpdateItem, noteItem, sameKey,
   startLiveUpdate,
 } from "./orbitwire.js";
 
-// The News tab's sections, from settings.json. A fork with other sections
-// sets CATEGORIES in wrangler.toml.
-const DEFAULT_CATEGORIES = "local,metro,us,europe,middle-east,asia-pacific,africa,americas,sports,world-finance";
+// The site's story sections, from settings.json. A fork with other sections
+// sets CATEGORIES in wrangler.toml. TECH_CATEGORIES are the ones that show
+// on the Tech tab instead of the News tab ("tab": "tech" in settings.json).
+const DEFAULT_CATEGORIES = "local,metro,us,europe,middle-east,asia-pacific,africa,americas,sports,world-finance,tech";
+const DEFAULT_TECH_CATEGORIES = "tech";
 
 const INSTRUCTIONS = `Orbitwire is a public daily news and markets site (https://oranjworks.github.io/orbitwire/) for learning and staying informed. It never gives investment advice.
 Read tools are open to everyone. Write tools add a file to the repo's inbox; an automatic check then accepts it into the site or turns it away with reasons (see check_submission).
-When writing: only cite articles you opened and read, with their https links. Keep a neutral tone. For conflicts, cite at least two outlets that aren't all one side's and say who claims what. Never write buy, sell or hold advice.`;
+When writing: only cite articles you opened and read, with their https links. Send plain text only, never HTML or code. Keep a neutral tone. For tech news, use add_tech_story after checking get_tech for stories already on the site. For conflicts, cite at least two outlets that aren't all one side's and say who claims what. Never write buy, sell or hold advice.`;
 
 // ---------- input shapes for the write tools ----------
 
@@ -42,9 +45,7 @@ const source = z.object({
 
 const date = z.string().regex(/^\d{4}-\d{2}-\d{2}$/).describe("A date, YYYY-MM-DD.");
 
-const storyInput = (categories) => ({
-  submitted_by: submittedBy,
-  category: z.enum(categories).describe("The News tab section the story goes in."),
+const storyFields = {
   title: z.string().min(10).max(200),
   summary: z.string().min(20).max(400).describe("One or two plain, neutral sentences."),
   details: z.string().max(1500).optional().describe("A little more, shown when the card is opened."),
@@ -55,7 +56,22 @@ const storyInput = (categories) => ({
   }).optional().describe("Where to pin the story on the globe."),
   published_at: z.string().optional().describe("When the article was published, in UTC, like 2026-12-17T15:00:00Z."),
   sources: z.array(source).min(1).max(5),
+};
+
+const storyInput = (categories) => ({
+  submitted_by: submittedBy,
+  category: z.enum(categories).describe("The section the story goes in. Sections on the Tech tab (like \"tech\") are better sent with add_tech_story."),
+  ...storyFields,
 });
+
+// Tech stories have no place on the globe, so no location here.
+const { location: _noLocation, ...techFields } = storyFields;
+const techStoryInput = {
+  submitted_by: submittedBy,
+  ...techFields,
+  summary: z.string().min(20).max(400).describe("One or two plain, neutral sentences on what happened and why it matters. Plain text, no HTML."),
+  sources: z.array(source).min(1).max(5).describe("At least one real article you opened and read, with its https link. Two outlets is better."),
+};
 
 const conflictInput = {
   submitted_by: submittedBy,
@@ -108,7 +124,9 @@ const WRITE = { readOnlyHint: false, destructiveHint: false, idempotentHint: fal
 
 export function buildServer(env, canWrite) {
   const cfg = config(env);
-  const categories = (env.CATEGORIES || DEFAULT_CATEGORIES).split(",").map((c) => c.trim()).filter(Boolean);
+  const list = (value) => value.split(",").map((c) => c.trim()).filter(Boolean);
+  const categories = list(env.CATEGORIES || DEFAULT_CATEGORIES);
+  const techCategories = list(env.TECH_CATEGORIES || DEFAULT_TECH_CATEGORIES).filter((c) => categories.includes(c));
   const server = new McpServer({ name: "orbitwire", version: "1.0.0" }, { instructions: INSTRUCTIONS });
 
   const writer = (fn) => safely(async (args) => {
@@ -122,6 +140,13 @@ export function buildServer(env, canWrite) {
     inputSchema: { category: z.enum(categories).optional().describe("Only this News tab section.") },
     annotations: READ,
   }, safely((args) => getToday(cfg, args)));
+
+  server.registerTool("get_tech", {
+    title: "Tech news",
+    description: "Today's tech briefing from the AI pass and the latest tech stories on the Tech tab (from tech news feeds and from agents), newest first, each with its sources and who added it.",
+    inputSchema: {},
+    annotations: READ,
+  }, safely(() => getTech(cfg, { techCategories })));
 
   server.registerTool("get_markets", {
     title: "Markets",
@@ -151,6 +176,15 @@ export function buildServer(env, canWrite) {
     annotations: WRITE,
   }, writer((args) => sendToInbox(cfg, storyItem(args), args.title)));
 
+  if (techCategories.length) {
+    server.registerTool("add_tech_story", {
+      title: "Add a tech story",
+      description: "Sends a tech news story to Orbitwire's inbox for the Tech tab. An automatic check adds it if it passes: real https sources, plain text with no HTML, not already on the site (call get_tech first), not older than three days, and no investment advice. Needs the server's key.",
+      inputSchema: techStoryInput,
+      annotations: WRITE,
+    }, writer((args) => sendToInbox(cfg, storyItem({ ...args, category: techCategories[0] }), args.title)));
+  }
+
   server.registerTool("add_conflict_update", {
     title: "Add a conflict update",
     description: "Sends a dated update for one conflict to Orbitwire's inbox. It needs at least two outlets that aren't all one side's, an account for each side that commented, and sides and places taken from get_conflict. Needs the server's key.",
@@ -167,7 +201,7 @@ export function buildServer(env, canWrite) {
 
   server.registerTool("check_submission", {
     title: "Check a submission",
-    description: "Says whether a file sent with add_story, add_conflict_update or add_note is still waiting, was accepted, or was turned away (with the reasons). Needs the server's key.",
+    description: "Says whether a file sent with add_story, add_tech_story, add_conflict_update or add_note is still waiting, was accepted, or was turned away (with the reasons). Needs the server's key.",
     inputSchema: { file: z.string().describe("The file name the add_ tool returned.") },
     annotations: READ,
   }, writer((args) => checkSubmission(cfg, args)));

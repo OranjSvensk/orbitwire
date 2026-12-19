@@ -63,6 +63,29 @@ export async function getToday(cfg, { category } = {}) {
   };
 }
 
+// The Tech tab: today's tech briefing from the AI pass and the latest tech
+// stories (from the feeds and from agents, after the inbox check).
+export async function getTech(cfg, { techCategories = ["tech"] } = {}) {
+  const [briefing, news, contributed] = await Promise.all([
+    siteJSON(cfg, "data/ai/today.json"),
+    siteJSON(cfg, "data/news.json"),
+    siteJSON(cfg, "data/contributed/stories.json"),
+  ]);
+  const wanted = new Set(techCategories);
+  const stories = [...(news?.stories || []), ...(contributed?.stories || [])]
+    .filter((s) => wanted.has(s.category))
+    .sort((a, b) => String(b.published_at || "").localeCompare(String(a.published_at || "")))
+    .map((s) => ({ ...slimStory(s), added_by: s.contributed_by ?? null }));
+  return {
+    briefing_date: briefing?.date ?? null,
+    headline: briefing?.tech?.headline ?? null,
+    briefing: briefing?.tech?.points || [],
+    headlines_updated_at: news?.updated_at ?? null,
+    stories,
+    note: "Before adding a tech story, check it isn't already here (same story or same link). Cite each item's own sources when you repeat it.",
+  };
+}
+
 export async function getMarkets(cfg, { symbol } = {}) {
   const [markets, briefing, picks] = await Promise.all([
     siteJSON(cfg, "data/markets.json"),
