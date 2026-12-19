@@ -1,10 +1,65 @@
 {
-  "updated_at": "2026-12-19T15:13:01Z",
+  "updated_at": "2026-12-19T15:42:59Z",
   "timezone": "America/Denver",
   "days": [
     {
       "date": "2026-12-19",
       "stories": [
+        {
+          "id": "rss-5c2742c828ed",
+          "category": "sports",
+          "title": "Emotional Root leads England before Ackerman ton",
+          "place": "United Kingdom",
+          "lat": 54.0,
+          "lon": -2.0,
+          "published_at": "2026-12-19T15:37:05Z",
+          "url": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
+          "source": "BBC Sport"
+        },
+        {
+          "id": "rss-6912fc7ca584",
+          "category": "sports",
+          "title": "Bears vs. Bills odds, picks, prediction, start time: NFL Week 15 betting preview, best bets for Saturday",
+          "place": "Chicago",
+          "lat": 41.8781,
+          "lon": -87.6298,
+          "published_at": "2026-12-19T15:27:16Z",
+          "url": "https://www.cbssports.com/betting/news/bears-vs-bills-odds-picks-prediction-start-time-nfl-week-15-betting-preview-best-bets-for-saturday/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-4926070ac666",
+          "category": "sports",
+          "title": "Iowa vs. Tennessee picks, spread, line, time: 2026 CFP First Round predictions by expert on 12-4 run",
+          "place": "Tennessee",
+          "lat": 35.52,
+          "lon": -86.58,
+          "published_at": "2026-12-19T15:15:13Z",
+          "url": "https://www.cbssports.com/betting/news/iowa-tennessee-picks-spread-line-time-2026-cfp-first-round-expert-predictions-best-bets/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-1841e82d0691",
+          "category": "europe",
+          "title": "Ukraine’s ‘Iron General’ resigns as UK ambassador after topping opinion poll",
+          "place": "Ukraine",
+          "lat": 48.38,
+          "lon": 31.17,
+          "published_at": "2026-12-19T15:12:04Z",
+          "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+          "source": "The Guardian"
+        },
+        {
+          "id": "rss-e6ff07478a9d",
+          "category": "sports",
+          "title": "Eagles vs. Seahawks where to watch: TV channel, live stream, prediction as Seattle looks to stay hot",
+          "place": "Seattle",
+          "lat": 47.6062,
+          "lon": -122.3321,
+          "published_at": "2026-12-19T15:11:48Z",
+          "url": "https://www.cbssports.com/nfl/news/eagles-vs-seahawks-where-to-watch-tv-channel-live-stream-prediction-2026/",
+          "source": "CBS Sports"
+        },
         {
           "id": "rss-19d5fb45d90c",
           "category": "europe",
@@ -39,28 +94,6 @@
           "source": "CBS Sports"
         },
         {
-          "id": "rss-491692bee9ac",
-          "category": "sports",
-          "title": "Kansas vs. Ohio State picks, odds, prediction, time: 2026 college basketball betting preview for Saturday",
-          "place": "Kansas",
-          "lat": 39.01,
-          "lon": -98.48,
-          "published_at": "2026-12-19T15:01:38Z",
-          "url": "https://www.cbssports.com/betting/news/kansas-vs-ohio-state-picks-odds-prediction-time-2026-college-basketball-betting-preview-saturday/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-7ca58656f984",
-          "category": "sports",
-          "title": "Devin Haney vs. Liam Paro fight predictions, odds, undercard, start time and more for title showdown",
-          "place": "San Francisco",
-          "lat": 37.7749,
-          "lon": -122.4194,
-          "published_at": "2026-12-19T15:00:20Z",
-          "url": "https://www.cbssports.com/boxing/news/devin-haney-vs-liam-paro-fight-predictions-odds-undercard-start-time/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-4ad6a203b3ee",
           "category": "local",
           "title": "Greeley Police Stop Driver Traveling 102 MPH, Urge Holiday Travel Safety",
@@ -70,28 +103,6 @@
           "published_at": "2026-12-19T14:55:48Z",
           "url": "https://northfortynews.com/category/news/greeley-police-stop-driver-traveling-102-mph-urge-holiday-travel-safety/",
           "source": "North Forty News"
-        },
-        {
-          "id": "rss-87082ef2b056",
-          "category": "sports",
-          "title": "Eagles vs. Seahawks odds, NFL picks, prediction, start time: Betting preview, best bets for Saturday, Dec. 19",
-          "place": "Philadelphia",
-          "lat": 39.9526,
-          "lon": -75.1652,
-          "published_at": "2026-12-19T14:55:22Z",
-          "url": "https://www.cbssports.com/betting/news/eagles-vs-seahawks-odds-nfl-picks-prediction-start-time-betting-preview-best-bets-for-saturday-dec-19/",
-          "source": "CBS Sports"
-        },
-        {
-          "id": "rss-fef3eb857c74",
-          "category": "sports",
-          "title": "College basketball rankings: Kansas' Tyran Stokes takes center stage as the CBS Sports Classic tips off",
-          "place": "Kansas",
-          "lat": 39.01,
-          "lon": -98.48,
-          "published_at": "2026-12-19T14:48:31Z",
-          "url": "https://www.cbssports.com/college-basketball/news/college-basketball-rankings-kansas-tyran-stokes-cbs-sports-classic-top-25-and-1/",
-          "source": "CBS Sports"
         },
         {
           "id": "rss-cd24f801044d",
