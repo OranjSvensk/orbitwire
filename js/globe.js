@@ -4,12 +4,45 @@
 // built with three.js). Anything else gets a lighter flat-drawn globe made
 // with SVG, so the page always has a globe that works. Both show the same
 // land, the same pins and the same panel, and both answer to the same
-// controls: drag to spin, tap a pin to open its story.
+// controls: drag to spin, tap a pin to open its story, zoom with the + and
+// − buttons or the scroll wheel.
+//
+// The 3D globe has three looks, picked with the button in its corner and
+// remembered on this device:
+//   - "Day & night": NASA's Earth pictures, lit by the real Sun right now
+//   - "Daylight": the same pictures, lit evenly
+//   - "Dots": the original dotted globe in the page's own colors. Phones
+//     with Data Saver on, and very low-memory ones, start here, since it
+//     downloads no pictures.
 //
 // Add ?globe=flat to the page address to see the SVG globe on any device.
 
-import { el, svg, reducedMotion, scrollBehavior } from "./dom.js";
+import { el, svg, reducedMotion, scrollBehavior, phoneLayout } from "./dom.js";
 import { loadLand } from "./land.js";
+import { loadOptional } from "./data.js";
+
+const LOOKS = [
+  { id: "live", name: "Day & night" },
+  { id: "day", name: "Daylight" },
+  { id: "dots", name: "Dots" },
+];
+const LOOK_KEY = "orbitwire-globe-look";
+
+// A phone or computer that asked to save data, or has very little memory.
+export function prefersLite() {
+  const connection = navigator.connection;
+  if (connection?.saveData) return true;
+  if (window.matchMedia?.("(prefers-reduced-data: reduce)").matches) return true;
+  if (navigator.deviceMemory && navigator.deviceMemory <= 2) return true;
+  return false;
+}
+
+function savedLook() {
+  let saved = null;
+  try { saved = localStorage.getItem(LOOK_KEY); } catch {}
+  if (LOOKS.some((look) => look.id === saved)) return saved;
+  return prefersLite() ? "dots" : "live";
+}
 
 const RAD = Math.PI / 180;
 
@@ -50,6 +83,7 @@ export async function createGlobe(container, { pins = [], center = { lat: 20, lo
   let groups = groupPins(pins);
   const panel = createPanel(container, onSelect);
   const land = await loadLand();
+  const controls = createControls();
 
   let view = null;
   const onPin = (group) => {
@@ -65,22 +99,82 @@ export async function createGlobe(container, { pins = [], center = { lat: 20, lo
 
   // Draw the light SVG globe straight away, then swap in the 3D one once
   // three.js has downloaded. If 3D fails for any reason, the SVG one stays.
-  view = createSvgGlobe(container, { groups, land, center, onPin, isPaused: panel.isOpen });
+  view = createSvgGlobe(container, { groups, land, center, onPin, isPaused: panel.isOpen, onZoom: controls.zoomChanged });
+  controls.mount(view);
   if (supportsWebGL()) {
     try {
-      const { createGlobe3D } = await import("./globe-3d.js");
-      const view3d = createGlobe3D(container, { groups, land, center: view.center(), onPin, isPaused: panel.isOpen });
+      const [{ createGlobe3D, MIN_ZOOM, MAX_ZOOM }, borders] = await Promise.all([
+        import("./globe-3d.js"),
+        loadOptional("assets/borders.json", null),
+      ]);
+      // The sharper Earth pictures (about 1.6 MB) are only for big screens
+      // on computers that aren't short of memory or data.
+      const sharp = !phoneLayout.matches && !prefersLite() && (!navigator.deviceMemory || navigator.deviceMemory >= 4);
+      const view3d = createGlobe3D(container, {
+        groups, land, borders, center: view.center(), onPin, isPaused: panel.isOpen,
+        look: savedLook(), sharp, onZoom: controls.zoomChanged,
+      });
       view.destroy();
       view = view3d;
+      controls.limits(MIN_ZOOM, MAX_ZOOM);
+      controls.mount(view);
     } catch (error) {
       console.warn("3D globe unavailable, using the flat one.", error);
     }
   }
   container.dataset.mode = view.mode;
 
+  // ----- Zoom buttons and the look switch, in the globe's corners -----
+  function createControls() {
+    let min = 1;
+    let max = 4;
+    const zoomIn = el("button", { class: "globe-button", type: "button", "aria-label": "Zoom in", title: "Zoom in", onclick: () => view.zoomBy(1.8) }, "+");
+    const zoomOut = el("button", { class: "globe-button", type: "button", "aria-label": "Zoom out", title: "Zoom out", onclick: () => view.zoomBy(1 / 1.8) }, "−");
+    const home = el("button", { class: "globe-button globe-button-home", type: "button", "aria-label": "Back to the whole globe", title: "Back to the whole globe", onclick: () => view.reset() });
+    const zoomGroup = el("div", { class: "globe-controls", role: "group", "aria-label": "Zoom" }, zoomIn, zoomOut, home);
+
+    let look = savedLook();
+    const lookName = () => LOOKS.find((l) => l.id === look).name;
+    const lookButton = el("button", {
+      class: "globe-look",
+      type: "button",
+      title: "Change how the globe looks",
+      onclick: () => {
+        const index = LOOKS.findIndex((l) => l.id === look);
+        look = LOOKS[(index + 1) % LOOKS.length].id;
+        try { localStorage.setItem(LOOK_KEY, look); } catch {}
+        view.setLook?.(look);
+        showLook();
+      },
+    });
+    function showLook() {
+      lookButton.textContent = lookName();
+      lookButton.setAttribute("aria-label", `Globe look: ${lookName()}. Change it.`);
+    }
+    showLook();
+
+    function zoomChanged(level) {
+      zoomIn.disabled = level >= max - 0.001;
+      zoomOut.disabled = level <= min + 0.001;
+      home.disabled = level <= min + 0.001;
+    }
+
+    return {
+      zoomChanged,
+      limits(low, high) { min = low; max = high; },
+      // The globe views replace what's inside the container, so put the
+      // controls back each time one is swapped in.
+      mount(current) {
+        lookButton.hidden = !current.setLook;
+        container.append(zoomGroup, lookButton);
+        zoomChanged(current.zoomLevel());
+      },
+    };
+  }
+
   const showPlaces = () => {
     if (placesList) renderPlaces(placesList, groups, (group) => {
-      view.focus(group.lat, group.lon);
+      view.focus(group.lat, group.lon, { zoomTo: Math.max(view.zoomLevel(), 2.2) });
       panel.show(group);
     });
   };
@@ -91,7 +185,7 @@ export async function createGlobe(container, { pins = [], center = { lat: 20, lo
       const group = groups.find((g) => g.stories.some((s) => s.id === storyId));
       if (!group) return;
       container.scrollIntoView({ behavior: scrollBehavior(), block: "center" });
-      view.focus(group.lat, group.lon);
+      view.focus(group.lat, group.lon, { zoomTo: Math.max(view.zoomLevel(), 2.2) });
       panel.show(group, storyId);
     },
     // Where a story's pin is on screen, in page pixels, or null.
@@ -190,11 +284,14 @@ function renderPlaces(list, groups, onPick) {
 // away. For each latitude/longitude we work out an x/y on the screen and
 // whether that point faces us (front) or is hidden behind the globe.
 
-function createSvgGlobe(container, { groups, land, center, onPin, isPaused }) {
+function createSvgGlobe(container, { groups, land, center, onPin, isPaused, onZoom = () => {} }) {
   const R = 100;
+  const MAX_ZOOM = 4;
+  const home = { lat: center.lat, lon: center.lon };
   let viewLon = center.lon;
   let viewLat = Math.max(-60, Math.min(60, center.lat));
   let anim = null;
+  let zoom = 1; // zooming in shrinks the viewBox around the middle
 
   const root = svg("svg", { viewBox: "-110 -110 220 220", role: "img", "aria-label": "Globe with a pin for each story." });
   const sea = svg("circle", { class: "globe-sea", r: R });
@@ -282,9 +379,26 @@ function createSvgGlobe(container, { groups, land, center, onPin, isPaused }) {
     for (const { group, node } of pinNodes) {
       const p = project(group.lat, group.lon);
       node.style.display = p.visible ? "" : "none";
-      if (p.visible) node.setAttribute("transform", `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)})`);
+      if (p.visible) node.setAttribute("transform", `translate(${p.x.toFixed(1)} ${p.y.toFixed(1)}) scale(${(1 / Math.sqrt(zoom)).toFixed(3)})`);
     }
   }
+
+  function setZoom(value) {
+    zoom = Math.max(1, Math.min(MAX_ZOOM, value));
+    const half = 110 / zoom;
+    root.setAttribute("viewBox", `${-half} ${-half} ${half * 2} ${half * 2}`);
+    onZoom(zoom);
+    render();
+  }
+
+  // Scroll to zoom. At the ends the scroll goes to the page instead.
+  const onWheel = (event) => {
+    if (event.deltaY > 0 && zoom <= 1.001) return;
+    if (event.deltaY < 0 && zoom >= MAX_ZOOM - 0.001) return;
+    event.preventDefault();
+    setZoom(zoom * Math.exp(-event.deltaY * 0.0022));
+  };
+  container.addEventListener("wheel", onWheel, { passive: false });
 
   // ----- Dragging -----
   let dragging = false;
@@ -302,7 +416,7 @@ function createSvgGlobe(container, { groups, land, center, onPin, isPaused }) {
   };
   const onMove = (event) => {
     if (!dragging) return;
-    const scale = 220 / container.clientWidth;
+    const scale = 220 / container.clientWidth / zoom;
     const dx = (event.clientX - lastX) * scale;
     const dy = (event.clientY - lastY) * scale;
     if (Math.abs(dx) + Math.abs(dy) > 1) dragMoved = true;
@@ -354,14 +468,22 @@ function createSvgGlobe(container, { groups, land, center, onPin, isPaused }) {
     screenPoint(lat, lon) {
       const p = project(lat, lon);
       const rect = root.getBoundingClientRect();
-      return { x: rect.left + ((p.x + 110) / 220) * rect.width, y: rect.top + ((p.y + 110) / 220) * rect.height, visible: p.visible };
+      const half = 110 / zoom;
+      return { x: rect.left + ((p.x + half) / (half * 2)) * rect.width, y: rect.top + ((p.y + half) / (half * 2)) * rect.height, visible: p.visible };
+    },
+    zoomBy: (factor) => setZoom(zoom * factor),
+    zoomLevel: () => zoom,
+    reset() {
+      setZoom(1);
+      this.focus(home.lat, home.lon);
     },
     setGroups(next) {
       pinLayer.replaceChildren();
       pinNodes = makeNodes(next);
       render();
     },
-    focus(lat, lon) {
+    focus(lat, lon, { zoomTo } = {}) {
+      if (zoomTo !== undefined) setZoom(zoomTo);
       // Turn the short way round.
       const toLon = viewLon + ((((lon - viewLon) % 360) + 540) % 360) - 180;
       const toLat = Math.max(-60, Math.min(60, lat));
@@ -378,6 +500,7 @@ function createSvgGlobe(container, { groups, land, center, onPin, isPaused }) {
       observer.disconnect();
       if (frame !== null) cancelAnimationFrame(frame);
       container.removeEventListener("pointerdown", onDown);
+      container.removeEventListener("wheel", onWheel);
       window.removeEventListener("pointermove", onMove);
       window.removeEventListener("pointerup", onUp);
       window.removeEventListener("pointercancel", onUp);

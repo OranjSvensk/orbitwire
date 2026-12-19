@@ -169,7 +169,8 @@ js/timeline.js      the time slider under the globe: the last seven days
 js/market-links.js  market moves under the globe, with a line to the story that likely moved each
 js/land.js          reads the land dots the globe draws
 js/ticker.js        the scrolling market ticker
-js/local-map.js     the local map beside the globe
+js/local-map.js     the drawn local map (the satellite view's fallback)
+js/local-satellite.js  the satellite view beside the globe (Leaflet + USGS imagery)
 js/local-strip.js   weather, road links and weekend events under the local map
 js/markets.js       Markets tab: big chart, today's moves and cards
 js/market-help.js   plain-English help for market words and symbols, and the word list
@@ -191,12 +192,16 @@ manifest.webmanifest   the app's name, colors and icons (assets/icons/)
 settings.json       your region, places, news feeds and ticker symbols
 assets/land-dots.json    where land is, as a dot pattern for the globe
 assets/vendor/three/     three.js, kept in the repo so there's no build step
+assets/vendor/leaflet/   Leaflet, the small map library for the satellite view
+assets/earth/            NASA Earth pictures for the globe (day and city lights)
+assets/borders.json      country borders and names for the globe
 data/               the data files the page reads
 docs/               the data format and the AI pass's daily instructions
 scripts/update_live.py   the live layer: headlines and prices, no AI
 scripts/places.json      places the live layer can pin on the globe
 scripts/ai_pass.py       bookkeeping for the AI pass: context, checks, archive, picks log
 scripts/make-land-dots.mjs   rebuilds assets/land-dots.json from map data
+scripts/make-borders.mjs     rebuilds assets/borders.json from map data
 scripts/make-conflict-basemaps.mjs   makes the country outlines for each conflict map
 scripts/check_conflicts.py   checks the conflict files before a commit
 scripts/check_schemas.py     checks the data files against schemas/
@@ -221,7 +226,23 @@ Picks are things worth reading about, with their reasons and sources. They're ne
 
 ## The globe
 
-The News tab draws a 3D globe with [three.js](https://threejs.org) when the browser supports WebGL. Drag sideways to spin it (a flick keeps it turning), and scroll up and down past it as usual. Tap a pin to open its story, or a place with several stories to pick one. Without WebGL, the page draws a flat SVG globe instead. Add `?globe=flat` to the address to see that version.
+The News tab draws a 3D globe with [three.js](https://threejs.org) when the browser supports WebGL. Drag sideways to spin it (a flick keeps it turning), and scroll up and down past it as usual. Tap a pin to open its story, or a place with several stories to pick one; hover a pin with a mouse to see its headline. Without WebGL, the page draws a flat SVG globe instead. Add `?globe=flat` to the address to see that version.
+
+Zoom with the **+** and **−** buttons, a pinch, the scroll wheel, or a double tap on the spot you want. The round button goes back to the whole globe. Zoomed in, place names show next to the pins and country names fill in as you go closer, with country borders drawn on top. With the globe focused, the arrow keys spin it and + and − zoom.
+
+The button in the globe's corner switches its look, and the page remembers your pick:
+
+- **Day & night**: NASA's Blue Marble picture of the Earth, lit by where the Sun really is right now, with NASA's city lights on the night side.
+- **Daylight**: the same picture, lit evenly all over.
+- **Dots**: the original dotted globe in the page's own colors. It downloads no pictures, so phones with Data Saver on start here.
+
+Phones and smaller screens get the 2048-pixel Earth pictures (about 480 KB for both). On a big screen, the sharper 4096-pixel pair (about 1.6 MB) only downloads once you zoom in.
+
+## The satellite view
+
+Beside the globe, the local card shows satellite pictures of your area from [USGS The National Map](https://www.usgs.gov/programs/national-geospatial-program/national-map), drawn with [Leaflet](https://leafletjs.com), with a pin for each local story (tap one to open it). Zoom with the buttons, the scroll wheel or a pinch; on phones, two fingers move the map so one finger still scrolls the page. **Roads & names** switches to the same pictures with roads and town names drawn on, and back.
+
+USGS imagery is made by the US government, so it's public domain: free for any site, no account or key, with the credit shown on the map. It only covers the United States. Forks for other places can point `local.satellite` in `settings.json` at other tiles (see the top of `js/local-satellite.js`), or set it to `false` to keep the drawn map. If the pictures don't load, the drawn map comes back on its own.
 
 Under the globe, the time slider steps back through the last seven days. On a past day the globe shows that day's stories (tap one to open the outlet's page) and lights up the conflicts that had an update that day. **Play the week** steps through the days on its own, and hides when Calm motion is on.
 

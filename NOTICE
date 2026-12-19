@@ -16,8 +16,24 @@ three.js r170
   MIT License. See assets/vendor/three/LICENSE.
   https://threejs.org
 
+Leaflet 1.9.4
+  Folder: assets/vendor/leaflet/
+  Copyright (c) 2010-2023 Volodymyr Agafonkin, (c) 2010-2011 CloudMade
+  BSD 2-Clause License. See assets/vendor/leaflet/LICENSE.
+  https://leafletjs.com
+
+NASA Earth pictures
+  Files: assets/earth/*.jpg, made from NASA's Blue Marble (day) and Earth
+  at Night pictures (NASA Earth Observatory, public domain), resized from
+  the copies in the three-globe npm package (MIT License, Copyright Vasco
+  Asturiano). https://earthobservatory.nasa.gov/
+
+USGS satellite imagery (not stored here)
+  The local satellite view loads its pictures live from USGS The National
+  Map (public domain, US government). https://www.usgs.gov/programs/national-geospatial-program/national-map
+
 Natural Earth land and country outlines
-  Files: assets/land-dots.json and data/conflicts/basemaps/*.json are made
+  Files: assets/land-dots.json, assets/borders.json and data/conflicts/basemaps/*.json are made
   from Natural Earth data (public domain), read from the world-atlas npm
   package (ISC License, Copyright Mike Bostock). The package itself is not
   bundled. https://www.naturalearthdata.com/

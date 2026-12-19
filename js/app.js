@@ -10,7 +10,7 @@ import { initTheme } from "./theme.js";
 import { initTabs } from "./tabs.js";
 import { formatTime } from "./format.js";
 import { createGlobe } from "./globe.js";
-import { createLocalMap } from "./local-map.js";
+import { createLocalSatellite } from "./local-satellite.js";
 import { renderLocalStrip } from "./local-strip.js";
 import { renderNews, storyPins, openStory } from "./news.js";
 import { renderMarkets, tickerEntries } from "./markets.js";
@@ -66,6 +66,7 @@ let globeReady = null; // the globe that's on screen, once it has loaded
 let timeline = null; // the time slider under the globe
 let linkChips = null; // the market moves row under the globe
 let globeNow = null; // the same globe as globeReady, once it's there
+let localView = null; // the satellite view beside the globe
 let storyFilter = null; // the News tab's search box and topic chips
 let conflictsView = null; // the Conflicts tab, once it's built
 let conflictsShown = ""; // the conflict list it was built from
@@ -124,10 +125,12 @@ function render({ settings, news, markets, aiDay, picksLog, archiveIndex, confli
     timeline.reset();
     return globeReady.then((globe) => globe.locate(id));
   };
-  createLocalMap($("local-map"), {
+  localView?.destroy();
+  localView = createLocalSatellite($("local-map"), {
     places: settings.local_places || [],
     pins: pins.filter((p) => p.local),
     onSelect: openStory,
+    settings: settings.local?.satellite,
   });
   $("local-caption").textContent = settings.region?.name ? `Local · ${settings.region.name}` : "Local";
   renderLocalStrip($("local-strip"), { local, timeZone });
