@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:12:56Z",
+  "updated_at": "2026-12-19T13:42:58Z",
   "ai_updated_at": null,
   "summary": "",
   "stories": [
@@ -916,112 +916,96 @@
       ]
     },
     {
-      "id": "rss-918ed32f1206",
+      "id": "rss-a5f5e185788b",
       "category": "sports",
-      "title": "Texas vs. Boise State odds, prediction, time: 2026 CFP First Round picks from proven model",
-      "summary": "SportsLine's model has locked in its best bets for Arch Manning and the Texas Longhorns vs. the Boise State Broncos in a CFP First Round matchup on Saturday",
-      "details": null,
-      "location": {
-        "name": "Texas",
-        "lat": 31.0,
-        "lon": -99.0
-      },
-      "published_at": "2026-12-19T12:12:16Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/texas-boise-state-odds-prediction-game-time-2026-cfp-first-round-picks-bets/"
-        }
-      ]
-    },
-    {
-      "id": "rss-a442854376fc",
-      "category": "sports",
-      "title": "Eagles vs. Seahawks prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-      "summary": "SportsLine's model reveals its Seattle vs. Philadelphia picks and NFL best bets for Saturday's matchup",
-      "details": null,
-      "location": {
-        "name": "Seattle",
-        "lat": 47.6062,
-        "lon": -122.3321
-      },
-      "published_at": "2026-12-19T12:03:27Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/eagles-seahawks-prediction-odds-game-time-2026-week-15-nfl-saturday-picks-best-bets/"
-        }
-      ]
-    },
-    {
-      "id": "rss-deb6ba07aa04",
-      "category": "sports",
-      "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
-      "summary": "SportsLine's model has locked in best bets for Iowa Hawkeyes vs. Tennessee Vols in a CFP First round matchup Saturday at Neyland Stadium",
-      "details": null,
-      "location": {
-        "name": "Tennessee",
-        "lat": 35.52,
-        "lon": -86.58
-      },
-      "published_at": "2026-12-19T12:00:44Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks-bets/"
-        }
-      ]
-    },
-    {
-      "id": "rss-f3e7e6d33836",
-      "category": "sports",
-      "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
-      "summary": "SportsLine's advanced model has simulated every game on the Week 15 NFL schedule 10,000 times and locked in its NFL best bets today",
-      "details": null,
-      "location": {
-        "name": "Denver",
-        "lat": 39.7392,
-        "lon": -104.9903
-      },
-      "published_at": "2026-12-19T12:00:19Z",
-      "sources": [
-        {
-          "name": "CBS Sports",
-          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-betting-lines-for-week-15-2026/"
-        }
-      ]
-    },
-    {
-      "id": "rss-0bafb11bebec",
-      "category": "sports",
-      "title": "Door 'even more closed' on Endrick exit - Mourinho",
-      "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-      "details": null,
-      "location": {
-        "name": "Spain",
-        "lat": 40.46,
-        "lon": -3.75
-      },
-      "published_at": "2026-12-19T11:42:40Z",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss"
-        }
-      ]
-    },
-    {
-      "id": "rss-1296bac9ce39",
-      "category": "sports",
-      "title": "Beauden who? Russell shows off Prem star quality",
-      "summary": "Finn Russell scores 32 points in Bath's 77-17 win at Newcastle Red Bulls in a \"world class\" performance.",
+      "title": "World Darts Championship schedule and results",
+      "summary": "Full schedule and order of play, plus results, for the 2027 World Darts Championship at Alexandra Palace.",
       "details": null,
       "location": null,
-      "published_at": "2026-12-19T10:54:13Z",
+      "published_at": "2026-12-19T13:31:53Z",
       "sources": [
         {
           "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cmwy0y7x4pgno?at_medium=RSS&at_campaign=rss"
+          "url": "https://www.bbc.co.uk/sport/darts/articles/cwm2jvy1zml5o?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-e0cc36fd80dc",
+      "category": "sports",
+      "title": "Funeral home worker Sevada aiming to shock Littler",
+      "summary": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T13:30:33Z",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss"
+        }
+      ]
+    },
+    {
+      "id": "rss-64eebb790108",
+      "category": "sports",
+      "title": "NFL Week 15 Saturday props: Eagles vs. Seahawks, Bills vs. Bears picks, best bets from SportsLine AI",
+      "summary": "SportsLine's Machine Learning Model AI reveals its top NFL props for Seahawks vs. Eagles and Bears vs. Bills on Saturday",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T13:25:29Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/nfl-week-15-saturday-props-eagles-seahawks-bills-bears-picks-best-bets/"
+        }
+      ]
+    },
+    {
+      "id": "rss-cfe5a542f966",
+      "category": "sports",
+      "title": "SportsLine Newsletter December 19, 2026",
+      "summary": "Saturday Betting Guide: Picks for the CFP and Eagles-Seahawks, Bills-Bears",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T13:20:27Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f4b4b4c1ce8c",
+      "category": "sports",
+      "title": "Week 15 NFL score predictions, best picks today: Expert reveals exact scores for each game",
+      "summary": "SportsLine expert Eric Cohen reveals his score predictions for every game on the Week 15 NFL schedule",
+      "details": null,
+      "location": null,
+      "published_at": "2026-12-19T13:00:14Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/nfl-score-predictions-picks-best-bets-today-week-15-2026/"
+        }
+      ]
+    },
+    {
+      "id": "rss-f4dddd850590",
+      "category": "sports",
+      "title": "Bills vs. Bears odds, picks, spread, line: 2026 NFL Week 15 Saturday predictions by expert on 22-12 roll",
+      "summary": "Mike Tierney reveals his picks for Chicago Bears vs. Buffalo Bills in the 2026 Week 15 Saturday night matchup",
+      "details": null,
+      "location": {
+        "name": "Chicago",
+        "lat": 41.8781,
+        "lon": -87.6298
+      },
+      "published_at": "2026-12-19T12:55:27Z",
+      "sources": [
+        {
+          "name": "CBS Sports",
+          "url": "https://www.cbssports.com/betting/news/bills-bears-odds-picks-spread-line-2026-nfl-week-15-saturday-expert-predictions/"
         }
       ]
     },

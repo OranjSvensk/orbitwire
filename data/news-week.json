@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T13:12:57Z",
+  "updated_at": "2026-12-19T13:42:58Z",
   "timezone": "America/Denver",
   "days": [
     {
@@ -15,6 +15,39 @@
           "published_at": "2026-12-19T13:00:37Z",
           "url": "https://www.theguardian.com/world/2026/dec/19/an-act-of-war-why-a-crypto-moguls-plan-for-a-private-caribbean-enclave-is-causing-outrage",
           "source": "The Guardian"
+        },
+        {
+          "id": "rss-f4dddd850590",
+          "category": "sports",
+          "title": "Bills vs. Bears odds, picks, spread, line: 2026 NFL Week 15 Saturday predictions by expert on 22-12 roll",
+          "place": "Chicago",
+          "lat": 41.8781,
+          "lon": -87.6298,
+          "published_at": "2026-12-19T12:55:27Z",
+          "url": "https://www.cbssports.com/betting/news/bills-bears-odds-picks-spread-line-2026-nfl-week-15-saturday-expert-predictions/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-78c082148879",
+          "category": "sports",
+          "title": "Seahawks vs. Eagles odds, picks, spread, line: 2026 NFL Week 15 Saturday predictions by expert on 29-16 run",
+          "place": "Seattle",
+          "lat": 47.6062,
+          "lon": -122.3321,
+          "published_at": "2026-12-19T12:47:35Z",
+          "url": "https://www.cbssports.com/betting/news/seahawks-eagles-odds-picks-spread-line-2026-nfl-week-15-saturday-expert-predictions/",
+          "source": "CBS Sports"
+        },
+        {
+          "id": "rss-801028f0b6ba",
+          "category": "sports",
+          "title": "Iowa vs. Tennessee picks, spread, line, time: 2026 CFP First Round predictions by expert on 12-4 run",
+          "place": "Tennessee",
+          "lat": 35.52,
+          "lon": -86.58,
+          "published_at": "2026-12-19T12:41:34Z",
+          "url": "https://www.cbssports.com/betting/news/iowa-tennessee-picks-spread-line-time-2026-cfp-first-round-expert-predictions/",
+          "source": "CBS Sports"
         },
         {
           "id": "rss-f366c74dba7c",
@@ -61,17 +94,6 @@
           "source": "CBS Sports"
         },
         {
-          "id": "rss-deb6ba07aa04",
-          "category": "sports",
-          "title": "Tennessee vs. Iowa odds, prediction, time: 2026 College Football Playoff First Round picks from proven model",
-          "place": "Tennessee",
-          "lat": 35.52,
-          "lon": -86.58,
-          "published_at": "2026-12-19T12:00:44Z",
-          "url": "https://www.cbssports.com/betting/news/tennessee-iowa-odds-prediction-game-time-2026-college-football-playoff-first-round-picks-bets/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-9f5388bf9b18",
           "category": "americas",
           "title": "‘Psychological torture’: the vulnerable, legal immigrants pulled into Trump’s chaotic third-country deportations",
@@ -94,17 +116,6 @@
           "source": "The Guardian"
         },
         {
-          "id": "rss-f3e7e6d33836",
-          "category": "sports",
-          "title": "Week 15 NFL odds, picks, predictions: Computer model backs Broncos and Colts",
-          "place": "Denver",
-          "lat": 39.7392,
-          "lon": -104.9903,
-          "published_at": "2026-12-19T12:00:19Z",
-          "url": "https://www.cbssports.com/betting/news/nfl-odds-picks-predictions-betting-lines-for-week-15-2026/",
-          "source": "CBS Sports"
-        },
-        {
           "id": "rss-63fd4f17ae0c",
           "category": "world-finance",
           "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
@@ -114,17 +125,6 @@
           "published_at": "2026-12-19T12:00:01Z",
           "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
           "source": "CNBC"
-        },
-        {
-          "id": "rss-a4c2e98d0cab",
-          "category": "sports",
-          "title": "Plymouth give Cleverley permission for Rosenborg talks",
-          "place": "Norway",
-          "lat": 60.47,
-          "lon": 8.47,
-          "published_at": "2026-12-19T11:51:31Z",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
-          "source": "BBC Sport"
         },
         {
           "id": "rss-784ec660dcc5",
